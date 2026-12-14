@@ -173,7 +173,7 @@ One iteration of the suited game cost 0.06 CPU-seconds on 20 cards, 0.65 on 36 a
 | Two side cards of one suit, by the higher one | 0.00 | 0.19 | 0.40 | 0.55 | 0.75 |
 | Two side cards of different suits, by the higher one | 0.00 | 0.52 | 1.00 | 1.00 | 1.00 |
 
-**A nine-card and a twelve-card game round by round (Section 6.8).** M9 has three suits of two ranks, M12 three suits of three ranks; both have two Wizards and one Jester. Rounds 3 and 4 of M12 were not solved.
+**A nine-card and a twelve-card game round by round (Section 6.8).** M9 has three suits of two ranks, M12 three suits of three ranks; both have two Wizards and one Jester. Rounds 3 and 4 of M12 were not computed.
 
 | Game and round | Hand size | NashConv | Seat values | All three make their bid |
 | --- | --- | --- | --- | --- |
@@ -292,7 +292,7 @@ The last row is the best of four exploiters tried against the search players on 
 | Random start 1 | U | 31.21% | 30.89% | 37.90% | 0.0000 |
 | Random start 2 | U | 31.24% | 30.42% | 38.34% | 0.0001 |
 
-**M9: the certified run.** Win probability by starting seat is 37.39% / 31.85% / 30.76%, and 37.42% / 31.88% / 30.78% for a best-responding player, so the gains are 0.028 / 0.024 / 0.024 percentage points. The last round was solved for all 295 score positions that can arise, 183 of which are reached.
+**M9: the certified run.** Win probability by starting seat is 37.39% / 31.85% / 30.76%, and 37.42% / 31.88% / 30.78% for a best-responding player, so the gains are 0.028 / 0.024 / 0.024 percentage points. The last round was computed for all 295 score positions that can arise, 183 of which are reached.
 
 **M9: how bids differ from expected-score bids.** Share of bid decisions at which the match profile bids differently, higher or lower.
 

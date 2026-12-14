@@ -65,3 +65,7 @@ ext/referee2/small/scale/tmp/*.csv
 
 # job lock of the tournament scripts
 ext/ladder/.cpu.lock
+
+# scratch files written by ext/referee2/r1/step2_sample.py
+ext/referee2/r1/tab/sample.tmp
+ext/referee2/r1/tab/sample.tmp.err

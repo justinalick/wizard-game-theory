@@ -29,7 +29,7 @@ lines = paper.split("\n")
 assert lines[0].startswith("# "), lines[0]
 TITLE = lines[0][2:].strip()
 byline = lines[2].strip()
-m = re.match(r"^(\w+ \d+, \d{4}) · @(.+)$", byline)
+m = re.match(r"^(\w+ \d+, \d{4}) · @?(.+)$", byline)
 assert m, byline
 AUTHOR = m.group(2).strip()
 DATE = "December 14, 2026 (first version December 13, 2026)"
@@ -182,7 +182,7 @@ def figures(text):
     n = 0
     out = []
     for l in text.split("\n"):
-        if l.startswith("&#91;embedded content:"):
+        if l.startswith("&#91;embedded content:") or re.match(r"^\*\*Figure \d\.\*\* ", l):
             key = next(k for k in FIG if k in l)
             f, lab, cap = FIG[key]
             out.append("\\begin{figure}[htbp]\n\\centering\n\\includegraphics[width=\\textwidth]{%s}\n\\caption{%s}\\label{fig:%s}\n\\end{figure}" % (f, cap, lab))
@@ -201,6 +201,7 @@ def nb_slashes(text):
     return "".join(parts)
 body = nb_slashes(body); abody = nb_slashes(abody)
 assert "embedded content" not in body and "embedded content" not in abody
+assert "**Figure " not in body and "**Figure " not in abody
 
 # ------------------------------------------------------------------ tables: relative column widths for pandoc
 def plain(cell):

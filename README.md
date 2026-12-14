@@ -3,7 +3,7 @@
 Paper, code and data for an analysis of the trick-taking card game Wizard: what optimal play means in a game with
 three to six players and hidden hands, how much of it can be computed, and what the computation says.
 
-**Paper:** [paper/wizard-game-theory.pdf](paper/wizard-game-theory.pdf) (43 pages, appendix included).
+**Paper:** [paper/wizard-game-theory.pdf](paper/wizard-game-theory.pdf) (44 pages, appendix included).
 
 ## Status
 
@@ -26,7 +26,7 @@ three to six players and hidden hands, how much of it can be computed, and what 
 | Result | Evidence | Where |
 |---|---|---|
 | Raising a bid from b to b+1 pays exactly when a marginal condition holds; a single doubtful trick is worth bidding when it is more than 3/7 likely | proved; the 3/7 case has long been known to players | Section 4, `theory/` |
-| Round 1 for three to six players: every seat's bid after every sequence of earlier bids, and the suit the dealer names after a Wizard turn-up | exact rational arithmetic, checked by brute force; the outcome is unique for 56 of 60 turn-ups | Section 5, `r1exact/` |
+| Round 1 for three to six players: every seat's bid after every sequence of earlier bids, and the suit the dealer names after a Wizard turn-up | exact rational arithmetic, checked by brute force; the outcome is unique for 56 of 60 turn-ups; the same construction for one-card Oh Hell is earlier work (Taylor, 2021) | Section 5, `r1exact/` |
 | After a Wizard turn-up, round 1 has a continuum of equilibria with different seat values at every table size | proved (Proposition 7); twelve profiles for three to six players confirmed by three referee programs | Section 5.3, Appendix A, `ext/theory2/`, `ext/referee2/r1/` |
 | Rounds with card play have exact Nash equilibria with different seat values after the same turn-up, on decks of 7, 8 and 11 cards | exact arithmetic, confirmed by a referee's own programs; plain Nash equilibria only, and seven pairs survive the removal of threats that are not credible | Section 6.6, `ext/theory2/`, `ext/referee2/play/` |
 | Three-player near-equilibria at hand size two on eight decks of 11 to 36 cards | exact best-response computation: total gain 0.0004 to 0.0061 points per round; confirmed by separate code up to 24 cards; different runs reach different near-equilibria | Sections 6.1 to 6.7, `small/`, `ext/scale/`, `ext/referee2/small/` |
@@ -54,8 +54,9 @@ python3 r1_wizard_turnup_conventions.py
 # the tables of Section 7.2 and Appendix C from the included per-game files
 cd ../full/search_pooled && python3 pool.py && python3 paired.py
 
-# second round: two exact Nash equilibria of an 11-card deck with different seat values after the same turn-up
-cd ../../ext/theory2 && python3 verify_ne.py ne11/p_ub2_m0_0.txt.gz && python3 verify_ne.py ne11/p_ub2_m0_1.txt.gz
+# second round: two exact Nash equilibria of an 8-card deck with different seat values after a Jester turn-up
+# (19.22 / 21.44 / 23.92 against 18.37 / 21.05 / 23.46; the profiles with the dominated cards corrected)
+cd ../../ext/theory2 && python3 verify_ne.py ../referee2/play/repaired/ne8_p_uJ1_m0_0.txt && python3 verify_ne.py ../referee2/play/repaired/ne8_p_uJ1_m0_1.txt
 
 # second round: the tournament figures of Section 7.8, recomputed by the referee's script from the per-game files
 cd ../referee2/ladder && python3 -I referee.py | diff - results_referee.txt
@@ -68,7 +69,7 @@ memory.
 
 | Directory | Contents | How to run |
 |---|---|---|
-| `paper/` | `wizard-game-theory.pdf`; its text, `paper.md` and `appendix.md`, exported from the document the paper was written in (the two charts appear there as placeholders); `SOURCES.md`, which maps each section's numbers to the files below | |
+| `paper/` | `wizard-game-theory.pdf`; its text, `paper.md` and `appendix.md`, exported from the document the paper was written in (the two charts appear there as captions; the charts themselves are in the PDF); `SOURCES.md`, which maps each section's numbers to the files below | |
 | `paper/pdf/` | The scripts that typeset the PDF: `build_pdf.py` (Markdown to LaTeX through pandoc; it changes typography only: plain-text formulas become typeset ones, tables get column widths, the two charts become figures), `make_figures.py` (the two charts as vector figures, from the rows in `data/`, which match `r1exact/chart_n4.csv` and the H1 rows of `full/card_values_n4.csv`), and the generated `build/wizard.tex` with its two figure files | `sh build.sh` (needs matplotlib, pandoc 3 and pdflatex); with LaTeX alone, run `pdflatex wizard.tex` three times in `build/` |
 | `shared/` | `wizard.h`: the one rule implementation used by every component (deck size set by -DWIZ_NS/-DWIZ_NR/-DWIZ_NW/-DWIZ_NJ); `RULES.md`; `test_engine.c` (round-1 Monte Carlo and a trick dump); `crosscheck.py` (independent Python trick rule) | see Quick checks |
 | `theory/` | Numerical checks of the propositions: `theory_checks.py` (bid formula, convexity, kingmaker position, deal counts), `pb_rules.py` (bidding rules on model hands), `dealer_trump_check.py` (dealer's trump choice on prior beliefs), `r1_prior_exact.c` and `r1_pbe_check.c` (independent brute-force replication of round 1 for 3 and 4 players), `r1_wizard_turnup_conventions.py` (three exact round-1 equilibria after a Wizard turn-up, 3 players, and one convention that is not an equilibrium; output in the `.txt` beside it), `neustifter_check.py` (first-round probabilities of a 2016 thesis against the exact solver) | `python3 theory_checks.py`; `gcc -O3 -o r1_pbe_check r1_pbe_check.c && ./r1_pbe_check 4`; `python3 r1_wizard_turnup_conventions.py` |
@@ -187,6 +188,25 @@ For publication, workspace paths in eight scripts and three logs of `ext/referee
 were made relative. The five ladder scripts reproduce their saved outputs unchanged. The two comparison scripts in
 `small/` need the regenerated dumps and were not rerun.
 
+Third set of corrections (December 14, 2026), after an audit of the public repository:
+
+- The novelty claim of Section 3 is narrowed to Wizard and to equilibria. It had said no earlier work computes an
+  equilibrium, a best response or an exploitability number for Wizard, or for any exact-bid game with hidden hands
+  and three or more players. Taylor (2021, [pjt33/oh_hell_analysis](https://github.com/pjt33/oh_hell_analysis))
+  analyses the one-card round of Oh Hell for three to seven players, every bid sequence included, by the same
+  seat-by-seat recursion as Section 5, and the 2012 first-bidder thresholds on Wikipedia are a best response for the
+  first seat of round 1. Section 3 now says only that no earlier equilibrium computation for Wizard was found, credits
+  Taylor (2021), and says what Section 5 adds for Wizard. Sections 1 and 3 cite it and the abstract mentions it.
+- Snelleman (2020) was described as reporting results against rule-based and random players only. The thesis also
+  plays four matches against three human players, and its Monte Carlo player, which samples deals, is a precursor of
+  the search players of Section 7. Section 3 now says so.
+- "Solved" and "solution" no longer describe results of this paper: the title says "exact opening-round equilibrium",
+  and the abstract, Sections 1, 5, 6, 8, 9 and 12 and Appendices B and D say "equilibrium" or "computed".
+- `paper.md` lost two artifacts of its export (an "@" in the byline, and HTML placeholders for the two charts, now
+  captions), `lit/REPORT.md` has a second addendum, two scratch files and an unused backup file were removed, the
+  quick check of Section 6.6 uses the 8-card pair, whose values differ visibly, and a license was added. The PDF was
+  rebuilt; no number changed.
+
 ## Notes
 
 - None of the full-game players is an equilibrium strategy. Their strengths are relative to the players they were
@@ -195,4 +215,5 @@ were made relative. The five ladder scripts reproduce their saved outputs unchan
   is independent work. It is not affiliated with or endorsed by the game's creator or its publishers, and it includes
   no copy of a rulebook and no card artwork. The rules are restated in `shared/RULES.md` and compared with the
   published rulebooks, quoted only in short phrases, in `lit/REPORT.md`.
-- No license has been chosen for this repository yet.
+- License: the code is under the MIT License (`LICENSE`); the paper (`paper/`) and the data and reports are under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
