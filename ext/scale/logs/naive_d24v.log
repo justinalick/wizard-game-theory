@@ -1,0 +1,9 @@
+suited upcard (id 0): 9085230 deals, brute force 78.3 CPU-s
+   solver      value 16.97245944 19.85407056 21.81091350  BR value 16.97415516 19.85468946 21.81179010  conditional NashConv 0.00319122
+   brute force value 16.97245945 19.85407059 21.81091353  BR value 16.97415516 19.85468944 21.81179012  conditional NashConv 0.00319115
+   max |difference|: values 3.00e-08, BR values 2.00e-08
+jester upcard (id 20): 9085230 deals, brute force 84.6 CPU-s
+   solver      value 14.75085612 18.99466194 20.01804072  BR value 14.75337132 18.99684996 20.02038378  conditional NashConv 0.00704628
+   brute force value 14.75085613 18.99466192 20.01804071  BR value 14.75337131 18.99684998 20.02038378  conditional NashConv 0.00704630
+   max |difference|: values 2.00e-08, BR values 2.00e-08
+deals enumerated by brute force: 18170460; largest difference anywhere: 3.00e-08 (the solver prints the value times the upcard-class probability with 8 decimals, so its rounding is up to 3e-08 here)

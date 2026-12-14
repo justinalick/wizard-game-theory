@@ -1,0 +1,57 @@
+--- ext/ladder/src/mc.h	2026-12-14 03:33:32.098133338 +0000
++++ mc.h	2026-12-14 05:31:29.768045401 +0000
+@@ -4,7 +4,20 @@
+ #define MC_H
+ #include "h1.h"
+ 
++#ifndef MAXKB
+ #define MAXKB 4096
++#endif
++/* REFEREE INSTRUMENTATION (passive: reads only, no random numbers drawn, no decision changed).
++ * Statistics of the bid-informed pool, separately for bid decisions (class 0) and card decisions (class 1). */
++static long rf_calls[2]; static double rf_ess[2], rf_frac[2], rf_dist[2], rf_P[2], rf_K[2]; static long rf_hist[2][5];
++static void rf_report(void){
++    static const char *nm[2]={"bid ","card"};
++    for (int c=0;c<2;c++) if (rf_calls[c])
++        fprintf(stderr,"REFSTAT %s decisions with bid-informed pool: %ld; pool %.0f; kept %.0f; mean effective pool size %.1f (%.3f of the pool); "
++                "mean distinct deals among the kept %.1f; share of decisions with effective size < kept/4, < kept/2, < kept, < 2 kept, >= 2 kept: %.3f %.3f %.3f %.3f %.3f\n",
++                nm[c],rf_calls[c],rf_P[c]/rf_calls[c],rf_K[c]/rf_calls[c],rf_ess[c]/rf_calls[c],rf_frac[c]/rf_calls[c],rf_dist[c]/rf_calls[c],
++                (double)rf_hist[c][0]/rf_calls[c],(double)rf_hist[c][1]/rf_calls[c],(double)rf_hist[c][2]/rf_calls[c],(double)rf_hist[c][3]/rf_calls[c],(double)rf_hist[c][4]/rf_calls[c]);
++}
+ typedef struct { int K, Kbid; double z; int pool; } MCParams;   /* pool>0: bid-informed sampling with pool*K candidate worlds */
+ 
+ static long g_mc_worlds=0, g_mc_constrained=0, g_mc_rejfail=0, g_mc_ignored=0;
+@@ -102,7 +115,12 @@
+     }
+     if (!(tot>1e-300)){ for (int k=0;k<K;k++) out[k]=g_pool[k]; return; }
+     double step=tot/K, u=step*((rng_next(rng)>>11)*(1.0/9007199254740992.0)), cum=wgt[0]; int i=0;
+-    for (int k=0;k<K;k++){ double t=u+k*step; while (cum<t && i<P-1) cum+=wgt[++i]; out[k]=g_pool[i]; }
++    int rf_last=-1, rf_d=0;                                                        /* referee: distinct deals kept */
++    for (int k=0;k<K;k++){ double t=u+k*step; while (cum<t && i<P-1) cum+=wgt[++i]; out[k]=g_pool[i]; if (i!=rf_last){ rf_d++; rf_last=i; } }
++    { double s2=0; for (int k=0;k<P;k++) s2+=wgt[k]*wgt[k];                          /* referee: effective pool size */
++      const double ess=tot*tot/s2; const int c=(K==mp->Kbid && K!=mp->K)?0:1;
++      rf_calls[c]++; rf_ess[c]+=ess; rf_frac[c]+=ess/P; rf_dist[c]+=rf_d; rf_P[c]+=P; rf_K[c]+=K;
++      rf_hist[c][ess<K/4.0?0:ess<K/2.0?1:ess<K?2:ess<2.0*K?3:4]++; }
+ }
+ 
+ static inline int rollout(const Tables *T,State *s,int me){
+--- ext/ladder/src/main.c	2026-12-14 03:33:32.097885291 +0000
++++ main.c	2026-12-14 05:34:42.588470253 +0000
+@@ -162,7 +162,8 @@
+     memset(rP,0,sizeof rP); memset(rH,0,sizeof rH); memset(rDel,0,sizeof rDel); memset(rBase,0,sizeof rBase); memset(rD,0,sizeof rD);
+     if (fagg){ memset(g_pos,0,sizeof g_pos); memset(g_bs,0,sizeof g_bs); memset(g_joint,0,sizeof g_joint); }
+     double t0=cpu_now(); g_mc_worlds=g_mc_constrained=g_mc_rejfail=g_mc_ignored=0;
+-    for (long g=0;g<G;g++){
++    const long g0=arg_l(argc,argv,"--g0",0);                                     /* referee: start at game g0 (as in srcx) */
++    for (long g=g0;g<g0+G;g++){
+         double dP[MAXN]={0},dH[MAXN]={0},dW[MAXN]={0},dB[MAXN]={0},dT[MAXN]={0},bP=0,bH=0,bPk[MAXN]={0},bHk[MAXN]={0},bRPk[MAXN][MAXR+1];
+         memset(bRPk,0,sizeof bRPk);
+         double dRP[MAXN][MAXR+1],dRH[MAXN][MAXR+1],bRP[MAXR+1];
+@@ -276,6 +277,7 @@
+         fclose(f);
+     }
+     if (FR) fclose(FR); if (FGm) fclose(FGm); if (FG) fclose(FG); if (FH) fclose(FH);
++    rf_report();                                                                  /* referee instrumentation */
+     return 0;
+ }
+ 

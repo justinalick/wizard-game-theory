@@ -1,0 +1,10 @@
+seed 8101, 400 games, all-H1 table: score minus long-run mean by bidding position (game-clustered 95%)
+   position 1: phys 0 +1.94+-1.30; phys 1 -0.93+-1.34; phys 2 +0.53+-1.33; phys 3 -1.49+-1.33; all seats +0.01+-0.62
+   position 2: phys 0 -0.19+-1.34; phys 1 -1.05+-1.41; phys 2 -0.30+-1.35; phys 3 -0.58+-1.31; all seats -0.53+-0.70
+   position 3: phys 0 +0.10+-1.25; phys 1 -0.61+-1.26; phys 2 -0.29+-1.20; phys 3 +0.93+-1.26; all seats +0.03+-0.62
+   position 4: phys 0 -0.97+-1.31; phys 1 -0.77+-1.32; phys 2 +0.20+-1.30; phys 3 -0.68+-1.35; all seats -0.56+-0.68
+seed 8102, 400 games, all-H1 table: score minus long-run mean by bidding position (game-clustered 95%)
+   position 1: phys 0 +0.77+-1.32; phys 1 +0.64+-1.35; phys 2 -0.06+-1.27; phys 3 -1.44+-1.38; all seats -0.02+-0.65
+   position 2: phys 0 +0.45+-1.33; phys 1 +0.05+-1.36; phys 2 +0.09+-1.35; phys 3 -0.81+-1.36; all seats -0.06+-0.67
+   position 3: phys 0 -0.46+-1.30; phys 1 +0.59+-1.29; phys 2 +1.25+-1.22; phys 3 +0.46+-1.27; all seats +0.46+-0.64
+   position 4: phys 0 -0.59+-1.29; phys 1 -0.57+-1.35; phys 2 +0.59+-1.28; phys 3 -0.81+-1.37; all seats -0.35+-0.67

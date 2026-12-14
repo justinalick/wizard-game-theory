@@ -1,0 +1,36 @@
+uni R=1 nashconv 34.133598 gain 10.1852 11.8981 12.0503 value 7.1098 6.5675 6.3228 bidonly 10.1852 11.8981 12.0503 cpu 0.0s
+heu R=1 nashconv 3.723545 gain 0.3505 1.0714 2.3016 value 16.9444 18.2540 18.3730 bidonly 0.3505 1.0714 2.3016 cpu 0.0s
+pimc tables built 0.0s (fallback rows 0)
+pimc R=1 nashconv 4.702381 gain 0.4101 1.1971 3.0952 value 17.5992 18.5317 17.4603 bidonly 0.4101 1.1971 3.0952 cpu 0.0s
+pimcb tables built 0.0s (fallback rows 0)
+pimcb R=1 nashconv 0.701058 gain 0.4101 0.2910 0.0000 value 17.5992 19.4378 20.3770 bidonly 0.4101 0.2910 0.0000 cpu 0.0s
+uni R=2 nashconv 60.489712 gain 17.4931 20.1966 22.8000 value 0.5488 0.1605 -0.1426 bidonly 15.6692 16.6135 17.2239 cpu 0.3s
+heu R=2 nashconv 15.429453 gain 4.6190 4.4877 6.3228 value 16.7672 17.8219 19.8638 bidonly 1.8611 1.7359 4.6151 cpu 0.1s
+pimc tables built 0.2s (fallback rows 0)
+pimc R=2 nashconv 9.552910 gain 2.4896 2.4019 4.6614 value 18.0163 19.9784 22.1349 bidonly 0.9233 1.3331 4.1944 cpu 0.3s
+pimcb tables built 0.3s (fallback rows 84890)
+pimcb R=2 nashconv 2.686949 gain 1.1673 0.9912 0.5284 value 19.3261 21.6422 25.7407 bidonly 0.0476 0.5679 0.4861 cpu 0.4s
+uni R=3 nashconv 85.223793 gain 26.5292 28.0126 30.6820 value -4.0466 -4.6883 -5.2002 bidonly 19.1262 19.0419 19.9460 cpu 11.9s
+heu R=3 nashconv 59.322421 gain 11.5655 22.5982 25.1587 value 16.2292 7.0655 4.4931 bidonly 7.1815 15.9762 22.8968 cpu 0.5s
+pimc tables built 2.7s (fallback rows 0)
+pimc R=3 nashconv 8.951389 gain 3.7560 3.3085 1.8869 value 24.5397 24.2986 27.8284 bidonly 2.1186 1.6885 1.7103 cpu 4.4s
+pimcb tables built 5.3s (fallback rows 3474924)
+pimcb R=3 nashconv 5.210896 gain 3.1616 1.1366 0.9127 value 26.2302 27.7920 29.0818 bidonly 1.6701 0.6706 0.6042 cpu 7.0s
+uni R=1 nashconv 32.829966 gain 9.1978 11.5867 12.0455 value 7.0833 6.5379 6.3788 bidonly 9.1978 11.5867 12.0455 cpu 0.0s
+heu R=1 nashconv 3.384680 gain 0.3737 1.1120 1.8990 value 15.6869 17.9444 18.4242 bidonly 0.3737 1.1120 1.8990 cpu 0.0s
+pimc tables built 0.0s (fallback rows 0)
+pimc R=1 nashconv 4.074916 gain 0.3266 1.2231 2.5253 value 16.5202 18.0909 17.7525 bidonly 0.3266 1.2231 2.5253 cpu 0.0s
+pimcb tables built 0.0s (fallback rows 0)
+pimcb R=1 nashconv 0.533670 gain 0.3266 0.2071 0.0000 value 16.5202 19.1069 20.3182 bidonly 0.3266 0.2071 0.0000 cpu 0.0s
+uni R=2 nashconv 55.201464 gain 15.9955 18.6988 20.5071 value 0.4867 0.1344 -0.0357 bidonly 14.1326 15.5743 16.2905 cpu 3.9s
+heu R=2 nashconv 16.669788 gain 4.9824 4.6852 7.0023 value 13.5935 15.3765 16.8882 bidonly 1.5706 1.8499 5.1934 cpu 0.5s
+pimc tables built 2.6s (fallback rows 0)
+pimc R=2 nashconv 9.043480 gain 2.5569 1.9994 4.4871 value 16.4721 18.7068 20.0243 bidonly 1.3454 1.1866 3.5588 cpu 3.2s
+pimcb tables built 5.2s (fallback rows 381534)
+pimcb R=2 nashconv 2.244899 gain 1.2444 0.6060 0.3945 value 17.3782 20.5460 24.0572 bidonly 0.8242 0.3292 0.2874 cpu 5.8s
+uni R=2 nashconv 54.201022 gain 15.9051 18.1919 20.1040 value 0.4604 0.0764 -0.0214 bidonly 13.5406 15.4687 16.5182 cpu 1.9s
+heu R=2 nashconv 18.658983 gain 6.3428 4.9100 7.4062 value 11.0589 14.4058 15.7007 bidonly 2.1106 3.2413 6.3952 cpu 0.3s
+pimc tables built 1.2s (fallback rows 0)
+pimc R=2 nashconv 5.350216 gain 0.7333 1.5016 3.1153 value 16.4316 18.0514 20.4044 bidonly 0.3784 0.8977 2.9047 cpu 1.6s
+pimcb tables built 2.3s (fallback rows 289422)
+pimcb R=2 nashconv 1.389610 gain 0.6779 0.5190 0.1926 value 16.8918 19.8162 23.5933 bidonly 0.4182 0.3548 0.0834 cpu 2.7s

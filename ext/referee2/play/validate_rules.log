@@ -1,0 +1,9 @@
+deck 2 2 2 1 exhaustive: tricks checked 777, legality checks 1351, mismatches 0
+deck 2 2 2 1 random: tricks checked 300000, legality checks 999071, mismatches 0
+deck 3 2 1 1 exhaustive: tricks checked 1600, legality checks 2472, mismatches 0
+deck 3 2 1 1 random: tricks checked 300000, legality checks 1037655, mismatches 0
+deck 3 3 1 1 exhaustive: tricks checked 4444, legality checks 10131, mismatches 0
+deck 3 3 1 1 random: tricks checked 300000, legality checks 1048740, mismatches 0
+deck 4 13 4 4 random: tricks checked 300000, legality checks 1050615, mismatches 0
+deck 4 13 4 4 stdin: tricks checked 300000, mismatches 0
+tricks checked 300000 mismatches 0

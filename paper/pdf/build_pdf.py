@@ -32,8 +32,8 @@ byline = lines[2].strip()
 m = re.match(r"^(\w+ \d+, \d{4}) · @(.+)$", byline)
 assert m, byline
 AUTHOR = m.group(2).strip()
-DATE = "December 13, 2026"
-assert m.group(1) == "Dec 13, 2026", m.group(1)
+DATE = "December 14, 2026 (first version December 13, 2026)"
+assert m.group(1) == "Dec 14, 2026", m.group(1)
 i_abs = next(i for i, l in enumerate(lines) if l.startswith("**Abstract.** "))
 ABSTRACT = lines[i_abs][len("**Abstract.** "):]
 i_body = next(i for i, l in enumerate(lines) if l.startswith("## 1. "))
@@ -105,6 +105,8 @@ EXACT = [
  (r"Let H be the number of unseen cards", r"Let $H$ be the number of unseen cards"),
  (r"Those H cards and the four Wizards beat you, and the other players hold n − 1 of the 58 unseen cards",
   r"Those $H$ cards and the four Wizards beat you, and the other players hold $n - 1$ of the 58 unseen cards"),
+ # Section 5.3, Proposition 7
+ (r"every suit is named by at least n of the dealer's possible cards", r"every suit is named by at least $n$ of the dealer's possible cards"),
  # Section 7
  (r"tried in 4K sampled deals", r"tried in $4K$ sampled deals"),
  (r"tried in K sampled deals", r"tried in $K$ sampled deals"),
@@ -112,6 +114,15 @@ EXACT = [
  (r"uniform on 0 to r", r"uniform on 0 to $r$"),
  # Section 12, wording for a single file
  (r"Supporting tables are in Appendix:", r"Supporting tables are in the appendix:"),
+]
+EXACT_APPX = [
+ (r"write x for the dealer's naming rule", r"write $x$ for the dealer's naming rule"),
+ (r"Fix the bids of the seats before seat i. For seat i holding a given card after given earlier bids, let N be the number of ordered deals consistent with what he knows, each weighted by the entry of x for the dealer's card, and W the weighted number of those in which he wins the trick. Both are linear in x, and bidding one is strictly better exactly when 7W − 3N > 0.",
+  r"Fix the bids of the seats before seat $i$. For seat $i$ holding a given card after given earlier bids, let $N$ be the number of ordered deals consistent with what he knows, each weighted by the entry of $x$ for the dealer's card, and $W$ the weighted number of those in which he wins the trick. Both are linear in $x$, and bidding one is strictly better exactly when $7W - 3N > 0$."),
+ (r"are best responses at two rules x and y, each with at least n positive entries.", r"are best responses at two rules $x$ and $y$, each with at least $n$ positive entries."),
+ (r"They hold strictly at x and at y, so", r"They hold strictly at $x$ and at $y$, so"),
+ (r"If the seats before i bid the same way along the whole segment, seat i's linear forms", r"If the seats before $i$ bid the same way along the whole segment, seat $i$'s linear forms"),
+ (r"With at least n positive entries, an information set", r"With at least $n$ positive entries, an information set"),
 ]
 EXACT_BOTH = [
  (r'"Top k" counts your own card: at most k − 1 trumps', r'"Top $k$" counts your own card: at most $k - 1$ trumps'),
@@ -134,7 +145,7 @@ def apply_math(text, name, exact):
     return text
 
 body = apply_math(body, "paper", EXACT + EXACT_BOTH)
-abody = apply_math(abody, "appendix", EXACT_BOTH)
+abody = apply_math(abody, "appendix", EXACT_APPX + EXACT_BOTH)
 ABSTRACT = apply_math(ABSTRACT, "abstract", [])
 
 # ------------------------------------------------------------------ display formulas (latex blocks of the document)

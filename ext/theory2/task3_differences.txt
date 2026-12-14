@@ -1,0 +1,30 @@
+ne7/p_ua1_m0_0.txt vs ne7/p_ua1_m0_1.txt: 90 deals
+   deals with a different trump named: 0; with different bids: 3; same trump and bids but a different card in trick 1: 67
+   deals with different payoffs: 3 (seat 1: 0, seat 2: 3, seat 3: 0)
+ne8/p_ua1_m0_0.txt vs ne8/p_ua1_m0_1.txt: 630 deals
+   deals with a different trump named: 0; with different bids: 36; same trump and bids but a different card in trick 1: 407
+   deals with different payoffs: 57 (seat 1: 29, seat 2: 38, seat 3: 25)
+   example, same bids, different play: hands a2.b1 | c1.W1 | b2.c2, trump a, bids (1, 1, 0)
+        A: trick 1 = b1 c1 b2, payoffs (-10, 30, -10)      B: trick 1 = a2 c1 b2, payoffs (30, 30, 20)
+   example, same bids, different play: hands a2.b1 | W1.J1 | b2.c1, trump a, bids (1, 1, 0)
+        A: trick 1 = b1 J1 b2, payoffs (-10, 30, -10)      B: trick 1 = a2 J1 c1, payoffs (30, 30, 20)
+   example, same bids, different play: hands a2.b1 | W1.J1 | b2.c2, trump a, bids (1, 1, 0)
+        A: trick 1 = b1 J1 b2, payoffs (-10, 30, -10)      B: trick 1 = a2 J1 b2, payoffs (30, 30, 20)
+ne11/p_ub2_m0_0.txt.gz vs ne11/p_ub2_m0_1.txt.gz: 18900 deals
+   deals with a different trump named: 0; with different bids: 650; same trump and bids but a different card in trick 1: 9948
+   deals with different payoffs: 1616 (seat 1: 1245, seat 2: 768, seat 3: 843)
+   example, same bids, different play: hands a1.a2 | a3.c1 | b3.J1, trump b, bids (0, 1, 1)
+        A: trick 1 = a1 a3 b3, payoffs (-10, -10, 30)      B: trick 1 = a1 a3 J1, payoffs (20, 30, 30)
+   example, same bids, different play: hands a1.a2 | a3.c1 | W1.J1, trump b, bids (0, 1, 1)
+        A: trick 1 = a1 a3 W1, payoffs (-10, -10, 30)      B: trick 1 = a1 a3 J1, payoffs (20, 30, 30)
+   example, same bids, different play: hands a1.a2 | a3.c2 | b3.J1, trump b, bids (0, 1, 1)
+        A: trick 1 = a1 a3 b3, payoffs (-10, -10, 30)      B: trick 1 = a1 a3 J1, payoffs (20, 30, 30)
+ne11/p_ua1_m0_0.txt.gz vs ne11/p_ua1_m0_1.txt.gz: 18900 deals
+   deals with a different trump named: 0; with different bids: 1849; same trump and bids but a different card in trick 1: 9204
+   deals with different payoffs: 2644 (seat 1: 1961, seat 2: 1114, seat 3: 1137)
+   example, same bids, different play: hands a2.b1 | a3.c1 | W1.J1, trump a, bids (1, 1, 1)
+        A: trick 1 = b1 a3 W1, payoffs (30, -10, 30)      B: trick 1 = b1 c1 W1, payoffs (-10, 30, 30)
+   example, same bids, different play: hands a2.b1 | a3.c2 | c1.W1, trump a, bids (1, 1, 1)
+        A: trick 1 = b1 a3 c1, payoffs (-10, 30, 30)      B: trick 1 = b1 a3 W1, payoffs (30, -10, 30)
+   example, same bids, different play: hands a2.b1 | a3.c2 | c3.W1, trump a, bids (1, 1, 1)
+        A: trick 1 = b1 a3 c3, payoffs (-10, 30, 30)      B: trick 1 = b1 a3 W1, payoffs (30, -10, 30)

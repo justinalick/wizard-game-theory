@@ -1,0 +1,15 @@
+root 0 it   400 cpu     8.4s (cfr 7.2 maint 1.1 eval 0.1)  nc 0.000354  conditional 0.001887  v=17.2557 20.3131 23.2063 
+final: root 0 iterations 400 NashConv contribution 0.00035389 (conditional 0.00188740) target reached
+root 4 it   400 cpu    25.1s (cfr 19.8 maint 5.1 eval 0.2)  nc 0.000979  conditional 0.007833  v=18.2942 19.7696 28.2861 
+root 4 it   500 cpu    31.2s (cfr 24.5 maint 6.3 eval 0.3)  nc 0.000808  conditional 0.006468  v=18.2974 19.7766 28.2872 
+root 4 it   600 cpu    37.2s (cfr 29.1 maint 7.6 eval 0.5)  nc 0.000669  conditional 0.005352  v=18.2985 19.7822 28.2884 
+root 4 it   700 cpu    43.1s (cfr 33.7 maint 8.8 eval 0.7)  nc 0.000541  conditional 0.004329  v=18.2993 19.7859 28.2891 
+final: root 4 iterations 700 NashConv contribution 0.00054112 (conditional 0.00432897) target NOT reached
+root 5 it   400 cpu     9.5s (cfr 8.2 maint 1.2 eval 0.1)  nc 0.000060  conditional 0.000479  v=15.7686 18.1158 19.5882 
+final: root 5 iterations 400 NashConv contribution 0.00005982 (conditional 0.00047853) target reached
+w16 done
+root 0 it   600 cpu    12.2s (cfr 10.7 maint 1.5 eval 0.1)  nc 0.000168  conditional 0.000896  v=17.2598 20.3125 23.2063 
+final: root 0 iterations 600 NashConv contribution 0.00016793 (conditional 0.00089565) target NOT reached
+root 5 it   600 cpu    14.8s (cfr 12.7 maint 2.1 eval 0.1)  nc 0.000064  conditional 0.000511  v=15.7680 18.1192 19.5894 
+final: root 5 iterations 600 NashConv contribution 0.00006383 (conditional 0.00051062) target NOT reached
+w16 regression done

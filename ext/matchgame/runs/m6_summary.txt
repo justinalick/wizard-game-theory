@@ -1,0 +1,77 @@
+runs/m6_convU.txt:RESULT start seat 1: win 0.314243  best-response win 0.314243  gain 0.0000 pp
+runs/m6_convU.txt:RESULT start seat 2: win 0.307571  best-response win 0.307571  gain 0.0000 pp
+runs/m6_convU.txt:RESULT start seat 3: win 0.378186  best-response win 0.378186  gain 0.0001 pp
+runs/m6_convU.txt:RESULT total best-response gain (sum over starting positions) 0.0001 pp
+runs/m6_convU_seed2.txt:RESULT start seat 1: win 0.312399  best-response win 0.312399  gain 0.0000 pp
+runs/m6_convU_seed2.txt:RESULT start seat 2: win 0.304175  best-response win 0.304176  gain 0.0001 pp
+runs/m6_convU_seed2.txt:RESULT start seat 3: win 0.383426  best-response win 0.383426  gain 0.0001 pp
+runs/m6_convU_seed2.txt:RESULT total best-response gain (sum over starting positions) 0.0001 pp
+runs/m6_convU_seed1.txt:RESULT start seat 1: win 0.312078  best-response win 0.312078  gain 0.0000 pp
+runs/m6_convU_seed1.txt:RESULT start seat 2: win 0.308879  best-response win 0.308879  gain 0.0000 pp
+runs/m6_convU_seed1.txt:RESULT start seat 3: win 0.379043  best-response win 0.379043  gain 0.0000 pp
+runs/m6_convU_seed1.txt:RESULT total best-response gain (sum over starting positions) 0.0000 pp
+runs/m6_main.txt:RESULT start seat 1: win 0.315679  best-response win 0.315679  gain 0.0000 pp
+runs/m6_main.txt:RESULT start seat 2: win 0.306871  best-response win 0.306872  gain 0.0000 pp
+runs/m6_main.txt:RESULT start seat 3: win 0.377450  best-response win 0.377450  gain 0.0000 pp
+runs/m6_main.txt:RESULT total best-response gain (sum over starting positions) 0.0001 pp
+runs/m6_main_brr.txt:RESULT start seat 1: win 0.315679  best-response win 0.315679  gain 0.0000 pp
+runs/m6_main_brr.txt:RESULT start seat 2: win 0.306871  best-response win 0.306872  gain 0.0000 pp
+runs/m6_main_brr.txt:RESULT start seat 3: win 0.377450  best-response win 0.377450  gain 0.0000 pp
+runs/m6_main_brr.txt:RESULT total best-response gain (sum over starting positions) 0.0001 pp
+runs/m6_main_brr.txt:BRR start seat 1: exact best response to opponents who all play the round-objective strategy wins 0.319409 (round-objective strategy there 0.263843, match-profile strategy there 0.309382)
+runs/m6_main_brr.txt:BRR start seat 2: exact best response to opponents who all play the round-objective strategy wins 0.389287 (round-objective strategy there 0.384522, match-profile strategy there 0.332703)
+runs/m6_main_brr.txt:BRR start seat 3: exact best response to opponents who all play the round-objective strategy wins 0.448914 (round-objective strategy there 0.351636, match-profile strategy there 0.417817)
+runs/m6_lcfr.txt:RESULT start seat 1: win 0.314625  best-response win 0.314632  gain 0.0007 pp
+runs/m6_lcfr.txt:RESULT start seat 2: win 0.304910  best-response win 0.304928  gain 0.0018 pp
+runs/m6_lcfr.txt:RESULT start seat 3: win 0.380465  best-response win 0.380484  gain 0.0019 pp
+runs/m6_lcfr.txt:RESULT total best-response gain (sum over starting positions) 0.0043 pp
+runs/m6_seed1.txt:RESULT start seat 1: win 0.313275  best-response win 0.314213  gain 0.0938 pp
+runs/m6_seed1.txt:RESULT start seat 2: win 0.310054  best-response win 0.310061  gain 0.0007 pp
+runs/m6_seed1.txt:RESULT start seat 3: win 0.376671  best-response win 0.376678  gain 0.0007 pp
+runs/m6_seed1.txt:RESULT total best-response gain (sum over starting positions) 0.0952 pp
+runs/m6_seed3.txt:RESULT start seat 1: win 0.312107  best-response win 0.312109  gain 0.0002 pp
+runs/m6_seed3.txt:RESULT start seat 2: win 0.309366  best-response win 0.309366  gain 0.0000 pp
+runs/m6_seed3.txt:RESULT start seat 3: win 0.378527  best-response win 0.378528  gain 0.0000 pp
+runs/m6_seed3.txt:RESULT total best-response gain (sum over starting positions) 0.0003 pp
+runs/m6_seed2.txt:RESULT start seat 1: win 0.315361  best-response win 0.315454  gain 0.0093 pp
+runs/m6_seed2.txt:RESULT start seat 2: win 0.300783  best-response win 0.300784  gain 0.0000 pp
+runs/m6_seed2.txt:RESULT start seat 3: win 0.383856  best-response win 0.383857  gain 0.0001 pp
+runs/m6_seed2.txt:RESULT total best-response gain (sum over starting positions) 0.0094 pp
+runs/p2_seed0.txt:RESULT start seat 1: win 0.494579  best-response win 0.494581  gain 0.0002 pp
+runs/p2_seed0.txt:RESULT start seat 2: win 0.505421  best-response win 0.505423  gain 0.0002 pp
+runs/p2_seed0.txt:RESULT total best-response gain (sum over starting positions) 0.0004 pp
+runs/m6_tieloss.txt:RESULT start seat 1: win 0.275787  best-response win 0.276213  gain 0.0426 pp
+runs/m6_tieloss.txt:RESULT start seat 2: win 0.293585  best-response win 0.293585  gain 0.0001 pp
+runs/m6_tieloss.txt:RESULT start seat 3: win 0.360325  best-response win 0.360325  gain 0.0001 pp
+runs/m6_tieloss.txt:RESULT total best-response gain (sum over starting positions) 0.0427 pp
+runs/p2_seed0_brr.txt:RESULT start seat 1: win 0.494579  best-response win 0.494581  gain 0.0002 pp
+runs/p2_seed0_brr.txt:RESULT start seat 2: win 0.505421  best-response win 0.505423  gain 0.0002 pp
+runs/p2_seed0_brr.txt:RESULT total best-response gain (sum over starting positions) 0.0004 pp
+runs/p2_seed0_brr.txt:BRR start seat 1: exact best response to opponents who all play the round-objective strategy wins 0.726940 (round-objective strategy there 0.529969, match-profile strategy there 0.631289)
+runs/p2_seed0_brr.txt:BRR start seat 2: exact best response to opponents who all play the round-objective strategy wins 0.603327 (round-objective strategy there 0.470031, match-profile strategy there 0.568110)
+runs/p2_lcfr.txt:RESULT start seat 1: win 0.494579  best-response win 0.494583  gain 0.0004 pp
+runs/p2_lcfr.txt:RESULT start seat 2: win 0.505421  best-response win 0.505424  gain 0.0003 pp
+runs/p2_lcfr.txt:RESULT total best-response gain (sum over starting positions) 0.0007 pp
+runs/p2_seed2.txt:RESULT start seat 1: win 0.494579  best-response win 0.494580  gain 0.0001 pp
+runs/p2_seed2.txt:RESULT start seat 2: win 0.505421  best-response win 0.505423  gain 0.0002 pp
+runs/p2_seed2.txt:RESULT total best-response gain (sum over starting positions) 0.0003 pp
+runs/p2_seed3.txt:RESULT start seat 1: win 0.494579  best-response win 0.494581  gain 0.0002 pp
+runs/p2_seed3.txt:RESULT start seat 2: win 0.505421  best-response win 0.505423  gain 0.0002 pp
+runs/p2_seed3.txt:RESULT total best-response gain (sum over starting positions) 0.0004 pp
+runs/p2_seed1.txt:RESULT start seat 1: win 0.494579  best-response win 0.494581  gain 0.0003 pp
+runs/p2_seed1.txt:RESULT start seat 2: win 0.505421  best-response win 0.505422  gain 0.0001 pp
+runs/p2_seed1.txt:RESULT total best-response gain (sum over starting positions) 0.0004 pp
+==> runs/m6_convU_bfcheck.txt <==
+COMPARE states compared 20 of 20; max |value diff| 4.996e-13; max |best-response value diff| 4.928e-13; information sets looked up 114250
+
+==> runs/m6_main_bfcheck.txt <==
+COMPARE states compared 20 of 20; max |value diff| 4.892e-13; max |best-response value diff| 4.789e-13; information sets looked up 114250
+
+==> runs/m6_tieloss_bfcheck.txt <==
+COMPARE states compared 20 of 20; max |value diff| 4.811e-13; max |best-response value diff| 4.983e-13; information sets looked up 114250
+
+==> runs/p2_seed0_bfcheck.txt <==
+COMPARE states compared 29 of 29; max |value diff| 4.899e-13; max |best-response value diff| 4.919e-13; information sets looked up 186520
+
+==> runs/t6_main_bfcheck.txt <==
+COMPARE states compared 20 of 20; max |value diff| 4.909e-13; max |best-response value diff| 4.896e-13; information sets looked up 71681

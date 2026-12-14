@@ -1,0 +1,27 @@
+deck 3x3+1W+1J (11 cards) turn-up a1: 18900 deals; tie mode 0; 2 of 2 starts reached a pure Nash equilibrium (mean rounds 5.5); distinct value vectors: 2
+   sums 347710 394250 449790  = 18.39735 20.85979 23.79841   (1 starts)
+   sums 341360 393150 449410  = 18.06138 20.80159 23.77831   (1 starts)
+deck 3x3+1W+1J (11 cards) turn-up a2: 18900 deals; tie mode 0; 2 of 3 starts reached a pure Nash equilibrium (mean rounds 102.7); distinct value vectors: 2
+   sums 342530 394620 449320  = 18.12328 20.87937 23.77354   (1 starts)
+   sums 345310 396940 449460  = 18.27037 21.00212 23.78095   (1 starts)
+deck 3x3+1W+1J (11 cards) turn-up a3: 18900 deals; tie mode 0; 2 of 2 starts reached a pure Nash equilibrium (mean rounds 4.0); distinct value vectors: 2
+   sums 350260 396470 454110  = 18.53228 20.97725 24.02698   (1 starts)
+   sums 343170 394440 447860  = 18.15714 20.86984 23.69630   (1 starts)
+deck 3x3+1W+1J (11 cards) turn-up b1: 18900 deals; tie mode 0; 2 of 2 starts reached a pure Nash equilibrium (mean rounds 4.5); distinct value vectors: 2
+   sums 340670 393210 447300  = 18.02487 20.80476 23.66667   (1 starts)
+   sums 347090 395540 445860  = 18.36455 20.92804 23.59048   (1 starts)
+deck 3x3+1W+1J (11 cards) turn-up b2: 18900 deals; tie mode 0; 2 of 2 starts reached a pure Nash equilibrium (mean rounds 4.5); distinct value vectors: 2
+   sums 343740 395400 449650  = 18.18730 20.92063 23.79101   (1 starts)
+   sums 343540 395180 448910  = 18.17672 20.90899 23.75185   (1 starts)
+deck 3x3+1W+1J (11 cards) turn-up b3: 18900 deals; tie mode 0; 2 of 2 starts reached a pure Nash equilibrium (mean rounds 6.5); distinct value vectors: 2
+   sums 345160 393960 449080  = 18.26243 20.84444 23.76085   (1 starts)
+   sums 345120 393180 445390  = 18.26032 20.80317 23.56561   (1 starts)
+deck 3x3+1W+1J (11 cards) turn-up c1: 18900 deals; tie mode 0; 2 of 2 starts reached a pure Nash equilibrium (mean rounds 4.0); distinct value vectors: 2
+   sums 348390 395550 448470  = 18.43333 20.92857 23.72857   (1 starts)
+   sums 344010 390640 446260  = 18.20159 20.66878 23.61164   (1 starts)
+deck 3x3+1W+1J (11 cards) turn-up c2: 18900 deals; tie mode 0; 2 of 3 starts reached a pure Nash equilibrium (mean rounds 102.7); distinct value vectors: 2
+   sums 348260 395120 448670  = 18.42646 20.90582 23.73915   (1 starts)
+   sums 343900 399260 448070  = 18.19577 21.12487 23.70741   (1 starts)
+deck 3x3+1W+1J (11 cards) turn-up c3: 18900 deals; tie mode 0; 2 of 4 starts reached a pure Nash equilibrium (mean rounds 152.8); distinct value vectors: 2
+   sums 345440 397480 448750  = 18.27725 21.03069 23.74339   (1 starts)
+   sums 347400 394740 448340  = 18.38095 20.88571 23.72169   (1 starts)

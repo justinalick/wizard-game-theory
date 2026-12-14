@@ -1,0 +1,36 @@
+time_utc	engine	query	hits	note
+2026-12-14 03:30	arXiv API	all:"oh hell" OR all:"contract whist" OR all:"nomination whist"	1	
+2026-12-14 03:30	arXiv API	all:"trick-taking" AND (all:bidding OR all:bid) AND (all:equilibrium OR all:exploitability OR all:"best response")	0	
+2026-12-14 03:30	arXiv API	all:"wizard" AND all:"card game"	2	
+2026-12-14 03:30	arXiv API	all:"judgement" AND all:"card game"	0	
+2026-12-14 03:30	arXiv API	all:kachuful OR all:"oh hell" OR all:"oh pshaw" OR all:boerenbridge OR all:"skull king" OR all:"israeli whist" OR all:"romanian whist" OR all:"la podrida" OR all:"up and down the river"	1	
+2026-12-14 03:30	arXiv API	all:"estimation" AND all:"trick-taking"	2	
+2026-12-14 03:30	arXiv API	all:"exact bid" OR all:"exact bidding" OR all:"exact-prediction" AND all:card	2	
+2026-12-14 03:30	arXiv API	all:"trick-taking" AND all:"Nash"	0	
+2026-12-14 03:30	arXiv API	all:"trick-taking" AND (all:"counterfactual regret" OR all:CFR)	1	
+2026-12-14 03:31	arXiv API	all:PANES AND all:"Nash"	1	
+2026-12-14 03:31	arXiv API	all:"Asymmetric Nash Equilibrium Search"	0	
+2026-12-14 03:31	arXiv API	all:"trick-taking" AND all:"large language model"	0	
+2026-12-14 03:31	arXiv API	all:"spades" AND all:"card game" AND all:bidding	0	
+2026-12-14 03:31	arXiv API	all:"trick taking"	19	
+2026-12-14 03:31	arXiv API	ti:"trick-taking" OR ti:"trick taking"	8	
+2026-12-14 03:31	arXiv API	abs:"Oh Hell" OR abs:"Judgement card" OR abs:"Wizard card"	1	
+2026-12-14 03:34	OpenAlex API (oacite)	W2038931155	5	
+2026-12-14 03:34	OpenAlex API (oacite)	W4296474739	2	
+2026-12-14 03:34	OpenAlex API (oacite)	W3090637922	12	
+2026-12-14 03:34	OpenAlex API (oacite)	W7133238104	5	
+2026-12-14 03:34	OpenAlex API (oacite)	W1773694875	2	
+2026-12-14 03:34	OpenAlex API (oacite)	W1505785149	0	
+2026-12-14 03:34	OpenAlex API (oacite)	W1557100858	0	
+2026-12-14 03:55	OpenAlex API (oa)	"oh hell" equilibrium card	20	
+2026-12-14 03:55	OpenAlex API (oa)	"contract whist"	3	
+2026-12-14 03:55	OpenAlex API (oa)	"nomination whist"	1	
+2026-12-14 03:55	OpenAlex API (oa)	boerenbridge	0	
+2026-12-14 03:55	OpenAlex API (oa)	kachuful OR "judgement card game"	0	
+2026-12-14 03:55	OpenAlex API (oa)	"skull king" card game	1	
+2026-12-14 03:55	OpenAlex API (oa)	"israeli whist"	0	
+2026-12-14 03:55	OpenAlex API (oa)	"romanian whist"	0	
+2026-12-14 03:55	OpenAlex API (oa)	"wizard" "trick-taking" card game bidding	5	
+2026-12-14 03:55	OpenAlex API (oa)	"exact bid" trick-taking	7	
+2026-12-14 03:55	OpenAlex API (oa)	"oh hell" "Nash"	30	
+2026-12-14 03:55	OpenAlex API (oa)	"estimation" "trick-taking" card game bidding	23	

@@ -1,0 +1,13 @@
+C (nashcheck -d) against Python (diag_repair.py), 48 files: same number of flips 48; flips not confirmed by the Python definition 0; dominated entries left after the flip 0; same best-response gains after the flip 48
+ne7: 14 files; strictly dominated trick-1 cards of seat 3 per file: min 121, max 149, total 1896 (on path 0, reached when one other seat deviates 1893, reached only after his own deviation 3)
+   still Nash after the flip, same values (6): J1_0 J1_1 a1_0 a2_0 b1_0 b2_0
+   not Nash after the flip and a deviation is guaranteed to gain (8): W1_0[50/90] W1_1[30/90] W2_0[20/90] W2_1[30/90] a1_1[120/90] a2_1[120/90] b1_1[120/90] b2_1[80/90]
+   not Nash after the flip, no guaranteed gain found (0): 
+ne8: 16 files; strictly dominated trick-1 cards of seat 3 per file: min 72, max 129, total 1583 (on path 0, reached when one other seat deviates 1580, reached only after his own deviation 3)
+   still Nash after the flip, same values (5): J1_0 J1_1 a2_1 b1_0 c2_1
+   not Nash after the flip and a deviation is guaranteed to gain (7): W1_0[30/630] a2_0[150/630] b1_1[30/630] b2_1[30/630] c1_0[40/630] c1_1[40/630] c2_0[60/630]
+   not Nash after the flip, no guaranteed gain found (4): W1_1 a1_0 a1_1 b2_0
+ne11: 18 files; strictly dominated trick-1 cards of seat 3 per file: min 222, max 260, total 4296 (on path 0, reached when one other seat deviates 4296, reached only after his own deviation 0)
+   still Nash after the flip, same values (14): a1_1 a2_0 a2_1 a3_0 a3_1 b1_1 b2_0 b2_1 b3_0 b3_1 c1_1 c2_0 c2_1 c3_0
+   not Nash after the flip and a deviation is guaranteed to gain (0): 
+   not Nash after the flip, no guaranteed gain found (4): a1_0 b1_0 c1_0 c3_1

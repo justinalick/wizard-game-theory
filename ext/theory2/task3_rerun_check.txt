@@ -1,0 +1,4 @@
+run_task3.sh was run twice on 2026-12-14 (03:48 and 04:16 UTC). Second run: 73.7 user CPU-seconds in total
+(7-card deck about 2 s, 8-card deck about 31.5 s, W11 suited turn-ups about 40 s).
+Comparison of the two runs: 48 of 48 profile files identical byte for byte (W11 files compared after gunzip),
+and the three search.log files identical.

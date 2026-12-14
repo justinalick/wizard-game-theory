@@ -1,0 +1,20 @@
+table,key,hands,p_bid0,p_bid1,p_bid2,mean_bid
+"Wizard + side card, by rank of the side card (0 = 2 ... 12 = Ace)",0,8,0.0000,0.0000,1.0000,2.0000
+"Wizard + side card, by rank of the side card (0 = 2 ... 12 = Ace)",1,8,0.0000,0.0000,1.0000,2.0000
+"Wizard + side card, by rank of the side card (0 = 2 ... 12 = Ace)",2,8,0.0000,0.0000,1.0000,2.0000
+"Wizard + side card, by rank of the side card (0 = 2 ... 12 = Ace)",3,8,0.0000,0.0000,1.0000,2.0000
+"Jester + side card, by rank of the side card",0,4,1.0000,0.0000,0.0000,0.0000
+"Jester + side card, by rank of the side card",1,4,1.0000,0.0000,0.0000,0.0000
+"Jester + side card, by rank of the side card",2,4,0.0471,0.9529,0.0000,0.9529
+"Jester + side card, by rank of the side card",3,4,0.0000,1.0000,0.0000,1.0000
+"two side cards of one suit, by rank of the higher card",1,4,1.0000,0.0000,0.0000,0.0000
+"two side cards of one suit, by rank of the higher card",2,8,0.0000,0.0000,1.0000,2.0000
+"two side cards of one suit, by rank of the higher card",3,12,0.0000,0.0000,1.0000,2.0000
+"two side cards of two suits, by rank of the higher card",0,6,1.0000,0.0000,0.0000,0.0000
+"two side cards of two suits, by rank of the higher card",1,18,1.0000,0.0000,0.0000,0.0000
+"two side cards of two suits, by rank of the higher card",2,30,0.4000,0.0000,0.6000,1.2000
+"two side cards of two suits, by rank of the higher card",3,42,0.0000,0.2857,0.7143,1.7143
+"two side cards of two suits, by rank of the lower card",0,42,0.7143,0.2857,0.0000,0.2857
+"two side cards of two suits, by rank of the lower card",1,30,0.2000,0.0000,0.8000,1.6000
+"two side cards of two suits, by rank of the lower card",2,18,0.0000,0.0000,1.0000,2.0000
+"two side cards of two suits, by rank of the lower card",3,6,0.0000,0.0000,1.0000,2.0000

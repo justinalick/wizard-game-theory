@@ -1,0 +1,62 @@
+TASK 1.  One bid-informed search seat (MCI:K, rollouts and opponent model H1) among three H1 players.
+Gain = search player minus an H1 player in the same chair on the same deals (three H1 opponents in both), points per round.
+
+A. Fresh seeds 8101 and 8102 (this work)
+K        seed     games     gain     +-    won %     +- H1 in the same chair, ppr
+40       8101       400    +5.65   0.81     49.1    4.9    22.02 +- 0.67
+40       8102       400    +5.23   0.81     50.5    4.8    21.84 +- 0.63
+40       POOLED     800    +5.44   0.57     49.8    3.4
+80       8101       400    +5.96   0.77     54.6    4.8    22.02 +- 0.67
+80       8102       400    +6.46   0.80     57.2    4.8    21.84 +- 0.63
+80       POOLED     800    +6.21   0.55     55.9    3.4
+160      8101       250    +7.34   1.02     60.2    5.9    22.13 +- 0.86
+160      8102       250    +7.10   0.95     63.6    5.8    21.67 +- 0.82
+160      POOLED     500    +7.22   0.69     61.9    4.2
+
+B. The whole curve.  K <= 40: committed per-game files of full/search_pooled (seeds 1001, 7102-7105), recomputed here;
+   K = 40 also with the two fresh seeds added; K >= 80: fresh seeds only.  'lower limit' = gain minus its 95% half-width.
+K      deal sets                           games     gain     +-  lower limit
+5      committed (3 sets)                   6000    +0.72   0.22        +0.50
+10     committed (2 sets)                   6000    +2.38   0.22        +2.16
+20     committed (2 sets)                   3000    +4.02   0.29        +3.73
+40     committed (2 sets)                   1300    +5.33   0.44        +4.89
+40     committed + 8101 + 8102              2100    +5.37   0.35        +5.03
+80     8101 + 8102                           800    +6.21   0.55        +5.65
+160    8101 + 8102                           500    +7.22   0.69        +6.53
+
+C. Returns to doubling K, paired on common deals (same seed, same chair, same three H1 opponents).
+   Committed pairs (full/search_pooled/paired_common_deals.txt): K 5->10 +1.70 +- 0.25 (4,500 games), 10->20 +1.58 +- 0.49 (1,000), 20->40 +1.11 +- 0.91 (300).
+comparison     seed      games     diff     +-
+K 80 - K 40    8101        400    +0.31   0.68
+K 80 - K 40    8102        400    +1.23   0.68
+K 80 - K 40    POOLED      800    +0.77   0.48
+K 160 - K 80   8101        250    +1.53   0.80
+K 160 - K 80   8102        250    +0.93   0.82
+K 160 - K 80   POOLED      500    +1.23   0.57
+K 160 - K 40   8101        250    +2.05   0.75
+K 160 - K 40   8102        250    +1.64   0.88
+K 160 - K 40   POOLED      500    +1.84   0.58
+(K160-K80) - (K80-K40), POOLED        500    +0.61   1.02   (negative = each doubling adds less)
+K 80 - K 40 on those games            500    +0.62   0.60
+
+D. Gain by bidding position (1 = first to bid and lead, 4 = dealer).  Per-round differences, intervals clustered by game.
+   The chair rotates through the positions, so each position holds every hand size equally often over four games.
+K      position  games     rounds     gain     +-     search ppr         H1 ppr
+40     1           800       3000    +4.51   1.12          26.61          22.10
+40     2           800       3000    +5.87   1.14          27.19          21.32
+40     3           800       3000    +5.77   1.09          27.48          21.71
+40     4           800       3000    +5.61   1.14          28.21          22.59
+40     all         800      12000    +5.44   0.57
+       by hand size: 1-3 cards +0.96 +- 0.48; 4-7 cards +2.83 +- 0.86; 8-11 cards +5.81 +- 1.20; 12-14 cards +9.59 +- 1.69; 15 cards +15.41 +- 3.03
+80     1           800       3000    +5.22   1.12          27.32          22.10
+80     2           800       3000    +6.75   1.15          28.08          21.32
+80     3           800       3000    +6.62   1.10          28.33          21.71
+80     4           800       3000    +6.24   1.08          28.83          22.59
+80     all         800      12000    +6.21   0.55
+       by hand size: 1-3 cards +0.86 +- 0.48; 4-7 cards +3.60 +- 0.83; 8-11 cards +6.92 +- 1.12; 12-14 cards +11.01 +- 1.63; 15 cards +15.41 +- 2.92
+160    1           500       1874    +6.37   1.38          28.70          22.33
+160    2           500       1876    +8.08   1.42          28.68          20.60
+160    3           500       1876    +7.72   1.37          29.21          21.49
+160    4           500       1874    +6.72   1.38          29.88          23.16
+160    all         500       7500    +7.22   0.69
+       by hand size: 1-3 cards +0.95 +- 0.59; 4-7 cards +3.82 +- 1.03; 8-11 cards +8.36 +- 1.49; 12-14 cards +13.28 +- 2.03; 15 cards +16.90 +- 3.56

@@ -1,0 +1,28 @@
+Information sets with a real choice in the extensive form of each turn-up subgame, by who must deviate from the
+profile to reach them, and whether the profile file has an entry. Summed over the files of each deck (nashcheck -c).
+deck  class                    infosets    present    missing
+ne7   on_path                      3973       3973          0
+ne7   one_other_deviates          17823      17823          0
+ne7   own_deviation_only           7156       7156          0
+ne7   two_or_more_deviate         86020          0      86020
+ne7   all                        114972      28952      86020   = 74.8% of all information sets have no entry
+ne7   entries at something that is not an information set with a choice: 0
+ne8   on_path                     13511      13511          0
+ne8   one_other_deviates          38213      38213          0
+ne8   own_deviation_only          29165      29165          0
+ne8   two_or_more_deviate        166317          0     166317
+ne8   all                        247206      80889     166317   = 67.3% of all information sets have no entry
+ne8   entries at something that is not an information set with a choice: 0
+ne11  on_path                    111741     111741          0
+ne11  one_other_deviates         190144     190144          0
+ne11  own_deviation_only         214358     214358          0
+ne11  two_or_more_deviate        600909          0     600909
+ne11  all                       1117152     516243     600909   = 53.8% of all information sets have no entry
+ne11  entries at something that is not an information set with a choice: 0
+all three decks: information sets 1479330, with an entry 626084, without 853246 (57.7%)
+ne7   files 14  entry lines   28952  duplicates 0  conflicts 0  bad lines 0  forced-card entries 0  missing on path 0  missing in best-response computation (by deviating seat) 0 0 0
+ne8   files 16  entry lines   80889  duplicates 0  conflicts 0  bad lines 0  forced-card entries 0  missing on path 0  missing in best-response computation (by deviating seat) 0 0 0
+ne11  files 18  entry lines  516243  duplicates 0  conflicts 0  bad lines 0  forced-card entries 0  missing on path 0  missing in best-response computation (by deviating seat) 0 0 0
+files with a missing entry at an information set reachable with at most one deviating seat: 0
+files with ANY entry at an information set that needs two or more deviators: 0
+share of information sets without an entry, per file: min 53.0%, max 79.6%

@@ -1,0 +1,31 @@
+n=4 J=3,3,3,3   low=even  steps  2 | SAME exact seat values as theory2
+n=4 J=3,3,3,3   low=to0   steps  3 | SAME exact seat values as theory2
+n=4 J=3,3,3,3   low=first steps  4 | SAME exact seat values as theory2
+n=4 J=3,3,3,3   low=cyc   steps  2 | SAME exact seat values as theory2
+n=4 J=3,3,3,3   low=last  steps  4 | SAME exact seat values as theory2
+n=4 J=12,0,0,0  low=even  steps  3 | SAME exact seat values as theory2
+n=4 J=12,0,0,0  low=to0   steps  4 | SAME exact seat values as theory2
+n=4 J=12,0,0,0  low=first steps  3 | SAME exact seat values as theory2
+n=4 J=12,0,0,0  low=cyc   steps  3 | SAME exact seat values as theory2
+n=4 J=12,0,0,0  low=last  steps 10 | neither reached an equilibrium (my iteration entered a cycle after 10 steps)
+n=4 J=6,6,0,0   low=even  steps  2 | SAME exact seat values as theory2
+n=4 J=6,6,0,0   low=to0   steps  3 | SAME exact seat values as theory2
+n=4 J=6,6,0,0   low=first steps  3 | SAME exact seat values as theory2
+n=4 J=6,6,0,0   low=cyc   steps  5 | SAME exact seat values as theory2
+n=4 J=6,6,0,0   low=last  steps  2 | SAME exact seat values as theory2
+n=4 J=4,4,4,0   low=even  steps  3 | SAME exact seat values as theory2
+n=4 J=4,4,4,0   low=to0   steps  4 | SAME exact seat values as theory2
+n=4 J=4,4,4,0   low=first steps  4 | SAME exact seat values as theory2
+n=4 J=4,4,4,0   low=cyc   steps  5 | SAME exact seat values as theory2
+n=4 J=4,4,4,0   low=last  steps  3 | SAME exact seat values as theory2
+n=4 J=0,4,4,4   low=even  steps  3 | SAME exact seat values as theory2
+n=4 J=0,4,4,4   low=to0   steps  2 | SAME exact seat values as theory2
+n=4 J=0,4,4,4   low=first steps  3 | SAME exact seat values as theory2
+n=4 J=0,4,4,4   low=cyc   steps  5 | SAME exact seat values as theory2
+n=4 J=0,4,4,4   low=last  steps  4 | SAME exact seat values as theory2
+n=4: tried 25; equilibria: mine 24, theory2 24; same label and identical exact values: 24; same label, different values: 0; only mine: 0; only theirs: 0
+n=4: distinct value vectors: mine 16, theory2 16; theirs that I also found (under any label): 16; of theory2's equilibria not brute-forced by theory2, reproduced and verified here: 0
+     seat 1: theory2's vectors span 17.828711 .. 18.250501 (width 0.4218); the vectors verified here span 17.828711 .. 18.250501 (width 0.4218)
+     seat 2: theory2's vectors span 19.040888 .. 19.259114 (width 0.2182); the vectors verified here span 19.040888 .. 19.259114 (width 0.2182)
+     seat 3: theory2's vectors span 19.309627 .. 19.586182 (width 0.2766); the vectors verified here span 19.309627 .. 19.586182 (width 0.2766)
+     seat 4: theory2's vectors span 22.791665 .. 23.074028 (width 0.2824); the vectors verified here span 22.791665 .. 23.074028 (width 0.2824)

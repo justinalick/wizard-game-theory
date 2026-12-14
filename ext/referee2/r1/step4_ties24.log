@@ -1,0 +1,4 @@
+example J=[1, 1, 1, 21]/24 W=[0, 0, 0, 24]/24, tied bid -> 0: equilibrium True; bids not optimal 0+0; dealer's largest gain 0; Wizard-holder value by suit ['45140/1653', '45140/1653', '45140/1653', '2380/87']; seat values ['3639085/195054', '1898275/97527', '798535/32509']
+example J=[1, 1, 1, 21]/24 W=[0, 0, 0, 24]/24, tied bid -> 1: equilibrium False; bids not optimal 0+0; dealer's largest gain 10/1653; Wizard-holder value by suit ['45140/1653', '45140/1653', '45140/1653', '45130/1653']; seat values ['3639085/195054', '1898275/97527', '1400/57']
+tied bid resolved to 0: 40 of 40 profiles are equilibria, 0 are not
+tied bid resolved to 1: 0 of 40 profiles are equilibria, 40 are not

@@ -1,0 +1,7 @@
+pool statistics printed by the instrumented builds (bid decisions made after at least one other bid):
+  cap4096.err      REFSTAT bid  decisions with bid-informed pool: 113; pool 4096; kept 640; mean effective pool size 1853.8 (0.453 of the pool); mean distinct deals among the kept 596.6; share of decisions with effective size < kept/4, < kept/2, < kept, < 2 kept, >= 2 kept: 0.027 0.044 0.071 0.212 0.646
+  cap8192_g38.err  REFSTAT bid  decisions with bid-informed pool: 1147; pool 5120; kept 640; mean effective pool size 2315.9 (0.452 of the pool); mean distinct deals among the kept 612.9; share of decisions with effective size < kept/4, < kept/2, < kept, < 2 kept, >= 2 kept: 0.010 0.025 0.069 0.145 0.752
+gain over H1 in the same chair, seed 8101 (1.96 SE over games):
+  games 0-39 (looked at first)                 cap 4,096 (stored) +4.82 +- 2.61; no cap +7.05 +- 2.54; no cap minus cap +2.23 +- 1.63 (sd 5.26, n=40, z=2.69)
+  games 40-139 (run afterwards, confirmatory)  cap 4,096 (stored) +8.47 +- 1.43; no cap +7.65 +- 1.62; no cap minus cap -0.82 +- 1.21 (sd 6.16, n=100, z=-1.33)
+  games 0-139                                  cap 4,096 (stored) +7.42 +- 1.29; no cap +7.48 +- 1.36; no cap minus cap +0.05 +- 1.00 (sd 6.06, n=140, z=0.10)

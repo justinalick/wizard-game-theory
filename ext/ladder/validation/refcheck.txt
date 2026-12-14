@@ -1,0 +1,5 @@
+OK   MCI:10 seed 1001: first 40 games identical to full/search_pooled/seed1001/g_E2_MCI10_vs_3H1.csv
+OK   MCI:10 seed 7103: first 40 games identical to full/search_pooled/fresh/g_MCI10.csv
+OK   MCI:20 seed 1001: first 40 games identical to full/search_pooled/seed1001/g_E2_MCI20_vs_3H1.csv
+OK   MCI:20 seed 7104: first 40 games identical to full/search_pooled/fresh/g_MCI20.csv
+OK   MCI:40 seed 7105: first 40 games identical to full/search_pooled/fresh/g_MCI40.csv

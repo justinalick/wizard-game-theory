@@ -1,0 +1,192 @@
+n=3 J=3,3,3,3 W=fixed low=even  iterations=0 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 9/65835 = 0.000137 (trump 0, seat 1, history 0, card 6)
+  smallest margin of a dealer type over a suit outside his support: 1.914701 points; types exactly indifferent to an outside suit: 0
+  seat values, Wizard turned up: 18.655501 19.446051 24.572785
+  exact: 1819415/97527 1896515/97527 2396510/97527
+  Wizard holder names (twelfths): 3,3,3,3   value by suit: 27.30188 27.30188 27.30188 27.30188
+  Jester holder names (twelfths): 3,3,3,3   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 1 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 2 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 3 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 0 named: seat 1 bids 1 on trump from 8; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 7, after 1: K
+  suit 1 named: seat 1 bids 1 on trump from 8; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 7, after 1: K
+  suit 2 named: seat 1 bids 1 on trump from 8; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 7, after 1: K
+  suit 3 named: seat 1 bids 1 on trump from 8; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 7, after 1: K
+n=3 J=12,0,0,0 W=fixed low=even  iterations=0 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 48/12852 = 0.003735 (trump 0, seat 2, history 1, card 10)
+  smallest margin of a dealer type over a suit outside his support: 0.000000 points; types exactly indifferent to an outside suit: 4
+  seat values, Wizard turned up: 18.698873 19.500395 24.548176
+  exact: 1823645/97527 1901815/97527 2394110/97527
+  Wizard holder names (twelfths): 0,4,4,4   value by suit: 27.29583 27.35027 27.35027 27.35027
+  Jester holder names (twelfths): 12,0,0,0   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 1 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 2 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 3 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 0 named: seat 1 bids 1 on trump from 7; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 6, after 1: K
+  suit 1 named: seat 1 bids 1 on trump from 9; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 8, after 1: A
+  suit 2 named: seat 1 bids 1 on trump from 9; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 8, after 1: A
+  suit 3 named: seat 1 bids 1 on trump from 9; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 8, after 1: A
+n=3 J=6,6,0,0 W=fixed low=even  iterations=0 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 594/55062 = 0.010788 (trump 2, seat 2, history 0, card 32)
+  smallest margin of a dealer type over a suit outside his support: 0.000000 points; types exactly indifferent to an outside suit: 4
+  seat values, Wizard turned up: 18.685492 19.483835 24.568376
+  exact: 1822340/97527 633400/32509 2396080/97527
+  Wizard holder names (twelfths): 0,0,6,6   value by suit: 27.30188 27.30188 27.35027 27.35027
+  Jester holder names (twelfths): 6,6,0,0   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 1 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 2 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 3 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 0 named: seat 1 bids 1 on trump from 8; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 7, after 1: K
+  suit 1 named: seat 1 bids 1 on trump from 8; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 7, after 1: K
+  suit 2 named: seat 1 bids 1 on trump from 9; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 8, after 1: A
+  suit 3 named: seat 1 bids 1 on trump from 9; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 8, after 1: A
+n=4 J=3,3,3,3 W=auto low=even  iterations=1 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 504/3686760 = 0.000137 (trump 0, seat 1, history 0, card 7)
+  smallest margin of a dealer type over a suit outside his support: 0.212925 points; types exactly indifferent to an outside suit: 0
+  seat values, Wizard turned up: 17.828711 19.040888 19.309627 23.074028
+  exact: 4057155/227563 12999005/682689 1883210/97527 5250795/227563
+  Wizard holder names (twelfths): 3,3,3,3   value by suit: 26.18140 26.18140 26.18140 26.18140
+  Jester holder names (twelfths): 3,3,3,3   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {456789TJQKA}; others: 2->(0,4,4,4) 3->(0,4,4,4)
+  suit 1 holder: own suit with ranks {456789TJQKA}; others: 2->(4,0,4,4) 3->(4,0,4,4)
+  suit 2 holder: own suit with ranks {456789TJQKA}; others: 2->(4,4,0,4) 3->(4,4,0,4)
+  suit 3 holder: own suit with ranks {456789TJQKA}; others: 2->(4,4,4,0) 3->(4,4,4,0)
+  suit 0 named: seat 1 bids 1 on trump from 9; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 9, after 1: A
+  suit 1 named: seat 1 bids 1 on trump from 9; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 9, after 1: A
+  suit 2 named: seat 1 bids 1 on trump from 9; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 9, after 1: A
+  suit 3 named: seat 1 bids 1 on trump from 9; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 9, after 1: A
+n=4 J=12,0,0,0 W=auto low=even  iterations=2 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 19152/4012512 = 0.004773 (trump 0, seat 2, history 0, card 4)
+  smallest margin of a dealer type over a suit outside his support: 0.000000 points; types exactly indifferent to an outside suit: 4
+  seat values, Wizard turned up: 18.147887 19.193136 19.441043 23.003954
+  exact: 8259575/455126 8735295/455126 53088745/2730756 354905/15428
+  Wizard holder names (twelfths): 0,4,4,4   value by suit: 26.01558 26.17017 26.17017 26.17017
+  Jester holder names (twelfths): 12,0,0,0   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 1 holder: own suit with ranks {456789TJQKA}; others: 2->(4,0,4,4) 3->(4,0,4,4)
+  suit 2 holder: own suit with ranks {456789TJQKA}; others: 2->(4,4,0,4) 3->(4,4,0,4)
+  suit 3 holder: own suit with ranks {456789TJQKA}; others: 2->(4,4,4,0) 3->(4,4,4,0)
+  suit 0 named: seat 1 bids 1 on trump from 8; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 6, after 1: K
+  suit 1 named: seat 1 bids 1 on trump from T; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 9, after 1: A
+  suit 2 named: seat 1 bids 1 on trump from T; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 9, after 1: A
+  suit 3 named: seat 1 bids 1 on trump from T; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 9, after 1: A
+n=4 J=12,0,0,0 W=auto low=to0  iterations=3 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 204/127092 = 0.001605 (trump 1, seat 4, history 4, card 24)
+  smallest margin of a dealer type over a suit outside his support: 0.000000 points; types exactly indifferent to an outside suit: 13
+  seat values, Wizard turned up: 17.885893 19.239899 19.584944 22.796617
+  exact: 1162905/65018 26269735/1365378 106963405/5461512 17786285/780216
+  Wizard holder names (twelfths): 0,4,4,4   value by suit: 25.94633 26.18778 26.18778 26.18778
+  Jester holder names (twelfths): 12,0,0,0   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {23456789TJQKA}; others:
+  suit 1 holder: own suit with ranks {56789TJQKA}; others: 2->(12,0,0,0) 3->(12,0,0,0) 4->(12,0,0,0)
+  suit 2 holder: own suit with ranks {56789TJQKA}; others: 2->(12,0,0,0) 3->(12,0,0,0) 4->(12,0,0,0)
+  suit 3 holder: own suit with ranks {56789TJQKA}; others: 2->(12,0,0,0) 3->(12,0,0,0) 4->(12,0,0,0)
+  suit 0 named: seat 1 bids 1 on trump from 6; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 4, after 1: Q
+  suit 1 named: seat 1 bids 1 on trump from J; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: -
+  suit 2 named: seat 1 bids 1 on trump from J; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: -
+  suit 3 named: seat 1 bids 1 on trump from J; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: -
+n=5 J=3,3,3,3 W=auto low=even  iterations=1 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 1057392/175800240 = 0.006015 (trump 0, seat 2, history 0, card 7)
+  smallest margin of a dealer type over a suit outside his support: 0.370377 points; types exactly indifferent to an outside suit: 0
+  seat values, Wizard turned up: 18.050273 19.008389 19.220726 19.348493 22.092869
+  exact: 45183316/2503193 6797381/357599 96226373/5006386 193732053/10012772 1634563/73986
+  Wizard holder names (twelfths): 3,3,3,3   value by suit: 25.08163 25.08163 25.08163 25.08163
+  Jester holder names (twelfths): 3,3,3,3   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {56789TJQKA}; others: 2->(0,4,4,4) 3->(0,4,4,4) 4->(0,4,4,4)
+  suit 1 holder: own suit with ranks {56789TJQKA}; others: 2->(4,0,4,4) 3->(4,0,4,4) 4->(4,0,4,4)
+  suit 2 holder: own suit with ranks {56789TJQKA}; others: 2->(4,4,0,4) 3->(4,4,0,4) 4->(4,4,0,4)
+  suit 3 holder: own suit with ranks {56789TJQKA}; others: 2->(4,4,4,0) 3->(4,4,4,0) 4->(4,4,4,0)
+  suit 0 named: seat 1 bids 1 on trump from T; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: A
+  suit 1 named: seat 1 bids 1 on trump from T; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: A
+  suit 2 named: seat 1 bids 1 on trump from T; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: A
+  suit 3 named: seat 1 bids 1 on trump from T; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: A
+n=5 J=12,0,0,0 W=auto low=even  iterations=2 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 14172/33679128 = 0.000421 (trump 0, seat 4, history 4, card 10)
+  smallest margin of a dealer type over a suit outside his support: 0.000000 points; types exactly indifferent to an outside suit: 4
+  seat values, Wizard turned up: 17.901121 18.973737 19.186594 19.330105 22.079815
+  exact: 44809960/2503193 284969557/15019158 576332971/30038316 387095871/20025544 63165759/2860792
+  Wizard holder names (twelfths): 0,4,4,4   value by suit: 24.92198 25.09333 25.09333 25.09333
+  Jester holder names (twelfths): 12,0,0,0   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {456789TJQKA}; others: 2->(0,4,4,4) 3->(0,4,4,4)
+  suit 1 holder: own suit with ranks {6789TJQKA}; others: 2->(4,0,4,4) 3->(4,0,4,4) 4->(4,0,4,4) 5->(4,0,4,4)
+  suit 2 holder: own suit with ranks {6789TJQKA}; others: 2->(4,4,0,4) 3->(4,4,0,4) 4->(4,4,0,4) 5->(4,4,0,4)
+  suit 3 holder: own suit with ranks {6789TJQKA}; others: 2->(4,4,4,0) 3->(4,4,4,0) 4->(4,4,4,0) 5->(4,4,4,0)
+  suit 0 named: seat 1 bids 1 on trump from 9; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 8, after 1: A
+  suit 1 named: seat 1 bids 1 on trump from J; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: -
+  suit 2 named: seat 1 bids 1 on trump from J; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: -
+  suit 3 named: seat 1 bids 1 on trump from J; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: -
+n=5 J=12,0,0,0 W=auto low=to0  iterations=5 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 472080/115389120 = 0.004091 (trump 1, seat 2, history 0, card 22)
+  smallest margin of a dealer type over a suit outside his support: 0.000000 points; types exactly indifferent to an outside suit: 19
+  seat values, Wizard turned up: 17.793469 19.081156 19.417911 19.628488 21.883031
+  exact: 44540486/2503193 40940413/2145594 583281337/30038316 49133894/2503193 8649071/395241
+  Wizard holder names (twelfths): 0,4,4,4   value by suit: 24.73049 25.05988 25.05988 25.05988
+  Jester holder names (twelfths): 12,0,0,0   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {2345678JQKA}; others: 9->(0,4,4,4) T->(0,4,4,4)
+  suit 1 holder: own suit with ranks {789TJQKA}; others: 2->(12,0,0,0) 3->(12,0,0,0) 4->(12,0,0,0) 5->(12,0,0,0) 6->(12,0,0,0)
+  suit 2 holder: own suit with ranks {789TJQKA}; others: 2->(12,0,0,0) 3->(12,0,0,0) 4->(12,0,0,0) 5->(12,0,0,0) 6->(12,0,0,0)
+  suit 3 holder: own suit with ranks {789TJQKA}; others: 2->(12,0,0,0) 3->(12,0,0,0) 4->(12,0,0,0) 5->(12,0,0,0) 6->(12,0,0,0)
+  suit 0 named: seat 1 bids 1 on trump from 7; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 5, after 1: K
+  suit 1 named: seat 1 bids 1 on trump from Q; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: Q, after 1: -
+  suit 2 named: seat 1 bids 1 on trump from Q; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: Q, after 1: -
+  suit 3 named: seat 1 bids 1 on trump from Q; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: Q, after 1: -
+n=6 J=3,3,3,3 W=auto low=even  iterations=1 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 33702480/9671341680 = 0.003485 (trump 0, seat 2, history 0, card 8)
+  smallest margin of a dealer type over a suit outside his support: 0.304696 points; types exactly indifferent to an outside suit: 0
+  seat values, Wizard turned up: 18.326823 19.038127 19.182626 19.282540 19.376710 21.425463
+  exact: 1238640500/67586211 428904950/22528737 1481692615/77241384 2606467645/135172422 476217605/24576804 2482398631/115862076
+  Wizard holder names (twelfths): 3,3,3,3   value by suit: 24.10556 24.10556 24.10556 24.10556
+  Jester holder names (twelfths): 3,3,3,3   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {6789TJQKA}; others: 2->(0,4,4,4) 3->(0,4,4,4) 4->(0,4,4,4) 5->(0,4,4,4)
+  suit 1 holder: own suit with ranks {6789TJQKA}; others: 2->(4,0,4,4) 3->(4,0,4,4) 4->(4,0,4,4) 5->(4,0,4,4)
+  suit 2 holder: own suit with ranks {6789TJQKA}; others: 2->(4,4,0,4) 3->(4,4,0,4) 4->(4,4,0,4) 5->(4,4,0,4)
+  suit 3 holder: own suit with ranks {6789TJQKA}; others: 2->(4,4,4,0) 3->(4,4,4,0) 4->(4,4,4,0) 5->(4,4,4,0)
+  suit 0 named: seat 1 bids 1 on trump from J; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: -
+  suit 1 named: seat 1 bids 1 on trump from J; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: -
+  suit 2 named: seat 1 bids 1 on trump from J; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: -
+  suit 3 named: seat 1 bids 1 on trump from J; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: T, after 1: -
+n=6 J=12,0,0,0 W=auto low=even  iterations=2 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 10906560/9821528640 = 0.001110 (trump 1, seat 1, history 0, card 22)
+  smallest margin of a dealer type over a suit outside his support: 0.000000 points; types exactly indifferent to an outside suit: 4
+  seat values, Wizard turned up: 18.213402 19.010359 19.159965 19.256743 19.360257 21.418545
+  exact: 2461949621/135172422 270492239/14228676 817862797/42686028 264709897/13746348 62807347301/3244138128 7720524397/360459792
+  Wizard holder names (twelfths): 0,4,4,4   value by suit: 23.95679 24.06878 24.06878 24.06878
+  Jester holder names (twelfths): 12,0,0,0   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {56789TJQKA}; others: 2->(0,4,4,4) 3->(0,4,4,4) 4->(0,4,4,4)
+  suit 1 holder: own suit with ranks {789TJQKA}; others: 2->(4,0,4,4) 3->(4,0,4,4) 4->(4,0,4,4) 5->(4,0,4,4) 6->(4,0,4,4)
+  suit 2 holder: own suit with ranks {789TJQKA}; others: 2->(4,4,0,4) 3->(4,4,0,4) 4->(4,4,0,4) 5->(4,4,0,4) 6->(4,4,0,4)
+  suit 3 holder: own suit with ranks {789TJQKA}; others: 2->(4,4,4,0) 3->(4,4,4,0) 4->(4,4,4,0) 5->(4,4,4,0) 6->(4,4,4,0)
+  suit 0 named: seat 1 bids 1 on trump from T; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 9, after 1: A
+  suit 1 named: seat 1 bids 1 on trump from Q; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: J, after 1: -
+  suit 2 named: seat 1 bids 1 on trump from Q; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: J, after 1: -
+  suit 3 named: seat 1 bids 1 on trump from Q; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: J, after 1: -
+n=6 J=12,0,0,0 W=auto low=to0  iterations=3 converged=1
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  smallest |posterior - 3/7| on path: 2620800/3632428800 = 0.000722 (trump 0, seat 2, history 1, card 11)
+  smallest margin of a dealer type over a suit outside his support: 0.000000 points; types exactly indifferent to an outside suit: 22
+  seat values, Wizard turned up: 18.006867 19.013970 19.271487 19.464200 19.613702 21.351697
+  exact: 42702313/2371446 2570164351/135172422 5209947065/270344844 178374443/9164232 2651231635/135172422 5772321301/270344844
+  Wizard holder names (twelfths): 0,4,4,4   value by suit: 23.60460 24.03812 24.03812 24.03812
+  Jester holder names (twelfths): 12,0,0,0   value by suit: 20.00000 20.00000 20.00000 20.00000
+  suit 0 holder: own suit with ranks {234567KA}; others: 8->(0,4,4,4) 9->(0,4,4,4) T->(0,4,4,4) J->(0,4,4,4) Q->(0,4,4,4)
+  suit 1 holder: own suit with ranks {89TJQKA}; others: 2->(12,0,0,0) 3->(12,0,0,0) 4->(12,0,0,0) 5->(12,0,0,0) 6->(12,0,0,0) 7->(12,0,0,0)
+  suit 2 holder: own suit with ranks {89TJQKA}; others: 2->(12,0,0,0) 3->(12,0,0,0) 4->(12,0,0,0) 5->(12,0,0,0) 6->(12,0,0,0) 7->(12,0,0,0)
+  suit 3 holder: own suit with ranks {89TJQKA}; others: 2->(12,0,0,0) 3->(12,0,0,0) 4->(12,0,0,0) 5->(12,0,0,0) 6->(12,0,0,0) 7->(12,0,0,0)
+  suit 0 named: seat 1 bids 1 on trump from 8; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: 6, after 1: K
+  suit 1 named: seat 1 bids 1 on trump from Q; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: Q, after 1: -
+  suit 2 named: seat 1 bids 1 on trump from Q; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: Q, after 1: -
+  suit 3 named: seat 1 bids 1 on trump from Q; side cards bidding 1: 0; Wizard bids 1; Jester bids 0 | seat 2 lowest trump bidding 1: after 0: Q, after 1: -

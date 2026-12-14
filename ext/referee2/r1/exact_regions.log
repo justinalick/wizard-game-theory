@@ -1,0 +1,25 @@
+enumerating the 59*58*57 ordered deals once ...
+rule seat 1 from 7 | seat 2 6 / K: polygon with 3 vertices, area 1875/24016 = 0.078073; vertices (w, j): (25/57, 1)  (0, 1)  (0, 407/632)
+rule seat 1 from 8 | seat 2 6 / K: polygon with 4 vertices, area 60885901/938929536 = 0.064846; vertices (w, j): (299/432, 1)  (25/57, 1)  (0, 407/632)  (0, 425/724)
+rule seat 1 from 8 | seat 2 7 / K: polygon with 7 vertices, area 4213847299/10275367104 = 0.410092; vertices (w, j): (1, 7/8)  (1, 1)  (299/432, 1)  (0, 425/724)  (0, 17/188)  (371/2097, 179/932)  (629/648, 233/288)
+rule seat 1 from 8 | seat 2 8 / K: polygon with 3 vertices, area 137641/43365960 = 0.003174; vertices (w, j): (0, 17/188)  (0, 3/55)  (371/2097, 179/932)
+rule seat 1 from 9 | seat 2 8 / K: polygon with 4 vertices, area 17131/1223640 = 0.014000; vertices (w, j): (0, 0)  (1/9, 0)  (433/2781, 217/1236)  (0, 3/55)
+rule seat 1 from T | seat 2 9 / A: polygon with 3 vertices, area 1681/44118 = 0.038102; vertices (w, j): (349/513, 0)  (1, 0)  (1, 41/172)
+rule seat 1 from 9 | seat 2 9 / A: polygon with 3 vertices, area 2927521/505957536 = 0.005786; vertices (w, j): (30/49, 0)  (349/513, 0)  (1714/1887, 1711/10064)
+rule seat 1 from 9 | seat 2 7 / A: polygon with 3 vertices, area 654481/24029280 = 0.027237; vertices (w, j): (1, 271/370)  (1, 183/220)  (667/1476, 1331/3280)
+rule seat 1 from 9 | seat 2 8 / A: polygon with 7 vertices, area 1082135382569/3022247467260 = 0.358057; vertices (w, j): (1/9, 0)  (30/49, 0)  (1714/1887, 1711/10064)  (1, 41/172)  (1, 271/370)  (667/1476, 1331/3280)  (433/2781, 217/1236)
+rule seat 1 from 8 | seat 2 7 / A: polygon with 3 vertices, area 361/570240 = 0.000633; vertices (w, j): (1, 183/220)  (1, 7/8)  (629/648, 233/288)
+sum of the 10 areas: 1  -> the ten polygons tile the unit square: no other bidding rule occurs in F off the tie lines
+grid 1/96: 9405 cells without a tie; cells outside the polygon of their rule: 0
+convention A's cell (1/4, 1/4) lies in: 8|7/K (strictly inside)
+
+multisets of four rules with a dealer value above the report's maximum 799020/32509 = 24.578424:
+  dealer 82660/3363 = 24.579245  rules 8|7/K + 8|7/K + 8|8/K + 8|8/K : (1,1) in the sum of the four closed polygons: True; strictly inside: True
+  dealer 2397455/97527 = 24.582475  rules 8|7/K + 8|8/K + 8|8/K + 8|8/K : (1,1) in the sum of the four closed polygons: True; strictly inside: True
+  dealer 799115/32509 = 24.581347  rules 8|7/K + 8|8/K + 8|8/K + 8|7/A : (1,1) in the sum of the four closed polygons: False; strictly inside: False
+  dealer 2397770/97527 = 24.585704  rules 8|8/K + 8|8/K + 8|8/K + 8|8/K : (1,1) in the sum of the four closed polygons: False; strictly inside: False
+  dealer 2397115/97527 = 24.578988  rules 8|8/K + 8|8/K + 8|8/K + 9|8/K : (1,1) in the sum of the four closed polygons: False; strictly inside: False
+  dealer 799120/32509 = 24.581501  rules 8|8/K + 8|8/K + 8|8/K + 9|8/A : (1,1) in the sum of the four closed polygons: True; strictly inside: False
+  dealer 799220/32509 = 24.584577  rules 8|8/K + 8|8/K + 8|8/K + 8|7/A : (1,1) in the sum of the four closed polygons: True; strictly inside: False
+  dealer 2397280/97527 = 24.580680  rules 8|8/K + 8|8/K + 8|7/A + 8|7/A : (1,1) in the sum of the four closed polygons: False; strictly inside: False
+largest dealer value of a rule combination that is feasible: 799220/32509 = 24.584577 (closed polygons), 2397455/97527 = 24.582475 (strictly inside, so without ties)

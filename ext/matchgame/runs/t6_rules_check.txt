@@ -1,0 +1,1 @@
+tricks checked 480, legality cases 205, score cases 25, mismatches 0

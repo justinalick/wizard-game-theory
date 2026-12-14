@@ -1,0 +1,85 @@
+ne7/p_uJ1_m0_0.txt: deck 2x2+2W+1J, turn-up J1, 90 deals, 0+183+1590 table entries
+   profile values (exact): 236/9 = 26.22222, 79/3 = 26.33333, 80/3 = 26.66667   [header agrees]
+   seat 1: best-response value 236/9, profile value 236/9, gain 0  (149 information sets of his examined)
+   seat 2: best-response value 79/3, profile value 79/3, gain 0  (240 information sets of his examined)
+   seat 3: best-response value 80/3, profile value 80/3, gain 0  (261 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_uJ1_m0_1.txt: deck 2x2+2W+1J, turn-up J1, 90 deals, 0+190+1574 table entries
+   profile values (exact): 80/3 = 26.66667, 80/3 = 26.66667, 80/3 = 26.66667   [header agrees]
+   seat 1: best-response value 80/3, profile value 80/3, gain 0  (168 information sets of his examined)
+   seat 2: best-response value 80/3, profile value 80/3, gain 0  (242 information sets of his examined)
+   seat 3: best-response value 80/3, profile value 80/3, gain 0  (254 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_uW1_m0_0.txt: deck 2x2+2W+1J, turn-up W1, 90 deals, 15+295+2138 table entries
+   profile values (exact): 67/3 = 22.33333, 209/9 = 23.22222, 266/9 = 29.55556   [header agrees]
+   seat 1: best-response value 67/3, profile value 67/3, gain 0  (241 information sets of his examined)
+   seat 2: best-response value 209/9, profile value 209/9, gain 0  (276 information sets of his examined)
+   seat 3: best-response value 266/9, profile value 266/9, gain 0  (521 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_uW1_m0_1.txt: deck 2x2+2W+1J, turn-up W1, 90 deals, 15+305+2142 table entries
+   profile values (exact): 67/3 = 22.33333, 71/3 = 23.66667, 275/9 = 30.55556   [header agrees]
+   seat 1: best-response value 67/3, profile value 67/3, gain 0  (230 information sets of his examined)
+   seat 2: best-response value 71/3, profile value 71/3, gain 0  (268 information sets of his examined)
+   seat 3: best-response value 275/9, profile value 275/9, gain 0  (541 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_uW2_m0_0.txt: deck 2x2+2W+1J, turn-up W2, 90 deals, 15+306+2158 table entries
+   profile values (exact): 197/9 = 21.88889, 70/3 = 23.33333, 88/3 = 29.33333   [header agrees]
+   seat 1: best-response value 197/9, profile value 197/9, gain 0  (239 information sets of his examined)
+   seat 2: best-response value 70/3, profile value 70/3, gain 0  (267 information sets of his examined)
+   seat 3: best-response value 88/3, profile value 88/3, gain 0  (537 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_uW2_m0_1.txt: deck 2x2+2W+1J, turn-up W2, 90 deals, 15+301+2144 table entries
+   profile values (exact): 202/9 = 22.44444, 212/9 = 23.55556, 92/3 = 30.66667   [header agrees]
+   seat 1: best-response value 202/9, profile value 202/9, gain 0  (240 information sets of his examined)
+   seat 2: best-response value 212/9, profile value 212/9, gain 0  (262 information sets of his examined)
+   seat 3: best-response value 92/3, profile value 92/3, gain 0  (537 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_ua1_m0_0.txt: deck 2x2+2W+1J, turn-up a1, 90 deals, 0+186+1765 table entries
+   profile values (exact): 80/3 = 26.66667, 80/3 = 26.66667, 80/3 = 26.66667   [header agrees]
+   seat 1: best-response value 80/3, profile value 80/3, gain 0  (170 information sets of his examined)
+   seat 2: best-response value 80/3, profile value 80/3, gain 0  (258 information sets of his examined)
+   seat 3: best-response value 80/3, profile value 80/3, gain 0  (280 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_ua1_m0_1.txt: deck 2x2+2W+1J, turn-up a1, 90 deals, 0+183+1754 table entries
+   profile values (exact): 80/3 = 26.66667, 76/3 = 25.33333, 80/3 = 26.66667   [header agrees]
+   seat 1: best-response value 80/3, profile value 80/3, gain 0  (165 information sets of his examined)
+   seat 2: best-response value 76/3, profile value 76/3, gain 0  (251 information sets of his examined)
+   seat 3: best-response value 80/3, profile value 80/3, gain 0  (285 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_ua2_m0_0.txt: deck 2x2+2W+1J, turn-up a2, 90 deals, 0+186+1758 table entries
+   profile values (exact): 80/3 = 26.66667, 80/3 = 26.66667, 80/3 = 26.66667   [header agrees]
+   seat 1: best-response value 80/3, profile value 80/3, gain 0  (165 information sets of his examined)
+   seat 2: best-response value 80/3, profile value 80/3, gain 0  (252 information sets of his examined)
+   seat 3: best-response value 80/3, profile value 80/3, gain 0  (276 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_ua2_m0_1.txt: deck 2x2+2W+1J, turn-up a2, 90 deals, 0+187+1759 table entries
+   profile values (exact): 80/3 = 26.66667, 76/3 = 25.33333, 80/3 = 26.66667   [header agrees]
+   seat 1: best-response value 80/3, profile value 80/3, gain 0  (180 information sets of his examined)
+   seat 2: best-response value 76/3, profile value 76/3, gain 0  (253 information sets of his examined)
+   seat 3: best-response value 80/3, profile value 80/3, gain 0  (289 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_ub1_m0_0.txt: deck 2x2+2W+1J, turn-up b1, 90 deals, 0+186+1764 table entries
+   profile values (exact): 80/3 = 26.66667, 80/3 = 26.66667, 80/3 = 26.66667   [header agrees]
+   seat 1: best-response value 80/3, profile value 80/3, gain 0  (168 information sets of his examined)
+   seat 2: best-response value 80/3, profile value 80/3, gain 0  (257 information sets of his examined)
+   seat 3: best-response value 80/3, profile value 80/3, gain 0  (288 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_ub1_m0_1.txt: deck 2x2+2W+1J, turn-up b1, 90 deals, 0+186+1748 table entries
+   profile values (exact): 80/3 = 26.66667, 76/3 = 25.33333, 80/3 = 26.66667   [header agrees]
+   seat 1: best-response value 80/3, profile value 80/3, gain 0  (174 information sets of his examined)
+   seat 2: best-response value 76/3, profile value 76/3, gain 0  (251 information sets of his examined)
+   seat 3: best-response value 80/3, profile value 80/3, gain 0  (285 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_ub2_m0_0.txt: deck 2x2+2W+1J, turn-up b2, 90 deals, 0+183+1780 table entries
+   profile values (exact): 80/3 = 26.66667, 80/3 = 26.66667, 80/3 = 26.66667   [header agrees]
+   seat 1: best-response value 80/3, profile value 80/3, gain 0  (169 information sets of his examined)
+   seat 2: best-response value 80/3, profile value 80/3, gain 0  (252 information sets of his examined)
+   seat 3: best-response value 80/3, profile value 80/3, gain 0  (279 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7/p_ub2_m0_1.txt: deck 2x2+2W+1J, turn-up b2, 90 deals, 0+187+1754 table entries
+   profile values (exact): 80/3 = 26.66667, 76/3 = 25.33333, 80/3 = 26.66667   [header agrees]
+   seat 1: best-response value 80/3, profile value 80/3, gain 0  (166 information sets of his examined)
+   seat 2: best-response value 76/3, profile value 76/3, gain 0  (256 information sets of his examined)
+   seat 3: best-response value 80/3, profile value 80/3, gain 0  (287 information sets of his examined)
+   VERDICT: NASH EQUILIBRIUM (exact)
+ne7 exit code 0

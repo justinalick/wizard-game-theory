@@ -1,0 +1,6 @@
+tricks written: 360
+tricks checked 360, legality cases 164, score cases 25, mismatches 0
+tricks written: 90
+tricks checked 90, legality cases 164, score cases 25, mismatches 0
+tricks written: 2016
+tricks checked 2016, legality cases 645, score cases 25, mismatches 0

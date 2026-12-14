@@ -1,0 +1,30 @@
+== gen2/h2_n4.tbl  minus  src/tables/h1_n4.tbl
+bid table (hand sizes 1-15, 4 seats, 41 classes, 5 length buckets): mean |diff| 0.0226, max |diff| 0.245, cells changed by more than 0.05: 1879 of 12300
+  mean win probability by class (average over seats and length buckets), first table -> second table:
+   hand sizes 2-5   Wizard 0.960 -> 0.963; trump J-A 0.785 -> 0.786; trump 2-10 0.447 -> 0.452; side Ace 0.242 -> 0.218; side King 0.185 -> 0.174; side 2-Q 0.078 -> 0.079; no-trump Ace 0.530 -> 0.518; no-trump K-Q 0.358 -> 0.360
+   hand sizes 6-10  Wizard 0.978 -> 0.976; trump J-A 0.757 -> 0.738; trump 2-10 0.352 -> 0.367; side Ace 0.492 -> 0.432; side King 0.311 -> 0.296; side 2-Q 0.076 -> 0.083; no-trump Ace 0.679 -> 0.651; no-trump K-Q 0.454 -> 0.443
+   hand sizes 11-15 Wizard 0.962 -> 0.957; trump J-A 0.741 -> 0.717; trump 2-10 0.312 -> 0.330; side Ace 0.594 -> 0.536; side King 0.384 -> 0.363; side 2-Q 0.070 -> 0.077; no-trump Ace 0.762 -> 0.712; no-trump K-Q 0.464 -> 0.454
+bid shift (hand sizes 1-15, seats 2-4, 7 buckets): mean |diff| 0.078, max |diff| 0.504; mean shift by bucket (earlier bids minus par = -3..+3):
+   first : +0.385 +0.456 +0.298 +0.019 -0.279 -0.504 -0.547
+   second: +0.508 +0.460 +0.267 +0.031 -0.202 -0.389 -0.513
+play table (2 roles, 6 hand-size buckets, 512 contexts): mean |diff| 0.0100, max |diff| 0.384; mean value needed cards 0.493 -> 0.499, spare cards 0.359 -> 0.354
+omega = P(a later player who can beat the current winner does so), cards in hand 1 / 2 / 3-4 / 5+:
+   needs tricks           not last to play  first 1.000 0.847 0.755 0.594   second 1.000 0.826 0.685 0.599
+   needs tricks           last to play      first 1.000 0.809 0.720 0.566   second 1.000 0.826 0.672 0.546
+   bid reached or passed  not last to play  first 1.000 0.721 0.555 0.274   second 1.000 0.624 0.450 0.312
+   bid reached or passed  last to play      first 1.000 0.556 0.357 0.119   second 1.000 0.406 0.225 0.101
+== gen2/c_n4.tbl  minus  src/tables/h1_n4.tbl
+bid table (hand sizes 1-15, 4 seats, 41 classes, 5 length buckets): mean |diff| 0.0160, max |diff| 0.141, cells changed by more than 0.05: 902 of 12300
+  mean win probability by class (average over seats and length buckets), first table -> second table:
+   hand sizes 2-5   Wizard 0.960 -> 0.960; trump J-A 0.785 -> 0.784; trump 2-10 0.447 -> 0.448; side Ace 0.242 -> 0.238; side King 0.185 -> 0.185; side 2-Q 0.078 -> 0.078; no-trump Ace 0.530 -> 0.536; no-trump K-Q 0.358 -> 0.358
+   hand sizes 6-10  Wizard 0.978 -> 0.978; trump J-A 0.757 -> 0.760; trump 2-10 0.352 -> 0.354; side Ace 0.492 -> 0.490; side King 0.311 -> 0.312; side 2-Q 0.076 -> 0.076; no-trump Ace 0.679 -> 0.675; no-trump K-Q 0.454 -> 0.454
+   hand sizes 11-15 Wizard 0.962 -> 0.961; trump J-A 0.741 -> 0.739; trump 2-10 0.312 -> 0.312; side Ace 0.594 -> 0.587; side King 0.384 -> 0.380; side 2-Q 0.070 -> 0.071; no-trump Ace 0.762 -> 0.760; no-trump K-Q 0.464 -> 0.464
+bid shift (hand sizes 1-15, seats 2-4, 7 buckets): mean |diff| 0.033, max |diff| 0.210; mean shift by bucket (earlier bids minus par = -3..+3):
+   first : +0.385 +0.456 +0.298 +0.019 -0.279 -0.504 -0.547
+   second: +0.410 +0.477 +0.318 +0.036 -0.270 -0.504 -0.552
+play table (2 roles, 6 hand-size buckets, 512 contexts): mean |diff| 0.0053, max |diff| 0.215; mean value needed cards 0.493 -> 0.493, spare cards 0.359 -> 0.358
+omega = P(a later player who can beat the current winner does so), cards in hand 1 / 2 / 3-4 / 5+:
+   needs tricks           not last to play  first 1.000 0.847 0.755 0.594   second 1.000 0.843 0.761 0.594
+   needs tricks           last to play      first 1.000 0.809 0.720 0.566   second 1.000 0.812 0.719 0.557
+   bid reached or passed  not last to play  first 1.000 0.721 0.555 0.274   second 1.000 0.719 0.544 0.258
+   bid reached or passed  last to play      first 1.000 0.556 0.357 0.119   second 1.000 0.540 0.322 0.126

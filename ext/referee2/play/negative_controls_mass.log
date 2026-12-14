@@ -1,0 +1,24 @@
+BASE ne7/p_ua1_m0_0 (completed, seed 1) deals 90 value sums [2400, 2400, 2400] verdict NASH
+MASS ne7/p_ua1_m0_0 B-entries on the path: {'mutants': 170, 'NOT_NASH': 170, 'NASH': 0, 'values_changed_but_NASH': 0}
+MASS ne7/p_ua1_m0_0 P-entries on the path: {'mutants': 179, 'NOT_NASH': 77, 'NASH': 102, 'values_changed_but_NASH': 0}
+MASS ne7/p_ua1_m0_0 mutants 349; mover's best-response value unchanged (must be): 0 failures; mutants that lower the mover's own payoff: 238, of these reported NOT_NASH with exactly that gain: 238
+MASS ne7/p_ua1_m0_0 Python verifier vs C verifier on all mutants (value sums, best-response sums, verdict): 0 disagreements
+BASE ne7/p_uW1_m0_1 (completed, seed 1) deals 90 value sums [2010, 2130, 2750] verdict NASH
+MASS ne7/p_uW1_m0_1 T-entries on the path: {'mutants': 15, 'NOT_NASH': 15, 'NASH': 0, 'values_changed_but_NASH': 0}
+MASS ne7/p_uW1_m0_1 B-entries on the path: {'mutants': 244, 'NOT_NASH': 244, 'NASH': 0, 'values_changed_but_NASH': 0}
+MASS ne7/p_uW1_m0_1 P-entries on the path: {'mutants': 199, 'NOT_NASH': 83, 'NASH': 116, 'values_changed_but_NASH': 2}
+MASS ne7/p_uW1_m0_1 mutants 458; mover's best-response value unchanged (must be): 0 failures; mutants that lower the mover's own payoff: 318, of these reported NOT_NASH with exactly that gain: 318
+MASS ne7/p_uW1_m0_1 Python verifier vs C verifier on all mutants (value sums, best-response sums, verdict): 0 disagreements
+BASE ne7/p_uJ1_m0_0 (completed, seed 1) deals 90 value sums [2360, 2370, 2400] verdict NASH
+MASS ne7/p_uJ1_m0_0 B-entries on the path: {'mutants': 170, 'NOT_NASH': 170, 'NASH': 0, 'values_changed_but_NASH': 0}
+MASS ne7/p_uJ1_m0_0 P-entries on the path: {'mutants': 169, 'NOT_NASH': 93, 'NASH': 76, 'values_changed_but_NASH': 3}
+MASS ne7/p_uJ1_m0_0 mutants 339; mover's best-response value unchanged (must be): 0 failures; mutants that lower the mover's own payoff: 245, of these reported NOT_NASH with exactly that gain: 245
+MASS ne7/p_uJ1_m0_0 Python verifier vs C verifier on all mutants (value sums, best-response sums, verdict): 0 disagreements
+BASE ne8/p_ua1_m0_1 (completed, seed 1) deals 630 value sums [13380, 14340, 16220] verdict NASH
+MASS ne8/p_ua1_m0_1 B-entries on the path: {'mutants': 330, 'NOT_NASH': 330, 'NASH': 0, 'values_changed_but_NASH': 0}
+MASS ne8/p_ua1_m0_1 P-entries on the path: {'mutants': 606, 'NOT_NASH': 228, 'NASH': 378, 'values_changed_but_NASH': 26}
+MASS ne8/p_ua1_m0_1 mutants 936; mover's best-response value unchanged (must be): 0 failures; mutants that lower the mover's own payoff: 519, of these reported NOT_NASH with exactly that gain: 519
+
+real	0m43.815s
+user	0m32.068s
+sys	0m5.252s

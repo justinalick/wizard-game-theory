@@ -1,0 +1,7 @@
+root 0 it   200 cpu    11.2s (cfr 9.3 maint 1.8 eval 0.1)  nc 0.000085  conditional 0.000423  nc_cur -1.000000  v=15.5808 19.5572 21.7457 
+final: root 0 iterations 200 NashConv contribution 0.00008462 (conditional 0.00042312) target reached
+root 5 it   100 cpu     5.9s (cfr 4.8 maint 1.0 eval 0.1)  nc 0.000567  conditional 0.005666  nc_cur -1.000000  v=15.0277 17.3869 18.8063 
+root 5 it   150 cpu     9.1s (cfr 7.4 maint 1.4 eval 0.3)  nc 0.000278  conditional 0.002785  nc_cur -1.000000  v=15.0283 17.3872 18.8079 
+root 5 it   200 cpu    12.1s (cfr 9.8 maint 1.9 eval 0.4)  nc 0.000176  conditional 0.001758  nc_cur -1.000000  v=15.0247 17.3851 18.8081 
+root 5 it   250 cpu    15.1s (cfr 12.1 maint 2.4 eval 0.6)  nc 0.000127  conditional 0.001272  nc_cur -1.000000  v=15.0305 17.3840 18.8077 
+final: root 5 iterations 250 NashConv contribution 0.00012716 (conditional 0.00127161) target reached

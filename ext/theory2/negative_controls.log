@@ -1,0 +1,13 @@
+### control 1 (round 1, n=3): Jester holder names suit 0, Wizard holder mixes evenly (the paper's B0): the dealer should gain
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 1/77 = 0.012987  (suit 1 named, seat 2, history bits 1, card 24)
+  dealer's largest gain from naming another suit: 30/551 points (3 card-suit pairs in the support that are not optimal)
+  VERDICT: NOT an equilibrium
+### control 2 (round 1, n=4): convention A with ONE bid flipped (seat 1, suit 0 named, holding the 9 of suit 0)
+  bids that are not a best response: 1 + 1 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 1/7315 = 0.000137  (suit 0 named, seat 1, history bits 0, card 7)
+  dealer's largest gain from naming another suit: 130/11571 points (3 card-suit pairs in the support that are not optimal)
+  VERDICT: NOT an equilibrium
+### control 3 (hand size two, 8-card deck, turn-up a1): one bid of an equilibrium file changed on the path of play
+   changed line: 'B 0 a2.b1 a - 1' -> 'B 0 a2.b1 a - 2'
+   seat 1: profile value 136/7, best-response value 146/7, gain 10/7  => REJECTED (not a Nash equilibrium)

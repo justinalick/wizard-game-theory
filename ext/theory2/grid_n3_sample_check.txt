@@ -1,0 +1,1 @@
+t2_eq12.txt: 20769 equilibria listed; 216 sampled (every 97th and the last); brute-force verifier agrees on verdict and exact seat values for 216; disagreements: 0

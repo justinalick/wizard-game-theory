@@ -1,0 +1,44 @@
+== T1 scoring: wiz_score against the rule text
+   ok (441 bid/trick pairs)
+== T2 beats_now() and incremental trick state against wiz_trick_winner
+   4501536 comparisons, 0 mismatches ok
+== T3 random play (RAND), n=3..6, every hand size: legality, card conservation, trick totals, void inference, score
+   17100 rounds ok
+== T4 round-1 win probabilities by seat and card class (compare with ../shared/test_engine), 1000000 deals per n
+n=3
+  seat 1: Wiz 1.0000 Jes 0.0016 | trumpK 0.8312 trump2 0.5113 | offA 0.4932 offQ 0.4403 | ntA 0.8657 nt2 0.5240
+  seat 2: Wiz 0.9495 Jes 0.0000 | trumpK 0.8373 trump2 0.5135 | offA 0.1847 offQ 0.1537 | ntA 0.2382 nt2 0.0393
+  seat 3: Wiz 0.8991 Jes 0.0000 | trumpK 0.8397 trump2 0.5494 | offA 0.1691 offQ 0.1372 | ntA 0.2133 nt2 0.0013
+n=4
+  seat 1: Wiz 1.0000 Jes 0.0000 | trumpK 0.7595 trump2 0.3703 | offA 0.3467 offQ 0.2965 | ntA 0.8091 nt2 0.3711
+  seat 2: Wiz 0.9468 Jes 0.0000 | trumpK 0.7639 trump2 0.3784 | offA 0.1295 offQ 0.1036 | ntA 0.2342 nt2 0.0231
+  seat 3: Wiz 0.9002 Jes 0.0000 | trumpK 0.7633 trump2 0.3783 | offA 0.1112 offQ 0.0836 | ntA 0.1861 nt2 0.0013
+  seat 4: Wiz 0.8534 Jes 0.0000 | trumpK 0.7743 trump2 0.3993 | offA 0.1192 offQ 0.0888 | ntA 0.1897 nt2 0.0000
+n=5
+  seat 1: Wiz 1.0000 Jes 0.0000 | trumpK 0.6952 trump2 0.2721 | offA 0.2462 offQ 0.2030 | ntA 0.7429 nt2 0.2653
+  seat 2: Wiz 0.9488 Jes 0.0000 | trumpK 0.6972 trump2 0.2693 | offA 0.0954 offQ 0.0710 | ntA 0.2100 nt2 0.0172
+  seat 3: Wiz 0.9002 Jes 0.0000 | trumpK 0.7060 trump2 0.2740 | offA 0.0770 offQ 0.0572 | ntA 0.1895 nt2 0.0009
+  seat 4: Wiz 0.8516 Jes 0.0000 | trumpK 0.6937 trump2 0.2733 | offA 0.0792 offQ 0.0580 | ntA 0.1779 nt2 0.0000
+  seat 5: Wiz 0.8101 Jes 0.0000 | trumpK 0.7064 trump2 0.2852 | offA 0.0841 offQ 0.0601 | ntA 0.1720 nt2 0.0000
+n=6
+  seat 1: Wiz 1.0000 Jes 0.0000 | trumpK 0.6330 trump2 0.1990 | offA 0.1705 offQ 0.1332 | ntA 0.6994 nt2 0.1757
+  seat 2: Wiz 0.9493 Jes 0.0000 | trumpK 0.6363 trump2 0.1947 | offA 0.0642 offQ 0.0463 | ntA 0.1927 nt2 0.0134
+  seat 3: Wiz 0.8987 Jes 0.0000 | trumpK 0.6228 trump2 0.1937 | offA 0.0542 offQ 0.0367 | ntA 0.1667 nt2 0.0002
+  seat 4: Wiz 0.8509 Jes 0.0000 | trumpK 0.6295 trump2 0.1929 | offA 0.0546 offQ 0.0372 | ntA 0.1608 nt2 0.0000
+  seat 5: Wiz 0.8067 Jes 0.0000 | trumpK 0.6318 trump2 0.2063 | offA 0.0550 offQ 0.0377 | ntA 0.1552 nt2 0.0000
+  seat 6: Wiz 0.7633 Jes 0.0000 | trumpK 0.6416 trump2 0.2096 | offA 0.0606 offQ 0.0402 | ntA 0.1539 nt2 0.0000
+== T5 world sampler
+   (a) no voids: max |z| over 162 card-seat cells = 2.62 ok
+   (b) 1278800 sampled worlds at random decision points: 0 constraint violations ok; void info present in 60.1%, rejection gave up in 6.85% of those, voids ignored 1 times
+   (c) card-in-hand frequencies vs exact conditional sampling in 60 states (20000 worlds each): max abs deviation 0.0137 (noise level ~0.012), 0 states above 0.03 ok
+== T6 mixed tables (H0, H1, H1mean, MC:4, MCbid:16, MCI:4, RAND, HOOK), all asserts on; leak statistic for MC sampling
+   696 rounds ok. Overlap of sampled opponent hands with the true hands / chance level = 1.001 over 276924 hand samples (1.00 = no leak; a leak would give ~4) ok
+== T7 H1 play scenarios (spades are trump; hearts led)
+   A  bid 0, KH led, holds QH 4H 2C, cannot win: plays QH (expect QH) ok
+   B0 bid 0, 5H 3H 4H played, last to play with QH 9H 2C (both hearts win): plays QH (expect QH) ok
+   B1 bid 1, 5H 3H 4H played, last to play with QH 9H 2C (both hearts win): plays QH
+   B2 bid 2, 5H 3H 4H played, last to play with QH 9H 2C (both hearts win): plays 9H
+   C  bid 1, on lead with Wizard + 3C: leads Wizard
+   D  bid 0, on lead with Jester + AH: leads Jester
+== ALL TESTS PASSED (0 failures)
+exit=0

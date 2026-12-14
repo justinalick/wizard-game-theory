@@ -1,0 +1,39 @@
+profile prof_n6_A.txt  n=6  mode=aggregated dealer
+  information sets with positive probability: 5900 (seats 1..n-1) + 1792 (dealer, on his rule's support)
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 743/213213 = 0.003485  (suit 0 named, seat 2, history bits 0, card 8)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 0;  smallest margin over an outside suit: 0.304696 points
+  seat values, Wizard turned up: 18.326823 19.038127 19.182626 19.282540 19.376710 21.425463
+  exact: 1238640500/67586211 428904950/22528737 1481692615/77241384 2606467645/135172422 476217605/24576804 2482398631/115862076
+  VERDICT: EQUILIBRIUM (exact)
+
+real	0m19.277s
+user	0m14.640s
+sys	0m0.012s
+profile prof_n6_B_even.txt  n=6  mode=aggregated dealer
+  information sets with positive probability: 5900 (seats 1..n-1) + 1616 (dealer, on his rule's support)
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 541/487179 = 0.001110  (suit 1 named, seat 1, history bits 0, card 22)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.213402 19.010359 19.159965 19.256743 19.360257 21.418545
+  exact: 2461949621/135172422 270492239/14228676 817862797/42686028 264709897/13746348 62807347301/3244138128 7720524397/360459792
+  VERDICT: EQUILIBRIUM (exact)
+
+real	0m24.590s
+user	0m15.767s
+sys	0m0.008s
+profile prof_n6_B_to0.txt  n=6  mode=aggregated dealer
+  information sets with positive probability: 5900 (seats 1..n-1) + 1260 (dealer, on his rule's support)
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 1/1386 = 0.000722  (suit 0 named, seat 2, history bits 1, card 11)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 22;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.006867 19.013970 19.271487 19.464200 19.613702 21.351697
+  exact: 42702313/2371446 2570164351/135172422 5209947065/270344844 178374443/9164232 2651231635/135172422 5772321301/270344844
+  VERDICT: EQUILIBRIUM (exact)
+
+real	0m14.495s
+user	0m13.940s
+sys	0m0.004s

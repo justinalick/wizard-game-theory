@@ -1,0 +1,56 @@
+RESULT ne7_p_uJ1_m0_0.txt deck 2 2 2 1 turnup J1 deals 90 lines 1773 dup 0 conflict 0 bad 0 forced_entries 0 | header 2360 2370 2400 / 90 header_matches | value 2360 2370 2400 | best_response 2360 2370 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7_p_uJ1_m0_0.txt seat0 enumerated_value 2360 dp_value 2360 agree plans_evaluated 458 contexts_not_enumerated 0
+BRUTE ne7_p_uJ1_m0_0.txt seat1 enumerated_value 2370 dp_value 2370 agree plans_evaluated 588 contexts_not_enumerated 0
+BRUTE ne7_p_uJ1_m0_0.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 658 contexts_not_enumerated 0
+RESULT ne7_p_uJ1_m0_1.txt deck 2 2 2 1 turnup J1 deals 90 lines 1764 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2400 2400 / 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7_p_uJ1_m0_1.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 662 contexts_not_enumerated 0
+BRUTE ne7_p_uJ1_m0_1.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 566 contexts_not_enumerated 0
+BRUTE ne7_p_uJ1_m0_1.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 634 contexts_not_enumerated 0
+RESULT ne7_p_uW1_m0_0.txt deck 2 2 2 1 turnup W1 deals 90 lines 2448 dup 0 conflict 0 bad 0 forced_entries 0 | header 2010 2090 2660 / 90 header_matches | value 2010 2090 2660 | best_response 2010 2160 2660 | gain 0 70 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+BRUTE ne7_p_uW1_m0_0.txt seat0 enumerated_value 2010 dp_value 2010 agree plans_evaluated 606 contexts_not_enumerated 0
+BRUTE ne7_p_uW1_m0_0.txt seat1 enumerated_value 2160 dp_value 2160 agree plans_evaluated 527 contexts_not_enumerated 0
+BRUTE ne7_p_uW1_m0_0.txt seat2 enumerated_value 2660 dp_value 2660 agree plans_evaluated 1199 contexts_not_enumerated 0
+RESULT ne7_p_uW1_m0_1.txt deck 2 2 2 1 turnup W1 deals 90 lines 2462 dup 0 conflict 0 bad 0 forced_entries 0 | header 2010 2130 2750 / 90 header_matches | value 2010 2130 2750 | best_response 2010 2160 2750 | gain 0 30 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+BRUTE ne7_p_uW1_m0_1.txt seat0 enumerated_value 2010 dp_value 2010 agree plans_evaluated 542 contexts_not_enumerated 0
+BRUTE ne7_p_uW1_m0_1.txt seat1 enumerated_value 2160 dp_value 2160 agree plans_evaluated 510 contexts_not_enumerated 0
+BRUTE ne7_p_uW1_m0_1.txt seat2 enumerated_value 2750 dp_value 2750 agree plans_evaluated 1251 contexts_not_enumerated 0
+RESULT ne7_p_uW2_m0_0.txt deck 2 2 2 1 turnup W2 deals 90 lines 2479 dup 0 conflict 0 bad 0 forced_entries 0 | header 1970 2100 2640 / 90 header_matches | value 1970 2100 2640 | best_response 2010 2160 2640 | gain 40 60 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+BRUTE ne7_p_uW2_m0_0.txt seat0 enumerated_value 2010 dp_value 2010 agree plans_evaluated 596 contexts_not_enumerated 0
+BRUTE ne7_p_uW2_m0_0.txt seat1 enumerated_value 2160 dp_value 2160 agree plans_evaluated 493 contexts_not_enumerated 0
+BRUTE ne7_p_uW2_m0_0.txt seat2 enumerated_value 2640 dp_value 2640 agree plans_evaluated 1215 contexts_not_enumerated 0
+RESULT ne7_p_uW2_m0_1.txt deck 2 2 2 1 turnup W2 deals 90 lines 2460 dup 0 conflict 0 bad 0 forced_entries 0 | header 2020 2120 2760 / 90 header_matches | value 2020 2120 2760 | best_response 2050 2180 2760 | gain 30 60 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+BRUTE ne7_p_uW2_m0_1.txt seat0 enumerated_value 2050 dp_value 2050 agree plans_evaluated 608 contexts_not_enumerated 0
+BRUTE ne7_p_uW2_m0_1.txt seat1 enumerated_value 2180 dp_value 2180 agree plans_evaluated 501 contexts_not_enumerated 0
+BRUTE ne7_p_uW2_m0_1.txt seat2 enumerated_value 2760 dp_value 2760 agree plans_evaluated 1247 contexts_not_enumerated 0
+RESULT ne7_p_ua1_m0_0.txt deck 2 2 2 1 turnup a1 deals 90 lines 1951 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2400 2400 / 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7_p_ua1_m0_0.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 690 contexts_not_enumerated 0
+BRUTE ne7_p_ua1_m0_0.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 646 contexts_not_enumerated 0
+BRUTE ne7_p_ua1_m0_0.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 758 contexts_not_enumerated 0
+RESULT ne7_p_ua1_m0_1.txt deck 2 2 2 1 turnup a1 deals 90 lines 1937 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2280 2400 / 90 header_matches | value 2400 2280 2400 | best_response 2400 2400 2400 | gain 0 120 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+BRUTE ne7_p_ua1_m0_1.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 586 contexts_not_enumerated 0
+BRUTE ne7_p_ua1_m0_1.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 594 contexts_not_enumerated 0
+BRUTE ne7_p_ua1_m0_1.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 764 contexts_not_enumerated 0
+RESULT ne7_p_ua2_m0_0.txt deck 2 2 2 1 turnup a2 deals 90 lines 1944 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2400 2400 / 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7_p_ua2_m0_0.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 638 contexts_not_enumerated 0
+BRUTE ne7_p_ua2_m0_0.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 602 contexts_not_enumerated 0
+BRUTE ne7_p_ua2_m0_0.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 750 contexts_not_enumerated 0
+RESULT ne7_p_ua2_m0_1.txt deck 2 2 2 1 turnup a2 deals 90 lines 1946 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2280 2400 / 90 header_matches | value 2400 2280 2400 | best_response 2400 2400 2400 | gain 0 120 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+BRUTE ne7_p_ua2_m0_1.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 834 contexts_not_enumerated 0
+BRUTE ne7_p_ua2_m0_1.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 640 contexts_not_enumerated 0
+BRUTE ne7_p_ua2_m0_1.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 784 contexts_not_enumerated 0
+RESULT ne7_p_ub1_m0_0.txt deck 2 2 2 1 turnup b1 deals 90 lines 1950 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2400 2400 / 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7_p_ub1_m0_0.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 678 contexts_not_enumerated 0
+BRUTE ne7_p_ub1_m0_0.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 632 contexts_not_enumerated 0
+BRUTE ne7_p_ub1_m0_0.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 859 contexts_not_enumerated 0
+RESULT ne7_p_ub1_m0_1.txt deck 2 2 2 1 turnup b1 deals 90 lines 1934 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2280 2400 / 90 header_matches | value 2400 2280 2400 | best_response 2400 2400 2400 | gain 0 120 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+BRUTE ne7_p_ub1_m0_1.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 674 contexts_not_enumerated 0
+BRUTE ne7_p_ub1_m0_1.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 552 contexts_not_enumerated 0
+BRUTE ne7_p_ub1_m0_1.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 812 contexts_not_enumerated 0
+RESULT ne7_p_ub2_m0_0.txt deck 2 2 2 1 turnup b2 deals 90 lines 1963 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2400 2400 / 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7_p_ub2_m0_0.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 662 contexts_not_enumerated 0
+BRUTE ne7_p_ub2_m0_0.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 630 contexts_not_enumerated 0
+BRUTE ne7_p_ub2_m0_0.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 767 contexts_not_enumerated 0
+RESULT ne7_p_ub2_m0_1.txt deck 2 2 2 1 turnup b2 deals 90 lines 1941 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2280 2400 / 90 header_matches | value 2400 2280 2400 | best_response 2400 2370 2400 | gain 0 90 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+BRUTE ne7_p_ub2_m0_1.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 562 contexts_not_enumerated 0
+BRUTE ne7_p_ub2_m0_1.txt seat1 enumerated_value 2370 dp_value 2370 agree plans_evaluated 619 contexts_not_enumerated 0
+BRUTE ne7_p_ub2_m0_1.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 723 contexts_not_enumerated 0

@@ -1,0 +1,1 @@
+OK   all-MCI:10 run, seed 1003: first 20 games identical to full/mc_selfplay_games.csv

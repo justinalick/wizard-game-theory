@@ -1,0 +1,102 @@
+# referee recomputation: deck 2x2+1W+1J, 6 cards, 3 players, 2 rounds
+# dump ../../matchgame/runs/m6_main_dump.txt.gz ; solver output ../../matchgame/runs/m6_main.txt
+# dump: 63618 information-set lines; exact zeros 0; negative 0; smallest positive probability 6.245e-11; largest normalisation adjustment 1.891e-16
+
+== score states (referee enumeration: every (bids, tricks) outcome of the earlier rounds, any play) ==
+round 1: referee 1 states, dump 1 states, identical sets: True; round-objective table (99,99,99) present: True
+round 2: referee 19 states, dump 19 states, identical sets: True; round-objective table (99,99,99) present: True
+
+== every (round, state): win probability by seat and whole-match best-response value by seat ==
+   (scores by seat of that round, x10 points, relative to seat 1; 'solver' = STATEX line)
+r2 0,-40,-40    v 0.855555555261 0.063888889048 0.080555555690 | br 0.855555555626 0.063888889108 0.080555555746 | max|dv| 4.9e-13 max|dbr| 4.6e-13
+r2 0,-40,-10    v 0.612143983527 0.000000000142 0.387856016331 | br 0.612143988418 0.000000000190 0.387856016571 | max|dv| 6.1e-14 max|dbr| 3.4e-13
+r2 0,-30,-30    v 0.714816713297 0.125311303967 0.159871982736 | br 0.714818340219 0.125316718534 0.159871985242 | max|dv| 4.7e-13 max|dbr| 4.5e-13
+r2 0,-30,0      v 0.486532011123 0.000000000132 0.513467988746 | br 0.486532011546 0.000000000152 0.513467989092 | max|dv| 3.9e-13 max|dbr| 2.8e-13
+r2 0,-30,10     v 0.308488194340 0.039425666281 0.652086139380 | br 0.308488779278 0.039425677602 0.652086139568 | max|dv| 4.7e-13 max|dbr| 4.3e-13
+r2 0,-10,-40    v 0.666635241257 0.323159014170 0.010205744573 | br 0.666635241937 0.323159014401 0.010205744958 | max|dv| 1.6e-13 max|dbr| 4.4e-13
+r2 0,-10,-10    v 0.482715563510 0.241357644215 0.275926792275 | br 0.482717992048 0.241358405604 0.275926792466 | max|dv| 3.5e-13 max|dbr| 4.1e-13
+r2 0,0,-30      v 0.494915253184 0.497677335144 0.007407411672 | br 0.494915253680 0.497677339456 0.007407411738 | max|dv| 1.7e-13 max|dbr| 2.8e-13
+r2 0,0,0        v 0.361111111120 0.327777777735 0.311111111144 | br 0.361111111266 0.327777777924 0.311111111339 | max|dv| 4.7e-13 max|dbr| 4.4e-13
+r2 0,0,10       v 0.233333333789 0.261111110689 0.505555555522 | br 0.233333334021 0.261111111179 0.505555555802 | max|dv| 2.5e-13 max|dbr| 4.7e-13
+r2 0,0,30       v 0.024499639434 0.070192305024 0.905308055542 | br 0.024499639497 0.070192413288 0.905308680834 | max|dv| 4.5e-13 max|dbr| 4.0e-13
+r2 0,0,40       v 0.010488464197 0.029815965505 0.959695570299 | br 0.010488464259 0.029816220412 0.959695570526 | max|dv| 4.5e-13 max|dbr| 4.6e-13
+r2 0,10,-30     v 0.299170229416 0.696826495190 0.004003275394 | br 0.299170230517 0.696826495419 0.004003275458 | max|dv| 4.1e-13 max|dbr| 3.5e-13
+r2 0,10,0       v 0.221390844171 0.514596699343 0.264012456486 | br 0.221390844324 0.514596725797 0.264012456705 | max|dv| 3.6e-13 max|dbr| 1.9e-13
+r2 0,30,0       v 0.048148148263 0.894968828329 0.056883023407 | br 0.048148148307 0.894968829818 0.056883023525 | max|dv| 4.4e-13 max|dbr| 3.9e-13
+r2 0,30,30      v 0.003703703873 0.516540237317 0.479756058809 | br 0.003703703909 0.516543225669 0.479756059194 | max|dv| 4.6e-13 max|dbr| 4.0e-13
+r2 0,30,40      v 0.011111071669 0.299535328361 0.689353599969 | br 0.011111071730 0.299536086357 0.689353948358 | max|dv| 4.1e-13 max|dbr| 4.4e-13
+r2 0,40,0       v 0.027777777864 0.940740740579 0.031481481557 | br 0.027777777875 0.940740740769 0.031481481630 | max|dv| 3.3e-13 max|dbr| 4.8e-13
+r2 0,40,30      v 0.000000000073 0.688225093404 0.311774906523 | br 0.000000000081 0.688225280359 0.311776642296 | max|dv| 4.2e-13 max|dbr| 4.3e-13
+r1 0,0,0        v 0.315678820993 0.306871370612 0.377449808395 | br 0.315678959741 0.306871859067 0.377450052074 | max|dv| 3.9e-13 max|dbr| 4.4e-13
+COMPARE states with a STATEX line: 20 of 20; max |value - solver| = 4.897e-13; max |best-response value - solver| = 4.789e-13  (solver prints 12 decimals)
+
+== CLAIM 1: start-seat win probability and best-response gain of one deviator over the whole match ==
+start seat 1: win 0.315678820993  best-response win 0.315678959741  gain 1.387484e-07 = 0.0000139 pp   (round-1 local gain 4.635e-11)   solver: win 0.315679 br 0.315679 gain 0.0 pp
+start seat 2: win 0.306871370612  best-response win 0.306871859067  gain 4.884546e-07 = 0.0000488 pp   (round-1 local gain 7.903e-11)   solver: win 0.306871 br 0.306872 gain 0.0 pp
+start seat 3: win 0.377449808395  best-response win 0.377450052074  gain 2.436787e-07 = 0.0000244 pp   (round-1 local gain 1.449e-10)   solver: win 0.37745 br 0.37745 gain 0.0 pp
+total gain over the three starting seats: 0.0000871 pp
+exact rationals (start seat 1 win probability): numerator has 853 bits, denominator 855 bits
+solver STATE row for round 1: local gains [4.63e-11, 7.9e-11, 1.45e-10] cumulative gains [1.39e-07, 4.88e-07, 2.44e-07]
+
+== local best-response gain inside each state (deviation in that round only), with reach under the profile ==
+r2 0,-40,-40    reach 0.000000 local 3.65e-10 5.92e-11 5.60e-11 cumulative 3.65e-10 5.92e-11 5.60e-11 | solver local 3.65e-10 5.92e-11 5.60e-11
+r2 0,-40,-10    reach 0.033333 local 4.89e-09 4.79e-11 2.40e-10 cumulative 4.89e-09 4.79e-11 2.40e-10 | solver local 4.89e-09 4.79e-11 2.40e-10
+r2 0,-30,-30    reach 0.005556 local 1.63e-06 5.41e-06 2.51e-09 cumulative 1.63e-06 5.41e-06 2.51e-09 | solver local 1.63e-06 5.41e-06 2.51e-09
+r2 0,-30,0      reach 0.000000 local 4.24e-10 2.02e-11 3.47e-10 cumulative 4.24e-10 2.02e-11 3.47e-10 | solver local 4.24e-10 2.02e-11 3.47e-10
+r2 0,-30,10     reach 0.000000 local 5.85e-07 1.13e-08 1.88e-10 cumulative 5.85e-07 1.13e-08 1.88e-10 | solver local 5.85e-07 1.13e-08 1.88e-10
+r2 0,-10,-40    reach 0.050000 local 6.80e-10 2.31e-10 3.86e-10 cumulative 6.80e-10 2.31e-10 3.86e-10 | solver local 6.80e-10 2.31e-10 3.86e-10
+r2 0,-10,-10    reach 0.197222 local 2.43e-06 7.61e-07 1.90e-10 cumulative 2.43e-06 7.61e-07 1.90e-10 | solver local 2.43e-06 7.61e-07 1.90e-10
+r2 0,0,-30      reach 0.036111 local 4.96e-10 4.31e-09 6.59e-11 cumulative 4.96e-10 4.31e-09 6.59e-11 | solver local 4.96e-10 4.31e-09 6.59e-11
+r2 0,0,0        reach 0.000000 local 1.45e-10 1.89e-10 1.95e-10 cumulative 1.45e-10 1.89e-10 1.95e-10 | solver local 1.45e-10 1.89e-10 1.95e-10
+r2 0,0,10       reach 0.291667 local 2.32e-10 4.90e-10 2.80e-10 cumulative 2.32e-10 4.90e-10 2.80e-10 | solver local 2.32e-10 4.90e-10 2.80e-10
+r2 0,0,30       reach 0.005556 local 6.24e-11 1.08e-07 6.25e-07 cumulative 6.24e-11 1.08e-07 6.25e-07 | solver local 6.24e-11 1.08e-07 6.25e-07
+r2 0,0,40       reach 0.000000 local 6.20e-11 2.55e-07 2.27e-10 cumulative 6.20e-11 2.55e-07 2.27e-10 | solver local 6.20e-11 2.55e-07 2.27e-10
+r2 0,10,-30     reach 0.050000 local 1.10e-09 2.29e-10 6.44e-11 cumulative 1.10e-09 2.29e-10 6.44e-11 | solver local 1.10e-09 2.29e-10 6.44e-11
+r2 0,10,0       reach 0.238889 local 1.53e-10 2.65e-08 2.19e-10 cumulative 1.53e-10 2.65e-08 2.19e-10 | solver local 1.53e-10 2.65e-08 2.19e-10
+r2 0,30,0       reach 0.000000 local 4.42e-11 1.49e-09 1.18e-10 cumulative 4.42e-11 1.49e-09 1.18e-10 | solver local 4.42e-11 1.49e-09 1.18e-10
+r2 0,30,30      reach 0.013889 local 3.59e-11 2.99e-06 3.85e-10 cumulative 3.59e-11 2.99e-06 3.85e-10 | solver local 3.59e-11 2.99e-06 3.85e-10
+r2 0,30,40      reach 0.000000 local 6.09e-11 7.58e-07 3.48e-07 cumulative 6.09e-11 7.58e-07 3.48e-07 | solver local 6.09e-11 7.58e-07 3.48e-07
+r2 0,40,0       reach 0.000000 local 1.08e-11 1.90e-10 7.28e-11 cumulative 1.08e-11 1.90e-10 7.28e-11 | solver local 1.08e-11 1.90e-10 7.28e-11
+r2 0,40,30      reach 0.077778 local 7.30e-12 1.87e-07 1.74e-06 cumulative 7.30e-12 1.87e-07 1.74e-06 | solver local 7.30e-12 1.87e-07 1.74e-06
+r1 0,0,0        reach 1.000000 local 4.63e-11 7.90e-11 1.45e-10 cumulative 1.39e-07 4.88e-07 2.44e-07 | solver local 4.63e-11 7.90e-11 1.45e-10
+largest local gain of one seat in any state: 5.415e-06 ; max |local gain - solver STATE row| 4.57e-09 ; max |reach - solver| 4.44e-07
+
+== CLAIM 4: one starting seat plays the round-objective profile R (dump label 99,99,99) in every round ==
+MIXED MMM 0.315678821 0.306871371 0.377449808   solver 0.315679 0.306871 0.377450   max|diff| 3.7e-07
+MIXED RMM 0.280185447 0.319747178 0.400067375   solver 0.280185 0.319747 0.400067   max|diff| 4.5e-07
+MIXED MRM 0.337135778 0.274740860 0.388123363   solver 0.337136 0.274741 0.388123   max|diff| 3.6e-07
+MIXED RRM 0.272485749 0.309697228 0.417817023   solver 0.272486 0.309697 0.417817   max|diff| 2.5e-07
+MIXED MMR 0.329061889 0.323969850 0.346968261   solver 0.329062 0.323970 0.346968   max|diff| 2.6e-07
+MIXED RMR 0.305832615 0.332702692 0.361464694   solver 0.305833 0.332703 0.361465   max|diff| 3.9e-07
+MIXED MRR 0.309381688 0.348441422 0.342176890   solver 0.309382 0.348441 0.342177   max|diff| 4.2e-07
+MIXED RRR 0.263842649 0.384521549 0.351635802   solver 0.263843 0.384522 0.351636   max|diff| 4.5e-07
+COST of playing R at start seat 1 among M players: 3.549337 pp (0.315678821 -> 0.280185447)   solver 3.5493 pp
+COST of playing R at start seat 2 among M players: 3.213051 pp (0.306871371 -> 0.274740860)   solver 3.2131 pp
+COST of playing R at start seat 3 among M players: 3.048155 pp (0.377449808 -> 0.346968261)   solver 3.0482 pp
+GAIN of playing M at start seat 1 among R players: 4.553904 pp (0.263842649 -> 0.309381688)
+GAIN of playing M at start seat 2 among R players: -5.181886 pp (0.384521549 -> 0.332702692)
+GAIN of playing M at start seat 3 among R players: 6.618122 pp (0.351635802 -> 0.417817023)
+-- R under the round objective (expected round score in points; best-response gain of one seat within the round)
+round 2: values by seat 22.166666 23.999998 24.444445 points; best-response gains 4.15e-07 2.04e-07 1.46e-07 points
+round 1: values by seat 18.666667 20.333333 23.333333 points; best-response gains 4.21e-08 4.95e-08 5.43e-08 points
+
+== strategy lookups ==
+distinct identity-level information sets looked up: 994020 (forced, no dump line: 873520); stored lines used: 63618 of 63618 in the dump
+information sets fixed by a non-trivial suit permutation (two or more permutations reach the same stored line): 6736; of these with a strategy that is NOT invariant: 0 (largest probability difference 0.000e+00)
+
+== NEGATIVE CONTROLS: perturb the stored profile at one reachable information set, recompute the certificate ==
+A. round 2, scores 0,0,10 (reach 0.2917), seat 1 opening bid, hand types (4, 5): move probability 1/2 from bid 1 to bid 0
+   stored  {0: '0.000000', 1: '1.000000', 2: '0.000000'}
+   changed {0: '0.500000', 1: '0.500000', 2: '0.000000'}
+   gain by start seat (pp): before 0.000014 0.000049 0.000024  after 0.249467 0.289363 0.195936 ; local gain by seat in that state: before 2.32e-10 4.90e-10 2.80e-10 after 9.92e-03 6.72e-03 8.55e-03
+B. round 1, seat 2 bid, stored key (1, 1, 5, -1, 0, (1,), (), (4,)): move probability 1/2 from bid 1 to bid 0
+   stored  {0: '0.000000', 1: '1.000000'}
+   changed {0: '0.500000', 1: '0.500000'}
+   gain by start seat (pp): before 0.000014 0.000049 0.000024  after 0.000014 0.515455 0.000024 ; local gain by seat in that state: before 4.63e-11 7.90e-11 1.45e-10 after 4.63e-11 5.15e-03 1.45e-10
+controls detected (largest gain rises well above the unperturbed certificate): True
+
+# CPU seconds: parse+values 9.8, best responses 12.1, mixed tables and R 31.5, controls 31.5, total 84.9
+
+real	1m42.647s
+user	1m24.931s
+sys	0m0.289s

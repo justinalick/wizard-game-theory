@@ -1,0 +1,10 @@
+# mg: deck 3x2+2W+1J (9 cards), 3 players, 3 rounds, objective=match (tie split), convention at indifferent sets=round-objective strategy, seed=0
+# iterations: last round max 150 (tol 6.0e-04), earlier rounds max 400 (tol 5.0e-05), first check at 50, round objective 200
+# round 1: 1 score states
+# round 2: 19 score states
+# round 3: 295 score states
+# round 3: 1680 id-level deals, 216 deal orbits, 3114424 tree nodes, 563151 information sets (24960 with a non-trivial stabilizer), build 0.60s
+# round 3 round-objective profile: 200 iterations, values by seat 29.9156 28.7892 27.7826 points; best-response gains 0.00038 0.00063 0.00067 (sum 0.00167 points), 5.03s
+STATEX 3 0 0 0 0.285442960860 0.339983133924 0.374573905217 0.285601223020 0.340253171528 0.374702675924
+  r3 s0   sc=0,0,0 it=100 v=0.28544/0.33998/0.37457 local gain=1.58e-04/2.70e-04/1.29e-04 cum gain=1.58e-04/2.70e-04/1.29e-04 cpu=4.69s
+# --only: stopping after one state

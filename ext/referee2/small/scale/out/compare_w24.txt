@@ -1,0 +1,12 @@
+agent's certificate file equals the regenerated one: True
+solver certificate (8 decimals x 6) value 15.39175404 19.16627646 21.32176548  BR 15.39294936 19.16710434 21.32333568  conditional NashConv 0.00359340
+solver last evaluation (10 decimals x 6) value 15.391754027 19.166276460 21.321765505  BR 15.392949358 19.167104363 21.323335708  conditional NashConv 0.0035934375
+brute force naive_sub.c, turned-up card 0 (suit 0, rank 0): 9085230 deals, 95.9 CPU-s
+   value 15.391754030 19.166276460 21.321765510  BR 15.392949360 19.167104360 21.323335710  conditional NashConv 0.00359344
+   max |difference| to the solver: values 3.0e-08, BR values 3.0e-08 (8-decimal certificate); values 4.8e-09, BR values 3.4e-09 (10-decimal last evaluation); NashConv 2.5e-09
+brute force naive_sub.c, turned-up card 12 (suit 2, rank 2), relabelled strategy: 9085230 deals, 96.2 CPU-s
+   value 15.391754030 19.166276460 21.321765510  BR 15.392949360 19.167104360 21.323335710  conditional NashConv 0.00359344
+   max |difference| to the solver: values 3.0e-08, BR values 3.0e-08 (8-decimal certificate); values 4.8e-09, BR values 3.4e-09 (10-decimal last evaluation); NashConv 2.5e-09
+referee's evaluator refeval.c, turned-up card 0: 9085230 deals, 147.5 CPU-s
+   value 15.391754028 19.166276461 21.321765506  BR 15.392949359 19.167104364 21.323335709  conditional NashConv 0.00359344
+   max |difference| to the solver: values 2.6e-08, BR values 2.9e-08 (8-decimal certificate); values 8.5e-10, BR values 1.2e-09 (10-decimal last evaluation); NashConv 8.5e-10

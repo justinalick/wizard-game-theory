@@ -1,0 +1,17 @@
+# claim 4 robustness, deck M6, THETA = 1e-06 (an information set counts as reached by all-R play when the probability of its public sequence given the player's own cards is >= THETA)
+round 1 seat 1: information sets 35, reached by all-R play 35, not reached 0 (largest conditional probability among the unreached 0.00e+00, smallest among the reached 3.75e-01; within a factor 100 below / 1000 above THETA: 0)
+round 1 seat 2: information sets 70, reached by all-R play 68, not reached 2 (largest conditional probability among the unreached 1.27e-09, smallest among the reached 4.17e-02; within a factor 100 below / 1000 above THETA: 0)
+round 1 seat 3: information sets 145, reached by all-R play 109, not reached 36 (largest conditional probability among the unreached 8.71e-09, smallest among the reached 8.33e-02; within a factor 100 below / 1000 above THETA: 0)
+round 2 seat 1: information sets 420, reached by all-R play 65, not reached 355 (largest conditional probability among the unreached 9.03e-07, smallest among the reached 1.67e-01; within a factor 100 below / 1000 above THETA: 16)
+round 2 seat 2: information sets 1449, reached by all-R play 129, not reached 1320 (largest conditional probability among the unreached 9.03e-07, smallest among the reached 1.10e-02; within a factor 100 below / 1000 above THETA: 12)
+round 2 seat 3: information sets 4131, reached by all-R play 217, not reached 3914 (largest conditional probability among the unreached 9.08e-07, smallest among the reached 4.17e-02; within a factor 100 below / 1000 above THETA: 26)
+
+start seat 1: all-M win 0.315678821 | follows stored R everywhere: W_R 0.280185447 (cost 3.5493 pp) | free where all-R play does not go: W_max 0.298640152, W_min 0.206813639 -> cost between 1.7039 and 10.8865 pp | P_off = 0.349723
+start seat 2: all-M win 0.306871371 | follows stored R everywhere: W_R 0.274740860 (cost 3.2131 pp) | free where all-R play does not go: W_max 0.281137209, W_min 0.265240056 -> cost between 2.5734 and 4.1631 pp | P_off = 0.409026
+start seat 3: all-M win 0.377449808 | follows stored R everywhere: W_R 0.346968261 (cost 3.0482 pp) | free where all-R play does not go: W_max 0.354568310, W_min 0.279977844 -> cost between 2.2881 and 9.7472 pp | P_off = 0.375709
+
+# CPU seconds 52.4
+
+real	0m53.502s
+user	0m52.340s
+sys	0m0.382s

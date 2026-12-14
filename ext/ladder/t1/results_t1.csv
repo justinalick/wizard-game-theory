@@ -1,0 +1,64 @@
+section,item,seed,games,value,ci95,unit
+t1_level,MCI:40 minus H1 same chair, vs 3 H1,8101,400,5.6500,0.8057,points per round
+t1_level,MCI:40 games won, vs 3 H1,8101,400,0.4913,0.0486,share
+t1_level,MCI:40 minus H1 same chair, vs 3 H1,8102,400,5.2317,0.8102,points per round
+t1_level,MCI:40 games won, vs 3 H1,8102,400,0.5050,0.0484,share
+t1_level,MCI:40 minus H1 same chair, vs 3 H1,pooled_8101_8102,800,5.4408,0.5712,points per round
+t1_level,MCI:40 games won, vs 3 H1,pooled_8101_8102,800,0.4981,0.0343,share
+t1_level,MCI:80 minus H1 same chair, vs 3 H1,8101,400,5.9583,0.7695,points per round
+t1_level,MCI:80 games won, vs 3 H1,8101,400,0.5463,0.0480,share
+t1_level,MCI:80 minus H1 same chair, vs 3 H1,8102,400,6.4583,0.7956,points per round
+t1_level,MCI:80 games won, vs 3 H1,8102,400,0.5725,0.0480,share
+t1_level,MCI:80 minus H1 same chair, vs 3 H1,pooled_8101_8102,800,6.2083,0.5533,points per round
+t1_level,MCI:80 games won, vs 3 H1,pooled_8101_8102,800,0.5594,0.0340,share
+t1_level,MCI:160 minus H1 same chair, vs 3 H1,8101,250,7.3387,1.0195,points per round
+t1_level,MCI:160 games won, vs 3 H1,8101,250,0.6020,0.0594,share
+t1_level,MCI:160 minus H1 same chair, vs 3 H1,8102,250,7.1040,0.9453,points per round
+t1_level,MCI:160 games won, vs 3 H1,8102,250,0.6360,0.0582,share
+t1_level,MCI:160 minus H1 same chair, vs 3 H1,pooled_8101_8102,500,7.2213,0.6945,points per round
+t1_level,MCI:160 games won, vs 3 H1,pooled_8101_8102,500,0.6190,0.0416,share
+t1_curve,MCI:5 gain over H1, committed seeds,committed,6000,0.7164,0.2183,points per round
+t1_curve,MCI:10 gain over H1, committed seeds,committed,6000,2.3756,0.2159,points per round
+t1_curve,MCI:20 gain over H1, committed seeds,committed,3000,4.0242,0.2910,points per round
+t1_curve,MCI:40 gain over H1, committed seeds,committed,1300,5.3303,0.4374,points per round
+t1_curve,MCI:40 gain over H1, committed + fresh seeds,all4,2100,5.3724,0.3473,points per round
+t1_curve,MCI:80 gain over H1, fresh seeds,pooled_8101_8102,800,6.2083,0.5533,points per round
+t1_curve,MCI:160 gain over H1, fresh seeds,pooled_8101_8102,500,7.2213,0.6945,points per round
+t1_paired,MCI:80 minus MCI:40, vs 3 H1, common deals,8101,400,0.3083,0.6850,points per round
+t1_paired,MCI:80 minus MCI:40, vs 3 H1, common deals,8102,400,1.2267,0.6808,points per round
+t1_paired,MCI:80 minus MCI:40, vs 3 H1, common deals,pooled_8101_8102,800,0.7675,0.4836,points per round
+t1_paired,MCI:160 minus MCI:80, vs 3 H1, common deals,8101,250,1.5253,0.7973,points per round
+t1_paired,MCI:160 minus MCI:80, vs 3 H1, common deals,8102,250,0.9253,0.8198,points per round
+t1_paired,MCI:160 minus MCI:80, vs 3 H1, common deals,pooled_8101_8102,500,1.2253,0.5718,points per round
+t1_paired,MCI:160 minus MCI:40, vs 3 H1, common deals,8101,250,2.0453,0.7506,points per round
+t1_paired,MCI:160 minus MCI:40, vs 3 H1, common deals,8102,250,1.6427,0.8775,points per round
+t1_paired,MCI:160 minus MCI:40, vs 3 H1, common deals,pooled_8101_8102,500,1.8440,0.5771,points per round
+t1_paired,(MCI:160 - MCI:80) - (MCI:80 - MCI:40), common deals,pooled_8101_8102,500,0.6067,1.0205,points per round
+t1_paired,MCI:80 minus MCI:40 on the games K=160 also played,pooled_8101_8102,500,0.6187,0.6002,points per round
+t1_by_position,MCI:40 gain over H1 in bidding position 1,pooled_8101_8102,800,4.5100,1.1217,points per round
+t1_by_position,MCI:40 gain over H1 in bidding position 2,pooled_8101_8102,800,5.8700,1.1412,points per round
+t1_by_position,MCI:40 gain over H1 in bidding position 3,pooled_8101_8102,800,5.7700,1.0929,points per round
+t1_by_position,MCI:40 gain over H1 in bidding position 4,pooled_8101_8102,800,5.6133,1.1374,points per round
+t1_by_handsize,MCI:40 gain over H1, hand sizes 1-3,pooled_8101_8102,800,0.9625,0.4844,points per round
+t1_by_handsize,MCI:40 gain over H1, hand sizes 4-7,pooled_8101_8102,800,2.8281,0.8567,points per round
+t1_by_handsize,MCI:40 gain over H1, hand sizes 8-11,pooled_8101_8102,800,5.8094,1.1970,points per round
+t1_by_handsize,MCI:40 gain over H1, hand sizes 12-14,pooled_8101_8102,800,9.5875,1.6914,points per round
+t1_by_handsize,MCI:40 gain over H1, hand sizes 15,pooled_8101_8102,800,15.4125,3.0253,points per round
+t1_by_position,MCI:80 gain over H1 in bidding position 1,pooled_8101_8102,800,5.2233,1.1221,points per round
+t1_by_position,MCI:80 gain over H1 in bidding position 2,pooled_8101_8102,800,6.7533,1.1526,points per round
+t1_by_position,MCI:80 gain over H1 in bidding position 3,pooled_8101_8102,800,6.6200,1.0960,points per round
+t1_by_position,MCI:80 gain over H1 in bidding position 4,pooled_8101_8102,800,6.2367,1.0751,points per round
+t1_by_handsize,MCI:80 gain over H1, hand sizes 1-3,pooled_8101_8102,800,0.8583,0.4802,points per round
+t1_by_handsize,MCI:80 gain over H1, hand sizes 4-7,pooled_8101_8102,800,3.6000,0.8307,points per round
+t1_by_handsize,MCI:80 gain over H1, hand sizes 8-11,pooled_8101_8102,800,6.9250,1.1247,points per round
+t1_by_handsize,MCI:80 gain over H1, hand sizes 12-14,pooled_8101_8102,800,11.0125,1.6287,points per round
+t1_by_handsize,MCI:80 gain over H1, hand sizes 15,pooled_8101_8102,800,15.4125,2.9193,points per round
+t1_by_position,MCI:160 gain over H1 in bidding position 1,pooled_8101_8102,500,6.3714,1.3758,points per round
+t1_by_position,MCI:160 gain over H1 in bidding position 2,pooled_8101_8102,500,8.0757,1.4229,points per round
+t1_by_position,MCI:160 gain over H1 in bidding position 3,pooled_8101_8102,500,7.7186,1.3679,points per round
+t1_by_position,MCI:160 gain over H1 in bidding position 4,pooled_8101_8102,500,6.7182,1.3811,points per round
+t1_by_handsize,MCI:160 gain over H1, hand sizes 1-3,pooled_8101_8102,500,0.9533,0.5945,points per round
+t1_by_handsize,MCI:160 gain over H1, hand sizes 4-7,pooled_8101_8102,500,3.8200,1.0329,points per round
+t1_by_handsize,MCI:160 gain over H1, hand sizes 8-11,pooled_8101_8102,500,8.3600,1.4888,points per round
+t1_by_handsize,MCI:160 gain over H1, hand sizes 12-14,pooled_8101_8102,500,13.2800,2.0266,points per round
+t1_by_handsize,MCI:160 gain over H1, hand sizes 15,pooled_8101_8102,500,16.9000,3.5565,points per round

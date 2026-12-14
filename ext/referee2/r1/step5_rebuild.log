@@ -1,0 +1,13 @@
+== my forward induction (rv build, engine m3) applied to the dealer rule of each theory2 profile, compared with the file (cmp) ==
+n3_A: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=3 D=12 exact ties: 0]
+n3_B: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=3 D=12 exact ties: 0]
+n3_C: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=3 D=12 exact ties: 0]
+n4_A: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=4 D=12 exact ties: 0]
+n4_B_even: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=4 D=12 exact ties: 0]
+n4_B_to0: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=4 D=12 exact ties: 0]
+n5_A: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=5 D=12 exact ties: 0]
+n5_B_even: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=5 D=12 exact ties: 0]
+n5_B_to0: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=5 D=12 exact ties: 0]
+n6_A: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=6 D=12 exact ties: 0]
+n6_B_even: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=6 D=12 exact ties: 0]
+n6_B_to0: rebuilt profile IDENTICAL to theory2's file byte for byte   [build: n=6 D=12 exact ties: 0]

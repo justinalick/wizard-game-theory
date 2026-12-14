@@ -1,0 +1,10 @@
+fast, CPU per iteration        exponent p = 4.039 (s.e. 0.015), a = 3.833e-07, largest relative residual 1.7%, 7 points
+                               predicted at 60 cards: 5.84 CPU-s per iteration of the suited root; 1-s.e. band of the fitted line x1.011; with p +- 2 s.e. from 44 cards: 5.78 to 5.89
+fast, traversal only           exponent p = 3.961 (s.e. 0.014), a = 4.007e-07, largest relative residual 1.4%, 7 points
+                               predicted at 60 cards: 4.42 CPU-s per iteration of the suited root; 1-s.e. band of the fitted line x1.010; with p +- 2 s.e. from 44 cards: 4.38 to 4.46
+mask-based, CPU per iteration  exponent p = 5.084 (s.e. 0.072), a = 2.065e-08, largest relative residual 4.5%, 6 points
+                               predicted at 60 cards: 22.68 CPU-s per iteration of the suited root; 1-s.e. band of the fitted line x1.056; with p +- 2 s.e. from 44 cards: 21.69 to 23.71
+leave-one-out (dropped deck, exponent, prediction at 60): 20: 4.019, 5.78, 24: 4.044, 5.85, 28: 4.044, 5.84, 32: 4.040, 5.84, 36: 4.043, 5.86, 40: 4.039, 5.84, 44: 4.039, 5.83
+last three points only (36, 40, 44): exponent 4.085, prediction at 60: 5.93
+first four points only (20..32): exponent 4.060, prediction at 60: 5.95
+local log-log slopes between neighbours: 20-24: 4.13, 24-28: 4.11, 28-32: 3.87, 32-36: 4.01, 36-40: 4.12, 40-44: 4.04

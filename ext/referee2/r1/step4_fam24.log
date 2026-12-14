@@ -1,0 +1,26 @@
+== n = 3, family F, grid denominator D = 24: 625 cells ==
+distinct bidding rules of seats 1 and 2: 10
+  id | seat 1 from | seat 2 after pass / after bid | Wizard-holder value(s) | first cell (w,j)/D | cells | cells with a tie
+   0 | 9 | 8 / K | 45140/1653 = 27.307925 | (0, 0) | 10 | 0
+   1 | 8 | 8 / K | 45130/1653 = 27.301875 | (0, 2) | 2 | 0
+   2 | 8 | 7 / K | 45130/1653 = 27.301875 | (0, 3) | 248 | 0
+   3 | 8 | 6 / K | 45130/1653 = 27.301875 | (0, 15) | 40 | 0
+   4 | 7 | 6 / K | 15040/551 = 27.295826 | (0, 16) | 55 | 0
+   5 | 9 | 8 / A | 15070/551 = 27.350272 | (3, 0) | 219 | 0
+   6 | 9 | 7 / A | 15070/551 = 27.350272 | (14, 12) | 16 | 0
+   7 | 9 | 9 / A | 15070/551 = 27.350272 | (15, 0) | 5 | 0
+   8 | T | 9 / A | 45200/1653 = 27.344223 | (17, 0) | 28 | 0
+   9 | 8 | 7 / A | 2380/87 = 27.356322 | (24, 20) | 2 | 1
+smallest (own suit) - (other suit) value of a suited dealer over all pairs of cells: 5/29 = 0.172414 points (rank 2; own suit's cell (w,j) = (17, 0), other suit's cell (0, 0))
+condition (S) holds strictly for every pair of cells: True
+profiles on the grid: 8555625;  exact equilibria: 364235
+  up to renaming suits: 15777;  with an exact 3/7 tie at some information set of positive probability: 40
+  cells (w,j)/D with a tie that occur in equilibria: [(24, 21)]
+  all cells with a tie: [(24, 21)]
+  distinct seat-value vectors among the equilibria: 890
+  seat 1: min 1819415/97527 = 18.655501 (attained by 1 equilibria, e.g. J=(6, 6, 6, 6) W=(6, 6, 6, 6));  max 608155/32509 = 18.707281 (12 equilibria, e.g. J=(0, 0, 0, 24) W=(0, 0, 24, 0));  width 5050/97527 = 0.051781; distinct values 190
+  seat 2: min 1896515/97527 = 19.446051 (attained by 1 equilibria, e.g. J=(6, 6, 6, 6) W=(6, 6, 6, 6));  max 1903090/97527 = 19.513468 (12 equilibria, e.g. J=(0, 0, 0, 24) W=(0, 0, 24, 0));  width 6575/97527 = 0.067417; distinct values 747
+  seat 3: min 2391190/97527 = 24.518236 (attained by 288 equilibria, e.g. J=(0, 0, 0, 24) W=(0, 0, 24, 0));  max 799020/32509 = 24.578424 (4 equilibria, e.g. J=(2, 2, 2, 18) W=(0, 0, 0, 24));  width 5870/97527 = 0.060188; distinct values 63
+  claimed minima and maxima (REPORT.md Section 3.3): IDENTICAL
+
+TOTAL DISCREPANCIES: 0

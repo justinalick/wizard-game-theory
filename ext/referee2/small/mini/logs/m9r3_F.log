@@ -1,0 +1,12 @@
+iter 10 nashconv 0.415330 gain 0.194510 0.121433 0.099387 value 29.5634 28.9304 28.2573 solve_cpu 5.1s total_cpu 6.0s
+iter 20 nashconv 0.100786 gain 0.045493 0.025469 0.029825 value 29.7526 29.0656 28.3170 solve_cpu 9.1s total_cpu 11.0s
+iter 30 nashconv 0.073923 gain 0.018787 0.023324 0.031812 value 29.8404 29.1090 28.3680 solve_cpu 13.2s total_cpu 15.9s
+iter 40 nashconv 0.034996 gain 0.010142 0.011261 0.013594 value 29.8568 29.1209 28.3787 solve_cpu 17.3s total_cpu 20.9s
+iter 60 nashconv 0.015478 gain 0.004351 0.005477 0.005649 value 29.8929 29.1346 28.3909 solve_cpu 25.5s total_cpu 30.0s
+iter 80 nashconv 0.006850 gain 0.002469 0.002099 0.002282 value 29.9011 29.1371 28.3913 solve_cpu 33.6s total_cpu 39.1s
+iter 100 nashconv 0.003830 gain 0.001071 0.001310 0.001450 value 29.8889 29.1387 28.3822 solve_cpu 41.7s total_cpu 48.1s
+iter 120 nashconv 0.011477 gain 0.000694 0.008602 0.002181 value 29.8299 29.1428 28.3637 solve_cpu 49.9s total_cpu 57.2s
+iter 140 nashconv 0.015752 gain 0.001651 0.008652 0.005448 value 29.7974 29.1449 28.3550 solve_cpu 58.3s total_cpu 66.5s
+iter 154 nashconv 0.023084 gain 0.006632 0.010767 0.005685 value 29.7922 29.1472 28.3527 solve_cpu 64.1s total_cpu 73.1s
+using the average strategy of checkpoint 100 (best of the run), nashconv 0.003830
+final iters 100 raw nashconv 0.003830 ; thresholds 1e-3 0.003323 1e-2 0.001836 5e-2 0.001012 ; chosen thr 0.05 nashconv 0.001012 value 29.8922 29.1403 28.3835

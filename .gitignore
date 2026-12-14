@@ -32,3 +32,36 @@ paper/pdf/build/*.png
 paper/pdf/build/wizard.pdf
 
 .DS_Store
+
+# second round (ext/): compiled programs
+ext/mini/bin/
+ext/referee2/small/mini/bin/
+ext/referee2/small/scale/bin/
+ext/ladder/src/wizsim
+ext/ladder/srcx/wizsimx
+ext/referee2/ladder/build/
+ext/referee2/ladder/capcheck/wizsim_cap4096
+ext/referee2/ladder/capcheck/wizsim_cap8192
+ext/referee2/r1/alldeal3
+ext/referee2/r1/fam
+ext/referee2/r1/rv
+ext/referee2/r1/testwin
+ext/referee2/small/mini/orig/m9r2
+ext/referee2/small/mini/orig/m9r3
+
+# second round: large outputs that one documented command regenerates
+ext/referee2/r1/cells_36.txt
+ext/referee2/r1/cells_48.txt
+ext/referee2/r1/cells_60.txt
+ext/referee2/r1/cells_72.txt
+ext/referee2/r1/cells_84.txt
+ext/referee2/r1/cells_96.txt
+ext/referee2/small/mini/out/*.dump
+ext/referee2/small/mini/out/*.reach
+ext/referee2/small/mini/out/*.q1
+ext/referee2/small/scale/tmp/*.strat
+ext/referee2/small/scale/tmp/*.csv
+!ext/referee2/small/scale/tmp/*.log.csv
+
+# job lock of the tournament scripts
+ext/ladder/.cpu.lock

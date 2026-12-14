@@ -1,0 +1,12 @@
+d41d8cd98f00b204e9800998ecf8427e  src/MD5SUMS.txt
+9f8b17ba6b9cdc9aadb497b364e85098  src/build.sh
+653ed2017c5acc687141a91e64468b69  src/mkwz2.py
+232179483a25989b4d0e4ed5cdb22417  src/naive_check.sh
+64b3de5650e484ea55607861b54c957c  src/naive_sub.c
+e415d84f62f5531f2b388204740ffd45  src/solve_root.sh
+633e119a29521edd46691341dc619662  src/wizard.h
+93d6aa89349b71beabf9fbe39fb6dfd4  src/wz2.c
+e1410dcb0a82aa5c0113665c37ef5353  src/wz2_hi.c
+d17d9b1bac59609cd54d0b8fa6c345cd  src/wz2_hi_trunc.c
+8dbf59f820f384a3650a4ea66e24c1bd  src/wz2_w32.c
+c949f0f3963ba9dd092c487d5115f352  src/wz_orig.c

@@ -1,0 +1,11 @@
+gcc -O3 -march=native -std=gnu11 -Wall -Wextra -Wno-unused-function -Wno-misleading-indentation -Wno-parentheses -o wizsimx main.c hook_default.c -lm
+make: 'wizsimx' is up to date.
+X1 wizsimx test: exit=0 ; 1 x 'ALL TESTS PASSED'
+X2 wizsimx: first 40 games of seed 7103 identical to the committed file: OK
+X3 --g0 chunks (0-19, 20-39) identical to the committed file: OK
+X4 set 2 = H1 tables: data rows identical to the committed file: OK
+X4b mixed sets 1 and 2 (same tables): focal columns identical: OK
+X5 calib (unmodified engine) and poplog+fit give byte-identical tables: OK
+X5 calib log:  1,11500,21.935,0.6720,-0.069,0.02676,0.596,0.562,0.257,0.117,0.1
+X5 fit log:    1,11500,21.935,0.6720,-0.069,0.026761,0.49935,1.39416,0.28702,0.02075,0.007113,0.07923
+xval done

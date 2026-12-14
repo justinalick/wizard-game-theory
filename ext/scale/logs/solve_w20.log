@@ -1,0 +1,28 @@
+root 0 it   800 cpu    55.5s (cfr 46.5 maint 8.8 eval 0.2)  nc 0.000120  conditional 0.000598  v=15.6435 19.6061 21.7760 
+root 0 it   900 cpu    61.9s (cfr 51.8 maint 9.8 eval 0.3)  nc 0.000103  conditional 0.000516  v=15.6443 19.6063 21.7764 
+root 0 it  1000 cpu    68.4s (cfr 57.0 maint 10.8 eval 0.5)  nc 0.000093  conditional 0.000467  v=15.6448 19.6058 21.7773 
+final: root 0 iterations 1000 NashConv contribution 0.00009331 (conditional 0.00046654) target reached
+root 4 it   500 cpu    97.2s (cfr 76.2 maint 20.5 eval 0.6)  nc 0.004115  conditional 0.041155  v=18.1044 20.0716 28.6937 
+root 4 it   600 cpu   116.4s (cfr 90.9 maint 24.3 eval 1.2)  nc 0.003801  conditional 0.038011  v=18.1187 20.0871 28.7223 
+root 4 it   700 cpu   136.1s (cfr 106.0 maint 28.4 eval 1.8)  nc 0.003415  conditional 0.034146  v=18.1211 20.1057 28.7414 
+Terminated
+tmp/w20_r4.avg.strat: No such file or directory
+root 4 it   600 cpu   115.5s (cfr 90.6 maint 24.0 eval 0.9)  nc 0.002919  conditional 0.029192  nc_cur 0.002919  v=18.1414 20.1584 28.8118 
+final: root 4 iterations 600 NashConv contribution 0.00291922 (conditional 0.02919225) target NOT reached
+root 5 it   300 cpu    20.4s (cfr 17.0 maint 3.2 eval 0.2)  nc 0.001442  conditional 0.014425  nc_cur -1.000000  v=15.1987 17.5299 18.8075 
+root 5 it   400 cpu    27.4s (cfr 22.7 maint 4.3 eval 0.4)  nc 0.001189  conditional 0.011892  nc_cur -1.000000  v=15.2110 17.5402 18.8086 
+root 5 it   500 cpu    34.2s (cfr 28.3 maint 5.3 eval 0.6)  nc 0.000896  conditional 0.008964  nc_cur -1.000000  v=15.2161 17.5455 18.8127 
+root 5 it   600 cpu    41.1s (cfr 33.9 maint 6.4 eval 0.8)  nc 0.000786  conditional 0.007859  nc_cur -1.000000  v=15.2192 17.5495 18.8150 
+Terminated
+tmp/w20_r5.avg.strat: No such file or directory
+root 0 it   200 cpu    11.2s (cfr 9.2 maint 1.9 eval 0.1)  nc 0.000085  conditional 0.000423  nc_cur -1.000000  v=15.5808 19.5572 21.7457 
+final: root 0 iterations 200 NashConv contribution 0.00008462 (conditional 0.00042312) target reached
+root 4 it   100 cpu    20.0s (cfr 15.4 maint 3.8 eval 0.8)  nc 0.001030  conditional 0.010296  nc_cur 0.000514  v=17.7150 19.5769 28.3517 
+root 4 it   150 cpu    29.7s (cfr 22.9 maint 5.7 eval 1.1)  nc 0.000390  conditional 0.003902  nc_cur 0.000390  v=17.7208 19.5961 28.3624 
+final: root 4 iterations 150 NashConv contribution 0.00039022 (conditional 0.00390217) target reached
+root 5 it   100 cpu     6.1s (cfr 4.9 maint 1.0 eval 0.1)  nc 0.000567  conditional 0.005666  nc_cur -1.000000  v=15.0277 17.3869 18.8063 
+root 5 it   150 cpu     9.1s (cfr 7.4 maint 1.5 eval 0.3)  nc 0.000278  conditional 0.002785  nc_cur -1.000000  v=15.0283 17.3872 18.8079 
+root 5 it   200 cpu    12.3s (cfr 9.8 maint 2.0 eval 0.4)  nc 0.000176  conditional 0.001758  nc_cur -1.000000  v=15.0247 17.3851 18.8081 
+root 5 it   250 cpu    15.4s (cfr 12.3 maint 2.5 eval 0.6)  nc 0.000127  conditional 0.001272  nc_cur -1.000000  v=15.0305 17.3840 18.8077 
+final: root 5 iterations 250 NashConv contribution 0.00012716 (conditional 0.00127161) target reached
+w20 done

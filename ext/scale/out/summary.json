@@ -1,0 +1,1705 @@
+{
+ "w16_nosnap": {
+  "deck": "w16",
+  "label": "W16 regression (original arithmetic)",
+  "NS": 3,
+  "NR": 4,
+  "NW": 2,
+  "NJ": 2,
+  "cards": 16,
+  "deals": 7207200,
+  "infosets": 4904356,
+  "nashconv": 0.0012766884,
+  "br_gain": [
+   0.0003299758,
+   0.0008825169000000001,
+   6.41957e-05
+  ],
+  "value": [
+   17.2032984319,
+   19.9725089832,
+   23.3895502115
+  ],
+  "dealer_edge": 6.186251779600003,
+  "roots": {
+   "suited": {
+    "certified_by": "solver evaluation",
+    "fast_leaf": 0,
+    "snap": 0.0,
+    "prob_all_copies": 0.75,
+    "iters": 600,
+    "profile": "avg",
+    "reached": 0,
+    "target_contribution": 0.0,
+    "nashconv_contribution": 0.0006717396,
+    "nashconv_conditional": 0.000895653,
+    "value_conditional": [
+     17.259847615466665,
+     20.312498148266666,
+     23.2063214784
+    ],
+    "br_gain_conditional": [
+     0.0003021797333333333,
+     0.0005743530666666666,
+     1.912e-05
+    ],
+    "cpu_cfr": 10.71,
+    "cpu_maint": 1.47,
+    "cpu_eval": 0.06,
+    "cpu_total": 12.25,
+    "evaluations": 1,
+    "cpu_per_iter": 0.020300000000000002,
+    "cpu_per_eval": 0.06,
+    "maxrss_MB": 29,
+    "table_entries": 1063269
+   },
+   "wizard": {
+    "certified_by": "solver evaluation",
+    "fast_leaf": 0,
+    "snap": 0.0,
+    "prob_all_copies": 0.125,
+    "iters": 700,
+    "profile": "avg",
+    "reached": 0,
+    "target_contribution": 0.00025,
+    "nashconv_contribution": 0.0005411217,
+    "nashconv_conditional": 0.0043289734,
+    "value_conditional": [
+     18.2992623336,
+     19.7859156872,
+     28.28907574
+    ],
+    "br_gain_conditional": [
+     0.0007388896,
+     0.0034762144,
+     0.0001138696
+    ],
+    "cpu_cfr": 33.66,
+    "cpu_maint": 8.77,
+    "cpu_eval": 0.69,
+    "cpu_total": 43.13,
+    "evaluations": 4,
+    "cpu_per_iter": 0.060614285714285704,
+    "cpu_per_eval": 0.1725,
+    "maxrss_MB": 81,
+    "table_entries": 3190086
+   },
+   "jester": {
+    "certified_by": "solver evaluation",
+    "fast_leaf": 0,
+    "snap": 0.0,
+    "prob_all_copies": 0.125,
+    "iters": 600,
+    "profile": "avg",
+    "reached": 0,
+    "target_contribution": 0.0,
+    "nashconv_contribution": 6.38271e-05,
+    "nashconv_conditional": 0.0005106167,
+    "value_conditional": [
+     15.7680394288,
+     18.1191672888,
+     19.5893970816
+    ],
+    "br_gain_conditional": [
+     8.78384e-05,
+     0.0001378024,
+     0.000284976
+    ],
+    "cpu_cfr": 12.69,
+    "cpu_maint": 2.08,
+    "cpu_eval": 0.07,
+    "cpu_total": 14.84,
+    "evaluations": 1,
+    "cpu_per_iter": 0.024616666666666665,
+    "cpu_per_eval": 0.07,
+    "maxrss_MB": 29,
+    "table_entries": 1063269
+   }
+  },
+  "cpu_total": 70.22,
+  "cpu_per_iter_3roots": 0.10553095238095236,
+  "maxrss_MB": 81,
+  "table_entries_3roots": 5316624,
+  "stats": {
+   "ev": [
+    17.203297,
+    19.972507,
+    23.389549000000002
+   ],
+   "all_hit": 0.58934,
+   "hit": [
+    0.754082,
+    0.8381890000000001,
+    0.911774
+   ],
+   "bid_dist": [
+    [
+     0.417304,
+     0.48345699999999997,
+     0.09923900000000001
+    ],
+    [
+     0.45403899999999997,
+     0.45134799999999997,
+     0.094614
+    ],
+    [
+     0.429711,
+     0.45102800000000004,
+     0.119261
+    ]
+   ],
+   "mean_bid": [
+    0.681934,
+    0.640575,
+    0.689549
+   ],
+   "underbid": 0.159378,
+   "evenbid": 0.658364,
+   "overbid": 0.182261,
+   "all_hit_by_root": {
+    "suited": 0.5859146666666667,
+    "wizard": 0.6981311700987215,
+    "jester": 0.501112
+   },
+   "mixed": {
+    "bid_seat1": {
+     "mixed_share": 0.0,
+     "mixed_and_payoff_relevant_share": 0.0
+    },
+    "play_seat1": {
+     "mixed_share": 0.027209,
+     "mixed_and_payoff_relevant_share": 0.024234000000000002
+    },
+    "bid_seat2": {
+     "mixed_share": 0.0015530000000000001,
+     "mixed_and_payoff_relevant_share": 0.0015530000000000001
+    },
+    "play_seat2": {
+     "mixed_share": 0.087818,
+     "mixed_and_payoff_relevant_share": 0.027907999999999995
+    },
+    "bid_seat3": {
+     "mixed_share": 0.0008700000000000001,
+     "mixed_and_payoff_relevant_share": 0.0008700000000000001
+    },
+    "play_seat3": {
+     "mixed_share": 0.23623599999999997,
+     "mixed_and_payoff_relevant_share": 0.001663
+    }
+   }
+  }
+ },
+ "w16x": {
+  "deck": "w16x",
+  "label": "W16",
+  "NS": 3,
+  "NR": 4,
+  "NW": 2,
+  "NJ": 2,
+  "cards": 16,
+  "deals": 7207200,
+  "infosets": 4904356,
+  "nashconv": 0.00063326,
+  "br_gain": [
+   0.00027844,
+   0.00015686,
+   0.00019797
+  ],
+  "value": [
+   17.1431182,
+   19.93867426,
+   23.3763845
+  ],
+  "dealer_edge": 6.2332663,
+  "roots": {
+   "suited": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.75,
+    "iters": 200,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.0004,
+    "nashconv_contribution": 0.0002454,
+    "nashconv_conditional": 0.0003272,
+    "value_conditional": [
+     17.188520266666668,
+     20.27363776,
+     23.21271498666667
+    ],
+    "br_gain_conditional": [
+     0.00013802666666666666,
+     8.64e-05,
+     0.00010277333333333333
+    ],
+    "cpu_cfr": 3.58,
+    "cpu_maint": 0.62,
+    "cpu_eval": 0.17,
+    "cpu_total": 4.36,
+    "evaluations": 3,
+    "cpu_per_iter": 0.021,
+    "cpu_per_eval": 0.05666666666666667,
+    "maxrss_MB": 29,
+    "table_entries": 1063269
+   },
+   "wizard": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.125,
+    "iters": 100,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.0004,
+    "nashconv_contribution": 0.00024332,
+    "nashconv_conditional": 0.00194656,
+    "value_conditional": [
+     18.26621696,
+     19.71231216,
+     28.17845744
+    ],
+    "br_gain_conditional": [
+     0.00115872,
+     0.0005844,
+     0.00020344
+    ],
+    "cpu_cfr": 5.21,
+    "cpu_maint": 1.12,
+    "cpu_eval": 0.11,
+    "cpu_total": 6.44,
+    "evaluations": 1,
+    "cpu_per_iter": 0.0633,
+    "cpu_per_eval": 0.11,
+    "maxrss_MB": 81,
+    "table_entries": 3190086
+   },
+   "jester": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.125,
+    "iters": 200,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.00015,
+    "nashconv_contribution": 0.00014454,
+    "nashconv_conditional": 0.00115632,
+    "value_conditional": [
+     15.74760704,
+     18.15525536,
+     19.55632864
+    ],
+    "br_gain_conditional": [
+     0.00024064,
+     0.00015208,
+     0.00076368
+    ],
+    "cpu_cfr": 4.1,
+    "cpu_maint": 0.67,
+    "cpu_eval": 0.18,
+    "cpu_total": 4.94,
+    "evaluations": 3,
+    "cpu_per_iter": 0.023849999999999996,
+    "cpu_per_eval": 0.06,
+    "maxrss_MB": 29,
+    "table_entries": 1063269
+   }
+  },
+  "cpu_total": 15.740000000000002,
+  "cpu_per_iter_3roots": 0.10815,
+  "maxrss_MB": 81,
+  "table_entries_3roots": 5316624,
+  "stats": {
+   "ev": [
+    17.14312,
+    19.938674,
+    23.376383999999998
+   ],
+   "all_hit": 0.587799,
+   "hit": [
+    0.7523029999999999,
+    0.8371379999999999,
+    0.911452
+   ],
+   "bid_dist": [
+    [
+     0.416099,
+     0.48442599999999997,
+     0.099472
+    ],
+    [
+     0.454076,
+     0.451962,
+     0.093959
+    ],
+    [
+     0.429492,
+     0.451813,
+     0.11869800000000001
+    ]
+   ],
+   "mean_bid": [
+    0.683373,
+    0.639883,
+    0.689206
+   ],
+   "underbid": 0.15917,
+   "evenbid": 0.65842,
+   "overbid": 0.18240599999999998,
+   "all_hit_by_root": {
+    "suited": 0.5843466666666667,
+    "wizard": 0.695528,
+    "jester": 0.500784
+   },
+   "mixed": {
+    "bid_seat1": {
+     "mixed_share": 0.002381,
+     "mixed_and_payoff_relevant_share": 0.002381
+    },
+    "play_seat1": {
+     "mixed_share": 0.12073599999999998,
+     "mixed_and_payoff_relevant_share": 0.08460499999999999
+    },
+    "bid_seat2": {
+     "mixed_share": 0.000599,
+     "mixed_and_payoff_relevant_share": 0.000599
+    },
+    "play_seat2": {
+     "mixed_share": 0.188778,
+     "mixed_and_payoff_relevant_share": 0.064966
+    },
+    "bid_seat3": {
+     "mixed_share": 0.000297,
+     "mixed_and_payoff_relevant_share": 0.000297
+    },
+    "play_seat3": {
+     "mixed_share": 0.31589100000000003,
+     "mixed_and_payoff_relevant_share": 0.003962
+    }
+   }
+  }
+ },
+ "w16s": {
+  "deck": "w16s",
+  "label": "W16 (0.01 protocol)",
+  "NS": 3,
+  "NR": 4,
+  "NW": 2,
+  "NJ": 2,
+  "cards": 16,
+  "deals": 7207200,
+  "infosets": 4904356,
+  "nashconv": 0.00540715,
+  "br_gain": [
+   0.00179613,
+   0.00121622,
+   0.00239484
+  ],
+  "value": [
+   17.14466143,
+   19.92099384,
+   23.37204196
+  ],
+  "dealer_edge": 6.227380530000001,
+  "roots": {
+   "suited": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.75,
+    "iters": 60,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.003,
+    "nashconv_contribution": 0.00257312,
+    "nashconv_conditional": 0.0034308266666666664,
+    "value_conditional": [
+     17.189900373333334,
+     20.271938026666668,
+     23.210273493333332
+    ],
+    "br_gain_conditional": [
+     0.0014350933333333333,
+     0.0009385066666666667,
+     0.00105728
+    ],
+    "cpu_cfr": 1.13,
+    "cpu_maint": 0.22,
+    "cpu_eval": 0.17,
+    "cpu_total": 1.52,
+    "evaluations": 3,
+    "cpu_per_iter": 0.0225,
+    "cpu_per_eval": 0.05666666666666667,
+    "maxrss_MB": 28,
+    "table_entries": 1063269
+   },
+   "wizard": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.125,
+    "iters": 20,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.006,
+    "nashconv_contribution": 0.002209,
+    "nashconv_conditional": 0.017672,
+    "value_conditional": [
+     18.26525216,
+     19.5953608,
+     28.166168
+    ],
+    "br_gain_conditional": [
+     0.0038896,
+     0.00260816,
+     0.01117424
+    ],
+    "cpu_cfr": 1.14,
+    "cpu_maint": 0.25,
+    "cpu_eval": 0.11,
+    "cpu_total": 1.5,
+    "evaluations": 1,
+    "cpu_per_iter": 0.06949999999999999,
+    "cpu_per_eval": 0.11,
+    "maxrss_MB": 81,
+    "table_entries": 3190086
+   },
+   "jester": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.125,
+    "iters": 60,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.001,
+    "nashconv_contribution": 0.00062503,
+    "nashconv_conditional": 0.00500024,
+    "value_conditional": [
+     15.75263704,
+     18.14096176,
+     19.54852672
+    ],
+    "br_gain_conditional": [
+     0.00186888,
+     0.00149056,
+     0.0016408
+    ],
+    "cpu_cfr": 1.26,
+    "cpu_maint": 0.22,
+    "cpu_eval": 0.18,
+    "cpu_total": 1.66,
+    "evaluations": 3,
+    "cpu_per_iter": 0.024666666666666667,
+    "cpu_per_eval": 0.06,
+    "maxrss_MB": 29,
+    "table_entries": 1063269
+   }
+  },
+  "cpu_total": 4.68,
+  "cpu_per_iter_3roots": 0.11666666666666665,
+  "maxrss_MB": 81,
+  "table_entries_3roots": 5316624,
+  "stats": {
+   "ev": [
+    17.144661,
+    19.920992,
+    23.372041
+   ],
+   "all_hit": 0.587035,
+   "hit": [
+    0.752408,
+    0.836634,
+    0.911208
+   ],
+   "bid_dist": [
+    [
+     0.41607,
+     0.485499,
+     0.098432
+    ],
+    [
+     0.453897,
+     0.451958,
+     0.094145
+    ],
+    [
+     0.42956900000000003,
+     0.450696,
+     0.119735
+    ]
+   ],
+   "mean_bid": [
+    0.682366,
+    0.6402490000000001,
+    0.690166
+   ],
+   "underbid": 0.15944,
+   "evenbid": 0.6575179999999999,
+   "overbid": 0.18304399999999998,
+   "all_hit_by_root": {
+    "suited": 0.5843115503383982,
+    "wizard": 0.6891975135801087,
+    "jester": 0.501204009632077
+   },
+   "mixed": {
+    "bid_seat1": {
+     "mixed_share": 0.002381,
+     "mixed_and_payoff_relevant_share": 0.002381
+    },
+    "play_seat1": {
+     "mixed_share": 0.124451,
+     "mixed_and_payoff_relevant_share": 0.088212
+    },
+    "bid_seat2": {
+     "mixed_share": 0.0010170000000000001,
+     "mixed_and_payoff_relevant_share": 0.0010170000000000001
+    },
+    "play_seat2": {
+     "mixed_share": 0.18947799999999998,
+     "mixed_and_payoff_relevant_share": 0.065668
+    },
+    "bid_seat3": {
+     "mixed_share": 0.000309,
+     "mixed_and_payoff_relevant_share": 0.000309
+    },
+    "play_seat3": {
+     "mixed_share": 0.31578300000000004,
+     "mixed_and_payoff_relevant_share": 0.004083
+    }
+   }
+  }
+ },
+ "w20": {
+  "deck": "w20",
+  "label": "W20",
+  "NS": 4,
+  "NR": 4,
+  "NW": 2,
+  "NJ": 2,
+  "cards": 20,
+  "deals": 48837600,
+  "infosets": 19514400,
+  "nashconv": 0.00085586,
+  "br_gain": [
+   0.00042155999999999997,
+   0.00029852,
+   0.00013578
+  ],
+  "value": [
+   15.73977739,
+   19.34378775,
+   22.113567449999998
+  ],
+  "dealer_edge": 6.3737900599999975,
+  "roots": {
+   "suited": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.8,
+    "iters": 200,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.0004,
+    "nashconv_contribution": 0.00033848,
+    "nashconv_conditional": 0.0004231,
+    "value_conditional": [
+     15.580807949999999,
+     19.557226299999996,
+     21.74569235
+    ],
+    "br_gain_conditional": [
+     0.00016305,
+     0.00018635,
+     7.369999999999999e-05
+    ],
+    "cpu_cfr": 9.16,
+    "cpu_maint": 1.86,
+    "cpu_eval": 0.14,
+    "cpu_total": 11.16,
+    "evaluations": 1,
+    "cpu_per_iter": 0.055099999999999996,
+    "cpu_per_eval": 0.14,
+    "maxrss_MB": 73,
+    "table_entries": 2876955
+   },
+   "wizard": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.1,
+    "iters": 150,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.0004,
+    "nashconv_contribution": 0.00039022,
+    "nashconv_conditional": 0.0039021999999999998,
+    "value_conditional": [
+     17.720844,
+     19.5960838,
+     28.3624004
+    ],
+    "br_gain_conditional": [
+     0.0026501999999999997,
+     0.0010597999999999998,
+     0.00019219999999999998
+    ],
+    "cpu_cfr": 22.94,
+    "cpu_maint": 5.66,
+    "cpu_eval": 1.1,
+    "cpu_total": 29.71,
+    "evaluations": 2,
+    "cpu_per_iter": 0.19066666666666668,
+    "cpu_per_eval": 0.55,
+    "maxrss_MB": 286,
+    "table_entries": 11508440
+   },
+   "jester": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.1,
+    "iters": 250,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.00015,
+    "nashconv_contribution": 0.00012716,
+    "nashconv_conditional": 0.0012716,
+    "value_conditional": [
+     15.0304663,
+     17.3839833,
+     18.807735299999997
+    ],
+    "br_gain_conditional": [
+     0.000261,
+     0.0004346,
+     0.0005759999999999999
+    ],
+    "cpu_cfr": 12.26,
+    "cpu_maint": 2.52,
+    "cpu_eval": 0.6,
+    "cpu_total": 15.37,
+    "evaluations": 4,
+    "cpu_per_iter": 0.05912,
+    "cpu_per_eval": 0.15,
+    "maxrss_MB": 74,
+    "table_entries": 2876955
+   }
+  },
+  "cpu_total": 56.24,
+  "cpu_per_iter_3roots": 0.3048866666666667,
+  "maxrss_MB": 286,
+  "table_entries_3roots": 17262350,
+  "stats": {
+   "ev": [
+    15.739779,
+    19.343786,
+    22.113566
+   ],
+   "all_hit": 0.522557,
+   "hit": [
+    0.6928439999999999,
+    0.838087,
+    0.895756
+   ],
+   "bid_dist": [
+    [
+     0.336304,
+     0.484759,
+     0.17893699999999998
+    ],
+    [
+     0.526278,
+     0.38094,
+     0.09278199999999999
+    ],
+    [
+     0.490231,
+     0.396768,
+     0.11300099999999999
+    ]
+   ],
+   "mean_bid": [
+    0.842636,
+    0.566508,
+    0.622769
+   ],
+   "underbid": 0.18337699999999998,
+   "evenbid": 0.594179,
+   "overbid": 0.222444,
+   "all_hit_by_root": {
+    "suited": 0.507690076900769,
+    "wizard": 0.6695366953669537,
+    "jester": 0.49456000000000006
+   },
+   "mixed": {
+    "bid_seat1": {
+     "mixed_share": 0.000925,
+     "mixed_and_payoff_relevant_share": 0.000925
+    },
+    "play_seat1": {
+     "mixed_share": 0.112818,
+     "mixed_and_payoff_relevant_share": 0.083369
+    },
+    "bid_seat2": {
+     "mixed_share": 0.000787,
+     "mixed_and_payoff_relevant_share": 0.000787
+    },
+    "play_seat2": {
+     "mixed_share": 0.16311900000000001,
+     "mixed_and_payoff_relevant_share": 0.060329
+    },
+    "bid_seat3": {
+     "mixed_share": 0.001335,
+     "mixed_and_payoff_relevant_share": 0.001335
+    },
+    "play_seat3": {
+     "mixed_share": 0.26949,
+     "mixed_and_payoff_relevant_share": 0.01327
+    }
+   }
+  }
+ },
+ "w20p": {
+  "deck": "w20p",
+  "label": "W20 (0.01 protocol)",
+  "NS": 4,
+  "NR": 4,
+  "NW": 2,
+  "NJ": 2,
+  "cards": 20,
+  "deals": 48837600,
+  "infosets": 19514400,
+  "nashconv": 0.00480207,
+  "br_gain": [
+   0.00238842,
+   0.0015615,
+   0.00085212
+  ],
+  "value": [
+   15.740960450000001,
+   19.34527966,
+   22.11522934
+  ],
+  "dealer_edge": 6.374268889999998,
+  "roots": {
+   "suited": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.8,
+    "iters": 80,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.003,
+    "nashconv_contribution": 0.00205384,
+    "nashconv_conditional": 0.0025673,
+    "value_conditional": [
+     15.5805538,
+     19.5661684,
+     21.7466516
+    ],
+    "br_gain_conditional": [
+     0.00100305,
+     0.0011235,
+     0.00044070000000000003
+    ],
+    "cpu_cfr": 3.72,
+    "cpu_maint": 0.78,
+    "cpu_eval": 0.54,
+    "cpu_total": 5.04,
+    "evaluations": 4,
+    "cpu_per_iter": 0.05625,
+    "cpu_per_eval": 0.135,
+    "maxrss_MB": 73,
+    "table_entries": 2876955
+   },
+   "wizard": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.1,
+    "iters": 20,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.006,
+    "nashconv_contribution": 0.00191744,
+    "nashconv_conditional": 0.0191744,
+    "value_conditional": [
+     17.734787999999998,
+     19.5383306,
+     28.3752446
+    ],
+    "br_gain_conditional": [
+     0.0140247,
+     0.0041138,
+     0.0010359
+    ],
+    "cpu_cfr": 3.34,
+    "cpu_maint": 0.82,
+    "cpu_eval": 0.32,
+    "cpu_total": 4.48,
+    "evaluations": 1,
+    "cpu_per_iter": 0.20800000000000002,
+    "cpu_per_eval": 0.32,
+    "maxrss_MB": 285,
+    "table_entries": 11508440
+   },
+   "jester": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.1,
+    "iters": 80,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.001,
+    "nashconv_contribution": 0.00083079,
+    "nashconv_conditional": 0.0083079,
+    "value_conditional": [
+     15.0303861,
+     17.385118799999997,
+     18.803836
+    ],
+    "br_gain_conditional": [
+     0.0018351,
+     0.0025132,
+     0.0039597
+    ],
+    "cpu_cfr": 3.93,
+    "cpu_maint": 0.83,
+    "cpu_eval": 0.59,
+    "cpu_total": 5.34,
+    "evaluations": 4,
+    "cpu_per_iter": 0.0595,
+    "cpu_per_eval": 0.1475,
+    "maxrss_MB": 73,
+    "table_entries": 2876955
+   }
+  },
+  "cpu_total": 14.86,
+  "cpu_per_iter_3roots": 0.32375000000000004,
+  "maxrss_MB": 285,
+  "table_entries_3roots": 17262350
+ },
+ "w24": {
+  "deck": "w24",
+  "label": "W24",
+  "NS": 4,
+  "NR": 5,
+  "NW": 2,
+  "NJ": 2,
+  "cards": 24,
+  "deals": 218045520,
+  "infosets": 55313512,
+  "nashconv": 0.00422216,
+  "br_gain": [
+   0.00161757,
+   0.00109821,
+   0.0015063200000000002
+  ],
+  "value": [
+   15.55384527,
+   18.99600011,
+   21.61871201
+  ],
+  "dealer_edge": 6.064866739999999,
+  "roots": {
+   "suited": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.833333333335,
+    "iters": 260,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.0029999999999999996,
+    "nashconv_contribution": 0.0029945500000000003,
+    "nashconv_conditional": 0.003593459999992813,
+    "value_conditional": [
+     15.391754039969216,
+     19.166276459961665,
+     21.321765479957357
+    ],
+    "br_gain_conditional": [
+     0.0011953199999976095,
+     0.0008278799999983442,
+     0.0015701999999968596
+    ],
+    "cpu_cfr": 24.95,
+    "cpu_maint": 5.53,
+    "cpu_eval": 2.46,
+    "cpu_total": 32.94,
+    "evaluations": 9,
+    "cpu_per_iter": 0.11723076923076924,
+    "cpu_per_eval": 0.2733333333333333,
+    "maxrss_MB": 159,
+    "table_entries": 6388161
+   },
+   "wizard": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.083333333333,
+    "iters": 20,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.006,
+    "nashconv_contribution": 0.00068247,
+    "nashconv_conditional": 0.008189640000032758,
+    "value_conditional": [
+     17.60670768007043,
+     19.53225768007813,
+     28.310603760113242
+    ],
+    "br_gain_conditional": [
+     0.004442760000017771,
+     0.0030056400000120225,
+     0.0007411200000029646
+    ],
+    "cpu_cfr": 7.07,
+    "cpu_maint": 1.71,
+    "cpu_eval": 0.69,
+    "cpu_total": 9.47,
+    "evaluations": 1,
+    "cpu_per_iter": 0.43900000000000006,
+    "cpu_per_eval": 0.69,
+    "maxrss_MB": 629,
+    "table_entries": 25553576
+   },
+   "jester": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.083333333333,
+    "iters": 40,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.001,
+    "nashconv_contribution": 0.00054514,
+    "nashconv_conditional": 0.006541680000026166,
+    "value_conditional": [
+     15.12189516006049,
+     16.75697904006703,
+     17.896285560071586
+    ],
+    "br_gain_conditional": [
+     0.00301488000001206,
+     0.0018940800000075762,
+     0.0016327200000065308
+    ],
+    "cpu_cfr": 3.94,
+    "cpu_maint": 0.94,
+    "cpu_eval": 0.66,
+    "cpu_total": 5.54,
+    "evaluations": 2,
+    "cpu_per_iter": 0.122,
+    "cpu_per_eval": 0.33,
+    "maxrss_MB": 160,
+    "table_entries": 6388161
+   }
+  },
+  "cpu_total": 47.949999999999996,
+  "cpu_per_iter_3roots": 0.6782307692307693,
+  "maxrss_MB": 629,
+  "table_entries_3roots": 38329898,
+  "stats": {
+   "ev": [
+    15.553843999999998,
+    18.995998,
+    21.618714
+   ],
+   "all_hit": 0.511939,
+   "hit": [
+    0.6868139999999999,
+    0.831828,
+    0.887154
+   ],
+   "bid_dist": [
+    [
+     0.335177,
+     0.482002,
+     0.182819
+    ],
+    [
+     0.536266,
+     0.375741,
+     0.08798999999999998
+    ],
+    [
+     0.5142100000000001,
+     0.368059,
+     0.11773199999999999
+    ]
+   ],
+   "mean_bid": [
+    0.847639,
+    0.551725,
+    0.6035240000000001
+   ],
+   "underbid": 0.19948700000000003,
+   "evenbid": 0.5893520000000001,
+   "overbid": 0.211167,
+   "all_hit_by_root": {
+    "suited": 0.4988719954879819,
+    "wizard": 0.6665826673386612,
+    "jester": 0.4879819519278077
+   },
+   "mixed": {
+    "bid_seat1": {
+     "mixed_share": 0.00012899987100012898,
+     "mixed_and_payoff_relevant_share": 0.00012899987100012898
+    },
+    "play_seat1": {
+     "mixed_share": 0.10167989832010166,
+     "mixed_and_payoff_relevant_share": 0.08021891978108021
+    },
+    "bid_seat2": {
+     "mixed_share": 0.0006909993090006909,
+     "mixed_and_payoff_relevant_share": 0.0006909993090006909
+    },
+    "play_seat2": {
+     "mixed_share": 0.13552786447213552,
+     "mixed_and_payoff_relevant_share": 0.05207294792705206
+    },
+    "bid_seat3": {
+     "mixed_share": 0.003878996121003878,
+     "mixed_and_payoff_relevant_share": 0.003878996121003878
+    },
+    "play_seat3": {
+     "mixed_share": 0.23849676150323845,
+     "mixed_and_payoff_relevant_share": 0.013732986267013731
+    }
+   }
+  }
+ },
+ "w28": {
+  "deck": "w28",
+  "label": "W28",
+  "NS": 4,
+  "NR": 6,
+  "NW": 2,
+  "NJ": 2,
+  "cards": 28,
+  "deals": 745945200,
+  "infosets": 131323968,
+  "nashconv": 0.00289888,
+  "br_gain": [
+   0.0008148200000000001,
+   0.00111137,
+   0.00097276
+  ],
+  "value": [
+   15.22777605,
+   18.75180613,
+   21.26027087
+  ],
+  "dealer_edge": 6.03249482,
+  "roots": {
+   "suited": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.8571428571419999,
+    "iters": 150,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.003,
+    "nashconv_contribution": 0.0013872,
+    "nashconv_conditional": 0.0016184000000016186,
+    "value_conditional": [
+     15.007539890015009,
+     18.8955894400189,
+     21.01063377002101
+    ],
+    "br_gain_conditional": [
+     0.0003737300000003738,
+     0.0007007000000007007,
+     0.000544040000000544
+    ],
+    "cpu_cfr": 28.42,
+    "cpu_maint": 6.24,
+    "cpu_eval": 0.57,
+    "cpu_total": 35.23,
+    "evaluations": 1,
+    "cpu_per_iter": 0.2310666666666667,
+    "cpu_per_eval": 0.57,
+    "maxrss_MB": 307,
+    "table_entries": 12426327
+   },
+   "wizard": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.071428571429,
+    "iters": 20,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.006,
+    "nashconv_contribution": 0.0010948,
+    "nashconv_conditional": 0.015327199999908036,
+    "value_conditional": [
+     17.75356071989348,
+     19.59163121988245,
+     28.280989099830315
+    ],
+    "br_gain_conditional": [
+     0.005997459999964015,
+     0.006452179999961287,
+     0.0028775599999827347
+    ],
+    "cpu_cfr": 14.19,
+    "cpu_maint": 3.53,
+    "cpu_eval": 1.34,
+    "cpu_total": 19.06,
+    "evaluations": 1,
+    "cpu_per_iter": 0.8859999999999999,
+    "cpu_per_eval": 1.34,
+    "maxrss_MB": 1208,
+    "table_entries": 49706616
+   },
+   "jester": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.071428571429,
+    "iters": 40,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.001,
+    "nashconv_contribution": 0.00041688,
+    "nashconv_conditional": 0.005836319999964982,
+    "value_conditional": [
+     15.344825299907932,
+     16.18658131990288,
+     17.23519783989659
+    ],
+    "br_gain_conditional": [
+     0.0009252599999944485,
+     0.0006985999999958084,
+     0.004212599999974725
+    ],
+    "cpu_cfr": 6.99,
+    "cpu_maint": 1.7,
+    "cpu_eval": 0.37,
+    "cpu_total": 9.07,
+    "evaluations": 1,
+    "cpu_per_iter": 0.21725,
+    "cpu_per_eval": 0.37,
+    "maxrss_MB": 304,
+    "table_entries": 12426327
+   }
+  },
+  "cpu_total": 63.36,
+  "cpu_per_iter_3roots": 1.3343166666666666,
+  "maxrss_MB": 1208,
+  "table_entries_3roots": 74559270,
+  "stats": {
+   "ev": [
+    15.227773999999998,
+    18.751806000000002,
+    21.260271
+   ],
+   "all_hit": 0.498448,
+   "hit": [
+    0.676205,
+    0.8253810000000001,
+    0.880589
+   ],
+   "bid_dist": [
+    [
+     0.331759,
+     0.47391000000000005,
+     0.19432999999999997
+    ],
+    [
+     0.537881,
+     0.37008399999999997,
+     0.09203499999999999
+    ],
+    [
+     0.5182570000000001,
+     0.37303000000000003,
+     0.108713
+    ]
+   ],
+   "mean_bid": [
+    0.862569,
+    0.554152,
+    0.5904560000000001
+   ],
+   "underbid": 0.201854,
+   "evenbid": 0.583004,
+   "overbid": 0.21514099999999997,
+   "all_hit_by_root": {
+    "suited": 0.4829408635269082,
+    "wizard": 0.683111901328592,
+    "jester": 0.49990900054599663
+   },
+   "mixed": {
+    "bid_seat1": {
+     "mixed_share": 0.007597000000000001,
+     "mixed_and_payoff_relevant_share": 0.007597000000000001
+    },
+    "play_seat1": {
+     "mixed_share": 0.091939,
+     "mixed_and_payoff_relevant_share": 0.073002
+    },
+    "bid_seat2": {
+     "mixed_share": 0.001581,
+     "mixed_and_payoff_relevant_share": 0.001581
+    },
+    "play_seat2": {
+     "mixed_share": 0.123779,
+     "mixed_and_payoff_relevant_share": 0.051105
+    },
+    "bid_seat3": {
+     "mixed_share": 0.0057669999999999996,
+     "mixed_and_payoff_relevant_share": 0.0057669999999999996
+    },
+    "play_seat3": {
+     "mixed_share": 0.21416700000000002,
+     "mixed_and_payoff_relevant_share": 0.011857
+    }
+   }
+  }
+ },
+ "w32": {
+  "deck": "w32",
+  "label": "W32",
+  "NS": 4,
+  "NR": 7,
+  "NW": 2,
+  "NJ": 2,
+  "cards": 32,
+  "deals": 2120489280,
+  "infosets": 274821288,
+  "nashconv": 0.0029890100000000003,
+  "br_gain": [
+   0.0009354400000000001,
+   0.0013641,
+   0.00068947
+  ],
+  "value": [
+   14.99353484,
+   18.65061141,
+   21.0424616
+  ],
+  "dealer_edge": 6.048926759999999,
+  "roots": {
+   "suited": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.875,
+    "iters": 40,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.00301,
+    "nashconv_contribution": 0.00165781,
+    "nashconv_conditional": 0.00189464,
+    "value_conditional": [
+     14.77067496,
+     18.78100816,
+     20.83470424
+    ],
+    "br_gain_conditional": [
+     0.00049024,
+     0.00102912,
+     0.00037528
+    ],
+    "cpu_cfr": 12.83,
+    "cpu_maint": 3.03,
+    "cpu_eval": 0.71,
+    "cpu_total": 16.58,
+    "evaluations": 1,
+    "cpu_per_iter": 0.39649999999999996,
+    "cpu_per_eval": 0.71,
+    "maxrss_MB": 538,
+    "table_entries": 21986781
+   },
+   "wizard": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.0625,
+    "iters": 20,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.006,
+    "nashconv_contribution": 0.00064871,
+    "nashconv_conditional": 0.01037936,
+    "value_conditional": [
+     17.70627536,
+     19.63227216,
+     28.21974528
+    ],
+    "br_gain_conditional": [
+     0.00392992,
+     0.00425984,
+     0.0021896
+    ],
+    "cpu_cfr": 22.47,
+    "cpu_maint": 5.84,
+    "cpu_eval": 2.21,
+    "cpu_total": 30.51,
+    "evaluations": 1,
+    "cpu_per_iter": 1.4155,
+    "cpu_per_eval": 2.21,
+    "maxrss_MB": 2110,
+    "table_entries": 87948872
+   },
+   "jester": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.0625,
+    "iters": 20,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.001,
+    "nashconv_contribution": 0.00068249,
+    "nashconv_conditional": 0.01091984,
+    "value_conditional": [
+     15.40083264,
+     15.84339616,
+     16.77378096
+    ],
+    "br_gain_conditional": [
+     0.00417376,
+     0.00315808,
+     0.003588
+    ],
+    "cpu_cfr": 7.02,
+    "cpu_maint": 1.73,
+    "cpu_eval": 0.64,
+    "cpu_total": 9.4,
+    "evaluations": 1,
+    "cpu_per_iter": 0.4375,
+    "cpu_per_eval": 0.64,
+    "maxrss_MB": 531,
+    "table_entries": 21986781
+   }
+  },
+  "cpu_total": 56.49,
+  "cpu_per_iter_3roots": 2.2495,
+  "maxrss_MB": 2110,
+  "table_entries_3roots": 131922434
+ },
+ "w36": {
+  "deck": "w36",
+  "label": "W36",
+  "NS": 4,
+  "NR": 8,
+  "NW": 2,
+  "NJ": 2,
+  "cards": 36,
+  "deals": 5259038400,
+  "infosets": 523366048,
+  "nashconv": 0.00431785,
+  "br_gain": [
+   0.00157122,
+   0.00117297,
+   0.0015736600000000002
+  ],
+  "value": [
+   14.847885179999999,
+   18.585120290000003,
+   20.832398060000003
+  ],
+  "dealer_edge": 5.984512880000004,
+  "roots": {
+   "suited": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.888888888888,
+    "iters": 20,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.003,
+    "nashconv_contribution": 0.00297664,
+    "nashconv_conditional": 0.003348720000003349,
+    "value_conditional": [
+     14.628191040014627,
+     18.71877807001872,
+     20.652941250020653
+    ],
+    "br_gain_conditional": [
+     0.0013376700000013377,
+     0.000587970000000588,
+     0.001423080000001423
+    ],
+    "cpu_cfr": 10.45,
+    "cpu_maint": 2.55,
+    "cpu_eval": 1.08,
+    "cpu_total": 14.08,
+    "evaluations": 1,
+    "cpu_per_iter": 0.65,
+    "cpu_per_eval": 1.08,
+    "maxrss_MB": 876,
+    "table_entries": 36230739
+   },
+   "wizard": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.055555555556,
+    "iters": 20,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.006,
+    "nashconv_contribution": 0.00043853,
+    "nashconv_conditional": 0.007893539999936852,
+    "value_conditional": [
+     17.698880879858407,
+     19.50622847984395,
+     28.12974443977496
+    ],
+    "br_gain_conditional": [
+     0.0030419999999756636,
+     0.0030535199999755717,
+     0.0017980199999856157
+    ],
+    "cpu_cfr": 35.21,
+    "cpu_maint": 5.55,
+    "cpu_eval": 3.61,
+    "cpu_total": 44.37,
+    "evaluations": 1,
+    "cpu_per_iter": 2.038,
+    "cpu_per_eval": 3.61,
+    "maxrss_MB": 2435,
+    "table_entries": 144925208
+   },
+   "jester": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.055555555556,
+    "iters": 20,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.001,
+    "nashconv_contribution": 0.00090268,
+    "nashconv_conditional": 0.016248239999870014,
+    "value_conditional": [
+     15.511995719875902,
+     15.525487619875797,
+     16.406360639868748
+    ],
+    "br_gain_conditional": [
+     0.003837239999969302,
+     0.00865241999993078,
+     0.0037585799999699313
+    ],
+    "cpu_cfr": 10.17,
+    "cpu_maint": 2.66,
+    "cpu_eval": 1.0,
+    "cpu_total": 13.83,
+    "evaluations": 1,
+    "cpu_per_iter": 0.6415,
+    "cpu_per_eval": 1.0,
+    "maxrss_MB": 866,
+    "table_entries": 36230739
+   }
+  },
+  "cpu_total": 72.28,
+  "cpu_per_iter_3roots": 3.3295,
+  "maxrss_MB": 2435,
+  "table_entries_3roots": 217386686
+ },
+ "d24": {
+  "deck": "d24",
+  "label": "D24 (4x4+4W+4J)",
+  "NS": 4,
+  "NR": 4,
+  "NW": 4,
+  "NJ": 4,
+  "cards": 24,
+  "deals": 218045520,
+  "infosets": 19705626,
+  "nashconv": 0.00607103,
+  "br_gain": [
+   0.0024253499999999997,
+   0.00176698,
+   0.00187872
+  ],
+  "value": [
+   17.11086524,
+   20.09882146,
+   22.53370594
+  ],
+  "dealer_edge": 5.422840700000002,
+  "roots": {
+   "suited": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.666666666668,
+    "iters": 80,
+    "profile": "avg",
+    "reached": 1,
+    "target_contribution": 0.003,
+    "nashconv_contribution": 0.00212744,
+    "nashconv_conditional": 0.0031911599999936177,
+    "value_conditional": [
+     16.972459439966055,
+     19.85407055996029,
+     21.810913499956378
+    ],
+    "br_gain_conditional": [
+     0.0016957199999966084,
+     0.0006188399999987623,
+     0.0008765999999982468
+    ],
+    "cpu_cfr": 6.24,
+    "cpu_maint": 0.74,
+    "cpu_eval": 0.93,
+    "cpu_total": 7.92,
+    "evaluations": 4,
+    "cpu_per_iter": 0.08725000000000001,
+    "cpu_per_eval": 0.2325,
+    "maxrss_MB": 73,
+    "table_entries": 2876955
+   },
+   "wizard": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.166666666667,
+    "iters": 20,
+    "profile": "cur",
+    "reached": 1,
+    "target_contribution": 0.006,
+    "nashconv_contribution": 0.00276921,
+    "nashconv_conditional": 0.01661525999996677,
+    "value_conditional": [
+     20.02449755995995,
+     22.181984579955635,
+     27.94054091994412
+    ],
+    "br_gain_conditional": [
+     0.005254019999989492,
+     0.005938439999988123,
+     0.005422859999989154
+    ],
+    "cpu_cfr": 5.9,
+    "cpu_maint": 0.74,
+    "cpu_eval": 0.53,
+    "cpu_total": 7.17,
+    "evaluations": 1,
+    "cpu_per_iter": 0.332,
+    "cpu_per_eval": 0.53,
+    "maxrss_MB": 283,
+    "table_entries": 11508440
+   },
+   "jester": {
+    "certified_by": "eval, mask-based leaf",
+    "fast_leaf": 1,
+    "snap": 1e-09,
+    "prob_all_copies": 0.166666666667,
+    "iters": 400,
+    "profile": "avg",
+    "reached": 0,
+    "target_contribution": 0.001,
+    "nashconv_contribution": 0.00117438,
+    "nashconv_conditional": 0.007046279999985907,
+    "value_conditional": [
+     14.750856119970498,
+     18.99466193996201,
+     20.018040719959963
+    ],
+    "br_gain_conditional": [
+     0.0025151999999949697,
+     0.0021880799999956235,
+     0.0023430599999953138
+    ],
+    "cpu_cfr": 28.59,
+    "cpu_maint": 3.24,
+    "cpu_eval": 4.74,
+    "cpu_total": 36.57,
+    "evaluations": 20,
+    "cpu_per_iter": 0.07957499999999999,
+    "cpu_per_eval": 0.23700000000000002,
+    "maxrss_MB": 71,
+    "table_entries": 2876955
+   }
+  },
+  "cpu_total": 51.66,
+  "cpu_per_iter_3roots": 0.498825,
+  "maxrss_MB": 283,
+  "table_entries_3roots": 17262350,
+  "stats": {
+   "ev": [
+    17.110864,
+    20.098822,
+    22.533705
+   ],
+   "all_hit": 0.565757,
+   "hit": [
+    0.744972,
+    0.848851,
+    0.901968
+   ],
+   "bid_dist": [
+    [
+     0.36807,
+     0.555004,
+     0.076923
+    ],
+    [
+     0.481691,
+     0.42804,
+     0.090267
+    ],
+    [
+     0.469596,
+     0.413874,
+     0.116526
+    ]
+   ],
+   "mean_bid": [
+    0.708855,
+    0.608574,
+    0.646927
+   ],
+   "underbid": 0.201904,
+   "evenbid": 0.620947,
+   "overbid": 0.17715,
+   "all_hit_by_root": {
+    "suited": 0.5396541586166343,
+    "wizard": 0.7833104333791332,
+    "jester": 0.4526265262652627
+   },
+   "mixed": {
+    "bid_seat1": {
+     "mixed_share": 0.01053997892004216,
+     "mixed_and_payoff_relevant_share": 0.01053997892004216
+    },
+    "play_seat1": {
+     "mixed_share": 0.07741184517630965,
+     "mixed_and_payoff_relevant_share": 0.06776386447227106
+    },
+    "bid_seat2": {
+     "mixed_share": 0.0025449949100101797,
+     "mixed_and_payoff_relevant_share": 0.0025449949100101797
+    },
+    "play_seat2": {
+     "mixed_share": 0.09033781932436133,
+     "mixed_and_payoff_relevant_share": 0.0482009035981928
+    },
+    "bid_seat3": {
+     "mixed_share": 0.010659978680042639,
+     "mixed_and_payoff_relevant_share": 0.010659978680042639
+    },
+    "play_seat3": {
+     "mixed_share": 0.21717156565686865,
+     "mixed_and_payoff_relevant_share": 0.011874976250047497
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,96 @@
+DOMFLIP ne7 p_uJ1_m0_0.txt seat3_card_entries 837 strictly_dominated 134 (on_path 0, one_other_deviates 134, own_deviation_only 0)
+REPAIRED ne7 p_uJ1_m0_0.txt value 2360 2370 2400 (file 2360 2370 2400) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne7 p_uJ1_m0_1.txt seat3_card_entries 818 strictly_dominated 122 (on_path 0, one_other_deviates 122, own_deviation_only 0)
+REPAIRED ne7 p_uJ1_m0_1.txt value 2400 2400 2400 (file 2400 2400 2400) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne7 p_uW1_m0_0.txt seat3_card_entries 984 strictly_dominated 125 (on_path 0, one_other_deviates 125, own_deviation_only 0)
+REPAIRED ne7 p_uW1_m0_0.txt value 2010 2090 2660 (file 2010 2090 2660) | gain 0 70 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne7 p_uW1_m0_1.txt seat3_card_entries 997 strictly_dominated 121 (on_path 0, one_other_deviates 120, own_deviation_only 1)
+REPAIRED ne7 p_uW1_m0_1.txt value 2010 2130 2750 (file 2010 2130 2750) | gain 0 30 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne7 p_uW2_m0_0.txt seat3_card_entries 996 strictly_dominated 127 (on_path 0, one_other_deviates 127, own_deviation_only 0)
+REPAIRED ne7 p_uW2_m0_0.txt value 1970 2100 2640 (file 1970 2100 2640) | gain 40 60 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne7 p_uW2_m0_1.txt seat3_card_entries 1000 strictly_dominated 127 (on_path 0, one_other_deviates 127, own_deviation_only 0)
+REPAIRED ne7 p_uW2_m0_1.txt value 2020 2120 2760 (file 2020 2120 2760) | gain 30 60 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne7 p_ua1_m0_0.txt seat3_card_entries 928 strictly_dominated 141 (on_path 0, one_other_deviates 141, own_deviation_only 0)
+REPAIRED ne7 p_ua1_m0_0.txt value 2400 2400 2400 (file 2400 2400 2400) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne7 p_ua1_m0_1.txt seat3_card_entries 940 strictly_dominated 149 (on_path 0, one_other_deviates 149, own_deviation_only 0)
+REPAIRED ne7 p_ua1_m0_1.txt value 2400 2280 2400 (file 2400 2280 2400) | gain 0 120 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne7 p_ua2_m0_0.txt seat3_card_entries 919 strictly_dominated 145 (on_path 0, one_other_deviates 145, own_deviation_only 0)
+REPAIRED ne7 p_ua2_m0_0.txt value 2400 2400 2400 (file 2400 2400 2400) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne7 p_ua2_m0_1.txt seat3_card_entries 933 strictly_dominated 139 (on_path 0, one_other_deviates 139, own_deviation_only 0)
+REPAIRED ne7 p_ua2_m0_1.txt value 2400 2280 2400 (file 2400 2280 2400) | gain 0 120 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne7 p_ub1_m0_0.txt seat3_card_entries 940 strictly_dominated 142 (on_path 0, one_other_deviates 142, own_deviation_only 0)
+REPAIRED ne7 p_ub1_m0_0.txt value 2400 2400 2400 (file 2400 2400 2400) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne7 p_ub1_m0_1.txt seat3_card_entries 934 strictly_dominated 149 (on_path 0, one_other_deviates 147, own_deviation_only 2)
+REPAIRED ne7 p_ub1_m0_1.txt value 2400 2280 2400 (file 2400 2280 2400) | gain 0 120 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne7 p_ub2_m0_0.txt seat3_card_entries 940 strictly_dominated 135 (on_path 0, one_other_deviates 135, own_deviation_only 0)
+REPAIRED ne7 p_ub2_m0_0.txt value 2400 2400 2400 (file 2400 2400 2400) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne7 p_ub2_m0_1.txt seat3_card_entries 935 strictly_dominated 140 (on_path 0, one_other_deviates 140, own_deviation_only 0)
+REPAIRED ne7 p_ub2_m0_1.txt value 2400 2280 2400 (file 2400 2280 2400) | gain 0 90 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_uJ1_m0_0.txt seat3_card_entries 2371 strictly_dominated 129 (on_path 0, one_other_deviates 129, own_deviation_only 0)
+REPAIRED ne8 p_uJ1_m0_0.txt value 12110 13510 15070 (file 12110 13510 15070) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne8 p_uJ1_m0_1.txt seat3_card_entries 2440 strictly_dominated 121 (on_path 0, one_other_deviates 121, own_deviation_only 0)
+REPAIRED ne8 p_uJ1_m0_1.txt value 11570 13260 14780 (file 11570 13260 14780) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne8 p_uW1_m0_0.txt seat3_card_entries 4248 strictly_dominated 90 (on_path 0, one_other_deviates 90, own_deviation_only 0)
+REPAIRED ne8 p_uW1_m0_0.txt value 12270 13140 18890 (file 12270 13140 18890) | gain 0 40 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_uW1_m0_1.txt seat3_card_entries 4225 strictly_dominated 72 (on_path 0, one_other_deviates 72, own_deviation_only 0)
+REPAIRED ne8 p_uW1_m0_1.txt value 12100 12980 18890 (file 12100 12980 18890) | gain 10 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_ua1_m0_0.txt seat3_card_entries 2758 strictly_dominated 102 (on_path 0, one_other_deviates 102, own_deviation_only 0)
+REPAIRED ne8 p_ua1_m0_0.txt value 13140 14560 16250 (file 13140 14560 16250) | gain 0 40 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_ua1_m0_1.txt seat3_card_entries 2710 strictly_dominated 98 (on_path 0, one_other_deviates 98, own_deviation_only 0)
+REPAIRED ne8 p_ua1_m0_1.txt value 13380 14340 16220 (file 13380 14340 16220) | gain 0 80 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_ua2_m0_0.txt seat3_card_entries 2747 strictly_dominated 106 (on_path 0, one_other_deviates 105, own_deviation_only 1)
+REPAIRED ne8 p_ua2_m0_0.txt value 13230 14230 16020 (file 13230 14230 16020) | gain 0 150 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_ua2_m0_1.txt seat3_card_entries 2771 strictly_dominated 93 (on_path 0, one_other_deviates 93, own_deviation_only 0)
+REPAIRED ne8 p_ua2_m0_1.txt value 13170 14620 15970 (file 13170 14620 15970) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne8 p_ub1_m0_0.txt seat3_card_entries 2778 strictly_dominated 91 (on_path 0, one_other_deviates 91, own_deviation_only 0)
+REPAIRED ne8 p_ub1_m0_0.txt value 13260 14540 16080 (file 13260 14540 16080) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne8 p_ub1_m0_1.txt seat3_card_entries 2782 strictly_dominated 92 (on_path 0, one_other_deviates 92, own_deviation_only 0)
+REPAIRED ne8 p_ub1_m0_1.txt value 13280 14370 16090 (file 13280 14370 16090) | gain 0 40 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_ub2_m0_0.txt seat3_card_entries 2786 strictly_dominated 115 (on_path 0, one_other_deviates 114, own_deviation_only 1)
+REPAIRED ne8 p_ub2_m0_0.txt value 13490 14780 16230 (file 13490 14780 16230) | gain 0 80 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_ub2_m0_1.txt seat3_card_entries 2751 strictly_dominated 89 (on_path 0, one_other_deviates 89, own_deviation_only 0)
+REPAIRED ne8 p_ub2_m0_1.txt value 13360 14480 16150 (file 13360 14480 16150) | gain 40 40 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_uc1_m0_0.txt seat3_card_entries 2738 strictly_dominated 88 (on_path 0, one_other_deviates 88, own_deviation_only 0)
+REPAIRED ne8 p_uc1_m0_0.txt value 13280 14650 16130 (file 13280 14650 16130) | gain 0 90 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_uc1_m0_1.txt seat3_card_entries 2764 strictly_dominated 103 (on_path 0, one_other_deviates 103, own_deviation_only 0)
+REPAIRED ne8 p_uc1_m0_1.txt value 13270 14620 16240 (file 13270 14620 16240) | gain 40 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_uc2_m0_0.txt seat3_card_entries 2791 strictly_dominated 91 (on_path 0, one_other_deviates 91, own_deviation_only 0)
+REPAIRED ne8 p_uc2_m0_0.txt value 13150 14540 16030 (file 13150 14540 16030) | gain 0 110 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne8 p_uc2_m0_1.txt seat3_card_entries 2786 strictly_dominated 103 (on_path 0, one_other_deviates 102, own_deviation_only 1)
+REPAIRED ne8 p_uc2_m0_1.txt value 13340 14510 16270 (file 13340 14510 16270) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_ua1_m0_0.txt.gz seat3_card_entries 21664 strictly_dominated 247 (on_path 0, one_other_deviates 247, own_deviation_only 0)
+REPAIRED ne11 p_ua1_m0_0.txt.gz value 347710 394250 449790 (file 347710 394250 449790) | gain 20 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne11 p_ua1_m0_1.txt.gz seat3_card_entries 22235 strictly_dominated 227 (on_path 0, one_other_deviates 227, own_deviation_only 0)
+REPAIRED ne11 p_ua1_m0_1.txt.gz value 341360 393150 449410 (file 341360 393150 449410) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_ua2_m0_0.txt.gz seat3_card_entries 22317 strictly_dominated 224 (on_path 0, one_other_deviates 224, own_deviation_only 0)
+REPAIRED ne11 p_ua2_m0_0.txt.gz value 342530 394620 449320 (file 342530 394620 449320) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_ua2_m0_1.txt.gz seat3_card_entries 22184 strictly_dominated 260 (on_path 0, one_other_deviates 260, own_deviation_only 0)
+REPAIRED ne11 p_ua2_m0_1.txt.gz value 345310 396940 449460 (file 345310 396940 449460) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_ua3_m0_0.txt.gz seat3_card_entries 22347 strictly_dominated 222 (on_path 0, one_other_deviates 222, own_deviation_only 0)
+REPAIRED ne11 p_ua3_m0_0.txt.gz value 350260 396470 454110 (file 350260 396470 454110) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_ua3_m0_1.txt.gz seat3_card_entries 22601 strictly_dominated 240 (on_path 0, one_other_deviates 240, own_deviation_only 0)
+REPAIRED ne11 p_ua3_m0_1.txt.gz value 343170 394440 447860 (file 343170 394440 447860) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_ub1_m0_0.txt.gz seat3_card_entries 22500 strictly_dominated 253 (on_path 0, one_other_deviates 253, own_deviation_only 0)
+REPAIRED ne11 p_ub1_m0_0.txt.gz value 340670 393210 447300 (file 340670 393210 447300) | gain 80 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne11 p_ub1_m0_1.txt.gz seat3_card_entries 22200 strictly_dominated 227 (on_path 0, one_other_deviates 227, own_deviation_only 0)
+REPAIRED ne11 p_ub1_m0_1.txt.gz value 347090 395540 445860 (file 347090 395540 445860) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_ub2_m0_0.txt.gz seat3_card_entries 21944 strictly_dominated 247 (on_path 0, one_other_deviates 247, own_deviation_only 0)
+REPAIRED ne11 p_ub2_m0_0.txt.gz value 343740 395400 449650 (file 343740 395400 449650) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_ub2_m0_1.txt.gz seat3_card_entries 21849 strictly_dominated 235 (on_path 0, one_other_deviates 235, own_deviation_only 0)
+REPAIRED ne11 p_ub2_m0_1.txt.gz value 343540 395180 448910 (file 343540 395180 448910) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_ub3_m0_0.txt.gz seat3_card_entries 22166 strictly_dominated 253 (on_path 0, one_other_deviates 253, own_deviation_only 0)
+REPAIRED ne11 p_ub3_m0_0.txt.gz value 345160 393960 449080 (file 345160 393960 449080) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_ub3_m0_1.txt.gz seat3_card_entries 21964 strictly_dominated 249 (on_path 0, one_other_deviates 249, own_deviation_only 0)
+REPAIRED ne11 p_ub3_m0_1.txt.gz value 345120 393180 445390 (file 345120 393180 445390) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_uc1_m0_0.txt.gz seat3_card_entries 22341 strictly_dominated 236 (on_path 0, one_other_deviates 236, own_deviation_only 0)
+REPAIRED ne11 p_uc1_m0_0.txt.gz value 348390 395550 448470 (file 348390 395550 448470) | gain 20 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH
+DOMFLIP ne11 p_uc1_m0_1.txt.gz seat3_card_entries 22643 strictly_dominated 237 (on_path 0, one_other_deviates 237, own_deviation_only 0)
+REPAIRED ne11 p_uc1_m0_1.txt.gz value 344010 390640 446260 (file 344010 390640 446260) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_uc2_m0_0.txt.gz seat3_card_entries 21681 strictly_dominated 239 (on_path 0, one_other_deviates 239, own_deviation_only 0)
+REPAIRED ne11 p_uc2_m0_0.txt.gz value 348260 395120 448670 (file 348260 395120 448670) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_uc2_m0_1.txt.gz seat3_card_entries 22375 strictly_dominated 224 (on_path 0, one_other_deviates 224, own_deviation_only 0)
+REPAIRED ne11 p_uc2_m0_1.txt.gz value 343900 399260 448070 (file 343900 399260 448070) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_uc3_m0_0.txt.gz seat3_card_entries 21907 strictly_dominated 252 (on_path 0, one_other_deviates 252, own_deviation_only 0)
+REPAIRED ne11 p_uc3_m0_0.txt.gz value 345440 397480 448750 (file 345440 397480 448750) | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+DOMFLIP ne11 p_uc3_m0_1.txt.gz seat3_card_entries 21746 strictly_dominated 224 (on_path 0, one_other_deviates 224, own_deviation_only 0)
+REPAIRED ne11 p_uc3_m0_1.txt.gz value 347400 394740 448340 (file 347400 394740 448340) | gain 0 60 0 | missing_on_path 0 missing_in_br 0 0 0 | NOT_NASH

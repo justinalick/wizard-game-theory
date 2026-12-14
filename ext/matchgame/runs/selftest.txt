@@ -1,0 +1,12 @@
+tieloss=0 totals 40 30 30 -> shares 1.000000 0.000000 0.000000
+tieloss=0 totals 30 30 10 -> shares 0.500000 0.500000 0.000000
+tieloss=0 totals 20 20 20 -> shares 0.333333 0.333333 0.333333
+tieloss=0 totals -10 50 50 -> shares 0.000000 0.500000 0.500000
+tieloss=0 totals 0 -20 -30 -> shares 1.000000 0.000000 0.000000
+tieloss=0 totals 70 70 60 -> shares 0.500000 0.500000 0.000000
+tieloss=1 totals 40 30 30 -> shares 1.000000 0.000000 0.000000
+tieloss=1 totals 30 30 10 -> shares 0.000000 0.000000 0.000000
+tieloss=1 totals 20 20 20 -> shares 0.000000 0.000000 0.000000
+tieloss=1 totals -10 50 50 -> shares 0.000000 0.000000 0.000000
+tieloss=1 totals 0 -20 -30 -> shares 1.000000 0.000000 0.000000
+tieloss=1 totals 70 70 60 -> shares 0.000000 0.000000 0.000000

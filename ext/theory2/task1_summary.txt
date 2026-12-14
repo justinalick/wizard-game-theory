@@ -1,0 +1,76 @@
+====================================================================================================
+n = 3 players, Wizard turned up
+  convention A       EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 1/7315 = 0.000137 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   1819415/97527  1896515/97527  2396510/97527
+     seat values (decimal): 18.655501  19.446051  24.572785
+  convention B       EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 4/1071 = 0.003735 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   1823645/97527  1901815/97527  2394110/97527
+     seat values (decimal): 18.698873  19.500395  24.548176
+     minus convention A, Wizard turned up (exact):   1410/32509  5300/97527  -800/32509
+     minus convention A, Wizard turned up (decimal): +0.043373  +0.054344  -0.024609
+     minus convention A, over all deals (x 4/60):    +0.002892  +0.003623  -0.001641
+  convention C       EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 33/3059 = 0.010788 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   1822340/97527  633400/32509  2396080/97527
+     seat values (decimal): 18.685492  19.483835  24.568376
+     minus convention A, Wizard turned up (exact):   975/32509  3685/97527  -430/97527
+     minus convention A, Wizard turned up (decimal): +0.029992  +0.037784  -0.004409
+     minus convention A, over all deals (x 4/60):    +0.001999  +0.002519  -0.000294
+  convention A equals r1exact/seat_values.csv (Wizard turn-up rows) exactly: True
+  seat values over all deals under A (from r1exact/seat_values.csv, not recomputed here): 14.105834  18.167690  19.360902
+====================================================================================================
+n = 4 players, Wizard turned up
+  convention A       EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 1/7315 = 0.000137 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   4057155/227563  12999005/682689  1883210/97527  5250795/227563
+     seat values (decimal): 17.828711  19.040888  19.309627  23.074028
+  convention B_even  EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 57/11942 = 0.004773 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   8259575/455126  8735295/455126  53088745/2730756  354905/15428
+     seat values (decimal): 18.147887  19.193136  19.441043  23.003954
+     minus convention A, Wizard turned up (exact):   145265/455126  207875/1365378  358865/2730756  -63785/910252
+     minus convention A, Wizard turned up (decimal): +0.319175  +0.152247  +0.131416  -0.070074
+     minus convention A, over all deals (x 4/60):    +0.021278  +0.010150  +0.008761  -0.004672
+  convention B_to0   EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 1/623 = 0.001605 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   1162905/65018  26269735/1365378  106963405/5461512  17786285/780216
+     seat values (decimal): 17.885893  19.239899  19.584944  22.796617
+     minus convention A, Wizard turned up (exact):   26025/455126  90575/455126  501215/1820504  -1515085/5461512
+     minus convention A, Wizard turned up (decimal): +0.057182  +0.199011  +0.275317  -0.277411
+     minus convention A, over all deals (x 4/60):    +0.003812  +0.013267  +0.018354  -0.018494
+  convention A equals r1exact/seat_values.csv (Wizard turn-up rows) exactly: True
+  seat values over all deals under A (from r1exact/seat_values.csv, not recomputed here): 14.867068  18.501651  19.196619  19.674701
+====================================================================================================
+n = 5 players, Wizard turned up
+  convention A       EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 1049/174405 = 0.006015 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   45183316/2503193  6797381/357599  96226373/5006386  193732053/10012772  1634563/73986
+     seat values (decimal): 18.050273  19.008389  19.220726  19.348493  22.092869
+  convention B_even  EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 1181/2806594 = 0.000421 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   44809960/2503193  284969557/15019158  576332971/30038316  387095871/20025544  63165759/2860792
+     seat values (decimal): 17.901121  18.973737  19.186594  19.330105  22.079815
+     minus convention A, Wizard turned up (exact):   -373356/2503193  -520445/15019158  -1025267/30038316  -52605/2860792  -112031/8582376
+     minus convention A, Wizard turned up (decimal): -0.149152  -0.034652  -0.034132  -0.018388  -0.013054
+     minus convention A, over all deals (x 4/60):    -0.009943  -0.002310  -0.002275  -0.001226  -0.000870
+  convention B_to0   EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 281/68684 = 0.004091 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   44540486/2503193  40940413/2145594  583281337/30038316  49133894/2503193  8649071/395241
+     seat values (decimal): 17.793469  19.081156  19.417911  19.628488  21.883031
+     minus convention A, Wizard turned up (exact):   -642830/2503193  156127/2145594  846157/4291188  2803523/10012772  -3151591/15019158
+     minus convention A, Wizard turned up (decimal): -0.256804  +0.072766  +0.197185  +0.279995  -0.209838
+     minus convention A, over all deals (x 4/60):    -0.017120  +0.004851  +0.013146  +0.018666  -0.013989
+  convention A equals r1exact/seat_values.csv (Wizard turn-up rows) exactly: True
+  seat values over all deals under A (from r1exact/seat_values.csv, not recomputed here): 16.058483  18.466782  19.063905  19.353217  19.705636
+====================================================================================================
+n = 6 players, Wizard turned up
+  convention A       EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 743/213213 = 0.003485 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   1238640500/67586211  428904950/22528737  1481692615/77241384  2606467645/135172422  476217605/24576804  2482398631/115862076
+     seat values (decimal): 18.326823  19.038127  19.182626  19.282540  19.376710  21.425463
+  convention B_even  EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 541/487179 = 0.001110 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   2461949621/135172422  270492239/14228676  817862797/42686028  264709897/13746348  62807347301/3244138128  7720524397/360459792
+     seat values (decimal): 18.213402  19.010359  19.159965  19.256743  19.360257  21.418545
+     minus convention A, Wizard turned up (exact):   -2190197/19310346  -7506859/270344844  -36758629/1622069064  -20921947/811034532  -1840571/111866832  -22442095/3244138128
+     minus convention A, Wizard turned up (decimal): -0.113421  -0.027768  -0.022662  -0.025797  -0.016453  -0.006918
+     minus convention A, over all deals (x 4/60):    -0.007561  -0.001851  -0.001511  -0.001720  -0.001097  -0.000461
+  convention B_to0   EQUILIBRIUM (exact) | smallest |posterior - 3/7| = 1/1386 = 0.000722 | exact ties: 0 | dealer's largest gain: 0
+     seat values (exact):   42702313/2371446  2570164351/135172422  5209947065/270344844  178374443/9164232  2651231635/135172422  5772321301/270344844
+     seat values (decimal): 18.006867  19.013970  19.271487  19.464200  19.613702  21.351697
+     minus convention A, Wizard turned up (exact):   -43249159/135172422  -3265349/135172422  1779475/20025544  4677217/25747128  3372085/14228676  -2719387/36865206
+     minus convention A, Wizard turned up (decimal): -0.319955  -0.024157  +0.088860  +0.181660  +0.236992  -0.073766
+     minus convention A, over all deals (x 4/60):    -0.021330  -0.001610  +0.005924  +0.012111  +0.015799  -0.004918
+  convention A equals r1exact/seat_values.csv (Wizard turn-up rows) exactly: True
+  seat values over all deals under A (from r1exact/seat_values.csv, not recomputed here): 16.991812  18.586604  18.930658  19.177198  19.420538  19.713489

@@ -1,0 +1,1332 @@
+RESULT ne7 p_uJ1_m0_0.txt deck 2 2 2 1 turnup J1 deals 90 lines 1773 dup 0 conflict 0 bad 0 forced_entries 0 | header 2360 2370 2400 / 90 header_matches | value 2360 2370 2400 | best_response 2360 2370 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_uJ1_m0_0.txt seat0 enumerated_value 2360 dp_value 2360 agree plans_evaluated 458 contexts_not_enumerated 0
+BRUTE ne7 p_uJ1_m0_0.txt seat1 enumerated_value 2370 dp_value 2370 agree plans_evaluated 588 contexts_not_enumerated 0
+BRUTE ne7 p_uJ1_m0_0.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 658 contexts_not_enumerated 0
+CLS ne7 p_uJ1_m0_0.txt B seat0 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_uJ1_m0_0.txt B seat1 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_uJ1_m0_0.txt B seat1 one_other_deviates   infosets     10 present     10 missing      0
+CLS ne7 p_uJ1_m0_0.txt B seat2 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_uJ1_m0_0.txt B seat2 one_other_deviates   infosets     88 present     88 missing      0
+CLS ne7 p_uJ1_m0_0.txt B seat2 two_or_more_deviate  infosets     12 present      0 missing     12
+CLS ne7 p_uJ1_m0_0.txt P seat0 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_uJ1_m0_0.txt P seat0 one_other_deviates   infosets     98 present     98 missing      0
+CLS ne7 p_uJ1_m0_0.txt P seat0 own_deviation_only   infosets     99 present     99 missing      0
+CLS ne7 p_uJ1_m0_0.txt P seat0 two_or_more_deviate  infosets    173 present      0 missing    173
+CLS ne7 p_uJ1_m0_0.txt P seat1 on_path              infosets     60 present     60 missing      0
+CLS ne7 p_uJ1_m0_0.txt P seat1 one_other_deviates   infosets    316 present    316 missing      0
+CLS ne7 p_uJ1_m0_0.txt P seat1 own_deviation_only   infosets    145 present    145 missing      0
+CLS ne7 p_uJ1_m0_0.txt P seat1 two_or_more_deviate  infosets    883 present      0 missing    883
+CLS ne7 p_uJ1_m0_0.txt P seat2 on_path              infosets     74 present     74 missing      0
+CLS ne7 p_uJ1_m0_0.txt P seat2 one_other_deviates   infosets    611 present    611 missing      0
+CLS ne7 p_uJ1_m0_0.txt P seat2 own_deviation_only   infosets    152 present    152 missing      0
+CLS ne7 p_uJ1_m0_0.txt P seat2 two_or_more_deviate  infosets   3375 present      0 missing   3375
+CLSTOT ne7 p_uJ1_m0_0.txt on_path              infosets    254 present    254 missing      0
+CLSTOT ne7 p_uJ1_m0_0.txt one_other_deviates   infosets   1123 present   1123 missing      0
+CLSTOT ne7 p_uJ1_m0_0.txt own_deviation_only   infosets    396 present    396 missing      0
+CLSTOT ne7 p_uJ1_m0_0.txt two_or_more_deviate  infosets   4443 present      0 missing   4443
+CLSEXTRA ne7 p_uJ1_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_uJ1_m0_0.txt off-path card information sets reached when only the mover deviated: 99 145 152; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne7 p_uJ1_m0_1.txt deck 2 2 2 1 turnup J1 deals 90 lines 1764 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2400 2400 / 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_uJ1_m0_1.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 662 contexts_not_enumerated 0
+BRUTE ne7 p_uJ1_m0_1.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 566 contexts_not_enumerated 0
+BRUTE ne7 p_uJ1_m0_1.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 634 contexts_not_enumerated 0
+CLS ne7 p_uJ1_m0_1.txt B seat0 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_uJ1_m0_1.txt B seat1 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_uJ1_m0_1.txt B seat1 one_other_deviates   infosets     10 present     10 missing      0
+CLS ne7 p_uJ1_m0_1.txt B seat2 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_uJ1_m0_1.txt B seat2 one_other_deviates   infosets     95 present     95 missing      0
+CLS ne7 p_uJ1_m0_1.txt B seat2 two_or_more_deviate  infosets      5 present      0 missing      5
+CLS ne7 p_uJ1_m0_1.txt P seat0 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_uJ1_m0_1.txt P seat0 one_other_deviates   infosets     94 present     94 missing      0
+CLS ne7 p_uJ1_m0_1.txt P seat0 own_deviation_only   infosets    118 present    118 missing      0
+CLS ne7 p_uJ1_m0_1.txt P seat0 two_or_more_deviate  infosets    158 present      0 missing    158
+CLS ne7 p_uJ1_m0_1.txt P seat1 on_path              infosets     65 present     65 missing      0
+CLS ne7 p_uJ1_m0_1.txt P seat1 one_other_deviates   infosets    302 present    302 missing      0
+CLS ne7 p_uJ1_m0_1.txt P seat1 own_deviation_only   infosets    142 present    142 missing      0
+CLS ne7 p_uJ1_m0_1.txt P seat1 two_or_more_deviate  infosets    895 present      0 missing    895
+CLS ne7 p_uJ1_m0_1.txt P seat2 on_path              infosets     68 present     68 missing      0
+CLS ne7 p_uJ1_m0_1.txt P seat2 one_other_deviates   infosets    599 present    599 missing      0
+CLS ne7 p_uJ1_m0_1.txt P seat2 own_deviation_only   infosets    151 present    151 missing      0
+CLS ne7 p_uJ1_m0_1.txt P seat2 two_or_more_deviate  infosets   3394 present      0 missing   3394
+CLSTOT ne7 p_uJ1_m0_1.txt on_path              infosets    253 present    253 missing      0
+CLSTOT ne7 p_uJ1_m0_1.txt one_other_deviates   infosets   1100 present   1100 missing      0
+CLSTOT ne7 p_uJ1_m0_1.txt own_deviation_only   infosets    411 present    411 missing      0
+CLSTOT ne7 p_uJ1_m0_1.txt two_or_more_deviate  infosets   4452 present      0 missing   4452
+CLSEXTRA ne7 p_uJ1_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_uJ1_m0_1.txt off-path card information sets reached when only the mover deviated: 118 142 151; file's card not a best one there: 0 4 0; no entry: 0 0 0
+RESULT ne7 p_uW1_m0_0.txt deck 2 2 2 1 turnup W1 deals 90 lines 2448 dup 0 conflict 0 bad 0 forced_entries 0 | header 2010 2090 2660 / 90 header_matches | value 2010 2090 2660 | best_response 2010 2090 2660 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_uW1_m0_0.txt seat0 enumerated_value 2010 dp_value 2010 agree plans_evaluated 606 contexts_not_enumerated 0
+BRUTE ne7 p_uW1_m0_0.txt seat1 enumerated_value 2090 dp_value 2090 agree plans_evaluated 527 contexts_not_enumerated 0
+BRUTE ne7 p_uW1_m0_0.txt seat2 enumerated_value 2660 dp_value 2660 agree plans_evaluated 1199 contexts_not_enumerated 0
+CLS ne7 p_uW1_m0_0.txt T seat2 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_uW1_m0_0.txt B seat0 on_path              infosets     29 present     29 missing      0
+CLS ne7 p_uW1_m0_0.txt B seat0 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne7 p_uW1_m0_0.txt B seat1 on_path              infosets     53 present     53 missing      0
+CLS ne7 p_uW1_m0_0.txt B seat1 one_other_deviates   infosets     36 present     36 missing      0
+CLS ne7 p_uW1_m0_0.txt B seat1 two_or_more_deviate  infosets      1 present      0 missing      1
+CLS ne7 p_uW1_m0_0.txt B seat2 on_path              infosets     39 present     39 missing      0
+CLS ne7 p_uW1_m0_0.txt B seat2 one_other_deviates   infosets     84 present     84 missing      0
+CLS ne7 p_uW1_m0_0.txt B seat2 own_deviation_only   infosets     53 present     53 missing      0
+CLS ne7 p_uW1_m0_0.txt B seat2 two_or_more_deviate  infosets     94 present      0 missing     94
+CLS ne7 p_uW1_m0_0.txt P seat0 on_path              infosets     61 present     61 missing      0
+CLS ne7 p_uW1_m0_0.txt P seat0 one_other_deviates   infosets    194 present    194 missing      0
+CLS ne7 p_uW1_m0_0.txt P seat0 own_deviation_only   infosets    151 present    151 missing      0
+CLS ne7 p_uW1_m0_0.txt P seat0 two_or_more_deviate  infosets    404 present      0 missing    404
+CLS ne7 p_uW1_m0_0.txt P seat1 on_path              infosets     70 present     70 missing      0
+CLS ne7 p_uW1_m0_0.txt P seat1 one_other_deviates   infosets    525 present    525 missing      0
+CLS ne7 p_uW1_m0_0.txt P seat1 own_deviation_only   infosets    153 present    153 missing      0
+CLS ne7 p_uW1_m0_0.txt P seat1 two_or_more_deviate  infosets   2060 present      0 missing   2060
+CLS ne7 p_uW1_m0_0.txt P seat2 on_path              infosets     71 present     71 missing      0
+CLS ne7 p_uW1_m0_0.txt P seat2 one_other_deviates   infosets    570 present    570 missing      0
+CLS ne7 p_uW1_m0_0.txt P seat2 own_deviation_only   infosets    343 present    343 missing      0
+CLS ne7 p_uW1_m0_0.txt P seat2 two_or_more_deviate  infosets   7008 present      0 missing   7008
+CLSTOT ne7 p_uW1_m0_0.txt on_path              infosets    338 present    338 missing      0
+CLSTOT ne7 p_uW1_m0_0.txt one_other_deviates   infosets   1410 present   1410 missing      0
+CLSTOT ne7 p_uW1_m0_0.txt own_deviation_only   infosets    700 present    700 missing      0
+CLSTOT ne7 p_uW1_m0_0.txt two_or_more_deviate  infosets   9567 present      0 missing   9567
+CLSEXTRA ne7 p_uW1_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_uW1_m0_0.txt off-path card information sets reached when only the mover deviated: 151 153 343; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne7 p_uW1_m0_1.txt deck 2 2 2 1 turnup W1 deals 90 lines 2462 dup 0 conflict 0 bad 0 forced_entries 0 | header 2010 2130 2750 / 90 header_matches | value 2010 2130 2750 | best_response 2010 2130 2750 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_uW1_m0_1.txt seat0 enumerated_value 2010 dp_value 2010 agree plans_evaluated 542 contexts_not_enumerated 0
+BRUTE ne7 p_uW1_m0_1.txt seat1 enumerated_value 2130 dp_value 2130 agree plans_evaluated 510 contexts_not_enumerated 0
+BRUTE ne7 p_uW1_m0_1.txt seat2 enumerated_value 2750 dp_value 2750 agree plans_evaluated 1251 contexts_not_enumerated 0
+CLS ne7 p_uW1_m0_1.txt T seat2 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_uW1_m0_1.txt B seat0 on_path              infosets     29 present     29 missing      0
+CLS ne7 p_uW1_m0_1.txt B seat0 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne7 p_uW1_m0_1.txt B seat1 on_path              infosets     53 present     53 missing      0
+CLS ne7 p_uW1_m0_1.txt B seat1 one_other_deviates   infosets     36 present     36 missing      0
+CLS ne7 p_uW1_m0_1.txt B seat1 two_or_more_deviate  infosets      1 present      0 missing      1
+CLS ne7 p_uW1_m0_1.txt B seat2 on_path              infosets     40 present     40 missing      0
+CLS ne7 p_uW1_m0_1.txt B seat2 one_other_deviates   infosets     88 present     88 missing      0
+CLS ne7 p_uW1_m0_1.txt B seat2 own_deviation_only   infosets     58 present     58 missing      0
+CLS ne7 p_uW1_m0_1.txt B seat2 two_or_more_deviate  infosets     84 present      0 missing     84
+CLS ne7 p_uW1_m0_1.txt P seat0 on_path              infosets     58 present     58 missing      0
+CLS ne7 p_uW1_m0_1.txt P seat0 one_other_deviates   infosets    206 present    206 missing      0
+CLS ne7 p_uW1_m0_1.txt P seat0 own_deviation_only   infosets    143 present    143 missing      0
+CLS ne7 p_uW1_m0_1.txt P seat0 two_or_more_deviate  infosets    403 present      0 missing    403
+CLS ne7 p_uW1_m0_1.txt P seat1 on_path              infosets     70 present     70 missing      0
+CLS ne7 p_uW1_m0_1.txt P seat1 one_other_deviates   infosets    523 present    523 missing      0
+CLS ne7 p_uW1_m0_1.txt P seat1 own_deviation_only   infosets    145 present    145 missing      0
+CLS ne7 p_uW1_m0_1.txt P seat1 two_or_more_deviate  infosets   2070 present      0 missing   2070
+CLS ne7 p_uW1_m0_1.txt P seat2 on_path              infosets     71 present     71 missing      0
+CLS ne7 p_uW1_m0_1.txt P seat2 one_other_deviates   infosets    569 present    569 missing      0
+CLS ne7 p_uW1_m0_1.txt P seat2 own_deviation_only   infosets    357 present    357 missing      0
+CLS ne7 p_uW1_m0_1.txt P seat2 two_or_more_deviate  infosets   6995 present      0 missing   6995
+CLSTOT ne7 p_uW1_m0_1.txt on_path              infosets    336 present    336 missing      0
+CLSTOT ne7 p_uW1_m0_1.txt one_other_deviates   infosets   1423 present   1423 missing      0
+CLSTOT ne7 p_uW1_m0_1.txt own_deviation_only   infosets    703 present    703 missing      0
+CLSTOT ne7 p_uW1_m0_1.txt two_or_more_deviate  infosets   9553 present      0 missing   9553
+CLSEXTRA ne7 p_uW1_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_uW1_m0_1.txt off-path card information sets reached when only the mover deviated: 143 145 357; file's card not a best one there: 0 0 1; no entry: 0 0 0
+RESULT ne7 p_uW2_m0_0.txt deck 2 2 2 1 turnup W2 deals 90 lines 2479 dup 0 conflict 0 bad 0 forced_entries 0 | header 1970 2100 2640 / 90 header_matches | value 1970 2100 2640 | best_response 1970 2100 2640 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_uW2_m0_0.txt seat0 enumerated_value 1970 dp_value 1970 agree plans_evaluated 596 contexts_not_enumerated 0
+BRUTE ne7 p_uW2_m0_0.txt seat1 enumerated_value 2100 dp_value 2100 agree plans_evaluated 493 contexts_not_enumerated 0
+BRUTE ne7 p_uW2_m0_0.txt seat2 enumerated_value 2640 dp_value 2640 agree plans_evaluated 1215 contexts_not_enumerated 0
+CLS ne7 p_uW2_m0_0.txt T seat2 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_uW2_m0_0.txt B seat0 on_path              infosets     29 present     29 missing      0
+CLS ne7 p_uW2_m0_0.txt B seat0 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne7 p_uW2_m0_0.txt B seat1 on_path              infosets     54 present     54 missing      0
+CLS ne7 p_uW2_m0_0.txt B seat1 one_other_deviates   infosets     35 present     35 missing      0
+CLS ne7 p_uW2_m0_0.txt B seat1 two_or_more_deviate  infosets      1 present      0 missing      1
+CLS ne7 p_uW2_m0_0.txt B seat2 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_uW2_m0_0.txt B seat2 one_other_deviates   infosets     91 present     91 missing      0
+CLS ne7 p_uW2_m0_0.txt B seat2 own_deviation_only   infosets     61 present     61 missing      0
+CLS ne7 p_uW2_m0_0.txt B seat2 two_or_more_deviate  infosets     83 present      0 missing     83
+CLS ne7 p_uW2_m0_0.txt P seat0 on_path              infosets     61 present     61 missing      0
+CLS ne7 p_uW2_m0_0.txt P seat0 one_other_deviates   infosets    196 present    196 missing      0
+CLS ne7 p_uW2_m0_0.txt P seat0 own_deviation_only   infosets    149 present    149 missing      0
+CLS ne7 p_uW2_m0_0.txt P seat0 two_or_more_deviate  infosets    404 present      0 missing    404
+CLS ne7 p_uW2_m0_0.txt P seat1 on_path              infosets     71 present     71 missing      0
+CLS ne7 p_uW2_m0_0.txt P seat1 one_other_deviates   infosets    543 present    543 missing      0
+CLS ne7 p_uW2_m0_0.txt P seat1 own_deviation_only   infosets    142 present    142 missing      0
+CLS ne7 p_uW2_m0_0.txt P seat1 two_or_more_deviate  infosets   2052 present      0 missing   2052
+CLS ne7 p_uW2_m0_0.txt P seat2 on_path              infosets     69 present     69 missing      0
+CLS ne7 p_uW2_m0_0.txt P seat2 one_other_deviates   infosets    570 present    570 missing      0
+CLS ne7 p_uW2_m0_0.txt P seat2 own_deviation_only   infosets    357 present    357 missing      0
+CLS ne7 p_uW2_m0_0.txt P seat2 two_or_more_deviate  infosets   6996 present      0 missing   6996
+CLSTOT ne7 p_uW2_m0_0.txt on_path              infosets    334 present    334 missing      0
+CLSTOT ne7 p_uW2_m0_0.txt one_other_deviates   infosets   1436 present   1436 missing      0
+CLSTOT ne7 p_uW2_m0_0.txt own_deviation_only   infosets    709 present    709 missing      0
+CLSTOT ne7 p_uW2_m0_0.txt two_or_more_deviate  infosets   9536 present      0 missing   9536
+CLSEXTRA ne7 p_uW2_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_uW2_m0_0.txt off-path card information sets reached when only the mover deviated: 149 142 357; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne7 p_uW2_m0_1.txt deck 2 2 2 1 turnup W2 deals 90 lines 2460 dup 0 conflict 0 bad 0 forced_entries 0 | header 2020 2120 2760 / 90 header_matches | value 2020 2120 2760 | best_response 2020 2120 2760 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_uW2_m0_1.txt seat0 enumerated_value 2020 dp_value 2020 agree plans_evaluated 608 contexts_not_enumerated 0
+BRUTE ne7 p_uW2_m0_1.txt seat1 enumerated_value 2120 dp_value 2120 agree plans_evaluated 501 contexts_not_enumerated 0
+BRUTE ne7 p_uW2_m0_1.txt seat2 enumerated_value 2760 dp_value 2760 agree plans_evaluated 1247 contexts_not_enumerated 0
+CLS ne7 p_uW2_m0_1.txt T seat2 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_uW2_m0_1.txt B seat0 on_path              infosets     29 present     29 missing      0
+CLS ne7 p_uW2_m0_1.txt B seat0 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne7 p_uW2_m0_1.txt B seat1 on_path              infosets     53 present     53 missing      0
+CLS ne7 p_uW2_m0_1.txt B seat1 one_other_deviates   infosets     36 present     36 missing      0
+CLS ne7 p_uW2_m0_1.txt B seat1 two_or_more_deviate  infosets      1 present      0 missing      1
+CLS ne7 p_uW2_m0_1.txt B seat2 on_path              infosets     36 present     36 missing      0
+CLS ne7 p_uW2_m0_1.txt B seat2 one_other_deviates   infosets     92 present     92 missing      0
+CLS ne7 p_uW2_m0_1.txt B seat2 own_deviation_only   infosets     54 present     54 missing      0
+CLS ne7 p_uW2_m0_1.txt B seat2 two_or_more_deviate  infosets     88 present      0 missing     88
+CLS ne7 p_uW2_m0_1.txt P seat0 on_path              infosets     59 present     59 missing      0
+CLS ne7 p_uW2_m0_1.txt P seat0 one_other_deviates   infosets    200 present    200 missing      0
+CLS ne7 p_uW2_m0_1.txt P seat0 own_deviation_only   infosets    152 present    152 missing      0
+CLS ne7 p_uW2_m0_1.txt P seat0 two_or_more_deviate  infosets    399 present      0 missing    399
+CLS ne7 p_uW2_m0_1.txt P seat1 on_path              infosets     64 present     64 missing      0
+CLS ne7 p_uW2_m0_1.txt P seat1 one_other_deviates   infosets    524 present    524 missing      0
+CLS ne7 p_uW2_m0_1.txt P seat1 own_deviation_only   infosets    145 present    145 missing      0
+CLS ne7 p_uW2_m0_1.txt P seat1 two_or_more_deviate  infosets   2075 present      0 missing   2075
+CLS ne7 p_uW2_m0_1.txt P seat2 on_path              infosets     72 present     72 missing      0
+CLS ne7 p_uW2_m0_1.txt P seat2 one_other_deviates   infosets    568 present    568 missing      0
+CLS ne7 p_uW2_m0_1.txt P seat2 own_deviation_only   infosets    360 present    360 missing      0
+CLS ne7 p_uW2_m0_1.txt P seat2 two_or_more_deviate  infosets   6992 present      0 missing   6992
+CLSTOT ne7 p_uW2_m0_1.txt on_path              infosets    328 present    328 missing      0
+CLSTOT ne7 p_uW2_m0_1.txt one_other_deviates   infosets   1421 present   1421 missing      0
+CLSTOT ne7 p_uW2_m0_1.txt own_deviation_only   infosets    711 present    711 missing      0
+CLSTOT ne7 p_uW2_m0_1.txt two_or_more_deviate  infosets   9555 present      0 missing   9555
+CLSEXTRA ne7 p_uW2_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_uW2_m0_1.txt off-path card information sets reached when only the mover deviated: 152 145 360; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne7 p_ua1_m0_0.txt deck 2 2 2 1 turnup a1 deals 90 lines 1951 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2400 2400 / 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_ua1_m0_0.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 690 contexts_not_enumerated 0
+BRUTE ne7 p_ua1_m0_0.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 646 contexts_not_enumerated 0
+BRUTE ne7 p_ua1_m0_0.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 758 contexts_not_enumerated 0
+CLS ne7 p_ua1_m0_0.txt B seat0 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_ua1_m0_0.txt B seat1 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ua1_m0_0.txt B seat1 one_other_deviates   infosets     10 present     10 missing      0
+CLS ne7 p_ua1_m0_0.txt B seat2 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ua1_m0_0.txt B seat2 one_other_deviates   infosets     91 present     91 missing      0
+CLS ne7 p_ua1_m0_0.txt B seat2 two_or_more_deviate  infosets      9 present      0 missing      9
+CLS ne7 p_ua1_m0_0.txt P seat0 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ua1_m0_0.txt P seat0 one_other_deviates   infosets     95 present     95 missing      0
+CLS ne7 p_ua1_m0_0.txt P seat0 own_deviation_only   infosets    120 present    120 missing      0
+CLS ne7 p_ua1_m0_0.txt P seat0 two_or_more_deviate  infosets    155 present      0 missing    155
+CLS ne7 p_ua1_m0_0.txt P seat1 on_path              infosets     60 present     60 missing      0
+CLS ne7 p_ua1_m0_0.txt P seat1 one_other_deviates   infosets    364 present    364 missing      0
+CLS ne7 p_ua1_m0_0.txt P seat1 own_deviation_only   infosets    163 present    163 missing      0
+CLS ne7 p_ua1_m0_0.txt P seat1 two_or_more_deviate  infosets    979 present      0 missing    979
+CLS ne7 p_ua1_m0_0.txt P seat2 on_path              infosets     84 present     84 missing      0
+CLS ne7 p_ua1_m0_0.txt P seat2 one_other_deviates   infosets    683 present    683 missing      0
+CLS ne7 p_ua1_m0_0.txt P seat2 own_deviation_only   infosets    161 present    161 missing      0
+CLS ne7 p_ua1_m0_0.txt P seat2 two_or_more_deviate  infosets   3716 present      0 missing   3716
+CLSTOT ne7 p_ua1_m0_0.txt on_path              infosets    264 present    264 missing      0
+CLSTOT ne7 p_ua1_m0_0.txt one_other_deviates   infosets   1243 present   1243 missing      0
+CLSTOT ne7 p_ua1_m0_0.txt own_deviation_only   infosets    444 present    444 missing      0
+CLSTOT ne7 p_ua1_m0_0.txt two_or_more_deviate  infosets   4859 present      0 missing   4859
+CLSEXTRA ne7 p_ua1_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_ua1_m0_0.txt off-path card information sets reached when only the mover deviated: 120 163 161; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne7 p_ua1_m0_1.txt deck 2 2 2 1 turnup a1 deals 90 lines 1937 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2280 2400 / 90 header_matches | value 2400 2280 2400 | best_response 2400 2280 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_ua1_m0_1.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 586 contexts_not_enumerated 0
+BRUTE ne7 p_ua1_m0_1.txt seat1 enumerated_value 2280 dp_value 2280 agree plans_evaluated 594 contexts_not_enumerated 0
+BRUTE ne7 p_ua1_m0_1.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 764 contexts_not_enumerated 0
+CLS ne7 p_ua1_m0_1.txt B seat0 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_ua1_m0_1.txt B seat1 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ua1_m0_1.txt B seat1 one_other_deviates   infosets     10 present     10 missing      0
+CLS ne7 p_ua1_m0_1.txt B seat2 on_path              infosets     38 present     38 missing      0
+CLS ne7 p_ua1_m0_1.txt B seat2 one_other_deviates   infosets     85 present     85 missing      0
+CLS ne7 p_ua1_m0_1.txt B seat2 two_or_more_deviate  infosets     12 present      0 missing     12
+CLS ne7 p_ua1_m0_1.txt P seat0 on_path              infosets     38 present     38 missing      0
+CLS ne7 p_ua1_m0_1.txt P seat0 one_other_deviates   infosets     93 present     93 missing      0
+CLS ne7 p_ua1_m0_1.txt P seat0 own_deviation_only   infosets    112 present    112 missing      0
+CLS ne7 p_ua1_m0_1.txt P seat0 two_or_more_deviate  infosets    162 present      0 missing    162
+CLS ne7 p_ua1_m0_1.txt P seat1 on_path              infosets     61 present     61 missing      0
+CLS ne7 p_ua1_m0_1.txt P seat1 one_other_deviates   infosets    355 present    355 missing      0
+CLS ne7 p_ua1_m0_1.txt P seat1 own_deviation_only   infosets    155 present    155 missing      0
+CLS ne7 p_ua1_m0_1.txt P seat1 two_or_more_deviate  infosets    995 present      0 missing    995
+CLS ne7 p_ua1_m0_1.txt P seat2 on_path              infosets     81 present     81 missing      0
+CLS ne7 p_ua1_m0_1.txt P seat2 one_other_deviates   infosets    693 present    693 missing      0
+CLS ne7 p_ua1_m0_1.txt P seat2 own_deviation_only   infosets    166 present    166 missing      0
+CLS ne7 p_ua1_m0_1.txt P seat2 two_or_more_deviate  infosets   3704 present      0 missing   3704
+CLSTOT ne7 p_ua1_m0_1.txt on_path              infosets    268 present    268 missing      0
+CLSTOT ne7 p_ua1_m0_1.txt one_other_deviates   infosets   1236 present   1236 missing      0
+CLSTOT ne7 p_ua1_m0_1.txt own_deviation_only   infosets    433 present    433 missing      0
+CLSTOT ne7 p_ua1_m0_1.txt two_or_more_deviate  infosets   4873 present      0 missing   4873
+CLSEXTRA ne7 p_ua1_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_ua1_m0_1.txt off-path card information sets reached when only the mover deviated: 112 155 166; file's card not a best one there: 0 6 0; no entry: 0 0 0
+RESULT ne7 p_ua2_m0_0.txt deck 2 2 2 1 turnup a2 deals 90 lines 1944 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2400 2400 / 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_ua2_m0_0.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 638 contexts_not_enumerated 0
+BRUTE ne7 p_ua2_m0_0.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 602 contexts_not_enumerated 0
+BRUTE ne7 p_ua2_m0_0.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 750 contexts_not_enumerated 0
+CLS ne7 p_ua2_m0_0.txt B seat0 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_ua2_m0_0.txt B seat1 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ua2_m0_0.txt B seat1 one_other_deviates   infosets     10 present     10 missing      0
+CLS ne7 p_ua2_m0_0.txt B seat2 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ua2_m0_0.txt B seat2 one_other_deviates   infosets     91 present     91 missing      0
+CLS ne7 p_ua2_m0_0.txt B seat2 two_or_more_deviate  infosets      9 present      0 missing      9
+CLS ne7 p_ua2_m0_0.txt P seat0 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ua2_m0_0.txt P seat0 one_other_deviates   infosets     93 present     93 missing      0
+CLS ne7 p_ua2_m0_0.txt P seat0 own_deviation_only   infosets    115 present    115 missing      0
+CLS ne7 p_ua2_m0_0.txt P seat0 two_or_more_deviate  infosets    162 present      0 missing    162
+CLS ne7 p_ua2_m0_0.txt P seat1 on_path              infosets     56 present     56 missing      0
+CLS ne7 p_ua2_m0_0.txt P seat1 one_other_deviates   infosets    379 present    379 missing      0
+CLS ne7 p_ua2_m0_0.txt P seat1 own_deviation_only   infosets    161 present    161 missing      0
+CLS ne7 p_ua2_m0_0.txt P seat1 two_or_more_deviate  infosets    970 present      0 missing    970
+CLS ne7 p_ua2_m0_0.txt P seat2 on_path              infosets     79 present     79 missing      0
+CLS ne7 p_ua2_m0_0.txt P seat2 one_other_deviates   infosets    678 present    678 missing      0
+CLS ne7 p_ua2_m0_0.txt P seat2 own_deviation_only   infosets    162 present    162 missing      0
+CLS ne7 p_ua2_m0_0.txt P seat2 two_or_more_deviate  infosets   3725 present      0 missing   3725
+CLSTOT ne7 p_ua2_m0_0.txt on_path              infosets    255 present    255 missing      0
+CLSTOT ne7 p_ua2_m0_0.txt one_other_deviates   infosets   1251 present   1251 missing      0
+CLSTOT ne7 p_ua2_m0_0.txt own_deviation_only   infosets    438 present    438 missing      0
+CLSTOT ne7 p_ua2_m0_0.txt two_or_more_deviate  infosets   4866 present      0 missing   4866
+CLSEXTRA ne7 p_ua2_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_ua2_m0_0.txt off-path card information sets reached when only the mover deviated: 115 161 162; file's card not a best one there: 1 0 0; no entry: 0 0 0
+RESULT ne7 p_ua2_m0_1.txt deck 2 2 2 1 turnup a2 deals 90 lines 1946 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2280 2400 / 90 header_matches | value 2400 2280 2400 | best_response 2400 2280 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_ua2_m0_1.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 834 contexts_not_enumerated 0
+BRUTE ne7 p_ua2_m0_1.txt seat1 enumerated_value 2280 dp_value 2280 agree plans_evaluated 640 contexts_not_enumerated 0
+BRUTE ne7 p_ua2_m0_1.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 784 contexts_not_enumerated 0
+CLS ne7 p_ua2_m0_1.txt B seat0 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_ua2_m0_1.txt B seat1 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ua2_m0_1.txt B seat1 one_other_deviates   infosets     10 present     10 missing      0
+CLS ne7 p_ua2_m0_1.txt B seat2 on_path              infosets     38 present     38 missing      0
+CLS ne7 p_ua2_m0_1.txt B seat2 one_other_deviates   infosets     89 present     89 missing      0
+CLS ne7 p_ua2_m0_1.txt B seat2 two_or_more_deviate  infosets      8 present      0 missing      8
+CLS ne7 p_ua2_m0_1.txt P seat0 on_path              infosets     38 present     38 missing      0
+CLS ne7 p_ua2_m0_1.txt P seat0 one_other_deviates   infosets     95 present     95 missing      0
+CLS ne7 p_ua2_m0_1.txt P seat0 own_deviation_only   infosets    127 present    127 missing      0
+CLS ne7 p_ua2_m0_1.txt P seat0 two_or_more_deviate  infosets    145 present      0 missing    145
+CLS ne7 p_ua2_m0_1.txt P seat1 on_path              infosets     67 present     67 missing      0
+CLS ne7 p_ua2_m0_1.txt P seat1 one_other_deviates   infosets    348 present    348 missing      0
+CLS ne7 p_ua2_m0_1.txt P seat1 own_deviation_only   infosets    151 present    151 missing      0
+CLS ne7 p_ua2_m0_1.txt P seat1 two_or_more_deviate  infosets   1000 present      0 missing   1000
+CLS ne7 p_ua2_m0_1.txt P seat2 on_path              infosets     84 present     84 missing      0
+CLS ne7 p_ua2_m0_1.txt P seat2 one_other_deviates   infosets    682 present    682 missing      0
+CLS ne7 p_ua2_m0_1.txt P seat2 own_deviation_only   infosets    167 present    167 missing      0
+CLS ne7 p_ua2_m0_1.txt P seat2 two_or_more_deviate  infosets   3711 present      0 missing   3711
+CLSTOT ne7 p_ua2_m0_1.txt on_path              infosets    277 present    277 missing      0
+CLSTOT ne7 p_ua2_m0_1.txt one_other_deviates   infosets   1224 present   1224 missing      0
+CLSTOT ne7 p_ua2_m0_1.txt own_deviation_only   infosets    445 present    445 missing      0
+CLSTOT ne7 p_ua2_m0_1.txt two_or_more_deviate  infosets   4864 present      0 missing   4864
+CLSEXTRA ne7 p_ua2_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_ua2_m0_1.txt off-path card information sets reached when only the mover deviated: 127 151 167; file's card not a best one there: 3 0 0; no entry: 0 0 0
+RESULT ne7 p_ub1_m0_0.txt deck 2 2 2 1 turnup b1 deals 90 lines 1950 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2400 2400 / 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_ub1_m0_0.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 678 contexts_not_enumerated 0
+BRUTE ne7 p_ub1_m0_0.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 632 contexts_not_enumerated 0
+BRUTE ne7 p_ub1_m0_0.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 859 contexts_not_enumerated 0
+CLS ne7 p_ub1_m0_0.txt B seat0 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_ub1_m0_0.txt B seat1 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ub1_m0_0.txt B seat1 one_other_deviates   infosets     10 present     10 missing      0
+CLS ne7 p_ub1_m0_0.txt B seat2 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ub1_m0_0.txt B seat2 one_other_deviates   infosets     91 present     91 missing      0
+CLS ne7 p_ub1_m0_0.txt B seat2 two_or_more_deviate  infosets      9 present      0 missing      9
+CLS ne7 p_ub1_m0_0.txt P seat0 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ub1_m0_0.txt P seat0 one_other_deviates   infosets     97 present     97 missing      0
+CLS ne7 p_ub1_m0_0.txt P seat0 own_deviation_only   infosets    118 present    118 missing      0
+CLS ne7 p_ub1_m0_0.txt P seat0 two_or_more_deviate  infosets    155 present      0 missing    155
+CLS ne7 p_ub1_m0_0.txt P seat1 on_path              infosets     60 present     60 missing      0
+CLS ne7 p_ub1_m0_0.txt P seat1 one_other_deviates   infosets    352 present    352 missing      0
+CLS ne7 p_ub1_m0_0.txt P seat1 own_deviation_only   infosets    162 present    162 missing      0
+CLS ne7 p_ub1_m0_0.txt P seat1 two_or_more_deviate  infosets    992 present      0 missing    992
+CLS ne7 p_ub1_m0_0.txt P seat2 on_path              infosets     86 present     86 missing      0
+CLS ne7 p_ub1_m0_0.txt P seat2 one_other_deviates   infosets    687 present    687 missing      0
+CLS ne7 p_ub1_m0_0.txt P seat2 own_deviation_only   infosets    167 present    167 missing      0
+CLS ne7 p_ub1_m0_0.txt P seat2 two_or_more_deviate  infosets   3704 present      0 missing   3704
+CLSTOT ne7 p_ub1_m0_0.txt on_path              infosets    266 present    266 missing      0
+CLSTOT ne7 p_ub1_m0_0.txt one_other_deviates   infosets   1237 present   1237 missing      0
+CLSTOT ne7 p_ub1_m0_0.txt own_deviation_only   infosets    447 present    447 missing      0
+CLSTOT ne7 p_ub1_m0_0.txt two_or_more_deviate  infosets   4860 present      0 missing   4860
+CLSEXTRA ne7 p_ub1_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_ub1_m0_0.txt off-path card information sets reached when only the mover deviated: 118 162 167; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne7 p_ub1_m0_1.txt deck 2 2 2 1 turnup b1 deals 90 lines 1934 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2280 2400 / 90 header_matches | value 2400 2280 2400 | best_response 2400 2280 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_ub1_m0_1.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 674 contexts_not_enumerated 0
+BRUTE ne7 p_ub1_m0_1.txt seat1 enumerated_value 2280 dp_value 2280 agree plans_evaluated 552 contexts_not_enumerated 0
+BRUTE ne7 p_ub1_m0_1.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 812 contexts_not_enumerated 0
+CLS ne7 p_ub1_m0_1.txt B seat0 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_ub1_m0_1.txt B seat1 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ub1_m0_1.txt B seat1 one_other_deviates   infosets     10 present     10 missing      0
+CLS ne7 p_ub1_m0_1.txt B seat2 on_path              infosets     38 present     38 missing      0
+CLS ne7 p_ub1_m0_1.txt B seat2 one_other_deviates   infosets     88 present     88 missing      0
+CLS ne7 p_ub1_m0_1.txt B seat2 two_or_more_deviate  infosets      9 present      0 missing      9
+CLS ne7 p_ub1_m0_1.txt P seat0 on_path              infosets     38 present     38 missing      0
+CLS ne7 p_ub1_m0_1.txt P seat0 one_other_deviates   infosets     94 present     94 missing      0
+CLS ne7 p_ub1_m0_1.txt P seat0 own_deviation_only   infosets    121 present    121 missing      0
+CLS ne7 p_ub1_m0_1.txt P seat0 two_or_more_deviate  infosets    152 present      0 missing    152
+CLS ne7 p_ub1_m0_1.txt P seat1 on_path              infosets     64 present     64 missing      0
+CLS ne7 p_ub1_m0_1.txt P seat1 one_other_deviates   infosets    345 present    345 missing      0
+CLS ne7 p_ub1_m0_1.txt P seat1 own_deviation_only   infosets    152 present    152 missing      0
+CLS ne7 p_ub1_m0_1.txt P seat1 two_or_more_deviate  infosets   1005 present      0 missing   1005
+CLS ne7 p_ub1_m0_1.txt P seat2 on_path              infosets     82 present     82 missing      0
+CLS ne7 p_ub1_m0_1.txt P seat2 one_other_deviates   infosets    687 present    687 missing      0
+CLS ne7 p_ub1_m0_1.txt P seat2 own_deviation_only   infosets    165 present    165 missing      0
+CLS ne7 p_ub1_m0_1.txt P seat2 two_or_more_deviate  infosets   3710 present      0 missing   3710
+CLSTOT ne7 p_ub1_m0_1.txt on_path              infosets    272 present    272 missing      0
+CLSTOT ne7 p_ub1_m0_1.txt one_other_deviates   infosets   1224 present   1224 missing      0
+CLSTOT ne7 p_ub1_m0_1.txt own_deviation_only   infosets    438 present    438 missing      0
+CLSTOT ne7 p_ub1_m0_1.txt two_or_more_deviate  infosets   4876 present      0 missing   4876
+CLSEXTRA ne7 p_ub1_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_ub1_m0_1.txt off-path card information sets reached when only the mover deviated: 121 152 165; file's card not a best one there: 0 0 2; no entry: 0 0 0
+RESULT ne7 p_ub2_m0_0.txt deck 2 2 2 1 turnup b2 deals 90 lines 1963 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2400 2400 / 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_ub2_m0_0.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 662 contexts_not_enumerated 0
+BRUTE ne7 p_ub2_m0_0.txt seat1 enumerated_value 2400 dp_value 2400 agree plans_evaluated 630 contexts_not_enumerated 0
+BRUTE ne7 p_ub2_m0_0.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 767 contexts_not_enumerated 0
+CLS ne7 p_ub2_m0_0.txt B seat0 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_ub2_m0_0.txt B seat1 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ub2_m0_0.txt B seat1 one_other_deviates   infosets     10 present     10 missing      0
+CLS ne7 p_ub2_m0_0.txt B seat2 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ub2_m0_0.txt B seat2 one_other_deviates   infosets     88 present     88 missing      0
+CLS ne7 p_ub2_m0_0.txt B seat2 two_or_more_deviate  infosets     12 present      0 missing     12
+CLS ne7 p_ub2_m0_0.txt P seat0 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ub2_m0_0.txt P seat0 one_other_deviates   infosets     98 present     98 missing      0
+CLS ne7 p_ub2_m0_0.txt P seat0 own_deviation_only   infosets    119 present    119 missing      0
+CLS ne7 p_ub2_m0_0.txt P seat0 two_or_more_deviate  infosets    153 present      0 missing    153
+CLS ne7 p_ub2_m0_0.txt P seat1 on_path              infosets     53 present     53 missing      0
+CLS ne7 p_ub2_m0_0.txt P seat1 one_other_deviates   infosets    371 present    371 missing      0
+CLS ne7 p_ub2_m0_0.txt P seat1 own_deviation_only   infosets    164 present    164 missing      0
+CLS ne7 p_ub2_m0_0.txt P seat1 two_or_more_deviate  infosets    978 present      0 missing    978
+CLS ne7 p_ub2_m0_0.txt P seat2 on_path              infosets     82 present     82 missing      0
+CLS ne7 p_ub2_m0_0.txt P seat2 one_other_deviates   infosets    696 present    696 missing      0
+CLS ne7 p_ub2_m0_0.txt P seat2 own_deviation_only   infosets    162 present    162 missing      0
+CLS ne7 p_ub2_m0_0.txt P seat2 two_or_more_deviate  infosets   3704 present      0 missing   3704
+CLSTOT ne7 p_ub2_m0_0.txt on_path              infosets    255 present    255 missing      0
+CLSTOT ne7 p_ub2_m0_0.txt one_other_deviates   infosets   1263 present   1263 missing      0
+CLSTOT ne7 p_ub2_m0_0.txt own_deviation_only   infosets    445 present    445 missing      0
+CLSTOT ne7 p_ub2_m0_0.txt two_or_more_deviate  infosets   4847 present      0 missing   4847
+CLSEXTRA ne7 p_ub2_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_ub2_m0_0.txt off-path card information sets reached when only the mover deviated: 119 164 162; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne7 p_ub2_m0_1.txt deck 2 2 2 1 turnup b2 deals 90 lines 1941 dup 0 conflict 0 bad 0 forced_entries 0 | header 2400 2280 2400 / 90 header_matches | value 2400 2280 2400 | best_response 2400 2280 2400 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne7 p_ub2_m0_1.txt seat0 enumerated_value 2400 dp_value 2400 agree plans_evaluated 562 contexts_not_enumerated 0
+BRUTE ne7 p_ub2_m0_1.txt seat1 enumerated_value 2280 dp_value 2280 agree plans_evaluated 619 contexts_not_enumerated 0
+BRUTE ne7 p_ub2_m0_1.txt seat2 enumerated_value 2400 dp_value 2400 agree plans_evaluated 723 contexts_not_enumerated 0
+CLS ne7 p_ub2_m0_1.txt B seat0 on_path              infosets     15 present     15 missing      0
+CLS ne7 p_ub2_m0_1.txt B seat1 on_path              infosets     35 present     35 missing      0
+CLS ne7 p_ub2_m0_1.txt B seat1 one_other_deviates   infosets     10 present     10 missing      0
+CLS ne7 p_ub2_m0_1.txt B seat2 on_path              infosets     39 present     39 missing      0
+CLS ne7 p_ub2_m0_1.txt B seat2 one_other_deviates   infosets     88 present     88 missing      0
+CLS ne7 p_ub2_m0_1.txt B seat2 two_or_more_deviate  infosets      8 present      0 missing      8
+CLS ne7 p_ub2_m0_1.txt P seat0 on_path              infosets     39 present     39 missing      0
+CLS ne7 p_ub2_m0_1.txt P seat0 one_other_deviates   infosets     96 present     96 missing      0
+CLS ne7 p_ub2_m0_1.txt P seat0 own_deviation_only   infosets    112 present    112 missing      0
+CLS ne7 p_ub2_m0_1.txt P seat0 two_or_more_deviate  infosets    158 present      0 missing    158
+CLS ne7 p_ub2_m0_1.txt P seat1 on_path              infosets     61 present     61 missing      0
+CLS ne7 p_ub2_m0_1.txt P seat1 one_other_deviates   infosets    351 present    351 missing      0
+CLS ne7 p_ub2_m0_1.txt P seat1 own_deviation_only   infosets    160 present    160 missing      0
+CLS ne7 p_ub2_m0_1.txt P seat1 two_or_more_deviate  infosets    994 present      0 missing    994
+CLS ne7 p_ub2_m0_1.txt P seat2 on_path              infosets     84 present     84 missing      0
+CLS ne7 p_ub2_m0_1.txt P seat2 one_other_deviates   infosets    687 present    687 missing      0
+CLS ne7 p_ub2_m0_1.txt P seat2 own_deviation_only   infosets    164 present    164 missing      0
+CLS ne7 p_ub2_m0_1.txt P seat2 two_or_more_deviate  infosets   3709 present      0 missing   3709
+CLSTOT ne7 p_ub2_m0_1.txt on_path              infosets    273 present    273 missing      0
+CLSTOT ne7 p_ub2_m0_1.txt one_other_deviates   infosets   1232 present   1232 missing      0
+CLSTOT ne7 p_ub2_m0_1.txt own_deviation_only   infosets    436 present    436 missing      0
+CLSTOT ne7 p_ub2_m0_1.txt two_or_more_deviate  infosets   4869 present      0 missing   4869
+CLSEXTRA ne7 p_ub2_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne7 p_ub2_m0_1.txt off-path card information sets reached when only the mover deviated: 112 160 164; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne8 p_uJ1_m0_0.txt deck 3 2 1 1 turnup J1 deals 630 lines 4138 dup 0 conflict 0 bad 0 forced_entries 0 | header 12110 13510 15070 / 630 header_matches | value 12110 13510 15070 | best_response 12110 13510 15070 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_uJ1_m0_0.txt seat0 enumerated_value 12110 dp_value 12110 agree plans_evaluated 4740 contexts_not_enumerated 0
+BRUTE ne8 p_uJ1_m0_0.txt seat1 enumerated_value 13510 dp_value 13510 agree plans_evaluated 6800 contexts_not_enumerated 0
+BRUTE ne8 p_uJ1_m0_0.txt seat2 enumerated_value 15070 dp_value 15070 agree plans_evaluated 12644 contexts_not_enumerated 0
+CLS ne8 p_uJ1_m0_0.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_uJ1_m0_0.txt B seat1 on_path              infosets     57 present     57 missing      0
+CLS ne8 p_uJ1_m0_0.txt B seat1 one_other_deviates   infosets      6 present      6 missing      0
+CLS ne8 p_uJ1_m0_0.txt B seat2 on_path              infosets    119 present    119 missing      0
+CLS ne8 p_uJ1_m0_0.txt B seat2 one_other_deviates   infosets     58 present     58 missing      0
+CLS ne8 p_uJ1_m0_0.txt B seat2 two_or_more_deviate  infosets     12 present      0 missing     12
+CLS ne8 p_uJ1_m0_0.txt P seat0 on_path              infosets     95 present     95 missing      0
+CLS ne8 p_uJ1_m0_0.txt P seat0 one_other_deviates   infosets     92 present     92 missing      0
+CLS ne8 p_uJ1_m0_0.txt P seat0 own_deviation_only   infosets    236 present    236 missing      0
+CLS ne8 p_uJ1_m0_0.txt P seat0 two_or_more_deviate  infosets    144 present      0 missing    144
+CLS ne8 p_uJ1_m0_0.txt P seat1 on_path              infosets    167 present    167 missing      0
+CLS ne8 p_uJ1_m0_0.txt P seat1 one_other_deviates   infosets    465 present    465 missing      0
+CLS ne8 p_uJ1_m0_0.txt P seat1 own_deviation_only   infosets    451 present    451 missing      0
+CLS ne8 p_uJ1_m0_0.txt P seat1 two_or_more_deviate  infosets   1104 present      0 missing   1104
+CLS ne8 p_uJ1_m0_0.txt P seat2 on_path              infosets    311 present    311 missing      0
+CLS ne8 p_uJ1_m0_0.txt P seat2 one_other_deviates   infosets   1417 present   1417 missing      0
+CLS ne8 p_uJ1_m0_0.txt P seat2 own_deviation_only   infosets    643 present    643 missing      0
+CLS ne8 p_uJ1_m0_0.txt P seat2 two_or_more_deviate  infosets   6377 present      0 missing   6377
+CLSTOT ne8 p_uJ1_m0_0.txt on_path              infosets    770 present    770 missing      0
+CLSTOT ne8 p_uJ1_m0_0.txt one_other_deviates   infosets   2038 present   2038 missing      0
+CLSTOT ne8 p_uJ1_m0_0.txt own_deviation_only   infosets   1330 present   1330 missing      0
+CLSTOT ne8 p_uJ1_m0_0.txt two_or_more_deviate  infosets   7637 present      0 missing   7637
+CLSEXTRA ne8 p_uJ1_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_uJ1_m0_0.txt off-path card information sets reached when only the mover deviated: 236 451 643; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne8 p_uJ1_m0_1.txt deck 3 2 1 1 turnup J1 deals 630 lines 4158 dup 0 conflict 0 bad 0 forced_entries 0 | header 11570 13260 14780 / 630 header_matches | value 11570 13260 14780 | best_response 11570 13260 14780 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_uJ1_m0_1.txt seat0 enumerated_value 11570 dp_value 11570 agree plans_evaluated 4860 contexts_not_enumerated 0
+BRUTE ne8 p_uJ1_m0_1.txt seat1 enumerated_value 13260 dp_value 13260 agree plans_evaluated 6944 contexts_not_enumerated 0
+BRUTE ne8 p_uJ1_m0_1.txt seat2 enumerated_value 14780 dp_value 14780 agree plans_evaluated 12279 contexts_not_enumerated 0
+CLS ne8 p_uJ1_m0_1.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_uJ1_m0_1.txt B seat1 on_path              infosets     57 present     57 missing      0
+CLS ne8 p_uJ1_m0_1.txt B seat1 one_other_deviates   infosets      6 present      6 missing      0
+CLS ne8 p_uJ1_m0_1.txt B seat2 on_path              infosets    119 present    119 missing      0
+CLS ne8 p_uJ1_m0_1.txt B seat2 one_other_deviates   infosets     58 present     58 missing      0
+CLS ne8 p_uJ1_m0_1.txt B seat2 two_or_more_deviate  infosets     12 present      0 missing     12
+CLS ne8 p_uJ1_m0_1.txt P seat0 on_path              infosets    100 present    100 missing      0
+CLS ne8 p_uJ1_m0_1.txt P seat0 one_other_deviates   infosets     88 present     88 missing      0
+CLS ne8 p_uJ1_m0_1.txt P seat0 own_deviation_only   infosets    237 present    237 missing      0
+CLS ne8 p_uJ1_m0_1.txt P seat0 two_or_more_deviate  infosets    142 present      0 missing    142
+CLS ne8 p_uJ1_m0_1.txt P seat1 on_path              infosets    169 present    169 missing      0
+CLS ne8 p_uJ1_m0_1.txt P seat1 one_other_deviates   infosets    458 present    458 missing      0
+CLS ne8 p_uJ1_m0_1.txt P seat1 own_deviation_only   infosets    405 present    405 missing      0
+CLS ne8 p_uJ1_m0_1.txt P seat1 two_or_more_deviate  infosets   1155 present      0 missing   1155
+CLS ne8 p_uJ1_m0_1.txt P seat2 on_path              infosets    322 present    322 missing      0
+CLS ne8 p_uJ1_m0_1.txt P seat2 one_other_deviates   infosets   1448 present   1448 missing      0
+CLS ne8 p_uJ1_m0_1.txt P seat2 own_deviation_only   infosets    670 present    670 missing      0
+CLS ne8 p_uJ1_m0_1.txt P seat2 two_or_more_deviate  infosets   6308 present      0 missing   6308
+CLSTOT ne8 p_uJ1_m0_1.txt on_path              infosets    788 present    788 missing      0
+CLSTOT ne8 p_uJ1_m0_1.txt one_other_deviates   infosets   2058 present   2058 missing      0
+CLSTOT ne8 p_uJ1_m0_1.txt own_deviation_only   infosets   1312 present   1312 missing      0
+CLSTOT ne8 p_uJ1_m0_1.txt two_or_more_deviate  infosets   7617 present      0 missing   7617
+CLSEXTRA ne8 p_uJ1_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_uJ1_m0_1.txt off-path card information sets reached when only the mover deviated: 237 405 670; file's card not a best one there: 0 1 0; no entry: 0 0 0
+RESULT ne8 p_uW1_m0_0.txt deck 3 2 1 1 turnup W1 deals 630 lines 8117 dup 0 conflict 0 bad 0 forced_entries 0 | header 12270 13140 18890 / 630 header_matches | value 12270 13140 18890 | best_response 12270 13140 18890 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_uW1_m0_0.txt seat0 enumerated_value 12270 dp_value 12270 agree plans_evaluated 3138 contexts_not_enumerated 0
+BRUTE ne8 p_uW1_m0_0.txt seat1 enumerated_value 13140 dp_value 13140 agree plans_evaluated 4633 contexts_not_enumerated 0
+BRUTE ne8 p_uW1_m0_0.txt seat2 enumerated_value 18890 dp_value 18890 agree plans_evaluated 138354 contexts_not_enumerated 0
+CLS ne8 p_uW1_m0_0.txt T seat2 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_uW1_m0_0.txt B seat0 on_path              infosets     60 present     60 missing      0
+CLS ne8 p_uW1_m0_0.txt B seat0 one_other_deviates   infosets      3 present      3 missing      0
+CLS ne8 p_uW1_m0_0.txt B seat1 on_path              infosets    117 present    117 missing      0
+CLS ne8 p_uW1_m0_0.txt B seat1 one_other_deviates   infosets     68 present     68 missing      0
+CLS ne8 p_uW1_m0_0.txt B seat1 two_or_more_deviate  infosets      4 present      0 missing      4
+CLS ne8 p_uW1_m0_0.txt B seat2 on_path              infosets     71 present     71 missing      0
+CLS ne8 p_uW1_m0_0.txt B seat2 one_other_deviates   infosets     94 present     94 missing      0
+CLS ne8 p_uW1_m0_0.txt B seat2 own_deviation_only   infosets    233 present    233 missing      0
+CLS ne8 p_uW1_m0_0.txt B seat2 two_or_more_deviate  infosets    169 present      0 missing    169
+CLS ne8 p_uW1_m0_0.txt P seat0 on_path              infosets    157 present    157 missing      0
+CLS ne8 p_uW1_m0_0.txt P seat0 one_other_deviates   infosets    369 present    369 missing      0
+CLS ne8 p_uW1_m0_0.txt P seat0 own_deviation_only   infosets    417 present    417 missing      0
+CLS ne8 p_uW1_m0_0.txt P seat0 two_or_more_deviate  infosets    758 present      0 missing    758
+CLS ne8 p_uW1_m0_0.txt P seat1 on_path              infosets    283 present    283 missing      0
+CLS ne8 p_uW1_m0_0.txt P seat1 one_other_deviates   infosets   1287 present   1287 missing      0
+CLS ne8 p_uW1_m0_0.txt P seat1 own_deviation_only   infosets    689 present    689 missing      0
+CLS ne8 p_uW1_m0_0.txt P seat1 two_or_more_deviate  infosets   4302 present      0 missing   4302
+CLS ne8 p_uW1_m0_0.txt P seat2 on_path              infosets    310 present    310 missing      0
+CLS ne8 p_uW1_m0_0.txt P seat2 one_other_deviates   infosets   1288 present   1288 missing      0
+CLS ne8 p_uW1_m0_0.txt P seat2 own_deviation_only   infosets   2650 present   2650 missing      0
+CLS ne8 p_uW1_m0_0.txt P seat2 two_or_more_deviate  infosets  20052 present      0 missing  20052
+CLSTOT ne8 p_uW1_m0_0.txt on_path              infosets   1019 present   1019 missing      0
+CLSTOT ne8 p_uW1_m0_0.txt one_other_deviates   infosets   3109 present   3109 missing      0
+CLSTOT ne8 p_uW1_m0_0.txt own_deviation_only   infosets   3989 present   3989 missing      0
+CLSTOT ne8 p_uW1_m0_0.txt two_or_more_deviate  infosets  25285 present      0 missing  25285
+CLSEXTRA ne8 p_uW1_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_uW1_m0_0.txt off-path card information sets reached when only the mover deviated: 417 689 2650; file's card not a best one there: 0 0 1; no entry: 0 0 0
+RESULT ne8 p_uW1_m0_1.txt deck 3 2 1 1 turnup W1 deals 630 lines 8017 dup 0 conflict 0 bad 0 forced_entries 0 | header 12100 12980 18890 / 630 header_matches | value 12100 12980 18890 | best_response 12100 12980 18890 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_uW1_m0_1.txt seat0 enumerated_value 12100 dp_value 12100 agree plans_evaluated 3996 contexts_not_enumerated 0
+BRUTE ne8 p_uW1_m0_1.txt seat1 enumerated_value 12980 dp_value 12980 agree plans_evaluated 3690 contexts_not_enumerated 0
+BRUTE ne8 p_uW1_m0_1.txt seat2 enumerated_value 18890 dp_value 18890 agree plans_evaluated 129674 contexts_not_enumerated 0
+CLS ne8 p_uW1_m0_1.txt T seat2 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_uW1_m0_1.txt B seat0 on_path              infosets     61 present     61 missing      0
+CLS ne8 p_uW1_m0_1.txt B seat0 one_other_deviates   infosets      2 present      2 missing      0
+CLS ne8 p_uW1_m0_1.txt B seat1 on_path              infosets    135 present    135 missing      0
+CLS ne8 p_uW1_m0_1.txt B seat1 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne8 p_uW1_m0_1.txt B seat1 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne8 p_uW1_m0_1.txt B seat2 on_path              infosets     88 present     88 missing      0
+CLS ne8 p_uW1_m0_1.txt B seat2 one_other_deviates   infosets     83 present     83 missing      0
+CLS ne8 p_uW1_m0_1.txt B seat2 own_deviation_only   infosets    240 present    240 missing      0
+CLS ne8 p_uW1_m0_1.txt B seat2 two_or_more_deviate  infosets    156 present      0 missing    156
+CLS ne8 p_uW1_m0_1.txt P seat0 on_path              infosets    178 present    178 missing      0
+CLS ne8 p_uW1_m0_1.txt P seat0 one_other_deviates   infosets    341 present    341 missing      0
+CLS ne8 p_uW1_m0_1.txt P seat0 own_deviation_only   infosets    415 present    415 missing      0
+CLS ne8 p_uW1_m0_1.txt P seat0 two_or_more_deviate  infosets    767 present      0 missing    767
+CLS ne8 p_uW1_m0_1.txt P seat1 on_path              infosets    288 present    288 missing      0
+CLS ne8 p_uW1_m0_1.txt P seat1 one_other_deviates   infosets   1245 present   1245 missing      0
+CLS ne8 p_uW1_m0_1.txt P seat1 own_deviation_only   infosets    643 present    643 missing      0
+CLS ne8 p_uW1_m0_1.txt P seat1 two_or_more_deviate  infosets   4385 present      0 missing   4385
+CLS ne8 p_uW1_m0_1.txt P seat2 on_path              infosets    318 present    318 missing      0
+CLS ne8 p_uW1_m0_1.txt P seat2 one_other_deviates   infosets   1262 present   1262 missing      0
+CLS ne8 p_uW1_m0_1.txt P seat2 own_deviation_only   infosets   2645 present   2645 missing      0
+CLS ne8 p_uW1_m0_1.txt P seat2 two_or_more_deviate  infosets  20075 present      0 missing  20075
+CLSTOT ne8 p_uW1_m0_1.txt on_path              infosets   1089 present   1089 missing      0
+CLSTOT ne8 p_uW1_m0_1.txt one_other_deviates   infosets   2985 present   2985 missing      0
+CLSTOT ne8 p_uW1_m0_1.txt own_deviation_only   infosets   3943 present   3943 missing      0
+CLSTOT ne8 p_uW1_m0_1.txt two_or_more_deviate  infosets  25385 present      0 missing  25385
+CLSEXTRA ne8 p_uW1_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_uW1_m0_1.txt off-path card information sets reached when only the mover deviated: 415 643 2645; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne8 p_ua1_m0_0.txt deck 3 2 1 1 turnup a1 deals 630 lines 4677 dup 0 conflict 0 bad 0 forced_entries 0 | header 13140 14560 16250 / 630 header_matches | value 13140 14560 16250 | best_response 13140 14560 16250 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_ua1_m0_0.txt seat0 enumerated_value 13140 dp_value 13140 agree plans_evaluated 4218 contexts_not_enumerated 0
+BRUTE ne8 p_ua1_m0_0.txt seat1 enumerated_value 14560 dp_value 14560 agree plans_evaluated 22022 contexts_not_enumerated 0
+BRUTE ne8 p_ua1_m0_0.txt seat2 enumerated_value 16250 dp_value 16250 agree plans_evaluated 39915 contexts_not_enumerated 0
+CLS ne8 p_ua1_m0_0.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_ua1_m0_0.txt B seat1 on_path              infosets     52 present     52 missing      0
+CLS ne8 p_ua1_m0_0.txt B seat1 one_other_deviates   infosets     11 present     11 missing      0
+CLS ne8 p_ua1_m0_0.txt B seat2 on_path              infosets     92 present     92 missing      0
+CLS ne8 p_ua1_m0_0.txt B seat2 one_other_deviates   infosets     85 present     85 missing      0
+CLS ne8 p_ua1_m0_0.txt B seat2 two_or_more_deviate  infosets     12 present      0 missing     12
+CLS ne8 p_ua1_m0_0.txt P seat0 on_path              infosets     89 present     89 missing      0
+CLS ne8 p_ua1_m0_0.txt P seat0 one_other_deviates   infosets     98 present     98 missing      0
+CLS ne8 p_ua1_m0_0.txt P seat0 own_deviation_only   infosets    230 present    230 missing      0
+CLS ne8 p_ua1_m0_0.txt P seat0 two_or_more_deviate  infosets    150 present      0 missing    150
+CLS ne8 p_ua1_m0_0.txt P seat1 on_path              infosets    187 present    187 missing      0
+CLS ne8 p_ua1_m0_0.txt P seat1 one_other_deviates   infosets    538 present    538 missing      0
+CLS ne8 p_ua1_m0_0.txt P seat1 own_deviation_only   infosets    516 present    516 missing      0
+CLS ne8 p_ua1_m0_0.txt P seat1 two_or_more_deviate  infosets   1270 present      0 missing   1270
+CLS ne8 p_ua1_m0_0.txt P seat2 on_path              infosets    368 present    368 missing      0
+CLS ne8 p_ua1_m0_0.txt P seat2 one_other_deviates   infosets   1602 present   1602 missing      0
+CLS ne8 p_ua1_m0_0.txt P seat2 own_deviation_only   infosets    788 present    788 missing      0
+CLS ne8 p_ua1_m0_0.txt P seat2 two_or_more_deviate  infosets   6962 present      0 missing   6962
+CLSTOT ne8 p_ua1_m0_0.txt on_path              infosets    809 present    809 missing      0
+CLSTOT ne8 p_ua1_m0_0.txt one_other_deviates   infosets   2334 present   2334 missing      0
+CLSTOT ne8 p_ua1_m0_0.txt own_deviation_only   infosets   1534 present   1534 missing      0
+CLSTOT ne8 p_ua1_m0_0.txt two_or_more_deviate  infosets   8394 present      0 missing   8394
+CLSEXTRA ne8 p_ua1_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_ua1_m0_0.txt off-path card information sets reached when only the mover deviated: 230 516 788; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne8 p_ua1_m0_1.txt deck 3 2 1 1 turnup a1 deals 630 lines 4645 dup 0 conflict 0 bad 0 forced_entries 0 | header 13380 14340 16220 / 630 header_matches | value 13380 14340 16220 | best_response 13380 14340 16220 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_ua1_m0_1.txt seat0 enumerated_value 13380 dp_value 13380 agree plans_evaluated 4830 contexts_not_enumerated 0
+BRUTE ne8 p_ua1_m0_1.txt seat1 enumerated_value 14340 dp_value 14340 agree plans_evaluated 28140 contexts_not_enumerated 0
+BRUTE ne8 p_ua1_m0_1.txt seat2 enumerated_value 16220 dp_value 16220 agree plans_evaluated 65175 contexts_not_enumerated 0
+CLS ne8 p_ua1_m0_1.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_ua1_m0_1.txt B seat1 on_path              infosets     52 present     52 missing      0
+CLS ne8 p_ua1_m0_1.txt B seat1 one_other_deviates   infosets     11 present     11 missing      0
+CLS ne8 p_ua1_m0_1.txt B seat2 on_path              infosets     92 present     92 missing      0
+CLS ne8 p_ua1_m0_1.txt B seat2 one_other_deviates   infosets     85 present     85 missing      0
+CLS ne8 p_ua1_m0_1.txt B seat2 two_or_more_deviate  infosets     12 present      0 missing     12
+CLS ne8 p_ua1_m0_1.txt P seat0 on_path              infosets     83 present     83 missing      0
+CLS ne8 p_ua1_m0_1.txt P seat0 one_other_deviates   infosets    104 present    104 missing      0
+CLS ne8 p_ua1_m0_1.txt P seat0 own_deviation_only   infosets    233 present    233 missing      0
+CLS ne8 p_ua1_m0_1.txt P seat0 two_or_more_deviate  infosets    147 present      0 missing    147
+CLS ne8 p_ua1_m0_1.txt P seat1 on_path              infosets    178 present    178 missing      0
+CLS ne8 p_ua1_m0_1.txt P seat1 one_other_deviates   infosets    555 present    555 missing      0
+CLS ne8 p_ua1_m0_1.txt P seat1 own_deviation_only   infosets    521 present    521 missing      0
+CLS ne8 p_ua1_m0_1.txt P seat1 two_or_more_deviate  infosets   1257 present      0 missing   1257
+CLS ne8 p_ua1_m0_1.txt P seat2 on_path              infosets    345 present    345 missing      0
+CLS ne8 p_ua1_m0_1.txt P seat2 one_other_deviates   infosets   1599 present   1599 missing      0
+CLS ne8 p_ua1_m0_1.txt P seat2 own_deviation_only   infosets    766 present    766 missing      0
+CLS ne8 p_ua1_m0_1.txt P seat2 two_or_more_deviate  infosets   7010 present      0 missing   7010
+CLSTOT ne8 p_ua1_m0_1.txt on_path              infosets    771 present    771 missing      0
+CLSTOT ne8 p_ua1_m0_1.txt one_other_deviates   infosets   2354 present   2354 missing      0
+CLSTOT ne8 p_ua1_m0_1.txt own_deviation_only   infosets   1520 present   1520 missing      0
+CLSTOT ne8 p_ua1_m0_1.txt two_or_more_deviate  infosets   8426 present      0 missing   8426
+CLSEXTRA ne8 p_ua1_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_ua1_m0_1.txt off-path card information sets reached when only the mover deviated: 233 521 766; file's card not a best one there: 0 1 0; no entry: 0 0 0
+RESULT ne8 p_ua2_m0_0.txt deck 3 2 1 1 turnup a2 deals 630 lines 4646 dup 0 conflict 0 bad 0 forced_entries 0 | header 13230 14230 16020 / 630 header_matches | value 13230 14230 16020 | best_response 13230 14230 16020 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_ua2_m0_0.txt seat0 enumerated_value 13230 dp_value 13230 agree plans_evaluated 2514 contexts_not_enumerated 0
+BRUTE ne8 p_ua2_m0_0.txt seat1 enumerated_value 14230 dp_value 14230 agree plans_evaluated 14208 contexts_not_enumerated 0
+BRUTE ne8 p_ua2_m0_0.txt seat2 enumerated_value 16020 dp_value 16020 agree plans_evaluated 38038 contexts_not_enumerated 0
+CLS ne8 p_ua2_m0_0.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_ua2_m0_0.txt B seat1 on_path              infosets     57 present     57 missing      0
+CLS ne8 p_ua2_m0_0.txt B seat1 one_other_deviates   infosets      6 present      6 missing      0
+CLS ne8 p_ua2_m0_0.txt B seat2 on_path              infosets    108 present    108 missing      0
+CLS ne8 p_ua2_m0_0.txt B seat2 one_other_deviates   infosets     74 present     74 missing      0
+CLS ne8 p_ua2_m0_0.txt B seat2 two_or_more_deviate  infosets      7 present      0 missing      7
+CLS ne8 p_ua2_m0_0.txt P seat0 on_path              infosets     95 present     95 missing      0
+CLS ne8 p_ua2_m0_0.txt P seat0 one_other_deviates   infosets     89 present     89 missing      0
+CLS ne8 p_ua2_m0_0.txt P seat0 own_deviation_only   infosets    208 present    208 missing      0
+CLS ne8 p_ua2_m0_0.txt P seat0 two_or_more_deviate  infosets    175 present      0 missing    175
+CLS ne8 p_ua2_m0_0.txt P seat1 on_path              infosets    188 present    188 missing      0
+CLS ne8 p_ua2_m0_0.txt P seat1 one_other_deviates   infosets    528 present    528 missing      0
+CLS ne8 p_ua2_m0_0.txt P seat1 own_deviation_only   infosets    525 present    525 missing      0
+CLS ne8 p_ua2_m0_0.txt P seat1 two_or_more_deviate  infosets   1270 present      0 missing   1270
+CLS ne8 p_ua2_m0_0.txt P seat2 on_path              infosets    359 present    359 missing      0
+CLS ne8 p_ua2_m0_0.txt P seat2 one_other_deviates   infosets   1608 present   1608 missing      0
+CLS ne8 p_ua2_m0_0.txt P seat2 own_deviation_only   infosets    780 present    780 missing      0
+CLS ne8 p_ua2_m0_0.txt P seat2 two_or_more_deviate  infosets   6973 present      0 missing   6973
+CLSTOT ne8 p_ua2_m0_0.txt on_path              infosets    828 present    828 missing      0
+CLSTOT ne8 p_ua2_m0_0.txt one_other_deviates   infosets   2305 present   2305 missing      0
+CLSTOT ne8 p_ua2_m0_0.txt own_deviation_only   infosets   1513 present   1513 missing      0
+CLSTOT ne8 p_ua2_m0_0.txt two_or_more_deviate  infosets   8425 present      0 missing   8425
+CLSEXTRA ne8 p_ua2_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_ua2_m0_0.txt off-path card information sets reached when only the mover deviated: 208 525 780; file's card not a best one there: 0 0 2; no entry: 0 0 0
+RESULT ne8 p_ua2_m0_1.txt deck 3 2 1 1 turnup a2 deals 630 lines 4729 dup 0 conflict 0 bad 0 forced_entries 0 | header 13170 14620 15970 / 630 header_matches | value 13170 14620 15970 | best_response 13170 14620 15970 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_ua2_m0_1.txt seat0 enumerated_value 13170 dp_value 13170 agree plans_evaluated 4238 contexts_not_enumerated 0
+BRUTE ne8 p_ua2_m0_1.txt seat1 enumerated_value 14620 dp_value 14620 agree plans_evaluated 21350 contexts_not_enumerated 0
+BRUTE ne8 p_ua2_m0_1.txt seat2 enumerated_value 15970 dp_value 15970 agree plans_evaluated 39865 contexts_not_enumerated 0
+CLS ne8 p_ua2_m0_1.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_ua2_m0_1.txt B seat1 on_path              infosets     52 present     52 missing      0
+CLS ne8 p_ua2_m0_1.txt B seat1 one_other_deviates   infosets     11 present     11 missing      0
+CLS ne8 p_ua2_m0_1.txt B seat2 on_path              infosets     92 present     92 missing      0
+CLS ne8 p_ua2_m0_1.txt B seat2 one_other_deviates   infosets     89 present     89 missing      0
+CLS ne8 p_ua2_m0_1.txt B seat2 two_or_more_deviate  infosets      8 present      0 missing      8
+CLS ne8 p_ua2_m0_1.txt P seat0 on_path              infosets     85 present     85 missing      0
+CLS ne8 p_ua2_m0_1.txt P seat0 one_other_deviates   infosets    102 present    102 missing      0
+CLS ne8 p_ua2_m0_1.txt P seat0 own_deviation_only   infosets    244 present    244 missing      0
+CLS ne8 p_ua2_m0_1.txt P seat0 two_or_more_deviate  infosets    136 present      0 missing    136
+CLS ne8 p_ua2_m0_1.txt P seat1 on_path              infosets    180 present    180 missing      0
+CLS ne8 p_ua2_m0_1.txt P seat1 one_other_deviates   infosets    547 present    547 missing      0
+CLS ne8 p_ua2_m0_1.txt P seat1 own_deviation_only   infosets    535 present    535 missing      0
+CLS ne8 p_ua2_m0_1.txt P seat1 two_or_more_deviate  infosets   1249 present      0 missing   1249
+CLS ne8 p_ua2_m0_1.txt P seat2 on_path              infosets    349 present    349 missing      0
+CLS ne8 p_ua2_m0_1.txt P seat2 one_other_deviates   infosets   1627 present   1627 missing      0
+CLS ne8 p_ua2_m0_1.txt P seat2 own_deviation_only   infosets    795 present    795 missing      0
+CLS ne8 p_ua2_m0_1.txt P seat2 two_or_more_deviate  infosets   6949 present      0 missing   6949
+CLSTOT ne8 p_ua2_m0_1.txt on_path              infosets    779 present    779 missing      0
+CLSTOT ne8 p_ua2_m0_1.txt one_other_deviates   infosets   2376 present   2376 missing      0
+CLSTOT ne8 p_ua2_m0_1.txt own_deviation_only   infosets   1574 present   1574 missing      0
+CLSTOT ne8 p_ua2_m0_1.txt two_or_more_deviate  infosets   8342 present      0 missing   8342
+CLSEXTRA ne8 p_ua2_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_ua2_m0_1.txt off-path card information sets reached when only the mover deviated: 244 535 795; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne8 p_ub1_m0_0.txt deck 3 2 1 1 turnup b1 deals 630 lines 4757 dup 0 conflict 0 bad 0 forced_entries 0 | header 13260 14540 16080 / 630 header_matches | value 13260 14540 16080 | best_response 13260 14540 16080 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_ub1_m0_0.txt seat0 enumerated_value 13260 dp_value 13260 agree plans_evaluated 5466 contexts_not_enumerated 0
+BRUTE ne8 p_ub1_m0_0.txt seat1 enumerated_value 14540 dp_value 14540 agree plans_evaluated 23274 contexts_not_enumerated 0
+BRUTE ne8 p_ub1_m0_0.txt seat2 enumerated_value 16080 dp_value 16080 agree plans_evaluated 54840 contexts_not_enumerated 0
+CLS ne8 p_ub1_m0_0.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_ub1_m0_0.txt B seat1 on_path              infosets     52 present     52 missing      0
+CLS ne8 p_ub1_m0_0.txt B seat1 one_other_deviates   infosets     11 present     11 missing      0
+CLS ne8 p_ub1_m0_0.txt B seat2 on_path              infosets     92 present     92 missing      0
+CLS ne8 p_ub1_m0_0.txt B seat2 one_other_deviates   infosets     90 present     90 missing      0
+CLS ne8 p_ub1_m0_0.txt B seat2 two_or_more_deviate  infosets      7 present      0 missing      7
+CLS ne8 p_ub1_m0_0.txt P seat0 on_path              infosets     89 present     89 missing      0
+CLS ne8 p_ub1_m0_0.txt P seat0 one_other_deviates   infosets     99 present     99 missing      0
+CLS ne8 p_ub1_m0_0.txt P seat0 own_deviation_only   infosets    248 present    248 missing      0
+CLS ne8 p_ub1_m0_0.txt P seat0 two_or_more_deviate  infosets    131 present      0 missing    131
+CLS ne8 p_ub1_m0_0.txt P seat1 on_path              infosets    201 present    201 missing      0
+CLS ne8 p_ub1_m0_0.txt P seat1 one_other_deviates   infosets    535 present    535 missing      0
+CLS ne8 p_ub1_m0_0.txt P seat1 own_deviation_only   infosets    541 present    541 missing      0
+CLS ne8 p_ub1_m0_0.txt P seat1 two_or_more_deviate  infosets   1234 present      0 missing   1234
+CLS ne8 p_ub1_m0_0.txt P seat2 on_path              infosets    395 present    395 missing      0
+CLS ne8 p_ub1_m0_0.txt P seat2 one_other_deviates   infosets   1611 present   1611 missing      0
+CLS ne8 p_ub1_m0_0.txt P seat2 own_deviation_only   infosets    772 present    772 missing      0
+CLS ne8 p_ub1_m0_0.txt P seat2 two_or_more_deviate  infosets   6942 present      0 missing   6942
+CLSTOT ne8 p_ub1_m0_0.txt on_path              infosets    850 present    850 missing      0
+CLSTOT ne8 p_ub1_m0_0.txt one_other_deviates   infosets   2346 present   2346 missing      0
+CLSTOT ne8 p_ub1_m0_0.txt own_deviation_only   infosets   1561 present   1561 missing      0
+CLSTOT ne8 p_ub1_m0_0.txt two_or_more_deviate  infosets   8314 present      0 missing   8314
+CLSEXTRA ne8 p_ub1_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_ub1_m0_0.txt off-path card information sets reached when only the mover deviated: 248 541 772; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne8 p_ub1_m0_1.txt deck 3 2 1 1 turnup b1 deals 630 lines 4760 dup 0 conflict 0 bad 0 forced_entries 0 | header 13280 14370 16090 / 630 header_matches | value 13280 14370 16090 | best_response 13280 14370 16090 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_ub1_m0_1.txt seat0 enumerated_value 13280 dp_value 13280 agree plans_evaluated 4810 contexts_not_enumerated 0
+BRUTE ne8 p_ub1_m0_1.txt seat1 enumerated_value 14370 dp_value 14370 agree plans_evaluated 28080 contexts_not_enumerated 0
+BRUTE ne8 p_ub1_m0_1.txt seat2 enumerated_value 16090 dp_value 16090 agree plans_evaluated 47106 contexts_not_enumerated 0
+CLS ne8 p_ub1_m0_1.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_ub1_m0_1.txt B seat1 on_path              infosets     52 present     52 missing      0
+CLS ne8 p_ub1_m0_1.txt B seat1 one_other_deviates   infosets     11 present     11 missing      0
+CLS ne8 p_ub1_m0_1.txt B seat2 on_path              infosets     92 present     92 missing      0
+CLS ne8 p_ub1_m0_1.txt B seat2 one_other_deviates   infosets     90 present     90 missing      0
+CLS ne8 p_ub1_m0_1.txt B seat2 two_or_more_deviate  infosets      7 present      0 missing      7
+CLS ne8 p_ub1_m0_1.txt P seat0 on_path              infosets     91 present     91 missing      0
+CLS ne8 p_ub1_m0_1.txt P seat0 one_other_deviates   infosets     95 present     95 missing      0
+CLS ne8 p_ub1_m0_1.txt P seat0 own_deviation_only   infosets    252 present    252 missing      0
+CLS ne8 p_ub1_m0_1.txt P seat0 two_or_more_deviate  infosets    129 present      0 missing    129
+CLS ne8 p_ub1_m0_1.txt P seat1 on_path              infosets    201 present    201 missing      0
+CLS ne8 p_ub1_m0_1.txt P seat1 one_other_deviates   infosets    538 present    538 missing      0
+CLS ne8 p_ub1_m0_1.txt P seat1 own_deviation_only   infosets    535 present    535 missing      0
+CLS ne8 p_ub1_m0_1.txt P seat1 two_or_more_deviate  infosets   1237 present      0 missing   1237
+CLS ne8 p_ub1_m0_1.txt P seat2 on_path              infosets    374 present    374 missing      0
+CLS ne8 p_ub1_m0_1.txt P seat2 one_other_deviates   infosets   1624 present   1624 missing      0
+CLS ne8 p_ub1_m0_1.txt P seat2 own_deviation_only   infosets    784 present    784 missing      0
+CLS ne8 p_ub1_m0_1.txt P seat2 two_or_more_deviate  infosets   6938 present      0 missing   6938
+CLSTOT ne8 p_ub1_m0_1.txt on_path              infosets    831 present    831 missing      0
+CLSTOT ne8 p_ub1_m0_1.txt one_other_deviates   infosets   2358 present   2358 missing      0
+CLSTOT ne8 p_ub1_m0_1.txt own_deviation_only   infosets   1571 present   1571 missing      0
+CLSTOT ne8 p_ub1_m0_1.txt two_or_more_deviate  infosets   8311 present      0 missing   8311
+CLSEXTRA ne8 p_ub1_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_ub1_m0_1.txt off-path card information sets reached when only the mover deviated: 252 535 784; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne8 p_ub2_m0_0.txt deck 3 2 1 1 turnup b2 deals 630 lines 4714 dup 0 conflict 0 bad 0 forced_entries 0 | header 13490 14780 16230 / 630 header_matches | value 13490 14780 16230 | best_response 13490 14780 16230 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_ub2_m0_0.txt seat0 enumerated_value 13490 dp_value 13490 agree plans_evaluated 3178 contexts_not_enumerated 0
+BRUTE ne8 p_ub2_m0_0.txt seat1 enumerated_value 14780 dp_value 14780 agree plans_evaluated 29530 contexts_not_enumerated 0
+BRUTE ne8 p_ub2_m0_0.txt seat2 enumerated_value 16230 dp_value 16230 agree plans_evaluated 148051 contexts_not_enumerated 0
+CLS ne8 p_ub2_m0_0.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_ub2_m0_0.txt B seat1 on_path              infosets     52 present     52 missing      0
+CLS ne8 p_ub2_m0_0.txt B seat1 one_other_deviates   infosets     11 present     11 missing      0
+CLS ne8 p_ub2_m0_0.txt B seat2 on_path              infosets     97 present     97 missing      0
+CLS ne8 p_ub2_m0_0.txt B seat2 one_other_deviates   infosets     80 present     80 missing      0
+CLS ne8 p_ub2_m0_0.txt B seat2 two_or_more_deviate  infosets     12 present      0 missing     12
+CLS ne8 p_ub2_m0_0.txt P seat0 on_path              infosets     96 present     96 missing      0
+CLS ne8 p_ub2_m0_0.txt P seat0 one_other_deviates   infosets     92 present     92 missing      0
+CLS ne8 p_ub2_m0_0.txt P seat0 own_deviation_only   infosets    226 present    226 missing      0
+CLS ne8 p_ub2_m0_0.txt P seat0 two_or_more_deviate  infosets    153 present      0 missing    153
+CLS ne8 p_ub2_m0_0.txt P seat1 on_path              infosets    178 present    178 missing      0
+CLS ne8 p_ub2_m0_0.txt P seat1 one_other_deviates   infosets    555 present    555 missing      0
+CLS ne8 p_ub2_m0_0.txt P seat1 own_deviation_only   infosets    520 present    520 missing      0
+CLS ne8 p_ub2_m0_0.txt P seat1 two_or_more_deviate  infosets   1258 present      0 missing   1258
+CLS ne8 p_ub2_m0_0.txt P seat2 on_path              infosets    373 present    373 missing      0
+CLS ne8 p_ub2_m0_0.txt P seat2 one_other_deviates   infosets   1620 present   1620 missing      0
+CLS ne8 p_ub2_m0_0.txt P seat2 own_deviation_only   infosets    793 present    793 missing      0
+CLS ne8 p_ub2_m0_0.txt P seat2 two_or_more_deviate  infosets   6934 present      0 missing   6934
+CLSTOT ne8 p_ub2_m0_0.txt on_path              infosets    817 present    817 missing      0
+CLSTOT ne8 p_ub2_m0_0.txt one_other_deviates   infosets   2358 present   2358 missing      0
+CLSTOT ne8 p_ub2_m0_0.txt own_deviation_only   infosets   1539 present   1539 missing      0
+CLSTOT ne8 p_ub2_m0_0.txt two_or_more_deviate  infosets   8357 present      0 missing   8357
+CLSEXTRA ne8 p_ub2_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_ub2_m0_0.txt off-path card information sets reached when only the mover deviated: 226 520 793; file's card not a best one there: 0 0 3; no entry: 0 0 0
+RESULT ne8 p_ub2_m0_1.txt deck 3 2 1 1 turnup b2 deals 630 lines 4654 dup 0 conflict 0 bad 0 forced_entries 0 | header 13360 14480 16150 / 630 header_matches | value 13360 14480 16150 | best_response 13360 14480 16150 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_ub2_m0_1.txt seat0 enumerated_value 13360 dp_value 13360 agree plans_evaluated 2222 contexts_not_enumerated 0
+BRUTE ne8 p_ub2_m0_1.txt seat1 enumerated_value 14480 dp_value 14480 agree plans_evaluated 20343 contexts_not_enumerated 0
+BRUTE ne8 p_ub2_m0_1.txt seat2 enumerated_value 16150 dp_value 16150 agree plans_evaluated 40363 contexts_not_enumerated 0
+CLS ne8 p_ub2_m0_1.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_ub2_m0_1.txt B seat1 on_path              infosets     52 present     52 missing      0
+CLS ne8 p_ub2_m0_1.txt B seat1 one_other_deviates   infosets     11 present     11 missing      0
+CLS ne8 p_ub2_m0_1.txt B seat2 on_path              infosets     92 present     92 missing      0
+CLS ne8 p_ub2_m0_1.txt B seat2 one_other_deviates   infosets     85 present     85 missing      0
+CLS ne8 p_ub2_m0_1.txt B seat2 two_or_more_deviate  infosets     12 present      0 missing     12
+CLS ne8 p_ub2_m0_1.txt P seat0 on_path              infosets     83 present     83 missing      0
+CLS ne8 p_ub2_m0_1.txt P seat0 one_other_deviates   infosets    104 present    104 missing      0
+CLS ne8 p_ub2_m0_1.txt P seat0 own_deviation_only   infosets    215 present    215 missing      0
+CLS ne8 p_ub2_m0_1.txt P seat0 two_or_more_deviate  infosets    165 present      0 missing    165
+CLS ne8 p_ub2_m0_1.txt P seat1 on_path              infosets    183 present    183 missing      0
+CLS ne8 p_ub2_m0_1.txt P seat1 one_other_deviates   infosets    548 present    548 missing      0
+CLS ne8 p_ub2_m0_1.txt P seat1 own_deviation_only   infosets    509 present    509 missing      0
+CLS ne8 p_ub2_m0_1.txt P seat1 two_or_more_deviate  infosets   1271 present      0 missing   1271
+CLS ne8 p_ub2_m0_1.txt P seat2 on_path              infosets    372 present    372 missing      0
+CLS ne8 p_ub2_m0_1.txt P seat2 one_other_deviates   infosets   1593 present   1593 missing      0
+CLS ne8 p_ub2_m0_1.txt P seat2 own_deviation_only   infosets    786 present    786 missing      0
+CLS ne8 p_ub2_m0_1.txt P seat2 two_or_more_deviate  infosets   6969 present      0 missing   6969
+CLSTOT ne8 p_ub2_m0_1.txt on_path              infosets    803 present    803 missing      0
+CLSTOT ne8 p_ub2_m0_1.txt one_other_deviates   infosets   2341 present   2341 missing      0
+CLSTOT ne8 p_ub2_m0_1.txt own_deviation_only   infosets   1510 present   1510 missing      0
+CLSTOT ne8 p_ub2_m0_1.txt two_or_more_deviate  infosets   8417 present      0 missing   8417
+CLSEXTRA ne8 p_ub2_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_ub2_m0_1.txt off-path card information sets reached when only the mover deviated: 215 509 786; file's card not a best one there: 1 3 0; no entry: 0 0 0
+RESULT ne8 p_uc1_m0_0.txt deck 3 2 1 1 turnup c1 deals 630 lines 4647 dup 0 conflict 0 bad 0 forced_entries 0 | header 13280 14650 16130 / 630 header_matches | value 13280 14650 16130 | best_response 13280 14650 16130 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_uc1_m0_0.txt seat0 enumerated_value 13280 dp_value 13280 agree plans_evaluated 4234 contexts_not_enumerated 0
+BRUTE ne8 p_uc1_m0_0.txt seat1 enumerated_value 14650 dp_value 14650 agree plans_evaluated 18892 contexts_not_enumerated 0
+BRUTE ne8 p_uc1_m0_0.txt seat2 enumerated_value 16130 dp_value 16130 agree plans_evaluated 40536 contexts_not_enumerated 0
+CLS ne8 p_uc1_m0_0.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_uc1_m0_0.txt B seat1 on_path              infosets     52 present     52 missing      0
+CLS ne8 p_uc1_m0_0.txt B seat1 one_other_deviates   infosets     11 present     11 missing      0
+CLS ne8 p_uc1_m0_0.txt B seat2 on_path              infosets     97 present     97 missing      0
+CLS ne8 p_uc1_m0_0.txt B seat2 one_other_deviates   infosets     83 present     83 missing      0
+CLS ne8 p_uc1_m0_0.txt B seat2 two_or_more_deviate  infosets      9 present      0 missing      9
+CLS ne8 p_uc1_m0_0.txt P seat0 on_path              infosets     98 present     98 missing      0
+CLS ne8 p_uc1_m0_0.txt P seat0 one_other_deviates   infosets     88 present     88 missing      0
+CLS ne8 p_uc1_m0_0.txt P seat0 own_deviation_only   infosets    242 present    242 missing      0
+CLS ne8 p_uc1_m0_0.txt P seat0 two_or_more_deviate  infosets    139 present      0 missing    139
+CLS ne8 p_uc1_m0_0.txt P seat1 on_path              infosets    184 present    184 missing      0
+CLS ne8 p_uc1_m0_0.txt P seat1 one_other_deviates   infosets    529 present    529 missing      0
+CLS ne8 p_uc1_m0_0.txt P seat1 own_deviation_only   infosets    504 present    504 missing      0
+CLS ne8 p_uc1_m0_0.txt P seat1 two_or_more_deviate  infosets   1294 present      0 missing   1294
+CLS ne8 p_uc1_m0_0.txt P seat2 on_path              infosets    375 present    375 missing      0
+CLS ne8 p_uc1_m0_0.txt P seat2 one_other_deviates   infosets   1582 present   1582 missing      0
+CLS ne8 p_uc1_m0_0.txt P seat2 own_deviation_only   infosets    781 present    781 missing      0
+CLS ne8 p_uc1_m0_0.txt P seat2 two_or_more_deviate  infosets   6982 present      0 missing   6982
+CLSTOT ne8 p_uc1_m0_0.txt on_path              infosets    827 present    827 missing      0
+CLSTOT ne8 p_uc1_m0_0.txt one_other_deviates   infosets   2293 present   2293 missing      0
+CLSTOT ne8 p_uc1_m0_0.txt own_deviation_only   infosets   1527 present   1527 missing      0
+CLSTOT ne8 p_uc1_m0_0.txt two_or_more_deviate  infosets   8424 present      0 missing   8424
+CLSEXTRA ne8 p_uc1_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_uc1_m0_0.txt off-path card information sets reached when only the mover deviated: 242 504 781; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne8 p_uc1_m0_1.txt deck 3 2 1 1 turnup c1 deals 630 lines 4711 dup 0 conflict 0 bad 0 forced_entries 0 | header 13270 14620 16240 / 630 header_matches | value 13270 14620 16240 | best_response 13270 14620 16240 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_uc1_m0_1.txt seat0 enumerated_value 13270 dp_value 13270 agree plans_evaluated 3218 contexts_not_enumerated 0
+BRUTE ne8 p_uc1_m0_1.txt seat1 enumerated_value 14620 dp_value 14620 agree plans_evaluated 11918 contexts_not_enumerated 0
+BRUTE ne8 p_uc1_m0_1.txt seat2 enumerated_value 16240 dp_value 16240 agree plans_evaluated 20950 contexts_not_enumerated 0
+CLS ne8 p_uc1_m0_1.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_uc1_m0_1.txt B seat1 on_path              infosets     57 present     57 missing      0
+CLS ne8 p_uc1_m0_1.txt B seat1 one_other_deviates   infosets      6 present      6 missing      0
+CLS ne8 p_uc1_m0_1.txt B seat2 on_path              infosets    104 present    104 missing      0
+CLS ne8 p_uc1_m0_1.txt B seat2 one_other_deviates   infosets     78 present     78 missing      0
+CLS ne8 p_uc1_m0_1.txt B seat2 two_or_more_deviate  infosets      7 present      0 missing      7
+CLS ne8 p_uc1_m0_1.txt P seat0 on_path              infosets     91 present     91 missing      0
+CLS ne8 p_uc1_m0_1.txt P seat0 one_other_deviates   infosets     95 present     95 missing      0
+CLS ne8 p_uc1_m0_1.txt P seat0 own_deviation_only   infosets    227 present    227 missing      0
+CLS ne8 p_uc1_m0_1.txt P seat0 two_or_more_deviate  infosets    154 present      0 missing    154
+CLS ne8 p_uc1_m0_1.txt P seat1 on_path              infosets    197 present    197 missing      0
+CLS ne8 p_uc1_m0_1.txt P seat1 one_other_deviates   infosets    535 present    535 missing      0
+CLS ne8 p_uc1_m0_1.txt P seat1 own_deviation_only   infosets    536 present    536 missing      0
+CLS ne8 p_uc1_m0_1.txt P seat1 two_or_more_deviate  infosets   1243 present      0 missing   1243
+CLS ne8 p_uc1_m0_1.txt P seat2 on_path              infosets    366 present    366 missing      0
+CLS ne8 p_uc1_m0_1.txt P seat2 one_other_deviates   infosets   1609 present   1609 missing      0
+CLS ne8 p_uc1_m0_1.txt P seat2 own_deviation_only   infosets    789 present    789 missing      0
+CLS ne8 p_uc1_m0_1.txt P seat2 two_or_more_deviate  infosets   6956 present      0 missing   6956
+CLSTOT ne8 p_uc1_m0_1.txt on_path              infosets    836 present    836 missing      0
+CLSTOT ne8 p_uc1_m0_1.txt one_other_deviates   infosets   2323 present   2323 missing      0
+CLSTOT ne8 p_uc1_m0_1.txt own_deviation_only   infosets   1552 present   1552 missing      0
+CLSTOT ne8 p_uc1_m0_1.txt two_or_more_deviate  infosets   8360 present      0 missing   8360
+CLSEXTRA ne8 p_uc1_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_uc1_m0_1.txt off-path card information sets reached when only the mover deviated: 227 536 789; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne8 p_uc2_m0_0.txt deck 3 2 1 1 turnup c2 deals 630 lines 4769 dup 0 conflict 0 bad 0 forced_entries 0 | header 13150 14540 16030 / 630 header_matches | value 13150 14540 16030 | best_response 13150 14540 16030 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_uc2_m0_0.txt seat0 enumerated_value 13150 dp_value 13150 agree plans_evaluated 5026 contexts_not_enumerated 0
+BRUTE ne8 p_uc2_m0_0.txt seat1 enumerated_value 14540 dp_value 14540 agree plans_evaluated 15619 contexts_not_enumerated 0
+BRUTE ne8 p_uc2_m0_0.txt seat2 enumerated_value 16030 dp_value 16030 agree plans_evaluated 25474 contexts_not_enumerated 0
+CLS ne8 p_uc2_m0_0.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_uc2_m0_0.txt B seat1 on_path              infosets     57 present     57 missing      0
+CLS ne8 p_uc2_m0_0.txt B seat1 one_other_deviates   infosets      6 present      6 missing      0
+CLS ne8 p_uc2_m0_0.txt B seat2 on_path              infosets    108 present    108 missing      0
+CLS ne8 p_uc2_m0_0.txt B seat2 one_other_deviates   infosets     74 present     74 missing      0
+CLS ne8 p_uc2_m0_0.txt B seat2 two_or_more_deviate  infosets      7 present      0 missing      7
+CLS ne8 p_uc2_m0_0.txt P seat0 on_path              infosets     95 present     95 missing      0
+CLS ne8 p_uc2_m0_0.txt P seat0 one_other_deviates   infosets     93 present     93 missing      0
+CLS ne8 p_uc2_m0_0.txt P seat0 own_deviation_only   infosets    244 present    244 missing      0
+CLS ne8 p_uc2_m0_0.txt P seat0 two_or_more_deviate  infosets    135 present      0 missing    135
+CLS ne8 p_uc2_m0_0.txt P seat1 on_path              infosets    187 present    187 missing      0
+CLS ne8 p_uc2_m0_0.txt P seat1 one_other_deviates   infosets    530 present    530 missing      0
+CLS ne8 p_uc2_m0_0.txt P seat1 own_deviation_only   infosets    563 present    563 missing      0
+CLS ne8 p_uc2_m0_0.txt P seat1 two_or_more_deviate  infosets   1231 present      0 missing   1231
+CLS ne8 p_uc2_m0_0.txt P seat2 on_path              infosets    368 present    368 missing      0
+CLS ne8 p_uc2_m0_0.txt P seat2 one_other_deviates   infosets   1629 present   1629 missing      0
+CLS ne8 p_uc2_m0_0.txt P seat2 own_deviation_only   infosets    794 present    794 missing      0
+CLS ne8 p_uc2_m0_0.txt P seat2 two_or_more_deviate  infosets   6929 present      0 missing   6929
+CLSTOT ne8 p_uc2_m0_0.txt on_path              infosets    836 present    836 missing      0
+CLSTOT ne8 p_uc2_m0_0.txt one_other_deviates   infosets   2332 present   2332 missing      0
+CLSTOT ne8 p_uc2_m0_0.txt own_deviation_only   infosets   1601 present   1601 missing      0
+CLSTOT ne8 p_uc2_m0_0.txt two_or_more_deviate  infosets   8302 present      0 missing   8302
+CLSEXTRA ne8 p_uc2_m0_0.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_uc2_m0_0.txt off-path card information sets reached when only the mover deviated: 244 563 794; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne8 p_uc2_m0_1.txt deck 3 2 1 1 turnup c2 deals 630 lines 4750 dup 0 conflict 0 bad 0 forced_entries 0 | header 13340 14510 16270 / 630 header_matches | value 13340 14510 16270 | best_response 13340 14510 16270 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne8 p_uc2_m0_1.txt seat0 enumerated_value 13340 dp_value 13340 agree plans_evaluated 3730 contexts_not_enumerated 0
+BRUTE ne8 p_uc2_m0_1.txt seat1 enumerated_value 14510 dp_value 14510 agree plans_evaluated 17558 contexts_not_enumerated 0
+BRUTE ne8 p_uc2_m0_1.txt seat2 enumerated_value 16270 dp_value 16270 agree plans_evaluated 25292 contexts_not_enumerated 0
+CLS ne8 p_uc2_m0_1.txt B seat0 on_path              infosets     21 present     21 missing      0
+CLS ne8 p_uc2_m0_1.txt B seat1 on_path              infosets     57 present     57 missing      0
+CLS ne8 p_uc2_m0_1.txt B seat1 one_other_deviates   infosets      6 present      6 missing      0
+CLS ne8 p_uc2_m0_1.txt B seat2 on_path              infosets    104 present    104 missing      0
+CLS ne8 p_uc2_m0_1.txt B seat2 one_other_deviates   infosets     78 present     78 missing      0
+CLS ne8 p_uc2_m0_1.txt B seat2 two_or_more_deviate  infosets      7 present      0 missing      7
+CLS ne8 p_uc2_m0_1.txt P seat0 on_path              infosets     91 present     91 missing      0
+CLS ne8 p_uc2_m0_1.txt P seat0 one_other_deviates   infosets     92 present     92 missing      0
+CLS ne8 p_uc2_m0_1.txt P seat0 own_deviation_only   infosets    234 present    234 missing      0
+CLS ne8 p_uc2_m0_1.txt P seat0 two_or_more_deviate  infosets    150 present      0 missing    150
+CLS ne8 p_uc2_m0_1.txt P seat1 on_path              infosets    202 present    202 missing      0
+CLS ne8 p_uc2_m0_1.txt P seat1 one_other_deviates   infosets    518 present    518 missing      0
+CLS ne8 p_uc2_m0_1.txt P seat1 own_deviation_only   infosets    561 present    561 missing      0
+CLS ne8 p_uc2_m0_1.txt P seat1 two_or_more_deviate  infosets   1230 present      0 missing   1230
+CLS ne8 p_uc2_m0_1.txt P seat2 on_path              infosets    383 present    383 missing      0
+CLS ne8 p_uc2_m0_1.txt P seat2 one_other_deviates   infosets   1609 present   1609 missing      0
+CLS ne8 p_uc2_m0_1.txt P seat2 own_deviation_only   infosets    794 present    794 missing      0
+CLS ne8 p_uc2_m0_1.txt P seat2 two_or_more_deviate  infosets   6934 present      0 missing   6934
+CLSTOT ne8 p_uc2_m0_1.txt on_path              infosets    858 present    858 missing      0
+CLSTOT ne8 p_uc2_m0_1.txt one_other_deviates   infosets   2303 present   2303 missing      0
+CLSTOT ne8 p_uc2_m0_1.txt own_deviation_only   infosets   1589 present   1589 missing      0
+CLSTOT ne8 p_uc2_m0_1.txt two_or_more_deviate  infosets   8321 present      0 missing   8321
+CLSEXTRA ne8 p_uc2_m0_1.txt entries_at_no_information_set_with_a_choice 0
+T1CARD ne8 p_uc2_m0_1.txt off-path card information sets reached when only the mover deviated: 234 561 794; file's card not a best one there: 4 0 1; no entry: 0 0 0
+RESULT ne11 p_ua1_m0_0.txt.gz deck 3 3 1 1 turnup a1 deals 18900 lines 28173 dup 0 conflict 0 bad 0 forced_entries 0 | header 347710 394250 449790 / 18900 header_matches | value 347710 394250 449790 | best_response 347710 394250 449790 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ua1_m0_0.txt.gz seat0 enumerated_value 347710 dp_value 347710 agree plans_evaluated 34554 contexts_not_enumerated 0
+CLS ne11 p_ua1_m0_0.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ua1_m0_0.txt.gz P seat0 on_path              infosets    314 present    314 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz P seat0 one_other_deviates   infosets     84 present     84 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz P seat0 own_deviation_only   infosets    676 present    676 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz P seat0 two_or_more_deviate  infosets    141 present      0 missing    141
+CLS ne11 p_ua1_m0_0.txt.gz P seat1 on_path              infosets   1117 present   1117 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz P seat1 one_other_deviates   infosets   1346 present   1346 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz P seat1 own_deviation_only   infosets   2389 present   2389 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz P seat1 two_or_more_deviate  infosets   2924 present      0 missing   2924
+CLS ne11 p_ua1_m0_0.txt.gz P seat2 on_path              infosets   4196 present   4196 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz P seat2 one_other_deviates   infosets   9110 present   9110 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz P seat2 own_deviation_only   infosets   8358 present   8358 missing      0
+CLS ne11 p_ua1_m0_0.txt.gz P seat2 two_or_more_deviate  infosets  30824 present      0 missing  30824
+CLSTOT ne11 p_ua1_m0_0.txt.gz on_path              infosets   6157 present   6157 missing      0
+CLSTOT ne11 p_ua1_m0_0.txt.gz one_other_deviates   infosets  10593 present  10593 missing      0
+CLSTOT ne11 p_ua1_m0_0.txt.gz own_deviation_only   infosets  11423 present  11423 missing      0
+CLSTOT ne11 p_ua1_m0_0.txt.gz two_or_more_deviate  infosets  33891 present      0 missing  33891
+CLSEXTRA ne11 p_ua1_m0_0.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ua1_m0_0.txt.gz off-path card information sets reached when only the mover deviated: 676 2389 8358; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne11 p_ua1_m0_1.txt.gz deck 3 3 1 1 turnup a1 deals 18900 lines 28855 dup 0 conflict 0 bad 0 forced_entries 0 | header 341360 393150 449410 / 18900 header_matches | value 341360 393150 449410 | best_response 341360 393150 449410 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ua1_m0_1.txt.gz seat0 enumerated_value 341360 dp_value 341360 agree plans_evaluated 32140 contexts_not_enumerated 0
+CLS ne11 p_ua1_m0_1.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ua1_m0_1.txt.gz P seat0 on_path              infosets    313 present    313 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz P seat0 one_other_deviates   infosets     90 present     90 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz P seat0 own_deviation_only   infosets    650 present    650 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz P seat0 two_or_more_deviate  infosets    162 present      0 missing    162
+CLS ne11 p_ua1_m0_1.txt.gz P seat1 on_path              infosets   1121 present   1121 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz P seat1 one_other_deviates   infosets   1336 present   1336 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz P seat1 own_deviation_only   infosets   2527 present   2527 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz P seat1 two_or_more_deviate  infosets   2792 present      0 missing   2792
+CLS ne11 p_ua1_m0_1.txt.gz P seat2 on_path              infosets   4385 present   4385 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz P seat2 one_other_deviates   infosets   8946 present   8946 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz P seat2 own_deviation_only   infosets   8904 present   8904 missing      0
+CLS ne11 p_ua1_m0_1.txt.gz P seat2 two_or_more_deviate  infosets  30253 present      0 missing  30253
+CLSTOT ne11 p_ua1_m0_1.txt.gz on_path              infosets   6349 present   6349 missing      0
+CLSTOT ne11 p_ua1_m0_1.txt.gz one_other_deviates   infosets  10425 present  10425 missing      0
+CLSTOT ne11 p_ua1_m0_1.txt.gz own_deviation_only   infosets  12081 present  12081 missing      0
+CLSTOT ne11 p_ua1_m0_1.txt.gz two_or_more_deviate  infosets  33209 present      0 missing  33209
+CLSEXTRA ne11 p_ua1_m0_1.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ua1_m0_1.txt.gz off-path card information sets reached when only the mover deviated: 650 2527 8904; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne11 p_ua2_m0_0.txt.gz deck 3 3 1 1 turnup a2 deals 18900 lines 28936 dup 0 conflict 0 bad 0 forced_entries 0 | header 342530 394620 449320 / 18900 header_matches | value 342530 394620 449320 | best_response 342530 394620 449320 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ua2_m0_0.txt.gz seat0 enumerated_value 342530 dp_value 342530 agree plans_evaluated 32132 contexts_not_enumerated 0
+CLS ne11 p_ua2_m0_0.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ua2_m0_0.txt.gz P seat0 on_path              infosets    314 present    314 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz P seat0 one_other_deviates   infosets     84 present     84 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz P seat0 own_deviation_only   infosets    648 present    648 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz P seat0 two_or_more_deviate  infosets    169 present      0 missing    169
+CLS ne11 p_ua2_m0_0.txt.gz P seat1 on_path              infosets   1150 present   1150 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz P seat1 one_other_deviates   infosets   1334 present   1334 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz P seat1 own_deviation_only   infosets   2506 present   2506 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz P seat1 two_or_more_deviate  infosets   2786 present      0 missing   2786
+CLS ne11 p_ua2_m0_0.txt.gz P seat2 on_path              infosets   4487 present   4487 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz P seat2 one_other_deviates   infosets   8794 present   8794 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz P seat2 own_deviation_only   infosets   9036 present   9036 missing      0
+CLS ne11 p_ua2_m0_0.txt.gz P seat2 two_or_more_deviate  infosets  30171 present      0 missing  30171
+CLSTOT ne11 p_ua2_m0_0.txt.gz on_path              infosets   6481 present   6481 missing      0
+CLSTOT ne11 p_ua2_m0_0.txt.gz one_other_deviates   infosets  10265 present  10265 missing      0
+CLSTOT ne11 p_ua2_m0_0.txt.gz own_deviation_only   infosets  12190 present  12190 missing      0
+CLSTOT ne11 p_ua2_m0_0.txt.gz two_or_more_deviate  infosets  33128 present      0 missing  33128
+CLSEXTRA ne11 p_ua2_m0_0.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ua2_m0_0.txt.gz off-path card information sets reached when only the mover deviated: 648 2506 9036; file's card not a best one there: 2 0 0; no entry: 0 0 0
+RESULT ne11 p_ua2_m0_1.txt.gz deck 3 3 1 1 turnup a2 deals 18900 lines 28730 dup 0 conflict 0 bad 0 forced_entries 0 | header 345310 396940 449460 / 18900 header_matches | value 345310 396940 449460 | best_response 345310 396940 449460 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ua2_m0_1.txt.gz seat0 enumerated_value 345310 dp_value 345310 agree plans_evaluated 32004 contexts_not_enumerated 0
+CLS ne11 p_ua2_m0_1.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ua2_m0_1.txt.gz P seat0 on_path              infosets    313 present    313 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz P seat0 one_other_deviates   infosets     90 present     90 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz P seat0 own_deviation_only   infosets    638 present    638 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz P seat0 two_or_more_deviate  infosets    174 present      0 missing    174
+CLS ne11 p_ua2_m0_1.txt.gz P seat1 on_path              infosets   1060 present   1060 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz P seat1 one_other_deviates   infosets   1389 present   1389 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz P seat1 own_deviation_only   infosets   2473 present   2473 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz P seat1 two_or_more_deviate  infosets   2854 present      0 missing   2854
+CLS ne11 p_ua2_m0_1.txt.gz P seat2 on_path              infosets   4216 present   4216 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz P seat2 one_other_deviates   infosets   9328 present   9328 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz P seat2 own_deviation_only   infosets   8640 present   8640 missing      0
+CLS ne11 p_ua2_m0_1.txt.gz P seat2 two_or_more_deviate  infosets  30304 present      0 missing  30304
+CLSTOT ne11 p_ua2_m0_1.txt.gz on_path              infosets   6119 present   6119 missing      0
+CLSTOT ne11 p_ua2_m0_1.txt.gz one_other_deviates   infosets  10860 present  10860 missing      0
+CLSTOT ne11 p_ua2_m0_1.txt.gz own_deviation_only   infosets  11751 present  11751 missing      0
+CLSTOT ne11 p_ua2_m0_1.txt.gz two_or_more_deviate  infosets  33334 present      0 missing  33334
+CLSEXTRA ne11 p_ua2_m0_1.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ua2_m0_1.txt.gz off-path card information sets reached when only the mover deviated: 638 2473 8640; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne11 p_ua3_m0_0.txt.gz deck 3 3 1 1 turnup a3 deals 18900 lines 28993 dup 0 conflict 0 bad 0 forced_entries 0 | header 350260 396470 454110 / 18900 header_matches | value 350260 396470 454110 | best_response 350260 396470 454110 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ua3_m0_0.txt.gz seat0 enumerated_value 350260 dp_value 350260 agree plans_evaluated 34356 contexts_not_enumerated 0
+CLS ne11 p_ua3_m0_0.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ua3_m0_0.txt.gz P seat0 on_path              infosets    315 present    315 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz P seat0 one_other_deviates   infosets     83 present     83 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz P seat0 own_deviation_only   infosets    667 present    667 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz P seat0 two_or_more_deviate  infosets    150 present      0 missing    150
+CLS ne11 p_ua3_m0_0.txt.gz P seat1 on_path              infosets   1168 present   1168 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz P seat1 one_other_deviates   infosets   1327 present   1327 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz P seat1 own_deviation_only   infosets   2503 present   2503 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz P seat1 two_or_more_deviate  infosets   2778 present      0 missing   2778
+CLS ne11 p_ua3_m0_0.txt.gz P seat2 on_path              infosets   4318 present   4318 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz P seat2 one_other_deviates   infosets   9200 present   9200 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz P seat2 own_deviation_only   infosets   8829 present   8829 missing      0
+CLS ne11 p_ua3_m0_0.txt.gz P seat2 two_or_more_deviate  infosets  30141 present      0 missing  30141
+CLSTOT ne11 p_ua3_m0_0.txt.gz on_path              infosets   6331 present   6331 missing      0
+CLSTOT ne11 p_ua3_m0_0.txt.gz one_other_deviates   infosets  10663 present  10663 missing      0
+CLSTOT ne11 p_ua3_m0_0.txt.gz own_deviation_only   infosets  11999 present  11999 missing      0
+CLSTOT ne11 p_ua3_m0_0.txt.gz two_or_more_deviate  infosets  33071 present      0 missing  33071
+CLSEXTRA ne11 p_ua3_m0_0.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ua3_m0_0.txt.gz off-path card information sets reached when only the mover deviated: 667 2503 8829; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne11 p_ua3_m0_1.txt.gz deck 3 3 1 1 turnup a3 deals 18900 lines 29190 dup 0 conflict 0 bad 0 forced_entries 0 | header 343170 394440 447860 / 18900 header_matches | value 343170 394440 447860 | best_response 343170 394440 447860 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ua3_m0_1.txt.gz seat0 enumerated_value 343170 dp_value 343170 agree plans_evaluated 33988 contexts_not_enumerated 0
+CLS ne11 p_ua3_m0_1.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ua3_m0_1.txt.gz P seat0 on_path              infosets    314 present    314 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz P seat0 one_other_deviates   infosets     89 present     89 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz P seat0 own_deviation_only   infosets    659 present    659 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz P seat0 two_or_more_deviate  infosets    153 present      0 missing    153
+CLS ne11 p_ua3_m0_1.txt.gz P seat1 on_path              infosets   1149 present   1149 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz P seat1 one_other_deviates   infosets   1326 present   1326 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz P seat1 own_deviation_only   infosets   2469 present   2469 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz P seat1 two_or_more_deviate  infosets   2832 present      0 missing   2832
+CLS ne11 p_ua3_m0_1.txt.gz P seat2 on_path              infosets   4440 present   4440 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz P seat2 one_other_deviates   infosets   8992 present   8992 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz P seat2 own_deviation_only   infosets   9169 present   9169 missing      0
+CLS ne11 p_ua3_m0_1.txt.gz P seat2 two_or_more_deviate  infosets  29887 present      0 missing  29887
+CLSTOT ne11 p_ua3_m0_1.txt.gz on_path              infosets   6433 present   6433 missing      0
+CLSTOT ne11 p_ua3_m0_1.txt.gz one_other_deviates   infosets  10460 present  10460 missing      0
+CLSTOT ne11 p_ua3_m0_1.txt.gz own_deviation_only   infosets  12297 present  12297 missing      0
+CLSTOT ne11 p_ua3_m0_1.txt.gz two_or_more_deviate  infosets  32874 present      0 missing  32874
+CLSEXTRA ne11 p_ua3_m0_1.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ua3_m0_1.txt.gz off-path card information sets reached when only the mover deviated: 659 2469 9169; file's card not a best one there: 0 2 0; no entry: 0 0 0
+RESULT ne11 p_ub1_m0_0.txt.gz deck 3 3 1 1 turnup b1 deals 18900 lines 29128 dup 0 conflict 0 bad 0 forced_entries 0 | header 340670 393210 447300 / 18900 header_matches | value 340670 393210 447300 | best_response 340670 393210 447300 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ub1_m0_0.txt.gz seat0 enumerated_value 340670 dp_value 340670 agree plans_evaluated 34508 contexts_not_enumerated 0
+CLS ne11 p_ub1_m0_0.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ub1_m0_0.txt.gz P seat0 on_path              infosets    313 present    313 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz P seat0 one_other_deviates   infosets     85 present     85 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz P seat0 own_deviation_only   infosets    667 present    667 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz P seat0 two_or_more_deviate  infosets    150 present      0 missing    150
+CLS ne11 p_ub1_m0_0.txt.gz P seat1 on_path              infosets   1119 present   1119 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz P seat1 one_other_deviates   infosets   1373 present   1373 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz P seat1 own_deviation_only   infosets   2488 present   2488 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz P seat1 two_or_more_deviate  infosets   2796 present      0 missing   2796
+CLS ne11 p_ub1_m0_0.txt.gz P seat2 on_path              infosets   4449 present   4449 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz P seat2 one_other_deviates   infosets   9013 present   9013 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz P seat2 own_deviation_only   infosets   9038 present   9038 missing      0
+CLS ne11 p_ub1_m0_0.txt.gz P seat2 two_or_more_deviate  infosets  29988 present      0 missing  29988
+CLSTOT ne11 p_ub1_m0_0.txt.gz on_path              infosets   6411 present   6411 missing      0
+CLSTOT ne11 p_ub1_m0_0.txt.gz one_other_deviates   infosets  10524 present  10524 missing      0
+CLSTOT ne11 p_ub1_m0_0.txt.gz own_deviation_only   infosets  12193 present  12193 missing      0
+CLSTOT ne11 p_ub1_m0_0.txt.gz two_or_more_deviate  infosets  32936 present      0 missing  32936
+CLSEXTRA ne11 p_ub1_m0_0.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ub1_m0_0.txt.gz off-path card information sets reached when only the mover deviated: 667 2488 9038; file's card not a best one there: 0 0 1; no entry: 0 0 0
+RESULT ne11 p_ub1_m0_1.txt.gz deck 3 3 1 1 turnup b1 deals 18900 lines 28717 dup 0 conflict 0 bad 0 forced_entries 0 | header 347090 395540 445860 / 18900 header_matches | value 347090 395540 445860 | best_response 347090 395540 445860 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ub1_m0_1.txt.gz seat0 enumerated_value 347090 dp_value 347090 agree plans_evaluated 34370 contexts_not_enumerated 0
+CLS ne11 p_ub1_m0_1.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ub1_m0_1.txt.gz P seat0 on_path              infosets    311 present    311 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz P seat0 one_other_deviates   infosets     87 present     87 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz P seat0 own_deviation_only   infosets    652 present    652 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz P seat0 two_or_more_deviate  infosets    165 present      0 missing    165
+CLS ne11 p_ub1_m0_1.txt.gz P seat1 on_path              infosets   1091 present   1091 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz P seat1 one_other_deviates   infosets   1377 present   1377 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz P seat1 own_deviation_only   infosets   2416 present   2416 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz P seat1 two_or_more_deviate  infosets   2892 present      0 missing   2892
+CLS ne11 p_ub1_m0_1.txt.gz P seat2 on_path              infosets   4218 present   4218 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz P seat2 one_other_deviates   infosets   9156 present   9156 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz P seat2 own_deviation_only   infosets   8826 present   8826 missing      0
+CLS ne11 p_ub1_m0_1.txt.gz P seat2 two_or_more_deviate  infosets  30288 present      0 missing  30288
+CLSTOT ne11 p_ub1_m0_1.txt.gz on_path              infosets   6150 present   6150 missing      0
+CLSTOT ne11 p_ub1_m0_1.txt.gz one_other_deviates   infosets  10673 present  10673 missing      0
+CLSTOT ne11 p_ub1_m0_1.txt.gz own_deviation_only   infosets  11894 present  11894 missing      0
+CLSTOT ne11 p_ub1_m0_1.txt.gz two_or_more_deviate  infosets  33347 present      0 missing  33347
+CLSEXTRA ne11 p_ub1_m0_1.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ub1_m0_1.txt.gz off-path card information sets reached when only the mover deviated: 652 2416 8826; file's card not a best one there: 2 1 0; no entry: 0 0 0
+RESULT ne11 p_ub2_m0_0.txt.gz deck 3 3 1 1 turnup b2 deals 18900 lines 28487 dup 0 conflict 0 bad 0 forced_entries 0 | header 343740 395400 449650 / 18900 header_matches | value 343740 395400 449650 | best_response 343740 395400 449650 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ub2_m0_0.txt.gz seat0 enumerated_value 343740 dp_value 343740 agree plans_evaluated 35596 contexts_not_enumerated 0
+CLS ne11 p_ub2_m0_0.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ub2_m0_0.txt.gz P seat0 on_path              infosets    312 present    312 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz P seat0 one_other_deviates   infosets     86 present     86 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz P seat0 own_deviation_only   infosets    676 present    676 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz P seat0 two_or_more_deviate  infosets    141 present      0 missing    141
+CLS ne11 p_ub2_m0_0.txt.gz P seat1 on_path              infosets   1108 present   1108 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz P seat1 one_other_deviates   infosets   1402 present   1402 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz P seat1 own_deviation_only   infosets   2376 present   2376 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz P seat1 two_or_more_deviate  infosets   2890 present      0 missing   2890
+CLS ne11 p_ub2_m0_0.txt.gz P seat2 on_path              infosets   4266 present   4266 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz P seat2 one_other_deviates   infosets   8933 present   8933 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz P seat2 own_deviation_only   infosets   8745 present   8745 missing      0
+CLS ne11 p_ub2_m0_0.txt.gz P seat2 two_or_more_deviate  infosets  30544 present      0 missing  30544
+CLSTOT ne11 p_ub2_m0_0.txt.gz on_path              infosets   6216 present   6216 missing      0
+CLSTOT ne11 p_ub2_m0_0.txt.gz one_other_deviates   infosets  10474 present  10474 missing      0
+CLSTOT ne11 p_ub2_m0_0.txt.gz own_deviation_only   infosets  11797 present  11797 missing      0
+CLSTOT ne11 p_ub2_m0_0.txt.gz two_or_more_deviate  infosets  33577 present      0 missing  33577
+CLSEXTRA ne11 p_ub2_m0_0.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ub2_m0_0.txt.gz off-path card information sets reached when only the mover deviated: 676 2376 8745; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne11 p_ub2_m0_1.txt.gz deck 3 3 1 1 turnup b2 deals 18900 lines 28226 dup 0 conflict 0 bad 0 forced_entries 0 | header 343540 395180 448910 / 18900 header_matches | value 343540 395180 448910 | best_response 343540 395180 448910 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ub2_m0_1.txt.gz seat0 enumerated_value 343540 dp_value 343540 agree plans_evaluated 33540 contexts_not_enumerated 0
+CLS ne11 p_ub2_m0_1.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ub2_m0_1.txt.gz P seat0 on_path              infosets    313 present    313 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz P seat0 one_other_deviates   infosets     85 present     85 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz P seat0 own_deviation_only   infosets    644 present    644 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz P seat0 two_or_more_deviate  infosets    173 present      0 missing    173
+CLS ne11 p_ub2_m0_1.txt.gz P seat1 on_path              infosets   1054 present   1054 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz P seat1 one_other_deviates   infosets   1399 present   1399 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz P seat1 own_deviation_only   infosets   2299 present   2299 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz P seat1 two_or_more_deviate  infosets   3024 present      0 missing   3024
+CLS ne11 p_ub2_m0_1.txt.gz P seat2 on_path              infosets   4075 present   4075 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz P seat2 one_other_deviates   infosets   9236 present   9236 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz P seat2 own_deviation_only   infosets   8538 present   8538 missing      0
+CLS ne11 p_ub2_m0_1.txt.gz P seat2 two_or_more_deviate  infosets  30639 present      0 missing  30639
+CLSTOT ne11 p_ub2_m0_1.txt.gz on_path              infosets   5972 present   5972 missing      0
+CLSTOT ne11 p_ub2_m0_1.txt.gz one_other_deviates   infosets  10773 present  10773 missing      0
+CLSTOT ne11 p_ub2_m0_1.txt.gz own_deviation_only   infosets  11481 present  11481 missing      0
+CLSTOT ne11 p_ub2_m0_1.txt.gz two_or_more_deviate  infosets  33838 present      0 missing  33838
+CLSEXTRA ne11 p_ub2_m0_1.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ub2_m0_1.txt.gz off-path card information sets reached when only the mover deviated: 644 2299 8538; file's card not a best one there: 1 1 0; no entry: 0 0 0
+RESULT ne11 p_ub3_m0_0.txt.gz deck 3 3 1 1 turnup b3 deals 18900 lines 28711 dup 0 conflict 0 bad 0 forced_entries 0 | header 345160 393960 449080 / 18900 header_matches | value 345160 393960 449080 | best_response 345160 393960 449080 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ub3_m0_0.txt.gz seat0 enumerated_value 345160 dp_value 345160 agree plans_evaluated 31908 contexts_not_enumerated 0
+CLS ne11 p_ub3_m0_0.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ub3_m0_0.txt.gz P seat0 on_path              infosets    312 present    312 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz P seat0 one_other_deviates   infosets     86 present     86 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz P seat0 own_deviation_only   infosets    643 present    643 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz P seat0 two_or_more_deviate  infosets    174 present      0 missing    174
+CLS ne11 p_ub3_m0_0.txt.gz P seat1 on_path              infosets   1071 present   1071 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz P seat1 one_other_deviates   infosets   1387 present   1387 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz P seat1 own_deviation_only   infosets   2463 present   2463 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz P seat1 two_or_more_deviate  infosets   2855 present      0 missing   2855
+CLS ne11 p_ub3_m0_0.txt.gz P seat2 on_path              infosets   4153 present   4153 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz P seat2 one_other_deviates   infosets   8979 present   8979 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz P seat2 own_deviation_only   infosets   9034 present   9034 missing      0
+CLS ne11 p_ub3_m0_0.txt.gz P seat2 two_or_more_deviate  infosets  30322 present      0 missing  30322
+CLSTOT ne11 p_ub3_m0_0.txt.gz on_path              infosets   6066 present   6066 missing      0
+CLSTOT ne11 p_ub3_m0_0.txt.gz one_other_deviates   infosets  10505 present  10505 missing      0
+CLSTOT ne11 p_ub3_m0_0.txt.gz own_deviation_only   infosets  12140 present  12140 missing      0
+CLSTOT ne11 p_ub3_m0_0.txt.gz two_or_more_deviate  infosets  33353 present      0 missing  33353
+CLSEXTRA ne11 p_ub3_m0_0.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ub3_m0_0.txt.gz off-path card information sets reached when only the mover deviated: 643 2463 9034; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne11 p_ub3_m0_1.txt.gz deck 3 3 1 1 turnup b3 deals 18900 lines 28452 dup 0 conflict 0 bad 0 forced_entries 0 | header 345120 393180 445390 / 18900 header_matches | value 345120 393180 445390 | best_response 345120 393180 445390 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_ub3_m0_1.txt.gz seat0 enumerated_value 345120 dp_value 345120 agree plans_evaluated 32836 contexts_not_enumerated 0
+CLS ne11 p_ub3_m0_1.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_ub3_m0_1.txt.gz P seat0 on_path              infosets    312 present    312 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz P seat0 one_other_deviates   infosets     86 present     86 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz P seat0 own_deviation_only   infosets    646 present    646 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz P seat0 two_or_more_deviate  infosets    171 present      0 missing    171
+CLS ne11 p_ub3_m0_1.txt.gz P seat1 on_path              infosets   1116 present   1116 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz P seat1 one_other_deviates   infosets   1355 present   1355 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz P seat1 own_deviation_only   infosets   2390 present   2390 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz P seat1 two_or_more_deviate  infosets   2915 present      0 missing   2915
+CLS ne11 p_ub3_m0_1.txt.gz P seat2 on_path              infosets   4012 present   4012 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz P seat2 one_other_deviates   infosets   9303 present   9303 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz P seat2 own_deviation_only   infosets   8649 present   8649 missing      0
+CLS ne11 p_ub3_m0_1.txt.gz P seat2 two_or_more_deviate  infosets  30524 present      0 missing  30524
+CLSTOT ne11 p_ub3_m0_1.txt.gz on_path              infosets   5970 present   5970 missing      0
+CLSTOT ne11 p_ub3_m0_1.txt.gz one_other_deviates   infosets  10797 present  10797 missing      0
+CLSTOT ne11 p_ub3_m0_1.txt.gz own_deviation_only   infosets  11685 present  11685 missing      0
+CLSTOT ne11 p_ub3_m0_1.txt.gz two_or_more_deviate  infosets  33612 present      0 missing  33612
+CLSEXTRA ne11 p_ub3_m0_1.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_ub3_m0_1.txt.gz off-path card information sets reached when only the mover deviated: 646 2390 8649; file's card not a best one there: 2 0 0; no entry: 0 0 0
+RESULT ne11 p_uc1_m0_0.txt.gz deck 3 3 1 1 turnup c1 deals 18900 lines 28931 dup 0 conflict 0 bad 0 forced_entries 0 | header 348390 395550 448470 / 18900 header_matches | value 348390 395550 448470 | best_response 348390 395550 448470 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_uc1_m0_0.txt.gz seat0 enumerated_value 348390 dp_value 348390 agree plans_evaluated 34754 contexts_not_enumerated 0
+CLS ne11 p_uc1_m0_0.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_uc1_m0_0.txt.gz P seat0 on_path              infosets    312 present    312 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz P seat0 one_other_deviates   infosets     86 present     86 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz P seat0 own_deviation_only   infosets    667 present    667 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz P seat0 two_or_more_deviate  infosets    150 present      0 missing    150
+CLS ne11 p_uc1_m0_0.txt.gz P seat1 on_path              infosets   1113 present   1113 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz P seat1 one_other_deviates   infosets   1391 present   1391 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz P seat1 own_deviation_only   infosets   2438 present   2438 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz P seat1 two_or_more_deviate  infosets   2834 present      0 missing   2834
+CLS ne11 p_uc1_m0_0.txt.gz P seat2 on_path              infosets   4266 present   4266 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz P seat2 one_other_deviates   infosets   9112 present   9112 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz P seat2 own_deviation_only   infosets   8963 present   8963 missing      0
+CLS ne11 p_uc1_m0_0.txt.gz P seat2 two_or_more_deviate  infosets  30147 present      0 missing  30147
+CLSTOT ne11 p_uc1_m0_0.txt.gz on_path              infosets   6221 present   6221 missing      0
+CLSTOT ne11 p_uc1_m0_0.txt.gz one_other_deviates   infosets  10642 present  10642 missing      0
+CLSTOT ne11 p_uc1_m0_0.txt.gz own_deviation_only   infosets  12068 present  12068 missing      0
+CLSTOT ne11 p_uc1_m0_0.txt.gz two_or_more_deviate  infosets  33133 present      0 missing  33133
+CLSEXTRA ne11 p_uc1_m0_0.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_uc1_m0_0.txt.gz off-path card information sets reached when only the mover deviated: 667 2438 8963; file's card not a best one there: 1 1 0; no entry: 0 0 0
+RESULT ne11 p_uc1_m0_1.txt.gz deck 3 3 1 1 turnup c1 deals 18900 lines 29166 dup 0 conflict 0 bad 0 forced_entries 0 | header 344010 390640 446260 / 18900 header_matches | value 344010 390640 446260 | best_response 344010 390640 446260 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_uc1_m0_1.txt.gz seat0 enumerated_value 344010 dp_value 344010 agree plans_evaluated 31724 contexts_not_enumerated 0
+CLS ne11 p_uc1_m0_1.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_uc1_m0_1.txt.gz P seat0 on_path              infosets    312 present    312 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz P seat0 one_other_deviates   infosets     86 present     86 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz P seat0 own_deviation_only   infosets    647 present    647 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz P seat0 two_or_more_deviate  infosets    170 present      0 missing    170
+CLS ne11 p_uc1_m0_1.txt.gz P seat1 on_path              infosets   1167 present   1167 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz P seat1 one_other_deviates   infosets   1278 present   1278 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz P seat1 own_deviation_only   infosets   2450 present   2450 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz P seat1 two_or_more_deviate  infosets   2881 present      0 missing   2881
+CLS ne11 p_uc1_m0_1.txt.gz P seat2 on_path              infosets   4183 present   4183 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz P seat2 one_other_deviates   infosets   9031 present   9031 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz P seat2 own_deviation_only   infosets   9429 present   9429 missing      0
+CLS ne11 p_uc1_m0_1.txt.gz P seat2 two_or_more_deviate  infosets  29845 present      0 missing  29845
+CLSTOT ne11 p_uc1_m0_1.txt.gz on_path              infosets   6192 present   6192 missing      0
+CLSTOT ne11 p_uc1_m0_1.txt.gz one_other_deviates   infosets  10448 present  10448 missing      0
+CLSTOT ne11 p_uc1_m0_1.txt.gz own_deviation_only   infosets  12526 present  12526 missing      0
+CLSTOT ne11 p_uc1_m0_1.txt.gz two_or_more_deviate  infosets  32898 present      0 missing  32898
+CLSEXTRA ne11 p_uc1_m0_1.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_uc1_m0_1.txt.gz off-path card information sets reached when only the mover deviated: 647 2450 9429; file's card not a best one there: 1 0 0; no entry: 0 0 0
+RESULT ne11 p_uc2_m0_0.txt.gz deck 3 3 1 1 turnup c2 deals 18900 lines 28214 dup 0 conflict 0 bad 0 forced_entries 0 | header 348260 395120 448670 / 18900 header_matches | value 348260 395120 448670 | best_response 348260 395120 448670 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_uc2_m0_0.txt.gz seat0 enumerated_value 348260 dp_value 348260 agree plans_evaluated 31708 contexts_not_enumerated 0
+CLS ne11 p_uc2_m0_0.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_uc2_m0_0.txt.gz P seat0 on_path              infosets    315 present    315 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz P seat0 one_other_deviates   infosets     83 present     83 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz P seat0 own_deviation_only   infosets    650 present    650 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz P seat0 two_or_more_deviate  infosets    167 present      0 missing    167
+CLS ne11 p_uc2_m0_0.txt.gz P seat1 on_path              infosets   1112 present   1112 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz P seat1 one_other_deviates   infosets   1359 present   1359 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz P seat1 own_deviation_only   infosets   2431 present   2431 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz P seat1 two_or_more_deviate  infosets   2874 present      0 missing   2874
+CLS ne11 p_uc2_m0_0.txt.gz P seat2 on_path              infosets   4028 present   4028 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz P seat2 one_other_deviates   infosets   9106 present   9106 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz P seat2 own_deviation_only   infosets   8547 present   8547 missing      0
+CLS ne11 p_uc2_m0_0.txt.gz P seat2 two_or_more_deviate  infosets  30807 present      0 missing  30807
+CLSTOT ne11 p_uc2_m0_0.txt.gz on_path              infosets   5985 present   5985 missing      0
+CLSTOT ne11 p_uc2_m0_0.txt.gz one_other_deviates   infosets  10601 present  10601 missing      0
+CLSTOT ne11 p_uc2_m0_0.txt.gz own_deviation_only   infosets  11628 present  11628 missing      0
+CLSTOT ne11 p_uc2_m0_0.txt.gz two_or_more_deviate  infosets  33850 present      0 missing  33850
+CLSEXTRA ne11 p_uc2_m0_0.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_uc2_m0_0.txt.gz off-path card information sets reached when only the mover deviated: 650 2431 8547; file's card not a best one there: 0 6 0; no entry: 0 0 0
+RESULT ne11 p_uc2_m0_1.txt.gz deck 3 3 1 1 turnup c2 deals 18900 lines 28890 dup 0 conflict 0 bad 0 forced_entries 0 | header 343900 399260 448070 / 18900 header_matches | value 343900 399260 448070 | best_response 343900 399260 448070 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_uc2_m0_1.txt.gz seat0 enumerated_value 343900 dp_value 343900 agree plans_evaluated 32548 contexts_not_enumerated 0
+CLS ne11 p_uc2_m0_1.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_uc2_m0_1.txt.gz P seat0 on_path              infosets    315 present    315 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz P seat0 one_other_deviates   infosets     83 present     83 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz P seat0 own_deviation_only   infosets    635 present    635 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz P seat0 two_or_more_deviate  infosets    182 present      0 missing    182
+CLS ne11 p_uc2_m0_1.txt.gz P seat1 on_path              infosets   1150 present   1150 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz P seat1 one_other_deviates   infosets   1284 present   1284 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz P seat1 own_deviation_only   infosets   2465 present   2465 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz P seat1 two_or_more_deviate  infosets   2877 present      0 missing   2877
+CLS ne11 p_uc2_m0_1.txt.gz P seat2 on_path              infosets   4456 present   4456 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz P seat2 one_other_deviates   infosets   8911 present   8911 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz P seat2 own_deviation_only   infosets   9008 present   9008 missing      0
+CLS ne11 p_uc2_m0_1.txt.gz P seat2 two_or_more_deviate  infosets  30113 present      0 missing  30113
+CLSTOT ne11 p_uc2_m0_1.txt.gz on_path              infosets   6451 present   6451 missing      0
+CLSTOT ne11 p_uc2_m0_1.txt.gz one_other_deviates   infosets  10331 present  10331 missing      0
+CLSTOT ne11 p_uc2_m0_1.txt.gz own_deviation_only   infosets  12108 present  12108 missing      0
+CLSTOT ne11 p_uc2_m0_1.txt.gz two_or_more_deviate  infosets  33174 present      0 missing  33174
+CLSEXTRA ne11 p_uc2_m0_1.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_uc2_m0_1.txt.gz off-path card information sets reached when only the mover deviated: 635 2465 9008; file's card not a best one there: 0 8 0; no entry: 0 0 0
+RESULT ne11 p_uc3_m0_0.txt.gz deck 3 3 1 1 turnup c3 deals 18900 lines 28459 dup 0 conflict 0 bad 0 forced_entries 0 | header 345440 397480 448750 / 18900 header_matches | value 345440 397480 448750 | best_response 345440 397480 448750 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_uc3_m0_0.txt.gz seat0 enumerated_value 345440 dp_value 345440 agree plans_evaluated 33444 contexts_not_enumerated 0
+CLS ne11 p_uc3_m0_0.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_uc3_m0_0.txt.gz P seat0 on_path              infosets    313 present    313 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz P seat0 one_other_deviates   infosets     85 present     85 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz P seat0 own_deviation_only   infosets    648 present    648 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz P seat0 two_or_more_deviate  infosets    169 present      0 missing    169
+CLS ne11 p_uc3_m0_0.txt.gz P seat1 on_path              infosets   1112 present   1112 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz P seat1 one_other_deviates   infosets   1337 present   1337 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz P seat1 own_deviation_only   infosets   2474 present   2474 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz P seat1 two_or_more_deviate  infosets   2853 present      0 missing   2853
+CLS ne11 p_uc3_m0_0.txt.gz P seat2 on_path              infosets   4244 present   4244 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz P seat2 one_other_deviates   infosets   8994 present   8994 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz P seat2 own_deviation_only   infosets   8669 present   8669 missing      0
+CLS ne11 p_uc3_m0_0.txt.gz P seat2 two_or_more_deviate  infosets  30581 present      0 missing  30581
+CLSTOT ne11 p_uc3_m0_0.txt.gz on_path              infosets   6199 present   6199 missing      0
+CLSTOT ne11 p_uc3_m0_0.txt.gz one_other_deviates   infosets  10469 present  10469 missing      0
+CLSTOT ne11 p_uc3_m0_0.txt.gz own_deviation_only   infosets  11791 present  11791 missing      0
+CLSTOT ne11 p_uc3_m0_0.txt.gz two_or_more_deviate  infosets  33605 present      0 missing  33605
+CLSEXTRA ne11 p_uc3_m0_0.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_uc3_m0_0.txt.gz off-path card information sets reached when only the mover deviated: 648 2474 8669; file's card not a best one there: 0 0 0; no entry: 0 0 0
+RESULT ne11 p_uc3_m0_1.txt.gz deck 3 3 1 1 turnup c3 deals 18900 lines 27985 dup 0 conflict 0 bad 0 forced_entries 0 | header 347400 394740 448340 / 18900 header_matches | value 347400 394740 448340 | best_response 347400 394740 448340 | gain 0 0 0 | missing_on_path 0 missing_in_br 0 0 0 | NASH
+BRUTE ne11 p_uc3_m0_1.txt.gz seat0 enumerated_value 347400 dp_value 347400 agree plans_evaluated 25636 contexts_not_enumerated 0
+CLS ne11 p_uc3_m0_1.txt.gz B seat0 on_path              infosets     45 present     45 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz B seat1 on_path              infosets    134 present    134 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz B seat1 one_other_deviates   infosets      1 present      1 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz B seat2 on_path              infosets    351 present    351 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz B seat2 one_other_deviates   infosets     52 present     52 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz B seat2 two_or_more_deviate  infosets      2 present      0 missing      2
+CLS ne11 p_uc3_m0_1.txt.gz P seat0 on_path              infosets    312 present    312 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz P seat0 one_other_deviates   infosets     85 present     85 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz P seat0 own_deviation_only   infosets    608 present    608 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz P seat0 two_or_more_deviate  infosets    210 present      0 missing    210
+CLS ne11 p_uc3_m0_1.txt.gz P seat1 on_path              infosets   1057 present   1057 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz P seat1 one_other_deviates   infosets   1365 present   1365 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz P seat1 own_deviation_only   infosets   2229 present   2229 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz P seat1 two_or_more_deviate  infosets   3125 present      0 missing   3125
+CLS ne11 p_uc3_m0_1.txt.gz P seat2 on_path              infosets   4139 present   4139 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz P seat2 one_other_deviates   infosets   9138 present   9138 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz P seat2 own_deviation_only   infosets   8469 present   8469 missing      0
+CLS ne11 p_uc3_m0_1.txt.gz P seat2 two_or_more_deviate  infosets  30742 present      0 missing  30742
+CLSTOT ne11 p_uc3_m0_1.txt.gz on_path              infosets   6038 present   6038 missing      0
+CLSTOT ne11 p_uc3_m0_1.txt.gz one_other_deviates   infosets  10641 present  10641 missing      0
+CLSTOT ne11 p_uc3_m0_1.txt.gz own_deviation_only   infosets  11306 present  11306 missing      0
+CLSTOT ne11 p_uc3_m0_1.txt.gz two_or_more_deviate  infosets  34079 present      0 missing  34079
+CLSEXTRA ne11 p_uc3_m0_1.txt.gz entries_at_no_information_set_with_a_choice 0
+T1CARD ne11 p_uc3_m0_1.txt.gz off-path card information sets reached when only the mover deviated: 608 2229 8469; file's card not a best one there: 0 0 0; no entry: 0 0 0

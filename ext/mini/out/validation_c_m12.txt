@@ -1,0 +1,23 @@
+turn-up class      seat  closed form      solver           difference
+suited rank 1      1     16.5656565657   16.5656565657   4.33e-11
+suited rank 1      2     19.1616161616   19.1616161616   1.64e-11
+suited rank 1      3     19.8787878788   19.8787878788   1.18e-11
+suited rank 2      1     16.5656565657   16.5656565657   4.33e-11
+suited rank 2      2     19.1616161616   19.1616161616   1.64e-11
+suited rank 2      3     19.8787878788   19.8787878788   1.18e-11
+suited rank 3      1     16.5656565657   16.5656565657   4.33e-11
+suited rank 3      2     19.1616161616   19.1616161616   1.64e-11
+suited rank 3      3     19.8787878788   19.8787878788   1.18e-11
+Wizard             1     19.2558922559   19.2558922559   6.91e-12
+Wizard             2     20.0976430976   20.0976430976   4.31e-11
+Wizard             3     24.5757575758   24.5757575758   4.21e-11
+Jester             1     14.6060606061   14.6060606061   3.93e-11
+Jester             2     19.2727272727   19.2727272727   2.75e-11
+Jester             3     19.0909090909   19.0909090909   9.36e-12
+closed-form seat values  16.85072952 19.32687991 20.59595960
+solver seat values       16.85072952 19.32687991 20.59595960
+closed-form P(bid 1)     0.36414141 0.28294052 0.31986532
+solver P(bid 1)          0.36414100 0.28294100 0.31986500
+information sets with a posterior: 431; smallest distance of a posterior from 3/7: 0.008929
+largest difference between closed form and solver, over classes and seats: 4.327e-11
+solver NashConv of the round-1 profile: 0.000e+00

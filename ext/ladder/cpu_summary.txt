@@ -1,0 +1,21 @@
+stage                                                                           jobs     CPU s    wall s
+build, tests, validation, timing                                                  13     109.2     181.6
+task 1: MCI:40 vs 3 H1 (2 x 400 games)                                             2     142.3     143.2
+task 1: MCI:80 vs 3 H1 (2 x 400 games)                                             2     289.5     293.6
+task 1: MCI:160 vs 3 H1 (2 x 250 games)                                            2     363.8     460.2
+calibration sample: MCI:10 self-play, 46,000 rounds                                4     343.3     532.5
+fits (incl. H1 self-play sample; the first, undamped fit and the damped one)       2      38.3      85.3
+heuristic tournaments (run twice: undamped tables, then damped)                    2     116.7     300.1
+MCI:10(H2) vs 3 H2 (chunks of 500; one chunk with the undamped tables)             7     160.0     355.0
+MCI:10(H2) vs 3 H1 (chunks of 500)                                                 6     135.0     296.8
+MCI:20(H2) vs 3 H2 (chunks of 500)                                                 4     177.7     385.3
+MCI:20(H2) vs 3 H1 (chunks of 500)                                                 4     176.8     402.4
+MCI:10(H1) vs 3 H2 (chunks of 500)                                                 4      90.1     186.3
+all-MCI:10 table, seed 7203 (chunks of 200)                                        2      68.2     141.6
+MCI:20(H2) vs 3 MCI:10 (chunks of 200)                                             4     170.4     345.0
+MCI:10(H2) vs 3 MCI:10 (chunks of 200)                                             4     137.4     240.4
+H2 vs 3 MCI:10 (chunks of 200)                                                     4     107.6     187.3
+H1 vs 3 MCI:10 (chunks of 200)                                                     4     103.6     164.2
+control: MCI:10(C) vs 3 C (chunks of 500)                                          4      93.5     136.0
+job killed by hand (CPU estimated)                                                 1      25.0      60.0
+TOTAL                                                                                   2848.4    4896.8   = 47.5 CPU-minutes

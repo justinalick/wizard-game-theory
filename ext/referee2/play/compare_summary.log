@@ -1,0 +1,57 @@
+C verifier and Python verifier: 48 profiles, identical value sums, best-response sums and verdict in 48
+verdicts (C): {'NASH': 48}
+
+== 48 subgame value vectors against task3_summary.txt ==
+files in summary: 48, in my log: 48, value vectors identical as fractions (3 seats each): 48
+
+== ne7: assembled values against task3_summary.txt ==
+ok      ne7 S1                                                         mine (80/3, 80/3, 80/3)                 theirs (80/3, 80/3, 80/3)
+ok      ne7 S2                                                         mine (80/3, 79/3, 80/3)                 theirs (80/3, 79/3, 80/3)
+ok      ne7 S3                                                         mine (80/3, 76/3, 80/3)                 theirs (80/3, 76/3, 80/3)
+ok      ne7 S2-S1                                                      mine (0, -1/3, 0)                       theirs (0, -1/3, 0)
+ok      ne7 S3-S1                                                      mine (0, -4/3, 0)                       theirs (0, -4/3, 0)
+ok      ne7 E1                                                         mine (1594/63, 1616/63, 1730/63)        theirs (1594/63, 1616/63, 1730/63)
+ok      ne7 E2                                                         mine (1594/63, 1604/63, 1730/63)        theirs (1594/63, 1604/63, 1730/63)
+ok      ne7 E3                                                         mine (229/9, 1577/63, 1751/63)          theirs (229/9, 1577/63, 1751/63)
+ok      ne7 E2-E1                                                      mine (0, -4/21, 0)                      theirs (0, -4/21, 0)
+ok      ne7 E3-E1                                                      mine (1/7, -13/21, 1/3)                 theirs (1/7, -13/21, 1/3)
+
+== ne8: assembled values against task3_summary.txt ==
+ok      ne8 S1                                                         mine (7955/378, 485/21, 691/27)         theirs (7955/378, 485/21, 691/27)
+ok      ne8 S2                                                         mine (7979/378, 622/27, 9671/378)       theirs (7979/378, 622/27, 9671/378)
+ok      ne8 S3                                                         mine (190/9, 23, 4847/189)              theirs (190/9, 23, 4847/189)
+ok      ne8 S2-S1                                                      mine (4/63, -11/189, -1/126)            theirs (4/63, -11/189, -1/126)
+ok      ne8 S3-S1                                                      mine (25/378, -2/21, 10/189)            theirs (25/378, -2/21, 10/189)
+ok      ne8 E1                                                         mine (10393/504, 11395/504, 6535/252)   theirs (10393/504, 11395/504, 6535/252)
+ok      ne8 E2                                                         mine (10417/504, 3791/168, 13067/504)   theirs (10417/504, 3791/168, 13067/504)
+ok      ne8 E3                                                         mine (3449/168, 5659/252, 13061/504)    theirs (3449/168, 5659/252, 13061/504)
+ok      ne8 E2-E1                                                      mine (1/21, -11/252, -1/168)            theirs (1/21, -11/252, -1/168)
+ok      ne8 E3-E1                                                      mine (-23/252, -11/72, -1/56)           theirs (-23/252, -11/72, -1/56)
+
+== ne11: assembled values against task3_summary.txt ==
+ok      ne11 S1                                                        mine (155608/8505, 177803/8505, 2497/105) theirs (155608/8505, 177803/8505, 2497/105)
+ok      ne11 S2                                                        mine (11503/630, 177748/8505, 202238/8505) theirs (11503/630, 177748/8505, 202238/8505)
+ok      ne11 S3                                                        mine (31009/1701, 355307/17010, 201478/8505) theirs (31009/1701, 355307/17010, 201478/8505)
+ok      ne11 S2-S1                                                     mine (-127/3402, -11/1701, -19/8505)    theirs (-127/3402, -11/1701, -19/8505)
+ok      ne11 S3-S1                                                     mine (-563/8505, -299/17010, -779/8505) theirs (-563/8505, -299/17010, -779/8505)
+
+== numbers printed in REPORT.md (Sections 1 item 5, 4.2, 4.3, 4.4, Corollary D) ==
+ok      REPORT 4.2 / headline: 7 cards E1                              mine (1594/63, 1616/63, 1730/63)        theirs (1594/63, 1616/63, 1730/63)
+ok      REPORT 4.2 / headline: 7 cards E2                              mine (1594/63, 1604/63, 1730/63)        theirs (1594/63, 1604/63, 1730/63)
+ok      REPORT 4.2: 7 cards E3                                         mine (229/9, 1577/63, 1751/63)          theirs (229/9, 1577/63, 1751/63)
+ok      REPORT 4.2: 7 cards E2 - E1                                    mine (0, -4/21, 0)                      theirs (0, -4/21, 0)
+ok      REPORT 4.3 / headline: 8 cards E1                              mine (10393/504, 11395/504, 6535/252)   theirs (10393/504, 11395/504, 6535/252)
+ok      REPORT 4.3 / headline: 8 cards E2                              mine (10417/504, 3791/168, 13067/504)   theirs (10417/504, 3791/168, 13067/504)
+ok      REPORT 4.3: 8 cards E3                                         mine (3449/168, 5659/252, 13061/504)    theirs (3449/168, 5659/252, 13061/504)
+ok      REPORT 4.3: 8 cards E2 - E1                                    mine (1/21, -11/252, -1/168)            theirs (1/21, -11/252, -1/168)
+ok      REPORT 4.4: W11 a1 file _0                                     mine (34771/1890, 7885/378, 14993/630)  theirs (34771/1890, 7885/378, 14993/630)
+ok      REPORT 4.4: W11 a1 file _1                                     mine (17068/945, 2621/126, 44941/1890)  theirs (17068/945, 2621/126, 44941/1890)
+ok      REPORT 4.4: W11 average of the nine _0 files                   mine (155608/8505, 177803/8505, 2497/105) theirs (155608/8505, 177803/8505, 2497/105)
+ok      REPORT 4.4: W11 average of the nine _1 files                   mine (31009/1701, 355307/17010, 201478/8505) theirs (31009/1701, 355307/17010, 201478/8505)
+ok      REPORT Corollary D: (a1 file _1 - a1 file _0) / 11             mine (-127/4158, -1/189, -19/10395)     theirs (-127/4158, -1/189, -19/10395)
+        Corollary D difference in decimals: -0.030544, -0.005291, -0.001828   (REPORT: -0.030544, -0.005291, -0.001828)
+ok      REPORT 4.4 table: 18 of 18 cells (turn-up x file) equal my values to five decimals
+ok      REPORT 4.2 table: decimals of E1
+ok      REPORT 4.3 table: decimals of E1
+
+TOTAL DISCREPANCIES: 0

@@ -1,0 +1,310 @@
+REFEREE RECOMPUTATION OF ext/ladder  (referee.py)
+==============================================================================================================
+
+[0] Files read
+  t1/g_MCI40_s8101.csv: 400 games, focal MCI:40, field H1
+  t1/g_MCI40_s8102.csv: 400 games, focal MCI:40, field H1
+  t1/g_MCI80_s8101.csv: 400 games, focal MCI:80, field H1
+  t1/g_MCI80_s8102.csv: 400 games, focal MCI:80, field H1
+  t1/g_MCI160_s8101.csv: 250 games, focal MCI:160, field H1
+  t1/g_MCI160_s8102.csv: 250 games, focal MCI:160, field H1
+
+[1] CLAIM 1: one MCI:K seat among three H1, minus H1 in the same chair (per game), 1.96 SE over games
+  MCI:160 seed 8101                                          mine +7.3387 +- 1.0195 (n=250)   claimed +7.34 +- 1.02 (n=250)    MATCH
+  MCI:160 seed 8102                                          mine +7.1040 +- 0.9453 (n=250)   claimed +7.10 +- 0.95 (n=250)    MATCH
+  MCI:160 pooled (games concatenated)                        mine +7.2213 +- 0.6945 (n=500)   claimed +7.22 +- 0.69 (n=500)    MATCH
+      stratified by seed: +7.2213 +- 0.6952; lower 95% limit +6.5262; one-sided 95% lower limit +6.6379
+      games won (ties shared): 61.9% +- 4.2; per seed 60.2%, 63.6%
+  MCI:80 seed 8101                                           mine +5.9583 +- 0.7695 (n=400)   claimed +5.96 +- 0.77 (n=400)    MATCH
+  MCI:80 seed 8102                                           mine +6.4583 +- 0.7956 (n=400)   claimed +6.46 +- 0.80 (n=400)    MATCH
+  MCI:80 pooled (games concatenated)                         mine +6.2083 +- 0.5533 (n=800)   claimed +6.21 +- 0.55 (n=800)    MATCH
+      stratified by seed: +6.2083 +- 0.5534; lower 95% limit +5.6549; one-sided 95% lower limit +5.7439
+      games won (ties shared): 55.9% +- 3.4; per seed 54.6%, 57.2%
+  MCI:40 seed 8101                                           mine +5.6500 +- 0.8057 (n=400)   claimed +5.65 +- 0.81 (n=400)    MATCH
+  MCI:40 seed 8102                                           mine +5.2317 +- 0.8102 (n=400)   claimed +5.23 +- 0.81 (n=400)    MATCH
+  MCI:40 pooled (games concatenated)                         mine +5.4408 +- 0.5712 (n=800)   claimed +5.44 +- 0.57 (n=800)    MATCH
+      stratified by seed: +5.4408 +- 0.5713; lower 95% limit +4.8695; one-sided 95% lower limit +4.9613
+      games won (ties shared): 49.8% +- 3.4; per seed 49.1%, 50.5%
+  between-seed difference of the K=160 gain: +0.235, SE 0.709
+  the simulator's own summary lines (t1/*.log, ppr_minus_baseline) for comparison:
+      MCI160_s8101.log: 7.3387 +- 1.0195
+      MCI160_s8102.log: 7.1040 +- 0.9453
+      MCI80_s8101.log: 5.9583 +- 0.7695
+      MCI80_s8102.log: 6.4583 +- 0.7956
+      MCI40_s8101.log: 5.6500 +- 0.8057
+      MCI40_s8102.log: 5.2317 +- 0.8102
+
+[2] CLAIM 2: paired doublings on common deals (game-by-game differences)
+  identical-deal check: the four baseline columns (all-H1 table) must agree game by game across K on one seed
+      seed 8101, K=40 vs K=80: 400 common games, 0 with different baseline columns
+      seed 8101, K=40 vs K=160: 250 common games, 0 with different baseline columns
+      seed 8101, K=80 vs K=160: 250 common games, 0 with different baseline columns
+      seed 8102, K=40 vs K=80: 400 common games, 0 with different baseline columns
+      seed 8102, K=40 vs K=160: 250 common games, 0 with different baseline columns
+      seed 8102, K=80 vs K=160: 250 common games, 0 with different baseline columns
+  K=40 -> K=80 seed 8101 (paired)                            mine +0.3083 +- 0.6850 (n=400)   claimed +0.31 +- 0.68 (n=400)    MATCH
+  K=40 -> K=80 seed 8102 (paired)                            mine +1.2267 +- 0.6808 (n=400)   claimed +1.23 +- 0.68 (n=400)    MATCH
+  K=40 -> K=80 pooled (paired)                               mine +0.7675 +- 0.4836 (n=800)   claimed +0.77 +- 0.48 (n=800)    MATCH
+  K=80 -> K=160 seed 8101 (paired)                           mine +1.5253 +- 0.7973 (n=250)   claimed +1.53 +- 0.80 (n=250)    MATCH
+  K=80 -> K=160 seed 8102 (paired)                           mine +0.9253 +- 0.8198 (n=250)   claimed +0.93 +- 0.82 (n=250)    MATCH
+  K=80 -> K=160 pooled (paired)                              mine +1.2253 +- 0.5718 (n=500)   claimed +1.23 +- 0.57 (n=500)    MATCH
+  K=40 -> K=160 seed 8101 (paired)                           mine +2.0453 +- 0.7506 (n=250)   claimed +2.05 +- 0.75 (n=250)    MATCH
+  K=40 -> K=160 seed 8102 (paired)                           mine +1.6427 +- 0.8775 (n=250)   claimed +1.64 +- 0.88 (n=250)    MATCH
+  K=40 -> K=160 pooled (paired)                              mine +1.8440 +- 0.5771 (n=500)   claimed +1.84 +- 0.58 (n=500)    MATCH
+  (K160-K80)-(K80-K40) on the 500 common games               mine +0.6067 +- 1.0205 (n=500)   claimed +0.61 +- 1.02 (n=500)    MATCH
+  on those 500 games: K40->80 +0.6187 +- 0.6002 (n=500); K80->160 +1.2253 +- 0.5718 (n=500); correlation of the two increments game by game -0.516
+  what pairing buys: sd of the per-game edge K=80 8.09, K=160 7.92; sd of the paired difference 6.52; correlation of the K=80 and K=160 edges 0.668
+  K40->80, seed 8101 minus seed 8102: -0.918, SE 0.493, z = -1.86
+
+[2b] Committed files of full/search_pooled (the K <= 40 part of the curve)
+  committed MCI:5 pooled                                     mine +0.7164 +- 0.2183 (n=6000)   claimed +0.72 +- 0.22 (n=6000)   MATCH
+  committed MCI:10 pooled                                    mine +2.3756 +- 0.2159 (n=6000)   claimed +2.38 +- 0.22 (n=6000)   MATCH
+  committed MCI:20 pooled                                    mine +4.0242 +- 0.2910 (n=3000)   claimed +4.02 +- 0.29 (n=3000)   MATCH
+  committed MCI:40 pooled                                    mine +5.3303 +- 0.4374 (n=1300)   claimed +5.33 +- 0.44 (n=1300)   MATCH
+  committed K=5 -> 10 paired                                 mine +1.7049 +- 0.2499 (n=4500)   claimed +1.70 +- 0.25 (n=4500)   MATCH
+  committed K=10 -> 20 paired                                mine +1.5760 +- 0.4898 (n=1000)   claimed +1.58 +- 0.49 (n=1000)   MATCH
+  committed K=20 -> 40 paired                                mine +1.1133 +- 0.9094 (n=300)   claimed +1.11 +- 0.91 (n=300)    MATCH
+      committed identical-deal checks: K5 vs K10 seed 1001: 0 of 1500 games differ in the baseline; seed 7103: 0 of 3000; K10 vs K20 seed 1001: 0 of 1000; K20 vs K40 seed 1001: 0 of 300
+  concavity ("bent"): gain per doubling below K=20 against gain per doubling from 40 to 160
+      5->10 (4500 committed games) +1.705 +- 0.250  minus  (40->160)/2 +0.922 +- 0.289  =  +0.783 +- 0.382, z = 4.02, two-sided p = 0.0001
+      10->20 (1000 committed games) +1.576 +- 0.490  minus  (40->160)/2 +0.922 +- 0.289  =  +0.654 +- 0.568, z = 2.25, two-sided p = 0.0241
+      5->10 minus the last doubling 80->160 alone: +0.480 +- 0.624, z = 1.51, p = 0.132
+      5->10 minus 40->80 alone: +0.937 +- 0.544, z = 3.37, p = 0.0007
+      10->20 minus the last doubling 80->160 alone: +0.351 +- 0.753, z = 0.91, p = 0.361
+      10->20 minus 40->80 alone: +0.808 +- 0.688, z = 2.30, p = 0.0213
+  "not flattened": last doubling z = 4.20, two-sided p = 2.7e-05; 40->80 z = 3.11, p = 1.9e-03
+  fresh K=40 (+5.441 +- 0.571) against committed K=40 (+5.330 +- 0.437): difference +0.111, SE 0.367
+
+[6] CLAIM 6: by bidding position and by hand size, from the raw per-round files t1/rounds_*.csv.gz
+  rounds_MCI40_s8101: 400 games; per-round sums against the per-game file: 0 games disagree
+  rounds_MCI40_s8102: 400 games; per-round sums against the per-game file: 0 games disagree
+  rounds_MCI80_s8101: 400 games; per-round sums against the per-game file: 0 games disagree
+  rounds_MCI80_s8102: 400 games; per-round sums against the per-game file: 0 games disagree
+  rounds_MCI160_s8101: 250 games; per-round sums against the per-game file: 0 games disagree
+  rounds_MCI160_s8102: 250 games; per-round sums against the per-game file: 0 games disagree
+  identical-deal check on the per-round level (trump, upcard of every round; every bid, trick count and score
+  of all four seats of the all-H1 table), across K on one seed:
+      seed 8101, K=40 vs K=80, 400 games: 0 of 6000 rounds differ in trump/upcard, 0 of 24000 baseline seat-rounds differ
+      seed 8101, K=80 vs K=160, 250 games: 0 of 3750 rounds differ in trump/upcard, 0 of 15000 baseline seat-rounds differ
+      seed 8102, K=40 vs K=80, 400 games: 0 of 6000 rounds differ in trump/upcard, 0 of 24000 baseline seat-rounds differ
+      seed 8102, K=80 vs K=160, 250 games: 0 of 3750 rounds differ in trump/upcard, 0 of 15000 baseline seat-rounds differ
+  K=40 position 1 (clustered by game)                        mine +4.5100 +- 1.1217 (n=3000)   claimed +4.51 +- 1.12            MATCH
+      rounds treated as independent would give +- 1.1623
+  K=40 position 2 (clustered by game)                        mine +5.8700 +- 1.1412 (n=3000)   claimed +5.87 +- 1.14            MATCH
+      rounds treated as independent would give +- 1.1462
+  K=40 position 3 (clustered by game)                        mine +5.7700 +- 1.0929 (n=3000)   claimed +5.77 +- 1.09            MATCH
+      rounds treated as independent would give +- 1.1242
+  K=40 position 4 (clustered by game)                        mine +5.6133 +- 1.1374 (n=3000)   claimed +5.61 +- 1.14            MATCH
+      rounds treated as independent would give +- 1.1329
+  K=80 position 1 (clustered by game)                        mine +5.2233 +- 1.1221 (n=3000)   claimed +5.22 +- 1.12            MATCH
+      rounds treated as independent would give +- 1.1226
+  K=80 position 2 (clustered by game)                        mine +6.7533 +- 1.1526 (n=3000)   claimed +6.75 +- 1.15            MATCH
+      rounds treated as independent would give +- 1.1491
+  K=80 position 3 (clustered by game)                        mine +6.6200 +- 1.0960 (n=3000)   claimed +6.62 +- 1.10            MATCH
+      rounds treated as independent would give +- 1.0961
+  K=80 position 4 (clustered by game)                        mine +6.2367 +- 1.0751 (n=3000)   claimed +6.24 +- 1.08            MATCH
+      rounds treated as independent would give +- 1.1055
+  K=160 position 1 (clustered by game)                       mine +6.3714 +- 1.3758 (n=1874)   claimed +6.37 +- 1.38            MATCH
+      rounds treated as independent would give +- 1.3698
+  K=160 position 2 (clustered by game)                       mine +8.0757 +- 1.4229 (n=1876)   claimed +8.08 +- 1.42            MATCH
+      rounds treated as independent would give +- 1.4730
+  K=160 position 3 (clustered by game)                       mine +7.7186 +- 1.3679 (n=1876)   claimed +7.72 +- 1.37            MATCH
+      rounds treated as independent would give +- 1.3631
+  K=160 position 4 (clustered by game)                       mine +6.7182 +- 1.3811 (n=1874)   claimed +6.72 +- 1.38            MATCH
+      rounds treated as independent would give +- 1.3931
+  K=160 hand size 1 to 3 (clustered by game)                 mine +0.9533 +- 0.5945 (n=1500)   claimed +0.95 +- 0.59            MATCH
+      rounds treated as independent would give +- 0.6057
+  K=160 hand size 4 to 7 (clustered by game)                 mine +3.8200 +- 1.0329 (n=2000)   claimed +3.82 +- 1.03            MATCH
+      rounds treated as independent would give +- 1.0657
+  K=160 hand size 8 to 11 (clustered by game)                mine +8.3600 +- 1.4888 (n=2000)   claimed +8.36 +- 1.49            MATCH
+      rounds treated as independent would give +- 1.4987
+  K=160 hand size 12 to 14 (clustered by game)               mine +13.2800 +- 2.0266 (n=1500)   claimed +13.28 +- 2.03           MATCH
+      rounds treated as independent would give +- 2.0404
+  K=160 hand size 15 to 15 (clustered by game)               mine +16.9000 +- 3.5565 (n=500)   claimed +16.90 +- 3.56           MATCH
+      rounds treated as independent would give +- 3.5565
+  K=160: variance of the per-game edge 62.785; sum of per-round variances / 15^2 = 62.100 (ratio 1.011; 1 = rounds independent)
+  K=160, 500 games: positions +6.37, +8.08, +7.72, +6.72; omnibus Wald test of equal gains, chi2(3) = 3.79, p = 0.285
+      position 1 minus mean of positions 2-4: -1.133 +- 1.574, z = -1.41, p = 0.158 (p not corrected for choosing the contrast after seeing the data)
+      (positions 1 and 4) minus (positions 2 and 3): -2.705 +- 2.813, z = -1.88, p = 0.059
+      largest correlation between two position estimates: 0.042
+  K=80, 800 games: positions +5.22, +6.75, +6.62, +6.24; omnibus Wald test of equal gains, chi2(3) = 4.83, p = 0.185
+      position 1 minus mean of positions 2-4: -1.313 +- 1.252, z = -2.06, p = 0.040 (p not corrected for choosing the contrast after seeing the data)
+      (positions 1 and 4) minus (positions 2 and 3): -1.913 +- 2.131, z = -1.76, p = 0.078
+      largest correlation between two position estimates: 0.101
+  K=40, 800 games: positions +4.51, +5.87, +5.77, +5.61; omnibus Wald test of equal gains, chi2(3) = 3.64, p = 0.303
+      position 1 minus mean of positions 2-4: -1.241 +- 1.303, z = -1.87, p = 0.062 (p not corrected for choosing the contrast after seeing the data)
+      (positions 1 and 4) minus (positions 2 and 3): -1.517 +- 2.204, z = -1.35, p = 0.177
+      largest correlation between two position estimates: 0.060
+  H1 (baseline, focal chair) in position 1, 800 games; clustered by game mine +22.0967 +- 0.9262 (n=3000)   claimed +22.10 +- 1.00           *** MISMATCH ***
+      the same with rounds treated as independent: +- 0.9634
+  K=160 games by (game index mod 4), both seeds: [126, 126, 124, 124]
+
+[3] CLAIM 3: heuristics, 10,000 games per seed (H1@2 = H1 code with table set 2)
+  H2 among three H1, seed 9201                               mine -0.0976 +- 0.1255 (n=10000)   claimed -0.10 +- 0.13 (n=10000)  MATCH
+  H2 among three H1, seed 9202                               mine -0.1211 +- 0.1235 (n=10000)   claimed -0.12 +- 0.12 (n=10000)  MATCH
+  H2 among three H1, pooled                                  mine -0.1093 +- 0.0880 (n=20000)   claimed -0.11 +- 0.09 (n=20000)  MATCH
+      z = -2.43, two-sided p = 0.0149
+  H1 among three H2, seed 9201                               mine +0.1119 +- 0.1258 (n=10000)   claimed +0.11 +- 0.13 (n=10000)  MATCH
+  H1 among three H2, seed 9202                               mine +0.1463 +- 0.1248 (n=10000)   claimed +0.15 +- 0.12 (n=10000)  MATCH
+  H1 among three H2, pooled                                  mine +0.1291 +- 0.0886 (n=20000)   claimed +0.13 +- 0.09 (n=20000)  MATCH
+      z = 2.86, two-sided p = 0.0043
+  C among three H1, seed 9201                                mine -0.0320 +- 0.0824 (n=10000)   claimed -0.03 +- 0.08 (n=10000)  MATCH
+  C among three H1, seed 9202                                mine -0.0862 +- 0.0833 (n=10000)   claimed -0.09 +- 0.08 (n=10000)  MATCH
+  C among three H1, pooled                                   mine -0.0591 +- 0.0586 (n=20000)   claimed -0.06 +- 0.06 (n=20000)  MATCH
+  H1 among three C, seed 9201                                mine +0.0076 +- 0.0823 (n=10000)   claimed +0.01 +- 0.08 (n=10000)  MATCH
+  H1 among three C, seed 9202                                mine +0.0674 +- 0.0826 (n=10000)   claimed +0.07 +- 0.08 (n=10000)  MATCH
+  H1 among three C, pooled                                   mine +0.0375 +- 0.0583 (n=20000)   claimed +0.04 +- 0.06 (n=20000)  MATCH
+  H2e among three H1, seed 9201                              mine -0.2103 +- 0.1281 (n=10000)   claimed -0.21 +- 0.13 (n=10000)  MATCH
+  H2e among three H1, seed 9202                              mine -0.2369 +- 0.1277 (n=10000)   claimed -0.24 +- 0.13 (n=10000)  MATCH
+  H2e among three H1, pooled                                 mine -0.2236 +- 0.0904 (n=20000)   claimed -0.22 +- 0.09 (n=20000)  MATCH
+  H1 among three H2e, seed 9201                              mine +0.3103 +- 0.1277 (n=10000)   claimed +0.31 +- 0.13 (n=10000)  MATCH
+  H1 among three H2e, seed 9202                              mine +0.3131 +- 0.1299 (n=10000)   claimed +0.31 +- 0.13 (n=10000)  MATCH
+  H1 among three H2e, pooled                                 mine +0.3117 +- 0.0911 (n=20000)   claimed +0.31 +- 0.09 (n=20000)  MATCH
+  Ce among three H1, seed 9201                               mine -0.1085 +- 0.0895 (n=10000)   claimed -0.11 +- 0.09 (n=10000)  MATCH
+  Ce among three H1, seed 9202                               mine -0.1740 +- 0.0885 (n=10000)   claimed -0.17 +- 0.09 (n=10000)  MATCH
+  Ce among three H1, pooled                                  mine -0.1412 +- 0.0629 (n=20000)   claimed -0.14 +- 0.06 (n=20000)  MATCH
+  H1 among three Ce, seed 9201                               mine +0.0968 +- 0.0893 (n=10000)   claimed +0.10 +- 0.09 (n=10000)  MATCH
+  H1 among three Ce, seed 9202                               mine +0.1791 +- 0.0890 (n=10000)   claimed +0.18 +- 0.09 (n=10000)  MATCH
+  H1 among three Ce, pooled                                  mine +0.1380 +- 0.0630 (n=20000)   claimed +0.14 +- 0.06 (n=20000)  MATCH
+  seed 9201: all-H1 baseline tables of the h2/c/h2e/ce tournaments: games that differ from the h2 file: [0, 0, 0]
+  seed 9202: all-H1 baseline tables of the h2/c/h2e/ce tournaments: games that differ from the h2 file: [0, 0, 0]
+  four H2 minus four H1 per player, same deals               mine -0.2479 +- 0.0568 (n=20000)   claimed -0.25 +- 0.06 (n=20000)  MATCH
+  four C minus four H1 per player, same deals                mine -0.0332 +- 0.0451 (n=20000)   claimed -0.03 +- 0.05 (n=20000)  MATCH
+  correlation game by game between "H2 among H1" and "H1 among H2" edges (same deals): -0.158
+  (H1 among H2) minus (H2 among H1), paired: +0.2384 +- 0.1344 (n=20000)
+
+[4] CLAIM 4: search edge over its own model population, generation 1 (committed) against generation 2
+  identical-deal checks:
+      K=10 seed 1001: all-H1 baseline of "MCI:K(H2) among three H1" against the committed generation-1 file: 0 of 1500 games differ
+      K=10 seed 7103: all-H1 baseline of "MCI:K(H2) among three H1" against the committed generation-1 file: 0 of 1500 games differ
+      K=20 seed 1001: all-H1 baseline of "MCI:K(H2) among three H1" against the committed generation-1 file: 0 of 1000 games differ
+      K=20 seed 7104: all-H1 baseline of "MCI:K(H2) among three H1" against the committed generation-1 file: 0 of 1000 games differ
+      all-H2 baseline, seed 1001: K=10 file against K=20 file: 0 of 1000 games differ; against "MCI:10(H1) among three H2": 0 of 1000
+      all-H2 baseline, seed 7103: K=10 file against "MCI:10(H1) among three H2": 0 of 1000 games differ
+  K=10 seed 1001 generation 1 (committed, first 1500 games)  mine +1.9711 +- 0.4235 (n=1500)   claimed +1.97 +- 0.42 (n=1500)   MATCH
+  K=10 seed 1001 generation 2                                mine +2.4716 +- 0.4086 (n=1500)   claimed +2.47 +- 0.41 (n=1500)   MATCH
+  K=10 seed 1001 generation 2 minus 1 (paired)               mine +0.5004 +- 0.5640 (n=1500)   claimed +0.50 +- 0.56 (n=1500)   MATCH
+  K=10 seed 7103 generation 1 (committed, first 1500 games)  mine +2.5129 +- 0.4385 (n=1500)   claimed +2.51 +- 0.44 (n=1500)   MATCH
+  K=10 seed 7103 generation 2                                mine +2.5636 +- 0.4207 (n=1500)   claimed +2.56 +- 0.42 (n=1500)   MATCH
+  K=10 seed 7103 generation 2 minus 1 (paired)               mine +0.0507 +- 0.5723 (n=1500)   claimed +0.05 +- 0.57 (n=1500)   MATCH
+  K=10 pooled generation 1                                   mine +2.2420 +- 0.3049 (n=3000)   claimed +2.24 +- 0.30 (n=3000)   MATCH
+  K=10 pooled generation 2                                   mine +2.5176 +- 0.2932 (n=3000)   claimed +2.52 +- 0.29 (n=3000)   MATCH
+  K=10 pooled generation 2 minus 1 (paired)                  mine +0.2756 +- 0.4018 (n=3000)   claimed +0.28 +- 0.40 (n=3000)   MATCH
+      correlation of the two edges game by game 0.098; unpaired half-width would be 0.423; lower 95% limit -0.126; one-sided 95% lower limit -0.062; as a share of the generation-1 edge -6%
+  K=20 seed 1001 generation 1 (committed, first 1000 games)  mine +3.5933 +- 0.5042 (n=1000)   claimed +3.59 +- 0.50 (n=1000)   MATCH
+  K=20 seed 1001 generation 2                                mine +4.4827 +- 0.5088 (n=1000)   claimed +4.48 +- 0.51 (n=1000)   MATCH
+  K=20 seed 1001 generation 2 minus 1 (paired)               mine +0.8893 +- 0.6904 (n=1000)   claimed +0.89 +- 0.69 (n=1000)   MATCH
+  K=20 seed 7104 generation 1 (committed, first 1000 games)  mine +4.5200 +- 0.5046 (n=1000)   claimed +4.52 +- 0.50 (n=1000)   MATCH
+  K=20 seed 7104 generation 2                                mine +4.0313 +- 0.5115 (n=1000)   claimed +4.03 +- 0.51 (n=1000)   MATCH
+  K=20 seed 7104 generation 2 minus 1 (paired)               mine -0.4887 +- 0.6772 (n=1000)   claimed -0.49 +- 0.68 (n=1000)   MATCH
+  K=20 pooled generation 1                                   mine +4.0567 +- 0.3571 (n=2000)   claimed +4.06 +- 0.36 (n=2000)   MATCH
+  K=20 pooled generation 2                                   mine +4.2570 +- 0.3608 (n=2000)   claimed +4.26 +- 0.36 (n=2000)   MATCH
+  K=20 pooled generation 2 minus 1 (paired)                  mine +0.2003 +- 0.4844 (n=2000)   claimed +0.20 +- 0.48 (n=2000)   MATCH
+      correlation of the two edges game by game 0.090; unpaired half-width would be 0.508; lower 95% limit -0.284; one-sided 95% lower limit -0.206; as a share of the generation-1 edge -7%
+  seed 1001, first 1000 games, K=10 difference +0.5947 +- 0.6869 (n=1000), K=20 difference +0.8893 +- 0.6904 (n=1000); correlation game by game 0.525
+  seed 1001 baselines: H1 in the focal chair (all-H1 table) 22.328; H2 in the focal chair (all-H2 table) 21.433
+  full committed generation-1 samples (not only the games paired here): K=10 seed 1001 +2.0924 +- 0.3053 (n=3000), seed 7103 +2.6587 +- 0.3052 (n=3000); K=20 seed 7104 +4.2397 +- 0.3560 (n=2000)
+  K=10 difference without seed 1001                          mine +0.0507 +- 0.5723 (n=1500)   claimed +0.05 +- 0.57            MATCH
+  K=20 difference without seed 1001                          mine -0.4887 +- 0.6772 (n=1000)   claimed -0.49 +- 0.68            MATCH
+  control: MCI:10(C) among three C                           mine +2.0893 +- 0.3837 (n=2000)   claimed +2.09 +- 0.38 (n=2000)   MATCH
+  control minus generation 1, same games                     mine -0.2197 +- 0.4687 (n=2000)   claimed -0.22 +- 0.47 (n=2000)   MATCH
+  generation 2 minus control, same games                     mine +0.4610 +- 0.5106 (n=2000)   claimed +0.46 +- 0.51 (n=2000)   MATCH
+  MCI:10(H2) among three H1, seed 1001                       mine +1.5636 +- 0.4147 (n=1500)   claimed +1.56 +- 0.41 (n=1500)   MATCH
+    minus MCI:10(H1), same deals and opponents, seed 1001    mine -0.4076 +- 0.4066 (n=1500)   claimed -0.41 +- 0.41 (n=1500)   MATCH
+  MCI:10(H2) among three H1, seed 7103                       mine +2.2658 +- 0.4325 (n=1500)   claimed +2.27 +- 0.43 (n=1500)   MATCH
+    minus MCI:10(H1), same deals and opponents, seed 7103    mine -0.2471 +- 0.4215 (n=1500)   claimed -0.25 +- 0.42 (n=1500)   MATCH
+  MCI:10(H2) among three H1, pooled                          mine +1.9147 +- 0.2998 (n=3000)   claimed +1.91 +- 0.30 (n=3000)   MATCH
+    minus MCI:10(H1), pooled                                 mine -0.3273 +- 0.2928 (n=3000)   claimed -0.33 +- 0.29 (n=3000)   MATCH
+  MCI:20(H2) among three H1, seed 1001                       mine +3.0693 +- 0.5194 (n=1000)   claimed +3.07 +- 0.52 (n=1000)   MATCH
+    minus MCI:20(H1), same deals and opponents, seed 1001    mine -0.5240 +- 0.5006 (n=1000)   claimed -0.52 +- 0.50 (n=1000)   MATCH
+  MCI:20(H2) among three H1, seed 7104                       mine +4.4600 +- 0.5074 (n=1000)   claimed +4.46 +- 0.51 (n=1000)   MATCH
+    minus MCI:20(H1), same deals and opponents, seed 7104    mine -0.0600 +- 0.4653 (n=1000)   claimed -0.06 +- 0.47 (n=1000)   MATCH
+  MCI:20(H2) among three H1, pooled                          mine +3.7647 +- 0.3642 (n=2000)   claimed +3.76 +- 0.36 (n=2000)   MATCH
+    minus MCI:20(H1), pooled                                 mine -0.2920 +- 0.3418 (n=2000)   claimed -0.29 +- 0.34 (n=2000)   MATCH
+  MCI:10(H1) among three H2                                  mine +2.3930 +- 0.3716 (n=2000)   claimed +2.39 +- 0.37 (n=2000)   MATCH
+  MCI:10(H2) minus MCI:10(H1) among three H2                 mine +0.1573 +- 0.3536 (n=2000)   claimed +0.16 +- 0.35 (n=2000)   MATCH
+
+[5] CLAIM 5: one seat among three MCI:10; the field's own player from an all-MCI:10 run on the same seed
+  all-MCI:10 runs: seed 1003 from full/mc_selfplay_games.csv (800 games, first 400 used), seed 7203 from t2 (400 games)
+  H1 among three MCI:10, seed 1003                           mine -0.7633 +- 0.8442 (n=400)   claimed -0.76 +- 0.84 (n=400)    MATCH
+  H1 among three MCI:10, seed 7203                           mine -0.6450 +- 0.8225 (n=400)   claimed -0.64 +- 0.82 (n=400)    MATCH
+  H1 among three MCI:10, pooled                              mine -0.7042 +- 0.5890 (n=800)   claimed -0.70 +- 0.59 (n=800)    MATCH
+      z = -2.34, two-sided p = 0.0191; Bonferroni for the four exploiters tried against this field: p = 0.0764; lower limit -1.293 unadjusted, -1.455 with the four-way adjustment (z = 2.498)
+  H1@2 among three MCI:10, seed 1003                         mine -0.5317 +- 0.9151 (n=400)   claimed -0.53 +- 0.92 (n=400)    MATCH
+  H1@2 among three MCI:10, seed 7203                         mine -0.7083 +- 0.8677 (n=400)   claimed -0.71 +- 0.87 (n=400)    MATCH
+  H1@2 among three MCI:10, pooled                            mine -0.6200 +- 0.6302 (n=800)   claimed -0.62 +- 0.63 (n=800)    MATCH
+      z = -1.93, two-sided p = 0.0538; Bonferroni for the four exploiters tried against this field: p = 0.2152; lower limit -1.250 unadjusted, -1.423 with the four-way adjustment (z = 2.498)
+  MCI:10@2 among three MCI:10, seed 1003                     mine -0.7767 +- 0.8234 (n=400)   claimed -0.78 +- 0.82 (n=400)    MATCH
+  MCI:10@2 among three MCI:10, seed 7203                     mine -0.8117 +- 0.7836 (n=400)   claimed -0.81 +- 0.78 (n=400)    MATCH
+  MCI:10@2 among three MCI:10, pooled                        mine -0.7942 +- 0.5680 (n=800)   claimed -0.79 +- 0.57 (n=800)    MATCH
+      z = -2.74, two-sided p = 0.0061; Bonferroni for the four exploiters tried against this field: p = 0.0245; lower limit -1.362 unadjusted, -1.518 with the four-way adjustment (z = 2.498)
+  MCI:20@2 among three MCI:10, seed 1003                     mine +0.8350 +- 0.8719 (n=400)   claimed +0.83 +- 0.87 (n=400)    MATCH
+  MCI:20@2 among three MCI:10, seed 7203                     mine +0.8783 +- 0.8154 (n=400)   claimed +0.88 +- 0.82 (n=400)    MATCH
+  MCI:20@2 among three MCI:10, pooled                        mine +0.8567 +- 0.5965 (n=800)   claimed +0.86 +- 0.60 (n=800)    MATCH
+      z = 2.81, two-sided p = 0.0049; Bonferroni for the four exploiters tried against this field: p = 0.0195; lower limit +0.260 unadjusted, +0.096 with the four-way adjustment (z = 2.498)
+  committed: ['H1 in a seat minus MCI:10 in the same seat (three MCI:10 opponents, same deals)', '800', '-0.94', '0.607']
+  H2 minus H1 among three MCI:10 (paired)                    mine +0.0842 +- 0.5712 (n=800)   claimed +0.08 +- 0.57 (n=800)    MATCH
+  MCI:10(H2) minus H2 among three MCI:10 (paired)            mine -0.1742 +- 0.6191 (n=800)   claimed -0.17 +- 0.62 (n=800)    MATCH
+  MCI:20(H2) minus MCI:10(H2) among three MCI:10 (paired)    mine +1.6508 +- 0.5975 (n=800)   claimed +1.65 +- 0.60 (n=800)    MATCH
+  correlation game by game between the focal score and the all-MCI:10 score in the same chair (what the pairing buys): H1 0.20, MCI20g2 0.21
+
+[R] REFEREE ANALYSES THAT ARE NOT IN THE REPORT
+  R1 K=160 gain: bootstrap (4000 resamples of games within seed) 2.5%, 5%, 97.5% points: +6.528, +6.640, +7.924; skewness of the per-game edge 0.06; per-game sd 7.92
+  R2 long-run H1 self-play score by position (full/position.csv, 100,000 games, mean over hand sizes): 20.74, 21.19, 21.89, 23.37; all 21.799
+     agent's validation/poscheck_pos.csv (20,000 games, seed 8101) by position: 20.68, 21.28, 21.87, 23.35; chi-square against the committed table over 60 cells = 61.0
+  R2 K=160, 500 games: baseline (H1 in the focal chair) minus its long-run mean +0.0980 +- 0.5955 (n=500); slope of the edge on that luck -0.772 (corr -0.65)
+     overall gain raw +7.2213 +- 0.6945 (n=500); adjusted for the luck of the deals +7.2971 +- 0.5088 (n=500)
+     position 1: H1 baseline 22.33 +- 1.19 (long-run 20.74, luck +1.59 +- 1.19); gain raw +6.37 +- 1.38, adjusted +7.60 +- 1.05
+     position 2: H1 baseline 20.60 +- 1.21 (long-run 21.20, luck -0.59 +- 1.21); gain raw +8.08 +- 1.42, adjusted +7.62 +- 1.07
+     position 3: H1 baseline 21.49 +- 1.18 (long-run 21.89, luck -0.39 +- 1.18); gain raw +7.72 +- 1.37, adjusted +7.41 +- 1.03
+     position 4: H1 baseline 23.16 +- 1.17 (long-run 23.37, luck -0.21 +- 1.16); gain raw +6.72 +- 1.38, adjusted +6.56 +- 1.01
+     adjusted, K=160, 500 games: positions +7.60, +7.62, +7.41, +6.56; omnibus Wald test of equal gains, chi2(3) = 2.71, p = 0.439
+      position 1 minus mean of positions 2-4: +0.401 +- 1.205, z = 0.65, p = 0.515 (p not corrected for choosing the contrast after seeing the data)
+      (positions 1 and 4) minus (positions 2 and 3): -0.874 +- 2.105, z = -0.81, p = 0.416
+      largest correlation between two position estimates: 0.057
+  R2 K=80, 800 games: baseline (H1 in the focal chair) minus its long-run mean +0.1306 +- 0.4603 (n=800); slope of the edge on that luck -0.783 (corr -0.65)
+     overall gain raw +6.2083 +- 0.5533 (n=800); adjusted for the luck of the deals +6.3106 +- 0.4283 (n=800)
+     position 1: H1 baseline 22.10 +- 0.93 (long-run 20.74, luck +1.35 +- 0.93); gain raw +5.22 +- 1.12, adjusted +6.28 +- 0.84
+     position 2: H1 baseline 21.32 +- 0.94 (long-run 21.19, luck +0.13 +- 0.94); gain raw +6.75 +- 1.15, adjusted +6.86 +- 0.86
+     position 3: H1 baseline 21.71 +- 0.90 (long-run 21.89, luck -0.18 +- 0.90); gain raw +6.62 +- 1.10, adjusted +6.48 +- 0.85
+     position 4: H1 baseline 22.59 +- 0.92 (long-run 23.37, luck -0.78 +- 0.92); gain raw +6.24 +- 1.08, adjusted +5.63 +- 0.83
+     adjusted, K=80, 800 games: positions +6.28, +6.86, +6.48, +5.63; omnibus Wald test of equal gains, chi2(3) = 4.32, p = 0.229
+      position 1 minus mean of positions 2-4: -0.036 +- 0.958, z = -0.07, p = 0.941 (p not corrected for choosing the contrast after seeing the data)
+      (positions 1 and 4) minus (positions 2 and 3): -1.425 +- 1.616, z = -1.73, p = 0.084
+      largest correlation between two position estimates: 0.099
+  R2 K=40, 800 games: baseline (H1 in the focal chair) minus its long-run mean +0.1306 +- 0.4603 (n=800); slope of the edge on that luck -0.795 (corr -0.65)
+     overall gain raw +5.4408 +- 0.5712 (n=800); adjusted for the luck of the deals +5.5447 +- 0.4311 (n=800)
+     position 1: H1 baseline 22.10 +- 0.93 (long-run 20.74, luck +1.35 +- 0.93); gain raw +4.51 +- 1.12, adjusted +5.59 +- 0.85
+     position 2: H1 baseline 21.32 +- 0.94 (long-run 21.19, luck +0.13 +- 0.94); gain raw +5.87 +- 1.14, adjusted +5.97 +- 0.88
+     position 3: H1 baseline 21.71 +- 0.90 (long-run 21.89, luck -0.18 +- 0.90); gain raw +5.77 +- 1.09, adjusted +5.63 +- 0.85
+     position 4: H1 baseline 22.59 +- 0.92 (long-run 23.37, luck -0.78 +- 0.92); gain raw +5.61 +- 1.14, adjusted +4.99 +- 0.87
+     adjusted, K=40, 800 games: positions +5.59, +5.97, +5.63, +4.99; omnibus Wald test of equal gains, chi2(3) = 2.49, p = 0.477
+      position 1 minus mean of positions 2-4: +0.056 +- 1.009, z = 0.11, p = 0.913 (p not corrected for choosing the contrast after seeing the data)
+      (positions 1 and 4) minus (positions 2 and 3): -1.021 +- 1.716, z = -1.17, p = 0.244
+      largest correlation between two position estimates: 0.077
+  R3 first fit: H2u among three H1 (report: "the same values") mine -0.1034 +- 0.0882 (n=20000)   claimed -0.10 +- 0.09 (n=20000)  MATCH
+     H1 among three H2u: +0.0777 +- 0.0893 (n=20000)
+  R3 seed 1001, games 0-499, K=10: generation 1 +1.6400 +- 0.7506 (n=500); generation 2 with the first (undamped) tables +2.3920 +- 0.7712 (n=500); with the final tables +2.1693 +- 0.7334 (n=500)
+     first-fit minus generation 1 +0.7520 +- 1.0539 (n=500); final minus generation 1 +0.5293 +- 0.9962 (n=500)
+  R4 generation 2 minus 1: K=10 +0.276 (SE 0.205), K=20 +0.200 (SE 0.247); correlation of the two pooled estimates through the shared seed-1001 deals 0.21;
+     mean of the two +0.238 +- 0.346 (ignoring the shared deals one would write +- 0.315)
+  R6 long-run all-H1 table: 21.799 (100,000 committed games), 21.812 +- 0.046 (20,000 games of seeds 9201/9202); all-H2 minus all-H1 -0.248 +- 0.057
+     K=10 seed 1001: baseline-chair luck generation 1 +0.528, generation 2 -0.119; raw difference +0.500; adjusted edges +2.391 and +2.380, adjusted difference -0.0103 +- 0.4162 (n=1500)
+     K=10 seed 7103: baseline-chair luck generation 1 -0.116, generation 2 -0.060; raw difference +0.051; adjusted edges +2.421 and +2.518, adjusted difference +0.0966 +- 0.4338 (n=1500)
+     K=10 pooled: slopes -0.794, -0.768; adjusted generation 1 +2.4058 +- 0.2364 (n=3000), generation 2 +2.4490 +- 0.2301 (n=3000); adjusted difference +0.0432 +- 0.3037 (raw +0.2756 +- 0.4018); lower limit -0.261 = -11% of the adjusted generation-1 edge
+     K=20 seed 1001: baseline-chair luck generation 1 +0.595, generation 2 -0.101; raw difference +0.889; adjusted edges +4.051 and +4.401, adjusted difference +0.3500 +- 0.4948 (n=1000)
+     K=20 seed 7104: baseline-chair luck generation 1 -0.371, generation 2 +0.087; raw difference -0.489; adjusted edges +4.234 and +4.101, adjusted difference -0.1331 +- 0.4927 (n=1000)
+     K=20 pooled: slopes -0.769, -0.807; adjusted generation 1 +4.1425 +- 0.2742 (n=2000), generation 2 +4.2510 +- 0.2757 (n=2000); adjusted difference +0.1084 +- 0.3522 (raw +0.2003 +- 0.4844); lower limit -0.244 = -6% of the adjusted generation-1 edge
+  R7 all-MCI:10 tables, the 800 games used: seat 0 +22.0358 +- 0.4708 (n=800); mean of the four seats +21.7121 +- 0.2375 (n=800); seat 0 minus table mean +0.3237 +- 0.4119 (n=800)
+     H1        raw -0.7042 +- 0.5890 (n=800); slope on the control -0.826 (corr -0.58); adjusted -0.4367 +- 0.4807 (n=800); z = -1.78; four-way adjusted lower limit -1.049
+     H2        raw -0.6200 +- 0.6302 (n=800); slope on the control -0.901 (corr -0.59); adjusted -0.3285 +- 0.5095 (n=800); z = -1.26; four-way adjusted lower limit -0.978
+     MCI10g2   raw -0.7942 +- 0.5680 (n=800); slope on the control -0.701 (corr -0.51); adjusted -0.5671 +- 0.4890 (n=800); z = -2.27; four-way adjusted lower limit -1.190
+     MCI20g2   raw +0.8567 +- 0.5965 (n=800); slope on the control -0.754 (corr -0.52); adjusted +1.1006 +- 0.5094 (n=800); z = 4.23; four-way adjusted lower limit +0.451
+     correlations between the four cells game by game: H1/H2 0.56, H1/MCI10g2 0.44, H1/MCI20g2 0.49, H2/MCI10g2 0.47, H2/MCI20g2 0.48, MCI10g2/MCI20g2 0.47
+  R8 K=160: focal chair minus table mean in the all-H1 table +0.2960 +- 0.5034 (n=500); gain adjusted with this control +7.4608 +- 0.5626 (n=500) (raw +7.2213 +- 0.6945 (n=500))
+  R8 K=80: focal chair minus table mean in the all-H1 table +0.2567 +- 0.3947 (n=800); gain adjusted with this control +6.3959 +- 0.4722 (n=800) (raw +6.2083 +- 0.5533 (n=800))
+  R8 K=40: focal chair minus table mean in the all-H1 table +0.2567 +- 0.3947 (n=800); gain adjusted with this control +5.6448 +- 0.4774 (n=800) (raw +5.4408 +- 0.5712 (n=800))
+  R5 K=160 lower limit if K=160 is regarded as picked from three candidates (z = 2.394): +6.373
+
+==============================================================================================================
+figures compared with the report: 122 match after rounding to two decimals, 1 do not

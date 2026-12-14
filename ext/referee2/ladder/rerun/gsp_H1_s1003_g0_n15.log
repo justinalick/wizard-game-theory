@@ -1,0 +1,22 @@
+== run: n=4 deals=15 tables/deal=1 rounds/game=15 (r=1..15) variant=0 players=H1,MCI:10,MCI:10,MCI:10 cpu=1.9s
+  H1                     points_per_round              19.5556 +- 3.7170
+  H1                     points_per_game              293.3333 +- 55.7552
+  H1                     hit_rate                       0.6222 +- 0.0580
+  H1                     win_share_per_player           0.0667 +- 0.0890
+  H1                     mean_bid                       1.9467 +- 0.1320
+  H1                     mean_tricks                    2.0133 +- 0.1218
+  H1                     seats                          1.0000 +- 0.0000
+  MCI:10                 points_per_round              22.3259 +- 2.8472
+  MCI:10                 points_per_game              334.8889 +- 42.7082
+  MCI:10                 hit_rate                       0.6785 +- 0.0454
+  MCI:10                 win_share_per_player           0.3111 +- 0.0297
+  MCI:10                 mean_bid                       2.0311 +- 0.0644
+  MCI:10                 mean_tricks                    1.9956 +- 0.0406
+  MCI:10                 seats                          3.0000 +- 0.0000
+  first_minus_second     points_per_round              -2.7704 +- 3.8692
+  first_minus_second     hit_rate                      -0.0563 +- 0.0627
+  run                    cpu_seconds                    1.9389 +- 0.0000
+  run                    mc_worlds                  500440.0000 +- 0.0000
+  run                    mc_worlds_with_void_info   200160.0000 +- 0.0000
+  run                    mc_rejection_failed        26663.0000 +- 0.0000
+  run                    mc_voids_ignored             112.0000 +- 0.0000

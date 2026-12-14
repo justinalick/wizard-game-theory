@@ -1,0 +1,9 @@
+== poscheck: n=4 deals=20000 tables/deal=1 rounds/game=15 (r=1..15) variant=0 players=H1 cpu=3.6s
+  H1                     points_per_round              21.7941 +- 0.0458
+  H1                     points_per_game              326.9109 +- 0.6871
+  H1                     hit_rate                       0.6697 +- 0.0008
+  H1                     win_share_per_player           0.2500 +- 0.0000
+  H1                     mean_bid                       1.9845 +- 0.0008
+  H1                     mean_tricks                    2.0000 +- 0.0000
+  H1                     seats                          4.0000 +- 0.0000
+  run                    cpu_seconds                    3.6404 +- 0.0000

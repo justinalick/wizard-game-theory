@@ -1,0 +1,555 @@
+{
+ "protocol": "targets 0.003 / 0.006 / 0.001 (suited roots together / Wizard root / Jester root)",
+ "decks": {
+  "w20": {
+   "deck": "w20",
+   "tag": "w20p",
+   "cards": 20,
+   "deals": 48837600,
+   "infosets": 19514400,
+   "iters_to_0p01": {
+    "suited": 20,
+    "wizard": 20,
+    "jester": 60
+   },
+   "iters_to_0p01_average_strategy_only": {
+    "suited": 80,
+    "wizard": null,
+    "jester": 80
+   },
+   "cpu_per_iter": {
+    "suited": 0.05625,
+    "wizard": 0.20800000000000002,
+    "jester": 0.0595
+   },
+   "cpu_per_eval": {
+    "suited": 0.135,
+    "wizard": 0.32,
+    "jester": 0.1475
+   },
+   "cpu_to_0p01_without_evaluations": 8.855,
+   "table_entries": {
+    "suited": 2876955,
+    "wizard": 11508440,
+    "jester": 2876955
+   },
+   "maxrss_MB": {
+    "suited": 73,
+    "wizard": 285,
+    "jester": 73
+   }
+  },
+  "w24": {
+   "deck": "w24",
+   "tag": "w24",
+   "cards": 24,
+   "deals": 218045520,
+   "infosets": 55313512,
+   "iters_to_0p01": {
+    "suited": 40,
+    "wizard": 20,
+    "jester": 20
+   },
+   "iters_to_0p01_average_strategy_only": {
+    "suited": 260,
+    "wizard": null,
+    "jester": 40
+   },
+   "cpu_per_iter": {
+    "suited": 0.11723076923076924,
+    "wizard": 0.43900000000000006,
+    "jester": 0.122
+   },
+   "cpu_per_eval": {
+    "suited": 0.2733333333333333,
+    "wizard": 0.69,
+    "jester": 0.33
+   },
+   "cpu_to_0p01_without_evaluations": 15.90923076923077,
+   "table_entries": {
+    "suited": 6388161,
+    "wizard": 25553576,
+    "jester": 6388161
+   },
+   "maxrss_MB": {
+    "suited": 159,
+    "wizard": 629,
+    "jester": 160
+   }
+  },
+  "w28": {
+   "deck": "w28",
+   "tag": "w28",
+   "cards": 28,
+   "deals": 745945200,
+   "infosets": 131323968,
+   "iters_to_0p01": {
+    "suited": 40,
+    "wizard": 20,
+    "jester": 40
+   },
+   "iters_to_0p01_average_strategy_only": {
+    "suited": 150,
+    "wizard": null,
+    "jester": null
+   },
+   "cpu_per_iter": {
+    "suited": 0.2310666666666667,
+    "wizard": 0.8859999999999999,
+    "jester": 0.21725
+   },
+   "cpu_per_eval": {
+    "suited": 0.57,
+    "wizard": 1.34,
+    "jester": 0.37
+   },
+   "cpu_to_0p01_without_evaluations": 35.65266666666667,
+   "table_entries": {
+    "suited": 12426327,
+    "wizard": 49706616,
+    "jester": 12426327
+   },
+   "maxrss_MB": {
+    "suited": 307,
+    "wizard": 1208,
+    "jester": 304
+   }
+  },
+  "w32": {
+   "deck": "w32",
+   "tag": "w32",
+   "cards": 32,
+   "deals": 2120489280,
+   "infosets": 274821288,
+   "iters_to_0p01": {
+    "suited": 40,
+    "wizard": 20,
+    "jester": 20
+   },
+   "iters_to_0p01_average_strategy_only": {
+    "suited": null,
+    "wizard": null,
+    "jester": null
+   },
+   "cpu_per_iter": {
+    "suited": 0.39649999999999996,
+    "wizard": 1.4155,
+    "jester": 0.4375
+   },
+   "cpu_per_eval": {
+    "suited": 0.71,
+    "wizard": 2.21,
+    "jester": 0.64
+   },
+   "cpu_to_0p01_without_evaluations": 52.92,
+   "table_entries": {
+    "suited": 21986781,
+    "wizard": 87948872,
+    "jester": 21986781
+   },
+   "maxrss_MB": {
+    "suited": 538,
+    "wizard": 2110,
+    "jester": 531
+   }
+  },
+  "w36": {
+   "deck": "w36",
+   "tag": "w36",
+   "cards": 36,
+   "deals": 5259038400,
+   "infosets": 523366048,
+   "iters_to_0p01": {
+    "suited": 20,
+    "wizard": 20,
+    "jester": 20
+   },
+   "iters_to_0p01_average_strategy_only": {
+    "suited": null,
+    "wizard": null,
+    "jester": null
+   },
+   "cpu_per_iter": {
+    "suited": 0.65,
+    "wizard": 2.038,
+    "jester": 0.6415
+   },
+   "cpu_per_eval": {
+    "suited": 1.08,
+    "wizard": 3.61,
+    "jester": 1.0
+   },
+   "cpu_to_0p01_without_evaluations": 66.59,
+   "table_entries": {
+    "suited": 36230739,
+    "wizard": 144925208,
+    "jester": 36230739
+   },
+   "maxrss_MB": {
+    "suited": 876,
+    "wizard": 2435,
+    "jester": 866
+   }
+  },
+  "w16": {
+   "deck": "w16",
+   "tag": "w16s",
+   "cards": 16,
+   "deals": 7207200,
+   "infosets": 4904356,
+   "iters_to_0p01": {
+    "suited": 20,
+    "wizard": 20,
+    "jester": 20
+   },
+   "iters_to_0p01_average_strategy_only": {
+    "suited": 60,
+    "wizard": null,
+    "jester": 60
+   },
+   "cpu_per_iter": {
+    "suited": 0.0225,
+    "wizard": 0.06949999999999999,
+    "jester": 0.024666666666666667
+   },
+   "cpu_per_eval": {
+    "suited": 0.05666666666666667,
+    "wizard": 0.11,
+    "jester": 0.06
+   },
+   "cpu_to_0p01_without_evaluations": 2.333333333333333,
+   "table_entries": {
+    "suited": 1063269,
+    "wizard": 3190086,
+    "jester": 1063269
+   },
+   "maxrss_MB": {
+    "suited": 28,
+    "wizard": 81,
+    "jester": 29
+   }
+  },
+  "d24": {
+   "deck": "d24",
+   "tag": "d24",
+   "cards": 24,
+   "deals": 218045520,
+   "infosets": 19705626,
+   "iters_to_0p01": {
+    "suited": 80,
+    "wizard": 20,
+    "jester": null
+   },
+   "iters_to_0p01_average_strategy_only": {
+    "suited": 80,
+    "wizard": null,
+    "jester": null
+   },
+   "cpu_per_iter": {
+    "suited": 0.08725000000000001,
+    "wizard": 0.332,
+    "jester": 0.07957499999999999
+   },
+   "cpu_per_eval": {
+    "suited": 0.2325,
+    "wizard": 0.53,
+    "jester": 0.23700000000000002
+   },
+   "cpu_to_0p01_without_evaluations": null,
+   "table_entries": {
+    "suited": 2876955,
+    "wizard": 11508440,
+    "jester": 2876955
+   },
+   "maxrss_MB": {
+    "suited": 73,
+    "wizard": 283,
+    "jester": 71
+   }
+  }
+ },
+ "timing_suited_root": {
+  "20_fast0": {
+   "cpu_per_iter": 0.08833333333333333,
+   "cpu_cfr_per_iter": 0.075,
+   "maxrss_MB": 68,
+   "entries": 2876955,
+   "iters": 6
+  },
+  "20_fast1": {
+   "cpu_per_iter": 0.06833333333333334,
+   "cpu_cfr_per_iter": 0.05666666666666667,
+   "maxrss_MB": 68,
+   "entries": 2876955,
+   "iters": 6
+  },
+  "24_fast0": {
+   "cpu_per_iter": 0.21333333333333335,
+   "cpu_cfr_per_iter": 0.18500000000000003,
+   "maxrss_MB": 149,
+   "entries": 6388161,
+   "iters": 6
+  },
+  "24_fast1": {
+   "cpu_per_iter": 0.145,
+   "cpu_cfr_per_iter": 0.11833333333333333,
+   "maxrss_MB": 149,
+   "entries": 6388161,
+   "iters": 6
+  },
+  "28_fast0": {
+   "cpu_per_iter": 0.45166666666666666,
+   "cpu_cfr_per_iter": 0.3983333333333334,
+   "maxrss_MB": 287,
+   "entries": 12426327,
+   "iters": 6
+  },
+  "28_fast1": {
+   "cpu_per_iter": 0.2733333333333334,
+   "cpu_cfr_per_iter": 0.21833333333333335,
+   "maxrss_MB": 287,
+   "entries": 12426327,
+   "iters": 6
+  },
+  "32_fast0": {
+   "cpu_per_iter": 0.8866666666666667,
+   "cpu_cfr_per_iter": 0.79,
+   "maxrss_MB": 504,
+   "entries": 21986781,
+   "iters": 6
+  },
+  "32_fast1": {
+   "cpu_per_iter": 0.4583333333333333,
+   "cpu_cfr_per_iter": 0.365,
+   "maxrss_MB": 504,
+   "entries": 21986781,
+   "iters": 6
+  },
+  "36_fast0": {
+   "cpu_per_iter": 1.7366666666666666,
+   "cpu_cfr_per_iter": 1.5783333333333334,
+   "maxrss_MB": 821,
+   "entries": 36230739,
+   "iters": 6
+  },
+  "36_fast1": {
+   "cpu_per_iter": 0.735,
+   "cpu_cfr_per_iter": 0.5766666666666667,
+   "maxrss_MB": 821,
+   "entries": 36230739,
+   "iters": 6
+  },
+  "40_fast0": {
+   "cpu_per_iter": 2.9716666666666662,
+   "cpu_cfr_per_iter": 2.7266666666666666,
+   "maxrss_MB": 1274,
+   "entries": 56485305,
+   "iters": 6
+  },
+  "40_fast1": {
+   "cpu_per_iter": 1.135,
+   "cpu_cfr_per_iter": 0.8866666666666667,
+   "maxrss_MB": 1274,
+   "entries": 56485305,
+   "iters": 6
+  },
+  "44_fast1": {
+   "cpu_per_iter": 1.6683333333333332,
+   "cpu_cfr_per_iter": 1.3066666666666666,
+   "maxrss_MB": 1886,
+   "entries": 84243471,
+   "iters": 6
+  }
+ },
+ "fits": {
+  "cpu_per_iter_suited_vs_cards": {
+   "exponent": 4.176972961307905,
+   "prefactor": 2.053280716831781e-07,
+   "exponent_se": 0.03234266424098975,
+   "max_rel_residual": 0.019408219401386373,
+   "n": 5
+  },
+  "cpu_per_iter_wizard_vs_cards": {
+   "exponent": 3.9391558451426665,
+   "prefactor": 1.6189216034431077e-06,
+   "exponent_se": 0.15096445375087608,
+   "max_rel_residual": 0.0905030520566028,
+   "n": 5
+  },
+  "cpu_per_iter_jester_vs_cards": {
+   "exponent": 4.118174268747952,
+   "prefactor": 2.5549933089377597e-07,
+   "exponent_se": 0.13831928922256476,
+   "max_rel_residual": 0.08422240837175954,
+   "n": 5
+  },
+  "cpu_per_iter_3roots_vs_cards": {
+   "exponent": 4.016575932751868,
+   "prefactor": 1.961305022848456e-06,
+   "exponent_se": 0.09647355554370458,
+   "max_rel_residual": 0.047583940040848094,
+   "n": 5
+  },
+  "cpu_per_iter_3roots_vs_deals": {
+   "exponent": 0.5047840930187134,
+   "prefactor": 4.280332561212656e-05,
+   "exponent_se": 0.009763129739016592,
+   "max_rel_residual": 0.03629832197528793,
+   "n": 5
+  },
+  "cpu_per_iter_3roots_vs_infosets": {
+   "exponent": 0.7179669122504003,
+   "prefactor": 1.9059043803998542e-06,
+   "exponent_se": 0.014701948887155434,
+   "max_rel_residual": 0.039573764401953704,
+   "n": 5
+  },
+  "cpu_per_eval_3roots_vs_cards": {
+   "exponent": 3.769326196897246,
+   "prefactor": 7.781326128954058e-06,
+   "exponent_se": 0.08483237819643451,
+   "max_rel_residual": 0.042774644330303646,
+   "n": 5
+  },
+  "iters_to_0p01_suited_vs_cards": {
+   "exponent": 0.1376700388602004,
+   "prefactor": 19.21686588318972,
+   "exponent_se": 0.9404959874485227,
+   "max_rel_residual": 0.364535621612016,
+   "n": 5
+  },
+  "iters_to_0p01_wizard_vs_cards": {
+   "exponent": -2.320634483417011e-16,
+   "prefactor": 19.99999999999999,
+   "exponent_se": 3.703077312489586e-15,
+   "max_rel_residual": 1.3322676295501878e-15,
+   "n": 5
+  },
+  "iters_to_0p01_jester_vs_cards": {
+   "exponent": -1.5378040748939297,
+   "prefactor": 4655.613393006452,
+   "exponent_se": 0.909343417388513,
+   "max_rel_residual": 0.4438716860203715,
+   "n": 5
+  },
+  "cpu_to_0p01_vs_cards": {
+   "exponent": 3.605554766644444,
+   "prefactor": 0.00018403942812278447,
+   "exponent_se": 0.290006459284668,
+   "max_rel_residual": 0.1732041908996642,
+   "n": 5
+  },
+  "timing_suited_root_fast0_vs_cards": {
+   "exponent": 5.083729906852652,
+   "prefactor": 2.0691673293789165e-08,
+   "exponent_se": 0.071716848248432,
+   "max_rel_residual": 0.044592139150097854,
+   "n": 6
+  },
+  "timing_suited_root_fast0_traversal_only_vs_cards": {
+   "exponent": 5.1953929281208975,
+   "prefactor": 1.2572362835860935e-08,
+   "exponent_se": 0.07435333528407762,
+   "max_rel_residual": 0.04859674704518613,
+   "n": 6
+  },
+  "timing_suited_root_fast1_vs_cards": {
+   "exponent": 4.038917202850524,
+   "prefactor": 3.8394306859874784e-07,
+   "exponent_se": 0.014945366402585496,
+   "max_rel_residual": 0.01735915612312766,
+   "n": 7
+  },
+  "timing_suited_root_fast1_traversal_only_vs_cards": {
+   "exponent": 3.9611354529530507,
+   "prefactor": 4.0031404146161756e-07,
+   "exponent_se": 0.014601314949555593,
+   "max_rel_residual": 0.014176847897406142,
+   "n": 7
+  }
+ },
+ "memory_bytes_per_entry_wizard_root": {
+  "w20": 25.967390888773803,
+  "w24": 25.810645993343552,
+  "w28": 25.483122970994444,
+  "w32": 25.156608716937267,
+  "w36": 17.61793269256512,
+  "w16": 26.62456623426453,
+  "d24": 25.78516358429118
+ },
+ "extrapolation_60_cards_3_players": {
+  "table_entries": {
+   "suited": 229957809,
+   "wizard": 919836968,
+   "jester": 229957809
+  },
+  "memory_GB_by_root_26_bytes_per_entry": {
+   "suited": 5.978903034,
+   "wizard": 23.915761168,
+   "jester": 5.978903034
+  },
+  "memory_GB_wizard_root_if_single_precision_14_bytes": 12.877717552,
+  "model": {
+   "cost_per_iteration_one_branch_root": "a * cards^p fitted on the timing-only runs of the suited root with the fast terminal evaluation",
+   "a": 3.8394306859874784e-07,
+   "p": 4.038917202850524,
+   "p_se": 0.014945366402585496,
+   "largest_deck_timed": 44,
+   "wizard_over_suited": 3.135384615384615,
+   "jester_over_suited": 0.9869230769230768,
+   "ratios_from": "w36"
+  },
+  "iterations_central": {
+   "suited": 20,
+   "wizard": 20,
+   "jester": 20,
+   "source": "w36"
+  },
+  "iterations_largest_seen": {
+   "suited": 40,
+   "wizard": 20,
+   "jester": 60
+  },
+  "evaluation_overhead_factor_measured": 1.0768050672182392,
+  "cpu_seconds_per_iteration_60_cards": {
+   "suited_root": 5.835425193329016,
+   "wizard_root": 18.296302375391587,
+   "jester_root": 5.7591157869547125,
+   "three_roots": 29.890843355675315
+  },
+  "core_hours_to_nashconv_0p01": {
+   "central": 0.17881450882676564,
+   "low": 0.08858221168115606,
+   "high": 1.7115647486368315
+  },
+  "core_days_to_nashconv_0p01": {
+   "central": 0.007450604534448569,
+   "low": 0.0036909254867148354,
+   "high": 0.07131519785986798
+  },
+  "core_hours_pessimistic_case": {
+   "value": 11.782584499625806,
+   "iterations": {
+    "suited": 780,
+    "wizard": 450,
+    "jester": 1200
+   },
+   "note": "three times the worst count seen on any deck under any protocol (260 suited root on the average strategy, W24; 150 Wizard root, W20 to 0.001; 400 Jester root, D24, target not met), times 2"
+  },
+  "core_hours_with_the_iteration_counts_of_w20_to_0p001": 1.6006436153914152,
+  "range_definition": "central: fitted cost, iteration counts of the largest solved deck, measured evaluation overhead. low: exponent minus 2 s.e. and half the iterations. high: exponent plus 2 s.e., three times the largest iteration count seen on any solved deck, and a further factor 2 for the denser special cards and for sizes never run.",
+  "with_the_original_mask_based_evaluation": {
+   "exponent": 5.083729906852652,
+   "cpu_seconds_per_iteration_three_roots_60_cards": 116.11864668642018,
+   "note": "ratio W/S and J/S taken from the fast runs"
+  },
+  "four_players_back_of_envelope": {
+   "table_entries_wizard_root": 148978067612,
+   "memory_TB_wizard_root": 3.873429757912,
+   "memory_ratio_to_three_players": 161.96138315241097,
+   "cpu_ratio_per_iteration_low": 224.0,
+   "cpu_ratio_per_iteration_high": 12320.0,
+   "note": "per iteration: 81 bid sequences instead of 27 (x3), one more public card in trick 1 (x56), four traversals instead of three (x4/3); the terminal evaluation over three opponents costs between the same and 55 times more per own card, depending on whether it factorises"
+  }
+ }
+}

@@ -1,0 +1,3 @@
+random completions verified: 96 (2 seeds x 48 files); value and best-response sums identical to the original file: 96; verdict NASH: 96
+after completion: information sets still without an entry: 0; entries at something that is not an information set: 0
+entries added by complete.py equal the missing count of the C walker in 96 of 96 completions; total added per seed: 853246

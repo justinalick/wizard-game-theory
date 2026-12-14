@@ -1,0 +1,121 @@
+### n=3  Jester holder names suits with weights (12,0,0,0)/12, Wizard holder (0,4,4,4)/12
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 4/1071 = 0.003735  (suit 0 named, seat 2, history bits 1, card 10)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.698873 19.500395 24.548176
+  exact: 1823645/97527 1901815/97527 2394110/97527
+  VERDICT: EQUILIBRIUM (exact)
+### n=3  Jester holder names suits with weights (9,3,0,0)/12, Wizard holder (0,4,4,4)/12
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 1/133 = 0.007519  (suit 1 named, seat 1, history bits 0, card 19)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.682314 19.482964 24.548176
+  exact: 1822030/97527 1900115/97527 2394110/97527
+  VERDICT: EQUILIBRIUM (exact)
+   n=3: bid tables and the suited and Wizard rows of the dealer rule are IDENTICAL to those at e = 0 (cmp)
+### n=3  Jester holder names suits with weights (11,1,0,0)/12, Wizard holder (0,4,4,4)/12
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 17/3143 = 0.005409  (suit 0 named, seat 2, history bits 1, card 10)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.693353 19.494584 24.548176
+  exact: 5469320/292581 5703745/292581 2394110/97527
+  VERDICT: EQUILIBRIUM (exact)
+   n=3: bid tables and the suited and Wizard rows of the dealer rule are IDENTICAL to those at e = 0 (cmp)
+### n=4  Jester holder names suits with weights (1200,0,0,0)/1200, Wizard holder (0,400,400,400)/1200
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 57/11942 = 0.004773  (suit 0 named, seat 2, history bits 0, card 4)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.147887 19.193136 19.441043 23.003954
+  exact: 8259575/455126 8735295/455126 53088745/2730756 354905/15428
+  VERDICT: EQUILIBRIUM (exact)
+### n=4  Jester holder names suits with weights (1150,50,0,0)/1200, Wizard holder (0,400,400,400)/1200
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 213/141988 = 0.001500  (suit 0 named, seat 2, history bits 0, card 4)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.145887 19.190051 19.436485 23.003954
+  exact: 8258665/455126 39302510/2048067 636915575/32769072 354905/15428
+  VERDICT: EQUILIBRIUM (exact)
+   n=4: bid tables and the suited and Wizard rows of the dealer rule are IDENTICAL to those at e = 0 (cmp)
+### n=4  Jester holder names suits with weights (1175,25,0,0)/1200, Wizard holder (0,400,400,400)/1200
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 39/12404 = 0.003144  (suit 0 named, seat 2, history bits 0, card 4)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.146887 19.191593 19.438764 23.003954
+  exact: 4129560/227563 157222675/8192268 1273980515/65538144 354905/15428
+  VERDICT: EQUILIBRIUM (exact)
+   n=4: bid tables and the suited and Wizard rows of the dealer rule are IDENTICAL to those at e = 0 (cmp)
+### n=5  Jester holder names suits with weights (1200,0,0,0)/1200, Wizard holder (0,400,400,400)/1200
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 1181/2806594 = 0.000421  (suit 0 named, seat 4, history bits 4, card 10)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 17.901121 18.973737 19.186594 19.330105 22.079815
+  exact: 44809960/2503193 284969557/15019158 576332971/30038316 387095871/20025544 63165759/2860792
+  VERDICT: EQUILIBRIUM (exact)
+### n=5  Jester holder names suits with weights (1190,10,0,0)/1200, Wizard holder (0,400,400,400)/1200
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 24482/84037541 = 0.000291  (suit 0 named, seat 4, history bits 4, card 10)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 17.900819 18.973433 19.186075 19.329589 22.079815
+  exact: 672138074/37547895 8548949839/450574740 174641633/9102520 774171051/40051088 63165759/2860792
+  VERDICT: EQUILIBRIUM (exact)
+   n=5: bid tables and the suited and Wizard rows of the dealer rule are IDENTICAL to those at e = 0 (cmp)
+### n=5  Jester holder names suits with weights (1195,5,0,0)/1200, Wizard holder (0,400,400,400)/1200
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 59912/168235361 = 0.000356  (suit 0 named, seat 4, history bits 4, card 10)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 17.900970 18.973585 19.186335 19.329847 22.079815
+  exact: 672143737/37547895 1554366959/81922680 11526503599/600766320 1548362793/80102176 63165759/2860792
+  VERDICT: EQUILIBRIUM (exact)
+   n=5: bid tables and the suited and Wizard rows of the dealer rule are IDENTICAL to those at e = 0 (cmp)
+### n=6  Jester holder names suits with weights (1200,0,0,0)/1200, Wizard holder (0,400,400,400)/1200
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 541/487179 = 0.001110  (suit 1 named, seat 1, history bits 0, card 22)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.213402 19.010359 19.159965 19.256743 19.360257 21.418545
+  exact: 2461949621/135172422 270492239/14228676 817862797/42686028 264709897/13746348 62807347301/3244138128 7720524397/360459792
+  VERDICT: EQUILIBRIUM (exact)
+### n=6  Jester holder names suits with weights (1190,10,0,0)/1200, Wizard holder (0,400,400,400)/1200
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 389/697851 = 0.000557  (suit 1 named, seat 1, history bits 0, card 22)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.213157 19.010129 19.159738 19.256347 19.359879 21.418545
+  exact: 7385749729/405517266 154178707279/8110345320 133193219513/6951724560 6941138863/360459792 1884183673157/97324143840 7720524397/360459792
+  VERDICT: EQUILIBRIUM (exact)
+   n=6: bid tables and the suited and Wizard rows of the dealer rule are IDENTICAL to those at e = 0 (cmp)
+### n=6  Jester holder names suits with weights (1195,5,0,0)/1200, Wizard holder (0,400,400,400)/1200
+  dealer rule is a best reply: YES (largest gain 0.000000 points, 0 card-suit pairs); exact ties at 3/7 on path: 0
+  bids that are not a best response: 0 + 0 (dealer);  exact ties at 3/7: 0;  reachability mismatches: 0
+  smallest |posterior - 3/7|: 2711/3252249 = 0.000834  (suit 1 named, seat 1, history bits 0, card 22)
+  dealer's largest gain from naming another suit: 0 points (0 card-suit pairs in the support that are not optimal)
+  dealer types exactly indifferent between their rule and a suit outside it: 4;  smallest margin over an outside suit: 0.000000 points
+  seat values, Wizard turned up: 18.213279 19.010244 19.159851 19.256545 19.360068 21.418545
+  exact: 3692899648/202758633 308359283509/16220690640 1864716125171/97324143840 124941785459/6488276256 538343441741/27806898240 7720524397/360459792
+  VERDICT: EQUILIBRIUM (exact)
+   n=6: bid tables and the suited and Wizard rows of the dealer rule are IDENTICAL to those at e = 0 (cmp)
+
+n=3: e = 0, 1/12, 1/4 all verified equilibria: True; interior values equal the affine interpolation exactly: True; seats whose value changes along the segment: [1, 2]
+n=4: e = 0, 1/48, 1/24 all verified equilibria: True; interior values equal the affine interpolation exactly: True; seats whose value changes along the segment: [1, 2, 3]
+n=5: e = 0, 1/240, 1/120 all verified equilibria: True; interior values equal the affine interpolation exactly: True; seats whose value changes along the segment: [1, 2, 3, 4]
+n=6: e = 0, 1/240, 1/120 all verified equilibria: True; interior values equal the affine interpolation exactly: True; seats whose value changes along the segment: [1, 2, 3, 4, 5]

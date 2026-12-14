@@ -1,0 +1,33 @@
+N0   n=4 A, dealer's bid flipped for the 2 of spades after naming spades (he never names spades): must still be an equilibrium
+     -> equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 1/7315); rejected for: -   [AS EXPECTED]
+N1a  n=4 A, bid flipped at the information set closest to 3/7 (suit 0 named, seat 1, history bits 0, card 7 (9s))
+     -> equilibrium=False (bids not optimal 1+1, ties 0, dealer's largest gain 130/11571, reachability mismatches 0, min |posterior-3/7| 1/7315); rejected for: bid,suit   [AS EXPECTED]
+        not optimal: suit 0 named, seat 1, history bits 0, card 7 (9s): bid 0, posterior 448/1045, loss 5/130036 points
+        not optimal: suit 0 named, dealer, history bits 1, card 11 (Ks): bid 1, posterior 13/31, loss 265/227563 points
+        card 52 (W0) names suit 0, another suit is better by 130/11571 points
+        card 53 (W1) names suit 0, another suit is better by 130/11571 points
+N1b  n=5 B, bid of seat 4 flipped for the Jack of diamonds after three passes, diamonds named
+     -> equilibrium=False (bids not optimal 1+1, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 1181/2806594); rejected for: bid   [AS EXPECTED]
+        not optimal: suit 2 named, seat 4, history bits 0, card 35 (Jd): bid 0, posterior 60319/90919, loss 934225/22528737 points
+        not optimal: suit 2 named, dealer, history bits 8, card 37 (Kd): bid 1, posterior 149/353, loss 5000/7509579 points
+N1c  n=4 B, dealer's bid flipped for the Ace of spades after naming spades and three passes
+     -> equilibrium=False (bids not optimal 0+1, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 57/11942); rejected for: bid   [AS EXPECTED]
+        not optimal: suit 0 named, dealer, history bits 0, card 12 (As): bid 0, posterior 1, loss 248630/682689 points
+N2a  n=3 'B0': Jester holder always spades, Wizard holder each suit 1/4, forward-induction bids (theory2 reports a dealer gain of 30/551)
+     -> equilibrium=False (bids not optimal 0+0, ties 0, dealer's largest gain 30/551, reachability mismatches 0, min |posterior-3/7| 1/77); rejected for: suit   [AS EXPECTED]
+        card 52 (W0) names suit 0, another suit is better by 30/551 points
+        card 53 (W1) names suit 0, another suit is better by 30/551 points
+N2b  n=5 A, the 2 of spades names spades with probability 1/2 (others 1/6 each), forward-induction bids
+     -> equilibrium=False (bids not optimal 0+0, ties 0, dealer's largest gain 12959/3857, reachability mismatches 0, min |posterior-3/7| 1293/271040); rejected for: suit   [AS EXPECTED]
+        card 0 (2s) names suit 0, another suit is better by 12959/3857 points
+        card 52 (W0) names suit 1, another suit is better by 425/42427 points
+N3a  n=3 dealer rule of B with the bids of A
+     -> equilibrium=False (bids not optimal 8+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 37/3311); rejected for: bid   [AS EXPECTED]
+        not optimal: suit 0 named, seat 1, history bits 0, card 5 (7s): bid 0, posterior 141/304, loss 375/32509 points
+        not optimal: suit 1 named, seat 1, history bits 0, card 19 (8h): bid 1, posterior 96/247, loss 345/32509 points
+N3b  n=3 family F, Jester rule = Wizard rule = (1/2,1/2,0,0), forward-induction bids: Wizard holder names suits worth 45130/1653, the others are worth 45140/1653
+     -> equilibrium=False (bids not optimal 0+0, ties 0, dealer's largest gain 10/1653, reachability mismatches 0, min |posterior-3/7| 25/4123); rejected for: suit   [AS EXPECTED]
+        card 52 (W0) names suit 0, another suit is better by 10/1653 points
+        card 52 (W0) names suit 1, another suit is better by 10/1653 points
+
+controls with an unexpected outcome: 0

@@ -1,0 +1,2 @@
+./solve_root.sh: 18: Syntax error: "fi" unexpected
+mv: cannot stat 'tmp/w16s_r0.result.json': No such file or directory

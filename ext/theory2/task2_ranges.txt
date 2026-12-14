@@ -1,0 +1,10 @@
+n = 3, grid denominator 12: 20769 equilibria, 163 distinct seat-value vectors
+seat 1  Wizard turned up: [1819415/97527, 608155/32509] = [18.655501, 18.707281], width 5050/97527 = 0.051781;  convention A: 18.655501
+        over all deals:    [4127099/292581, 4128109/292581] = [14.105834, 14.109286], width 1010/292581 = 0.003452;  convention A: 14.105834
+        distinct values of this seat on the grid: 66;  equilibria at the minimum: 1, at the maximum: 12
+seat 2  Wizard turned up: [1896515/97527, 1903090/97527] = [19.446051, 19.513468], width 6575/97527 = 0.067417;  convention A: 19.446051
+        over all deals:    [5315521/292581, 5316836/292581] = [18.167690, 18.172185], width 1315/292581 = 0.004494;  convention A: 18.167690
+        distinct values of this seat on the grid: 158;  equilibria at the minimum: 1, at the maximum: 12
+seat 3  Wizard turned up: [2391190/97527, 799020/32509] = [24.518236, 24.578424], width 5870/97527 = 0.060188;  convention A: 24.572785
+        over all deals:    [1887856/97527, 5664742/292581] = [19.357265, 19.361278], width 1174/292581 = 0.004013;  convention A: 19.360902
+        distinct values of this seat on the grid: 42;  equilibria at the minimum: 36, at the maximum: 4

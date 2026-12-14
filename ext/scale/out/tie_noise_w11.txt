@@ -1,0 +1,19 @@
+W11, 80 iterations of linear CFR per root (0 suited upcard, 3 Wizard upcard, 4 Jester upcard): NashConv contribution, conditional NashConv, conditional values
+WZ_FAST=0 WZ_SNAP=0 root 0: nc 0.000638  conditional 0.002338  nc_cur -1.000000  v=18.4466 20.9311 23.6098 
+WZ_FAST=0 WZ_SNAP=0 root 3: nc 0.003490  conditional 0.038393  nc_cur -1.000000  v=17.2385 18.5751 27.9384 
+WZ_FAST=0 WZ_SNAP=0 root 4: nc 0.000799  conditional 0.008788  nc_cur -1.000000  v=16.8112 19.1835 20.5943 
+WZ_FAST=0 WZ_SNAP=1e-12 root 0: nc 0.000375  conditional 0.001377  nc_cur -1.000000  v=18.3394 20.9955 23.6595 
+WZ_FAST=0 WZ_SNAP=1e-12 root 3: nc 0.001152  conditional 0.012673  nc_cur -1.000000  v=17.2018 18.6142 28.0091 
+WZ_FAST=0 WZ_SNAP=1e-12 root 4: nc 0.000202  conditional 0.002217  nc_cur -1.000000  v=16.8495 19.1075 20.4588 
+WZ_FAST=0 WZ_SNAP=1e-9 root 0: nc 0.000375  conditional 0.001377  nc_cur -1.000000  v=18.3394 20.9955 23.6595 
+WZ_FAST=0 WZ_SNAP=1e-9 root 3: nc 0.001152  conditional 0.012673  nc_cur -1.000000  v=17.2018 18.6142 28.0091 
+WZ_FAST=0 WZ_SNAP=1e-9 root 4: nc 0.000202  conditional 0.002217  nc_cur -1.000000  v=16.8495 19.1075 20.4588 
+WZ_FAST=1 WZ_SNAP=1e-9 root 0: nc 0.000359  conditional 0.001315  nc_cur -1.000000  v=18.3328 21.0116 23.6357 
+WZ_FAST=1 WZ_SNAP=1e-9 root 3: nc 0.000921  conditional 0.010130  nc_cur -1.000000  v=17.3408 18.6578 27.9901 
+WZ_FAST=1 WZ_SNAP=1e-9 root 4: nc 0.000287  conditional 0.003162  nc_cur -1.000000  v=16.8482 19.1074 20.4580 
+WZ_FAST=1 WZ_SNAP=1e-12 root 0: nc 0.000359  conditional 0.001315  nc_cur -1.000000  v=18.3328 21.0116 23.6357 
+WZ_FAST=1 WZ_SNAP=1e-12 root 3: nc 0.000921  conditional 0.010130  nc_cur -1.000000  v=17.3408 18.6578 27.9901 
+WZ_FAST=1 WZ_SNAP=1e-12 root 4: nc 0.000287  conditional 0.003162  nc_cur -1.000000  v=16.8482 19.1074 20.4580 
+WZ_FAST=1 WZ_SNAP=0 root 0: nc 0.002554  conditional 0.009366  nc_cur -1.000000  v=18.4038 20.9836 23.6536 
+WZ_FAST=1 WZ_SNAP=0 root 3: nc 0.005513  conditional 0.060640  nc_cur -1.000000  v=18.1851 19.4332 28.9011 
+WZ_FAST=1 WZ_SNAP=0 root 4: nc 0.000577  conditional 0.006347  nc_cur -1.000000  v=16.7693 19.1383 20.5703 

@@ -1,0 +1,199 @@
+# Hand size two, three players, larger decks: certificates, scaling and the distance to the 60-card deck
+
+Report of the scaling agent (`ext/scale/`). Everything here was produced by an AI agent on December 14, 2026. No human
+has checked it. Every number is in a file in this directory, and Section 6 lists the commands that produce it.
+
+Three words are used with a fixed meaning.
+
+- **exact**: computed by full enumeration or by a closed formula. No sampling and no solver.
+- **certified**: a strategy profile found numerically, together with its exact best-response gain from a full
+  traversal in double precision. NashConv is the sum of the three seats' gains, in points per round.
+- **extrapolation**: a fitted curve evaluated outside the range that was run.
+
+Decks: `Wn` is 4 suits x R ranks + 2 Wizards + 2 Jesters with n = 4R + 4 cards. W16 is the paper's 3 x 4 + 2 + 2.
+`D24` is 4 x 4 + 4 Wizards + 4 Jesters. Seat 3 is the dealer. Hand size is two and there are three players throughout.
+The real deck is 4 x 13 + 4 Wizards + 4 Jesters (60 cards). Memory: 1 GB is 10^9 bytes; figures in MB come from the
+operating system and count units of 2^20 bytes.
+
+The report was written in two steps. Sections 2 to 3.7 are the first study: small decks, the scaling law and an
+extrapolation to the real deck. Section 3.8 is a follow-up that ran two of the three subgames of the real deck itself.
+
+## 1. Summary
+
+@@SUMMARY@@
+
+## 2. What was changed in the solver, and why
+
+The solver is `wz2.c`. The script `mkwz2.py` generates it from `wz_orig.c`, a byte-identical copy of `small/wz.c`, by
+exact text replacements, so every change can be audited. The traversal, the best-response code and the baselines are
+the original code. With no environment variable set, `wz2.c` reproduces the original solver's trajectory digit for
+digit (Section 5).
+
+### 2.1 The game splits by upcard, and all suited upcards are the same game (exact)
+
+Every information set contains the upcard. The round is therefore a disjoint union of subgames, one per upcard. The
+original solver keeps one table for all of them. `WZ_ROOT=r` solves one upcard class alone.
+
+A suited upcard of rank q removes one trump from play. Ranks are only ever compared inside one suit. Relabelling the
+remaining trump ranks in order therefore maps the subgame with upcard rank q onto the subgame with upcard rank 0. The
+original solver solved R copies of the same subgame. Here one copy is solved and counted R times. A deck has three
+distinct roots: **S** (suited upcard), **W** (Wizard upcard, the dealer names one of the suits) and **J** (Jester
+upcard, no trump). A deck total is R x S + W + J, where each term already carries the probability of its upcard class.
+
+Three checks of this claim. (i) Linear-CFR runs for upcard ranks 0, 1, 2 on W11 and ranks 0 and 3 on W16 agree in
+every printed decimal (eight in `out/equiv_w11.txt`, ten in `runs/iso_w16_q*.result.json`). (ii) The open-hand-search tables that the
+original solver built over all upcards give identical values and gains for every suited rank on W16 and W20
+(`out/orig_*_roots.json`, asserted in `pimc_table.py`). (iii) The independent brute-force evaluator, run on an upcard
+of another suit and rank with the relabelled strategy, returns the same values (Section 3.2).
+
+Effect: 6 branch passes per iteration instead of R + 5, and the tables of one root in memory instead of all.
+
+### 2.2 Memory
+
+`solve` keeps three tables (regrets, current strategy, average) instead of four tables, an information-set list and
+checkpoint files. For an evaluation the normalised average is written into the current-strategy table, and the current
+strategy is then recomputed from the regrets, which is exact. Best-response bookkeeping takes 2 bytes per entry. The
+cost is 26 bytes per table entry while one root is solved (18 with `--noavg`, which keeps no average strategy).
+Card sets are 64-bit, so decks above 32 cards compile.
+
+### 2.3 Rounding noise at exactly tied decisions slows convergence (new finding)
+
+The first attempt on W20, with the original arithmetic, stalled. After 600 to 700 iterations the Wizard-upcard root
+still contributed 0.0034 to 0.0038 to NashConv and the Jester-upcard root 0.0008, while the four suited roots together
+were at 0.0004 (`runs/nosnap/`, `runs/tie_noise_experiments/`). The two special-upcard roots carry 20% of the deals.
+
+The cause is numerical. At many decisions all actions have exactly the same value: the card cannot change the mover's
+own result, or two suits are interchangeable. In exact arithmetic the regrets stay at zero and the player mixes evenly.
+In floating point the values come out of different sums and differ in the last bit. Regret matching turns that noise
+into a pure choice, and the choice flips when the noise changes. The other players then chase a moving target.
+
+`WZ_SNAP=tol` leaves the regrets of a decision untouched in an iteration when every instantaneous regret there is
+below tol times the largest action value at that decision. It changes nothing else. The results with tol = 1e-9 and
+tol = 1e-12 are identical on W11.
+
+| root | iterations | NashConv contribution, original arithmetic | with snapping |
+|---|---|---|---|
+| W20, Jester upcard | 300 | 0.001442 | 0.000142 |
+| W20, Wizard upcard (average strategy) | as stated | 0.004115 at 500, 0.003801 at 600, 0.003415 at 700 | 0.001147 at 100, 0.000643 at 150 |
+| W11, suited / Wizard / Jester upcard | 80 | 0.000638 / 0.003490 / 0.000799 | 0.000375 / 0.001152 / 0.000202 |
+
+Sources: `runs/nosnap/w20_r5_killed.log.csv`, `runs/tie_noise_experiments/` (these snapped runs used the mask-based
+evaluation and tol = 1e-12), and `out/tie_noise_w11.txt` for W11.
+Forcing the dealer to name interchangeable suits with equal probability (`WZ_SYMNAME=1`) did not help: on the W20
+Wizard root the average strategy was at 0.0064 after 150 iterations and the current strategy at 0.0055 after 200.
+The fast evaluation of Section 2.4 without snapping is worse than the original arithmetic on the suited and Wizard
+roots of W11 (0.002554 and 0.005513 against 0.000638 and 0.003490) and no worse on the Jester root (last rows of
+`out/tie_noise_w11.txt`): it perturbs more last bits.
+
+A snapped run follows a different trajectory and ends at a different near-equilibrium than an unsnapped one. That fits
+the paper's Section 6.3: the equilibrium a run reaches depends on how ties are broken. Every production run below
+uses snapping with tol = 1e-9. The W16 regression run of Section 3.1 does not.
+
+### 2.4 Faster terminal evaluation
+
+The original evaluates the last trick with bit masks: for each own card x and each card y of one opponent, a masked
+sum over the cards z of the other opponent. `WZ_FAST=1` groups the y that share the same set of winning z. In the card
+order Jesters, side suits, trump suit, Wizards these sets are a few intervals, so every sum is a difference of prefix
+sums. The groups are derived at start-up from `wiz_trick_winner` itself, with no hand-written case analysis. On
+average there are 1.0 to 1.2 groups and 4 to 5 intervals per card, depending on the deck. `leaftest` compares the two evaluations on random inputs.
+
+The fast evaluation changes the last bits, so it is only used together with snapping. **It is used for the CFR
+iterations and for the evaluations inside a run. Every certificate in this report was recomputed afterwards from the
+saved profile by `eval` with the original mask-based evaluation** (`out/*_cert.json`). `agg.py` stops if the two
+disagree by more than 1e-6.
+
+### 2.5 Which profile is certified
+
+A certificate does not depend on how the profile was found. The column "profile" in Section 3.3 says what was
+certified for each root: `avg` is the average strategy, `cur` is the current strategy of the stopping iteration. The W
+roots of all decks, the J root of W28 and every root of W32 and W36 were allowed to stop on whichever of the two met
+the target first. The S and J roots of W16, W20, W24 and D24 and the S root of W28 were evaluated on the average
+strategy only. The
+Wizard root of W36 was run with two tables instead of three (`--noavg`: no average is kept, 18 bytes per entry) to
+stay under 3 GB, so only its current strategy exists.
+
+### 2.6 Additions for the real-deck run (follow-up)
+
+Four additions, all outside the iteration code, made for Section 3.8. `--savebest` writes the best current strategy
+evaluated so far to disk, so that a two-table run can be certified afterwards. `hitprob` gets the probability that each
+seat makes his bid from the evaluation traversal with indicator payoffs. `biddump` writes the bidding strategy of every
+seat, the leader's first-trick choice and seat 2's choice after a Wizard lead. `bidvalues` records, during the
+best-response traversal, the value of every bid at every bid decision. None of them enumerates deals. Each was checked on
+W20 against a route that does (Section 5, items 12 and 13), and the final source still reproduces the original solver
+digit for digit when no option is set (item 15).
+
+## 3. Results
+
+### 3.1 Regression: W16 with the original arithmetic (certified)
+
+@@REGRESSION@@
+
+### 3.2 W20 (certified, independently checked)
+
+@@W20@@
+
+### 3.3 All solved decks (certified)
+
+<<INCLUDE out/summary_main.md>>
+
+Per root. "Conditional" means given that upcard class. CPU per iteration is with the fast terminal evaluation and
+snapping, except in the regression row.
+
+<<INCLUDE out/summary_roots.md>>
+
+@@DECKS@@
+
+### 3.4 Scaling law and the distance to the 60-card deck
+
+<<INCLUDE out/scaling.md>>
+
+@@SCALING@@
+
+### 3.5 Trends with deck size
+
+<<INCLUDE out/summary_stats.md>>
+
+Rules of paper Section 6.2, for deals with a trump suit. Each cell is a probability, with the probability mass of the
+situation in brackets.
+
+<<INCLUDE out/rules.md>>
+
+@@TRENDS@@
+
+### 3.6 Exact exploitability of open-hand search
+
+All three seats use the search strategy. Gains are exact best-response gains (exact: no solver is involved).
+PIMC weighs all consistent deals equally. PIMC-B weighs them by the PIMC probability of the other players' bids.
+
+<<INCLUDE out/pimc.md>>
+
+@@PIMC@@
+
+### 3.7 A deck with denser special cards
+
+@@DENSITY@@
+
+### 3.8 The real deck: suited and Jester upcards (certified; follow-up run)
+
+@@REAL@@
+
+## 4. Not done or not verified
+
+@@NOTDONE@@
+
+## 5. Validation
+
+@@VALIDATION@@
+
+## 6. Reproduction
+
+All commands run from `ext/scale/`. `rt.py` runs a command under `nice -n 10` and appends its CPU seconds, wall
+seconds and peak memory to `cpu_ledger.csv`. That file is the record of what each step cost here, on two shared cores.
+Strategy files are large and are not kept. Every step that needs one regenerates it under `tmp/` (under `/tmp/wizscale`
+for the real deck).
+
+@@REPRO@@
+
+## 7. Files
+
+@@FILES@@

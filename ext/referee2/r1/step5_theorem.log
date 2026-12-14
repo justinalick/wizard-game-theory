@@ -1,0 +1,102 @@
+---- B1 (n=3): P = B; Q = Jester (3/4,1/12,1/12,1/12), Wizard (0,1/6,5/12,5/12); M = (2P+Q)/3
+  P: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 4/1071); cards naming each suit [17, 16, 16, 16]
+  Q: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 13/4081); cards naming each suit [17, 20, 20, 20]
+  hypotheses of Theorem 3 (both equilibria, no ties, identical bid tables, at least n cards name each suit): True   [bid tables identical: True]
+  M = (1-1/3) P + 1/3 Q (D=36) with the bids R: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 17/3143)
+  forward induction at M reproduces R: True; seat values of M equal the affine interpolation exactly: True; dealer's value P, Q, M: 2394110/97527, 2394110/97527, 2394110/97527
+  seat values P: 1823645/97527  1901815/97527  2394110/97527
+  seat values Q: 1822030/97527  1900115/97527  2394110/97527
+  seat values M: 5469320/292581  5703745/292581  2394110/97527
+  seats whose value differs between P and Q: [1, 2]
+---- B2 (n=4): P = B; Q = Jester (39/40,1/120,1/120,1/120), low cards (43/120,1/3,37/120) over the other suits; M = (P+Q)/2
+  P: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 57/11942); cards naming each suit [23, 18, 18, 18]
+  Q: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 159/31871); cards naming each suit [23, 22, 22, 22]
+  hypotheses of Theorem 3 (both equilibria, no ties, identical bid tables, at least n cards name each suit): True   [bid tables identical: True]
+  M = (1-1/2) P + 1/2 Q (D=240) with the bids R: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 1677/318892)
+  forward induction at M reproduces R: True; seat values of M equal the affine interpolation exactly: True; dealer's value P, Q, M: 354905/15428, 354905/15428, 354905/15428
+  seat values P: 8259575/455126  8735295/455126  53088745/2730756  354905/15428
+  seat values Q: 4129924/227563  52414297/2730756  60677119/3120864  354905/15428
+  seat values M: 16519423/910252  1776713/92568  283149931/14564032  354905/15428
+  seats whose value differs between P and Q: [1, 2, 3]
+---- B3 (n=5): P = B'; Q = low hearts/diamonds/clubs name spades 599/600 and the two others 1/1200 each, low spades (401,400,399)/1200, Jester (1199/1200,0,1/1200,0); M = (P+Q)/2
+  P: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 281/68684); cards naming each suit [30, 13, 13, 13]
+  Q: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 98953/27510252); cards naming each suit [30, 23, 27, 23]
+  hypotheses of Theorem 3 (both equilibria, no ties, identical bid tables, at least n cards name each suit): True   [bid tables identical: True]
+  M = (1-1/2) P + 1/2 Q (D=2400) with the bids R: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 211353/54983852)
+  forward induction at M reproduces R: True; seat values of M equal the affine interpolation exactly: True; dealer's value P, Q, M: 8649071/395241, 8649071/395241, 8649071/395241
+  seat values P: 44540486/2503193  40940413/2145594  583281337/30038316  49133894/2503193  8649071/395241
+  seat values Q: 5344681843/300383160  4093854283/214559400  9720866181/500638600  23582813869/1201532640  8649071/395241
+  seat values M: 562607377/31619280  282341227/14797200  58326665393/3003831600  47167082989/2403065280  8649071/395241
+  seats whose value differs between P and Q: [1, 2, 3, 4]
+---- B3x (n=5): P = B'; Q = the same directions, 20 times larger (low cards leave spades with probability 1/30)
+  P: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 281/68684); cards naming each suit [30, 13, 13, 13]
+  Q: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 129/87164); cards naming each suit [30, 23, 27, 23]
+  hypotheses of Theorem 3 (both equilibria, no ties, identical bid tables, at least n cards name each suit): False   [bid tables identical: False]
+  (this case is OUTSIDE the theorem: the perturbation is large enough to change the bids)
+  M = (1-1/2) P + 1/2 Q (D=600) with the bids R: equilibrium=False (bids not optimal 2+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 1/9716)
+  forward induction at M reproduces R: False; seat values of M equal the affine interpolation exactly: False; dealer's value P, Q, M: 8649071/395241, 657814499/30038316, 8649071/395241
+  seat values P: 44540486/2503193  40940413/2145594  583281337/30038316  49133894/2503193  8649071/395241
+  seat values Q: 445124573/25031930  4090833481/214559400  153299813/7904820  700864409/35759900  657814499/30038316
+  seat values M: 890529433/50063860  186011779/9752700  7287518687/375478950  3928400239/200255440  8649071/395241
+  seats whose value differs between P and Q: [1, 2, 3, 4, 5]
+  => outside the hypotheses: Q is an equilibrium with its own bids: True; the mixture with the bids R of P is an equilibrium: False
+---- B4 (n=6): P = B; Q = Jester (59/60,0,1/120,1/120); M = (P+Q)/2   [P by m3 only: m1 was run on the same profile in step 2]
+  P: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 541/487179); cards naming each suit [29, 24, 24, 24]
+  Q: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 389/697851); cards naming each suit [29, 24, 28, 28]
+  hypotheses of Theorem 3 (both equilibria, no ties, identical bid tables, at least n cards name each suit): True   [bid tables identical: True]
+  M = (1-1/2) P + 1/2 Q (D=240) with the bids R: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 2711/3252249)
+  forward induction at M reproduces R: True; seat values of M equal the affine interpolation exactly: True; dealer's value P, Q, M: 7720524397/360459792, 7720524397/360459792, 7720524397/360459792
+  seat values P: 2461949621/135172422  270492239/14228676  817862797/42686028  264709897/13746348  62807347301/3244138128  7720524397/360459792
+  seat values Q: 7385650595/405517266  19272104791/1013793165  42379158391/2211912360  31234481921/1622069064  471036731821/24331035960  7720524397/360459792
+  seat values M: 7385749729/405517266  154178707279/8110345320  133193219513/6951724560  6941138863/360459792  1884183673157/97324143840  7720524397/360459792
+  seats whose value differs between P and Q: [1, 2, 3, 4, 5]
+
+==== mixtures that Theorem 3 does NOT cover (the two ends have different bid rules) ====
+---- C1 (n=3): (A + B)/2
+  bid tables of the two ends identical: False
+  mixture 1/2 + 1/2 (D=24) with its own forward-induction bids: equilibrium=False (bids not optimal 0+0, ties 0, dealer's largest gain 80/1653, reachability mismatches 0, min |posterior-3/7| 53/9891)
+     forward-induction bids equal to end 0's: False, to end 1's: False; ties in the forward induction: 0
+     dealer cards with a strictly better suit than one they name: W0 W1 W2
+  the same mixture with the bids of end 0: equilibrium=False (bids not optimal 6+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 53/9891)
+  the same mixture with the bids of end 1: equilibrium=False (bids not optimal 1+0, ties 0, dealer's largest gain 30/551, reachability mismatches 0, min |posterior-3/7| 121/38787)
+  => equilibrium with forward-induction bids / end-0 bids / end-1 bids: False / False / False
+---- C2 (n=4): (A + B)/2
+  bid tables of the two ends identical: False
+  mixture 1/2 + 1/2 (D=24) with its own forward-induction bids: equilibrium=False (bids not optimal 0+0, ties 0, dealer's largest gain 3350/3857, reachability mismatches 0, min |posterior-3/7| 64/43029)
+     forward-induction bids equal to end 0's: False, to end 1's: False; ties in the forward induction: 0
+     dealer cards with a strictly better suit than one they name: 2s 3s W0 W1 W2
+  the same mixture with the bids of end 0: equilibrium=False (bids not optimal 7+0, ties 0, dealer's largest gain 5960/3857, reachability mismatches 0, min |posterior-3/7| 64/43029)
+  the same mixture with the bids of end 1: equilibrium=False (bids not optimal 6+0, ties 0, dealer's largest gain 8640/3857, reachability mismatches 0, min |posterior-3/7| 5/889)
+  => equilibrium with forward-induction bids / end-0 bids / end-1 bids: False / False / False
+---- C3 (n=4): (B + B')/2
+  bid tables of the two ends identical: False
+  mixture 1/2 + 1/2 (D=6) with its own forward-induction bids: equilibrium=False (bids not optimal 0+0, ties 0, dealer's largest gain 1415/4408, reachability mismatches 0, min |posterior-3/7| 146/47271)
+     forward-induction bids equal to end 0's: False, to end 1's: False; ties in the forward induction: 0
+     dealer cards with a strictly better suit than one they name: 4c 4d 4h
+  the same mixture with the bids of end 0: equilibrium=False (bids not optimal 9+0, ties 0, dealer's largest gain 495/1102, reachability mismatches 0, min |posterior-3/7| 503/106932)
+  the same mixture with the bids of end 1: equilibrium=False (bids not optimal 9+0, ties 0, dealer's largest gain 1565/2204, reachability mismatches 0, min |posterior-3/7| 1/623)
+  => equilibrium with forward-induction bids / end-0 bids / end-1 bids: False / False / False
+---- C4 (n=5): (A + B)/2
+  bid tables of the two ends identical: False
+  mixture 1/2 + 1/2 (D=24) with its own forward-induction bids: equilibrium=False (bids not optimal 0+0, ties 0, dealer's largest gain 50173/339416, reachability mismatches 0, min |posterior-3/7| 229307/83085345)
+     forward-induction bids equal to end 0's: False, to end 1's: False; ties in the forward induction: 0
+     dealer cards with a strictly better suit than one they name: 4s 5c 5d 5h W0 W1 W2
+  the same mixture with the bids of end 0: equilibrium=False (bids not optimal 7+0, ties 0, dealer's largest gain 92079/84854, reachability mismatches 0, min |posterior-3/7| 4171/457919)
+  the same mixture with the bids of end 1: equilibrium=False (bids not optimal 7+0, ties 0, dealer's largest gain 88013/84854, reachability mismatches 0, min |posterior-3/7| 1077/4247887)
+  => equilibrium with forward-induction bids / end-0 bids / end-1 bids: False / False / False
+---- C5 (n=6): (A + B)/2
+  bid tables of the two ends identical: False
+  mixture 1/2 + 1/2 (D=24) with its own forward-induction bids: equilibrium=False (bids not optimal 0+0, ties 0, dealer's largest gain 53219/137808, reachability mismatches 0, min |posterior-3/7| 1349004/385173257)
+     forward-induction bids equal to end 0's: False, to end 1's: False; ties in the forward induction: 0
+     dealer cards with a strictly better suit than one they name: 5s 6c 6d 6h W0 W1 W2
+  the same mixture with the bids of end 0: equilibrium=False (bids not optimal 11+0, ties 0, dealer's largest gain 21856/18183, reachability mismatches 0, min |posterior-3/7| 229/38682)
+  the same mixture with the bids of end 1: equilibrium=False (bids not optimal 11+0, ties 0, dealer's largest gain 1018994/1145529, reachability mismatches 0, min |posterior-3/7| 746365/593488791)
+  => equilibrium with forward-induction bids / end-0 bids / end-1 bids: False / False / False
+
+C1 n=3 (A + B)/2   equilibrium with forward-induction bids: False; with end-0 bids: False; with end-1 bids: False
+C2 n=4 (A + B)/2   equilibrium with forward-induction bids: False; with end-0 bids: False; with end-1 bids: False
+C3 n=4 (B + B')/2  equilibrium with forward-induction bids: False; with end-0 bids: False; with end-1 bids: False
+C4 n=5 (A + B)/2   equilibrium with forward-induction bids: False; with end-0 bids: False; with end-1 bids: False
+C5 n=6 (A + B)/2   equilibrium with forward-induction bids: False; with end-0 bids: False; with end-1 bids: False
+
+FAILED CHECKS: 0

@@ -1,0 +1,2 @@
+root 0 it    10 cpu     1.0s (cfr 0.6 maint 0.2 eval 0.1)  nc 0.000000  conditional 0.000000  nc_cur -1.000000  v=0.0000 0.0000 0.0000 
+final: root 0 iterations 10 NashConv contribution 0.00000000 (conditional 0.00000000) target reached

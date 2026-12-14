@@ -1,0 +1,5 @@
+test_equiv.sh rerun with the final wz2.c: out/equiv_w11.txt is byte-identical to the file made before the follow-up changes
+self-test, W11, all roots, WZ_FAST=0: SELFTEST OK (0 failures)
+self-test, W11, all roots, WZ_FAST=1: SELFTEST OK (0 failures)
+root 0: rebuilt binary reproduces out/r60_r0_cert_fast.json byte for byte
+root 14: rebuilt binary reproduces out/r60_r14_cert_fast.json byte for byte

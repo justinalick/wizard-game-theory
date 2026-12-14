@@ -1,0 +1,32 @@
+n=5 J=3,3,3,3   low=even  steps  2 | SAME exact seat values as theory2
+n=5 J=3,3,3,3   low=to0   steps  5 | SAME exact seat values as theory2
+n=5 J=3,3,3,3   low=first steps  9 | neither reached an equilibrium (my iteration entered a cycle after 9 steps)
+n=5 J=3,3,3,3   low=cyc   steps  2 | SAME exact seat values as theory2
+n=5 J=3,3,3,3   low=last  steps  9 | neither reached an equilibrium (my iteration entered a cycle after 9 steps)
+n=5 J=12,0,0,0  low=even  steps  3 | SAME exact seat values as theory2
+n=5 J=12,0,0,0  low=to0   steps  6 | SAME exact seat values as theory2
+n=5 J=12,0,0,0  low=first steps  7 | SAME exact seat values as theory2
+n=5 J=12,0,0,0  low=cyc   steps  5 | SAME exact seat values as theory2
+n=5 J=12,0,0,0  low=last  steps  6 | neither reached an equilibrium (my iteration entered a cycle after 6 steps)
+n=5 J=6,6,0,0   low=even  steps  3 | SAME exact seat values as theory2
+n=5 J=6,6,0,0   low=to0   steps  6 | SAME exact seat values as theory2
+n=5 J=6,6,0,0   low=first steps  5 | SAME exact seat values as theory2
+n=5 J=6,6,0,0   low=cyc   steps  5 | SAME exact seat values as theory2
+n=5 J=6,6,0,0   low=last  steps  5 | SAME exact seat values as theory2
+n=5 J=4,4,4,0   low=even  steps  3 | SAME exact seat values as theory2
+n=5 J=4,4,4,0   low=to0   steps  5 | SAME exact seat values as theory2
+n=5 J=4,4,4,0   low=first steps  8 | neither reached an equilibrium (my iteration entered a cycle after 8 steps)
+n=5 J=4,4,4,0   low=cyc   steps  3 | SAME exact seat values as theory2
+n=5 J=4,4,4,0   low=last  steps  8 | neither reached an equilibrium (my iteration entered a cycle after 8 steps)
+n=5 J=0,4,4,4   low=even  steps  3 | SAME exact seat values as theory2
+n=5 J=0,4,4,4   low=to0   steps  2 | SAME exact seat values as theory2
+n=5 J=0,4,4,4   low=first steps  8 | neither reached an equilibrium (my iteration entered a cycle after 8 steps)
+n=5 J=0,4,4,4   low=cyc   steps  3 | SAME exact seat values as theory2
+n=5 J=0,4,4,4   low=last  steps  8 | neither reached an equilibrium (my iteration entered a cycle after 8 steps)
+n=5: tried 25; equilibria: mine 18, theory2 18; same label and identical exact values: 18; same label, different values: 0; only mine: 0; only theirs: 0
+n=5: distinct value vectors: mine 12, theory2 12; theirs that I also found (under any label): 12; of theory2's equilibria not brute-forced by theory2, reproduced and verified here: 0
+     seat 1: theory2's vectors span 17.793469 .. 18.051475 (width 0.2580); the vectors verified here span 17.793469 .. 18.051475 (width 0.2580)
+     seat 2: theory2's vectors span 18.965586 .. 19.108072 (width 0.1425); the vectors verified here span 18.965586 .. 19.108072 (width 0.1425)
+     seat 3: theory2's vectors span 19.179859 .. 19.417911 (width 0.2381); the vectors verified here span 19.179859 .. 19.417911 (width 0.2381)
+     seat 4: theory2's vectors span 19.312337 .. 19.628488 (width 0.3162); the vectors verified here span 19.312337 .. 19.628488 (width 0.3162)
+     seat 5: theory2's vectors span 21.883031 .. 22.092869 (width 0.2098); the vectors verified here span 21.883031 .. 22.092869 (width 0.2098)

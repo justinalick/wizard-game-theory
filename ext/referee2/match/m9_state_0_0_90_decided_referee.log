@@ -1,0 +1,58 @@
+# laststate: deck 3x2+2W+1J, last round = 3 cards each, state label 0,0,9 (x10 points), 6 suit permutations tried per lookup
+# dump dumps/m9_r3_0_0_9_dump.txt: 563151 stored information sets for this state; exact-zero probabilities 0; negative 0; smallest positive 1.551e-08; max |sum-1| 2.22e-16
+deals enumerated by card identity: 1680; terminal paths 16312320; decision nodes visited 65917392
+total probability mass of all paths / deals = 0.999999999999939 (should be 1)
+VALUE  seat 1 / 2 / 3: 0.000000000000 0.000000000000 1.000000000000   (sum 1.000000000000)
+BRVAL  seat 1 / 2 / 3: 0.000000000000 0.000000000000 1.000000000000
+GAIN   seat 1 / 2 / 3: 0.000000e+00 0.000000e+00 6.117329e-14  = 0.0000 0.0000 0.0000 pp (sum 0.0000 pp)
+lookups: 197752176 calls, 153121536 forced (one legal card type, no stored line), 6310500 distinct identity-level information sets with a stored line; stored lines used 563151 of 563151
+information sets reached by two or more suit permutations (non-trivial stabilizer): 162414; of these NOT invariant: 0 (largest probability difference 0.000e+00)
+best-response nodes visited 136299180
+
+SEAT 1 OPENING BID by hand class (classes = hands up to suit permutation and Wizard identity). For each bid b:
+  prob = stored probability of b; win = seat 1's win probability if he bids b and everybody then follows the stored profile;
+  made = probability that he takes exactly b tricks then; spread = largest difference of these numbers inside the class.
+CLASS [ J W W ] hands 1 | bid 0: prob 0.000000 win 0.000000 made 0.000e+00 | bid 1: prob 0.000000 win 0.000000 made 0.000e+00 | bid 2: prob 1.000000 win 0.000000 made 1.000e+00 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 0.0e+00
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ J W a0 ] hands 6 | bid 0: prob 0.000000 win 0.000000 made 1.912e-01 | bid 1: prob 1.000000 win 0.000000 made 1.000e+00 | bid 2: prob 0.000000 win 0.000000 made 1.260e-01 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 1.4e-14
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ W W a0 ] hands 3 | bid 0: prob 0.000000 win 0.000000 made 0.000e+00 | bid 1: prob 0.000000 win 0.000000 made 0.000e+00 | bid 2: prob 0.000002 win 0.000000 made 6.812e-01 | bid 3: prob 0.999997 win 0.000000 made 9.861e-01 | spread 1.9e-14
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ J a0 b0 ] hands 3 | bid 0: prob 1.000000 win 0.000000 made 1.000e+00 | bid 1: prob 0.000000 win 0.000000 made 0.000e+00 | bid 2: prob 0.000000 win 0.000000 made 0.000e+00 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 8.7e-15
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ W a0 b0 ] hands 6 | bid 0: prob 0.000000 win 0.000000 made 1.024e-01 | bid 1: prob 0.001724 win 0.000000 made 1.000e+00 | bid 2: prob 0.998276 win 0.000000 made 8.490e-01 | bid 3: prob 0.000000 win 0.000000 made 3.195e-02 | spread 2.6e-14
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ a0 b0 c0 ] hands 1 | bid 0: prob 1.000000 win 0.000000 made 1.000e+00 | bid 1: prob 0.000000 win 0.000000 made 3.919e-02 | bid 2: prob 0.000000 win 0.000000 made 1.815e-03 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 0.0e+00
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ J W a1 ] hands 6 | bid 0: prob 0.000000 win 0.000000 made 6.726e-02 | bid 1: prob 0.000013 win 0.000000 made 9.528e-01 | bid 2: prob 0.999987 win 0.000000 made 9.841e-01 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 5.3e-15
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ W W a1 ] hands 3 | bid 0: prob 0.000000 win 0.000000 made 0.000e+00 | bid 1: prob 0.000000 win 0.000000 made 0.000e+00 | bid 2: prob 0.000000 win 0.000000 made 0.000e+00 | bid 3: prob 1.000000 win 0.000000 made 1.000e+00 | spread 1.1e-14
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ J a0 a1 ] hands 3 | bid 0: prob 0.999999 win 0.000000 made 1.000e+00 | bid 1: prob 0.000001 win 0.000000 made 2.409e-01 | bid 2: prob 0.000000 win 0.000000 made 5.686e-09 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 0.0e+00
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ W a0 a1 ] hands 6 | bid 0: prob 0.000000 win 0.000000 made 0.000e+00 | bid 1: prob 0.000000 win 0.000000 made 3.254e-01 | bid 2: prob 0.999999 win 0.000000 made 1.000e+00 | bid 3: prob 0.000001 win 0.000000 made 1.823e-01 | spread 0.0e+00
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ J b0 a1 ] hands 6 | bid 0: prob 0.999999 win 0.000000 made 1.000e+00 | bid 1: prob 0.000000 win 0.000000 made 1.842e-01 | bid 2: prob 0.000000 win 0.000000 made 4.346e-03 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 2.5e-14
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ W b0 a1 ] hands 12 | bid 0: prob 0.000000 win 0.000000 made 2.725e-02 | bid 1: prob 0.000001 win 0.000000 made 8.357e-01 | bid 2: prob 0.999999 win 0.000000 made 8.919e-01 | bid 3: prob 0.000000 win 0.000000 made 8.293e-02 | spread 2.0e-14
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ a0 b0 a1 ] hands 6 | bid 0: prob 0.999998 win 0.000000 made 9.750e-01 | bid 1: prob 0.000002 win 0.000000 made 2.226e-01 | bid 2: prob 0.000000 win 0.000000 made 7.602e-04 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 1.6e-14
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ b0 c0 a1 ] hands 3 | bid 0: prob 0.999998 win 0.000000 made 1.000e+00 | bid 1: prob 0.000002 win 0.000000 made 1.895e-01 | bid 2: prob 0.000000 win 0.000000 made 1.389e-02 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 0.0e+00
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ J a1 b1 ] hands 3 | bid 0: prob 0.999994 win 0.000000 made 1.000e+00 | bid 1: prob 0.000006 win 0.000000 made 4.717e-01 | bid 2: prob 0.000000 win 0.000000 made 3.203e-02 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 2.1e-14
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ W a1 b1 ] hands 6 | bid 0: prob 0.000000 win 0.000000 made 0.000e+00 | bid 1: prob 0.000000 win 0.000000 made 1.749e-01 | bid 2: prob 0.999999 win 0.000000 made 1.000e+00 | bid 3: prob 0.000001 win 0.000000 made 1.839e-01 | spread 3.0e-14
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ a0 a1 b1 ] hands 6 | bid 0: prob 0.999942 win 0.000000 made 9.250e-01 | bid 1: prob 0.000057 win 0.000000 made 4.957e-01 | bid 2: prob 0.000000 win 0.000000 made 4.108e-02 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 2.6e-14
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ c0 a1 b1 ] hands 3 | bid 0: prob 0.000000 win 0.000000 made 5.571e-01 | bid 1: prob 0.999999 win 0.000000 made 5.700e-01 | bid 2: prob 0.000000 win 0.000000 made 6.667e-02 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 0.0e+00
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+CLASS [ a1 b1 c1 ] hands 1 | bid 0: prob 0.000000 win 0.000000 made 2.222e-01 | bid 1: prob 1.000000 win 0.000000 made 1.000e+00 | bid 2: prob 0.000000 win 0.000000 made 1.583e-01 | bid 3: prob 0.000000 win 0.000000 made 0.000e+00 | spread 0.0e+00
+      seat 1's win probability after bid b if he then plays his own cards as well as possible (others keep the profile): 0: 0.000000 1: 0.000000 2: 0.000000 3: 0.000000
+
+# CPU seconds: load+evaluate 10.6, best responses 15.9, total 26.5
+
+real	0m26.635s
+user	0m26.457s
+sys	0m0.064s

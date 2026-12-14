@@ -1,0 +1,19 @@
+Ranges of the exact seat values (Wizard turned up) over the equilibria found by scan_conventions.sh
+n=4 (24 equilibria, 16 distinct value vectors):
+   seat 1: min 17.828711  max 18.250501  width 0.421790  (over all deals: 0.028119)
+   seat 2: min 19.040888  max 19.259114  width 0.218225  (over all deals: 0.014548)
+   seat 3: min 19.309627  max 19.586182  width 0.276555  (over all deals: 0.018437)
+   seat 4: min 22.791665  max 23.074028  width 0.282363  (over all deals: 0.018824)
+n=5 (18 equilibria, 12 distinct value vectors):
+   seat 1: min 17.793469  max 18.051475  width 0.258006  (over all deals: 0.017200)
+   seat 2: min 18.965586  max 19.108072  width 0.142486  (over all deals: 0.009499)
+   seat 3: min 19.179859  max 19.417911  width 0.238052  (over all deals: 0.015870)
+   seat 4: min 19.312337  max 19.628488  width 0.316151  (over all deals: 0.021077)
+   seat 5: min 21.883031  max 22.092869  width 0.209838  (over all deals: 0.013989)
+n=6 (21 equilibria, 15 distinct value vectors):
+   seat 1: min 17.963472  max 18.326823  width 0.363351  (over all deals: 0.024223)
+   seat 2: min 18.945908  max 19.038127  width 0.092218  (over all deals: 0.006148)
+   seat 3: min 19.159224  max 19.275286  width 0.116062  (over all deals: 0.007737)
+   seat 4: min 19.256359  max 19.464200  width 0.207841  (over all deals: 0.013856)
+   seat 5: min 19.347865  max 19.617515  width 0.269650  (over all deals: 0.017977)
+   seat 6: min 21.335801  max 21.446673  width 0.110872  (over all deals: 0.007391)

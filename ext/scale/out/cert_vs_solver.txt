@@ -1,0 +1,29 @@
+solver evaluation (fast terminal evaluation, 10 decimals) against `eval` (mask-based, 8 decimals) on the same saved profile
+w16x  root 0: |NashConv difference| 2.8e-09, largest |value difference| 2.5e-09
+w16x  root 4: |NashConv difference| 2.1e-09, largest |value difference| 3.1e-09
+w16x  root 5: |NashConv difference| 1.5e-09, largest |value difference| 4.3e-09
+w16s  root 0: |NashConv difference| 1.1e-09, largest |value difference| 3.8e-09
+w16s  root 4: |NashConv difference| 3.0e-09, largest |value difference| 4.9e-09
+w16s  root 5: |NashConv difference| 4.7e-09, largest |value difference| 4.1e-09
+w20   root 0: |NashConv difference| 4.1e-09, largest |value difference| 4.7e-09
+w20   root 4: |NashConv difference| 2.8e-09, largest |value difference| 3.9e-09
+w20   root 5: |NashConv difference| 7.0e-10, largest |value difference| 4.9e-09
+w20p  root 0: |NashConv difference| 3.0e-09, largest |value difference| 4.6e-09
+w20p  root 4: |NashConv difference| 2.4e-09, largest |value difference| 5.0e-09
+w20p  root 5: |NashConv difference| 3.5e-09, largest |value difference| 4.6e-09
+w24   root 0: |NashConv difference| 3.8e-09, largest |value difference| 4.2e-09
+w24   root 5: |NashConv difference| 3.7e-09, largest |value difference| 4.6e-09
+w24   root 6: |NashConv difference| 1.1e-09, largest |value difference| 4.3e-09
+w28   root 0: |NashConv difference| 1.9e-09, largest |value difference| 4.0e-09
+w28   root 6: |NashConv difference| 2.6e-09, largest |value difference| 3.4e-09
+w28   root 7: |NashConv difference| 4.2e-09, largest |value difference| 3.2e-09
+w32   root 0: |NashConv difference| 4.8e-09, largest |value difference| 4.2e-09
+w32   root 7: |NashConv difference| 1.5e-09, largest |value difference| 4.6e-09
+w32   root 8: |NashConv difference| 4.2e-09, largest |value difference| 4.6e-09
+w36   root 0: |NashConv difference| 3.5e-09, largest |value difference| 2.2e-09
+w36   root 8: |NashConv difference| 2.9e-09, largest |value difference| 3.1e-09
+w36   root 9: |NashConv difference| 1.7e-09, largest |value difference| 3.3e-09
+d24   root 0: |NashConv difference| 9.0e-10, largest |value difference| 4.9e-09
+d24   root 4: |NashConv difference| 1.9e-09, largest |value difference| 3.3e-09
+d24   root 5: |NashConv difference| 3.7e-09, largest |value difference| 3.2e-09
+largest: see lines above; every difference is below the 5e-9 rounding of the 8-decimal output

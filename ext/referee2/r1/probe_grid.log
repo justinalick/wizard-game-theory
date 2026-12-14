@@ -1,0 +1,20 @@
+D=12: 169 cells, 0 with an exact tie (left out); smallest own-suit advantage over all pairs of cells: 5/29 (condition (S) always holds)
+  seat 1: min 1819415/97527 = 18.655501, max 608155/32509 = 18.707281 | report's grids: min 1819415/97527, max 608155/32509 -> min SAME, max SAME
+  seat 2: min 1896515/97527 = 19.446051, max 1903090/97527 = 19.513468 | report's grids: min 1896515/97527, max 1903090/97527 -> min SAME, max SAME
+  seat 3: min 2391190/97527 = 24.518236, max 799020/32509 = 24.578424 | report's grids: min 2391190/97527, max 799020/32509 -> min SAME, max SAME
+D=24: 625 cells, 1 with an exact tie (left out); smallest own-suit advantage over all pairs of cells: 5/29 (condition (S) always holds)
+  seat 1: min 1819415/97527 = 18.655501, max 608155/32509 = 18.707281 | report's grids: min 1819415/97527, max 608155/32509 -> min SAME, max SAME
+  seat 2: min 1896515/97527 = 19.446051, max 1903090/97527 = 19.513468 | report's grids: min 1896515/97527, max 1903090/97527 -> min SAME, max SAME
+  seat 3: min 2391190/97527 = 24.518236, max 799020/32509 = 24.578424 | report's grids: min 2391190/97527, max 799020/32509 -> min SAME, max SAME
+D=36: 1369 cells, 1 with an exact tie (left out); smallest own-suit advantage over all pairs of cells: 5/29 (condition (S) always holds)
+  seat 1: min 1819415/97527 = 18.655501, max 608155/32509 = 18.707281 | report's grids: min 1819415/97527, max 608155/32509 -> min SAME, max SAME
+  seat 2: min 1896515/97527 = 19.446051, max 1903090/97527 = 19.513468 | report's grids: min 1896515/97527, max 1903090/97527 -> min SAME, max SAME
+  seat 3: min 2391190/97527 = 24.518236, max 799220/32509 = 24.584577 | report's grids: min 2391190/97527, max 799020/32509 -> min SAME, max HIGHER by 0.006152
+D=48: 2401 cells, 1 with an exact tie (left out); smallest own-suit advantage over all pairs of cells: 5/29 (condition (S) always holds)
+  seat 1: min 1819415/97527 = 18.655501, max 608155/32509 = 18.707281 | report's grids: min 1819415/97527, max 608155/32509 -> min SAME, max SAME
+  seat 2: min 1896515/97527 = 19.446051, max 1903090/97527 = 19.513468 | report's grids: min 1896515/97527, max 1903090/97527 -> min SAME, max SAME
+  seat 3: min 2391190/97527 = 24.518236, max 2397455/97527 = 24.582475 | report's grids: min 2391190/97527, max 799020/32509 -> min SAME, max HIGHER by 0.004050
+D=60: 3721 cells, 1 with an exact tie (left out); smallest own-suit advantage over all pairs of cells: 5/29 (condition (S) always holds)
+  seat 1: min 1819415/97527 = 18.655501, max 608155/32509 = 18.707281 | report's grids: min 1819415/97527, max 608155/32509 -> min SAME, max SAME
+  seat 2: min 1896515/97527 = 19.446051, max 1903090/97527 = 19.513468 | report's grids: min 1896515/97527, max 1903090/97527 -> min SAME, max SAME
+  seat 3: min 2391190/97527 = 24.518236, max 2397455/97527 = 24.582475 | report's grids: min 2391190/97527, max 799020/32509 -> min SAME, max HIGHER by 0.004050

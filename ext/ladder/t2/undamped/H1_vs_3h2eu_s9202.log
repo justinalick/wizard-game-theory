@@ -1,0 +1,24 @@
+== H1_vs_3h2e_s9202: n=4 deals=10000 tables/deal=2 rounds/game=15 (r=1..15) variant=0 players=H1,H1@2,H1@2,H1@2 baseline=H1@2 cpu=3.7s
+  H1                     points_per_round              21.8084 +- 0.1318
+  H1                     points_per_game              327.1260 +- 1.9773
+  H1                     hit_rate                       0.6715 +- 0.0024
+  H1                     win_share_per_player           0.2659 +- 0.0085
+  H1                     mean_bid                       1.9758 +- 0.0050
+  H1                     mean_tricks                    1.9563 +- 0.0061
+  H1                     seats                          1.0000 +- 0.0000
+  H1                     ppr_minus_baseline             0.2858 +- 0.1310
+  H1                     hit_minus_baseline             0.0128 +- 0.0022
+  H1@2                   points_per_round              21.4043 +- 0.0760
+  H1@2                   points_per_game              321.0643 +- 1.1402
+  H1@2                   hit_rate                       0.6568 +- 0.0013
+  H1@2                   win_share_per_player           0.2447 +- 0.0028
+  H1@2                   mean_bid                       2.0119 +- 0.0019
+  H1@2                   mean_tricks                    2.0146 +- 0.0020
+  H1@2                   seats                          3.0000 +- 0.0000
+  H1@2                   ppr_minus_baseline             0.0036 +- 0.0711
+  H1@2                   hit_minus_baseline            -0.0002 +- 0.0012
+  first_minus_second     points_per_round               0.4041 +- 0.1531
+  first_minus_second     hit_rate                       0.0147 +- 0.0027
+  baseline               points_per_round              21.4311 +- 0.0655
+  baseline               hit_rate                       0.6574 +- 0.0012
+  run                    cpu_seconds                    3.6552 +- 0.0000

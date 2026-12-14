@@ -1,0 +1,4 @@
+ne7 T1 (card level, C): files 14, information sets 6930, failing 17, files with no failure 8, most failures in one file 6, sets without an entry 0
+ne8 T1 (card level, C): files 16, information sets 28692, failing 17, files with no failure 9, most failures in one file 5, sets without an entry 0
+ne11 T1 (card level, C): files 18, information sets 214358, failing 29, files with no failure 8, most failures in one file 8, sets without an entry 0
+ne7 per file (failures by seat): {'J1_1': [0, 4, 0], 'W1_1': [0, 0, 1], 'a1_1': [0, 6, 0], 'a2_0': [1, 0, 0], 'a2_1': [3, 0, 0], 'b1_1': [0, 0, 2]}

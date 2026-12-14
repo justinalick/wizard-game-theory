@@ -1,0 +1,123 @@
+== agreement of the count tables between engines (cmp, byte for byte) ==
+n3_A: m1 = m2 = m3   (1652 table lines)
+n3_B: m1 = m2 = m3   (1652 table lines)
+n3_C: m1 = m2 = m3   (1652 table lines)
+n4_A: m1 = m2 = m3   (3540 table lines)
+n4_B_even: m1 = m2 = m3   (3540 table lines)
+n4_B_to0: m1 = m2 = m3   (3540 table lines)
+n5_A: m1 = m2 = m3   (7316 table lines)
+n5_B_even: m1 = m2 = m3   (7316 table lines)
+n5_B_to0: m1 = m2 = m3   (7316 table lines)
+n6_A: m1 = m3        (14868 table lines; m2 only on a sample, see step2_sample.log)
+n6_B_even: m1 = m3        (14868 table lines; m2 only on a sample, see step2_sample.log)
+n6_B_to0: m1 = m3        (14868 table lines; m2 only on a sample, see step2_sample.log)
+
+== exact judge (tables of engine m1) ==
+### ../../theory2/prof_n3_A.txt  (n=3, D=12)  tables: tab/n3_A.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 708, dealer 320; mask bits set at probability-zero sets: 0
+  smallest |posterior - 3/7|: 1/7315 = 0.000137  (suit 0 named, seat 1, history bits 0, card 6 (8s))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 0; cards naming each suit with positive probability: [20, 20, 20, 20]
+  seat values (exact):   1819415/97527  1896515/97527  2396510/97527
+  seat values (decimal): 18.655501  19.446051  24.572785
+### ../../theory2/prof_n3_B.txt  (n=3, D=12)  tables: tab/n3_B.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 708, dealer 260; mask bits set at probability-zero sets: 9
+  smallest |posterior - 3/7|: 4/1071 = 0.003735  (suit 0 named, seat 2, history bits 1, card 10 (Qs))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 4; cards naming each suit with positive probability: [17, 16, 16, 16]
+  seat values (exact):   1823645/97527  1901815/97527  2394110/97527
+  seat values (decimal): 18.698873  19.500395  24.548176
+### ../../theory2/prof_n3_C.txt  (n=3, D=12)  tables: tab/n3_C.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 708, dealer 264; mask bits set at probability-zero sets: 18
+  smallest |posterior - 3/7|: 33/3059 = 0.010788  (suit 2 named, seat 2, history bits 0, card 32 (8d))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 4; cards naming each suit with positive probability: [17, 17, 16, 16]
+  seat values (exact):   1822340/97527  633400/32509  2396080/97527
+  seat values (decimal): 18.685492  19.483835  24.568376
+### ../../theory2/prof_n4_A.txt  (n=4, D=12)  tables: tab/n4_A.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 1652, dealer 672; mask bits set at probability-zero sets: 8
+  smallest |posterior - 3/7|: 1/7315 = 0.000137  (suit 0 named, seat 1, history bits 0, card 7 (9s))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 0; cards naming each suit with positive probability: [24, 24, 24, 24]
+  seat values (exact):   4057155/227563  12999005/682689  1883210/97527  5250795/227563
+  seat values (decimal): 17.828711  19.040888  19.309627  23.074028
+### ../../theory2/prof_n4_B_even.txt  (n=4, D=12)  tables: tab/n4_B_even.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 1652, dealer 539; mask bits set at probability-zero sets: 21
+  smallest |posterior - 3/7|: 57/11942 = 0.004773  (suit 0 named, seat 2, history bits 0, card 4 (6s))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 4; cards naming each suit with positive probability: [23, 18, 18, 18]
+  seat values (exact):   8259575/455126  8735295/455126  53088745/2730756  354905/15428
+  seat values (decimal): 18.147887  19.193136  19.441043  23.003954
+### ../../theory2/prof_n4_B_to0.txt  (n=4, D=12)  tables: tab/n4_B_to0.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 1652, dealer 481; mask bits set at probability-zero sets: 30
+  smallest |posterior - 3/7|: 1/623 = 0.001605  (suit 1 named, dealer, history bits 4, card 24 (Kh))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 13; cards naming each suit with positive probability: [26, 13, 13, 13]
+  seat values (exact):   1162905/65018  26269735/1365378  106963405/5461512  17786285/780216
+  seat values (decimal): 17.885893  19.239899  19.584944  22.796617
+### ../../theory2/prof_n5_A.txt  (n=5, D=12)  tables: tab/n5_A.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 3304, dealer 1144; mask bits set at probability-zero sets: 12
+  smallest |posterior - 3/7|: 1049/174405 = 0.006015  (suit 0 named, seat 2, history bits 0, card 7 (9s))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 0; cards naming each suit with positive probability: [26, 26, 26, 26]
+  seat values (exact):   45183316/2503193  6797381/357599  96226373/5006386  193732053/10012772  1634563/73986
+  seat values (decimal): 18.050273  19.008389  19.220726  19.348493  22.092869
+### ../../theory2/prof_n5_B_even.txt  (n=5, D=12)  tables: tab/n5_B_even.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 3304, dealer 1023; mask bits set at probability-zero sets: 32
+  smallest |posterior - 3/7|: 1181/2806594 = 0.000421  (suit 0 named, seat 4, history bits 4, card 10 (Qs))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 4; cards naming each suit with positive probability: [27, 22, 22, 22]
+  seat values (exact):   44809960/2503193  284969557/15019158  576332971/30038316  387095871/20025544  63165759/2860792
+  seat values (decimal): 17.901121  18.973737  19.186594  19.330105  22.079815
+### ../../theory2/prof_n5_B_to0.txt  (n=5, D=12)  tables: tab/n5_B_to0.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 3304, dealer 789; mask bits set at probability-zero sets: 47
+  smallest |posterior - 3/7|: 281/68684 = 0.004091  (suit 1 named, seat 2, history bits 0, card 22 (Jh))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 19; cards naming each suit with positive probability: [30, 13, 13, 13]
+  seat values (exact):   44540486/2503193  40940413/2145594  583281337/30038316  49133894/2503193  8649071/395241
+  seat values (decimal): 17.793469  19.081156  19.417911  19.628488  21.883031
+### ../../theory2/prof_n6_A.txt  (n=6, D=12)  tables: tab/n6_A.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 5900, dealer 1792; mask bits set at probability-zero sets: 16
+  smallest |posterior - 3/7|: 743/213213 = 0.003485  (suit 0 named, seat 2, history bits 0, card 8 (Ts))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 0; cards naming each suit with positive probability: [28, 28, 28, 28]
+  seat values (exact):   1238640500/67586211  428904950/22528737  1481692615/77241384  2606467645/135172422  476217605/24576804  2482398631/115862076
+  seat values (decimal): 18.326823  19.038127  19.182626  19.282540  19.376710  21.425463
+### ../../theory2/prof_n6_B_even.txt  (n=6, D=12)  tables: tab/n6_B_even.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 5900, dealer 1616; mask bits set at probability-zero sets: 36
+  smallest |posterior - 3/7|: 541/487179 = 0.001110  (suit 1 named, seat 1, history bits 0, card 22 (Jh))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 4; cards naming each suit with positive probability: [29, 24, 24, 24]
+  seat values (exact):   2461949621/135172422  270492239/14228676  817862797/42686028  264709897/13746348  62807347301/3244138128  7720524397/360459792
+  seat values (decimal): 18.213402  19.010359  19.159965  19.256743  19.360257  21.418545
+### ../../theory2/prof_n6_B_to0.txt  (n=6, D=12)  tables: tab/n6_B_to0.m1
+  VERDICT: EQUILIBRIUM (exact)
+  bids that are not optimal: others 0, dealer 0; exact ties at 3/7: 0; reachability mismatches: 0
+  information sets of positive probability: others 5900, dealer 1260; mask bits set at probability-zero sets: 66
+  smallest |posterior - 3/7|: 1/1386 = 0.000722  (suit 0 named, seat 2, history bits 1, card 11 (Ks))
+  dealer's largest gain from another suit: 0 = 0.000000 points (0 card-suit pairs in the support not optimal)
+  dealer cards indifferent between their rule and a suit outside it: 22; cards naming each suit with positive probability: [30, 15, 15, 15]
+  seat values (exact):   42702313/2371446  2570164351/135172422  5209947065/270344844  178374443/9164232  2651231635/135172422  5772321301/270344844
+  seat values (decimal): 18.006867  19.013970  19.271487  19.464200  19.613702  21.351697

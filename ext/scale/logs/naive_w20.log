@@ -1,0 +1,17 @@
+suited upcard, suit 0 rank 0: 2441880 deals, brute force 27.6 CPU-s
+   solver      value 15.58080795 19.55722630 21.74569235  BR value 15.58097100 19.55741270 21.74576610  conditional NashConv 0.00042320
+   brute force value 15.58080797 19.55722632 21.74569236  BR value 15.58097101 19.55741268 21.74576608  conditional NashConv 0.00042312
+   max |difference|: values 2.00e-08, BR values 2.00e-08
+suited upcard, suit 1 top rank (relabelled strategy): 2441880 deals, brute force 28.6 CPU-s
+   solver      value 15.58080795 19.55722630 21.74569235  BR value 15.58097100 19.55741270 21.74576610  conditional NashConv 0.00042320
+   brute force value 15.58080797 19.55722632 21.74569236  BR value 15.58097101 19.55741268 21.74576608  conditional NashConv 0.00042312
+   max |difference|: values 2.00e-08, BR values 2.00e-08
+Wizard upcard: 2441880 deals, brute force 32.8 CPU-s
+   solver      value 17.72084400 19.59608380 28.36240040  BR value 17.72349410 19.59714360 28.36259270  conditional NashConv 0.00390220
+   brute force value 17.72084397 19.59608384 28.36240043  BR value 17.72349413 19.59714362 28.36259266  conditional NashConv 0.00390217
+   max |difference|: values 4.00e-08, BR values 4.00e-08
+Jester upcard: 2441880 deals, brute force 28.8 CPU-s
+   solver      value 15.03046630 17.38398330 18.80773530  BR value 15.03072730 17.38441800 18.80831130  conditional NashConv 0.00127170
+   brute force value 15.03046635 17.38398334 18.80773528  BR value 15.03072730 17.38441795 18.80831132  conditional NashConv 0.00127161
+   max |difference|: values 5.00e-08, BR values 5.00e-08
+deals enumerated by brute force: 9767520; largest difference anywhere: 5.00e-08 (both programs print 8 decimals; the solver prints the value times the upcard probability, so its rounding is up to 5e-8 here)

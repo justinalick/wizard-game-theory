@@ -1,0 +1,6 @@
+deck 3x3+1W+1J (11 cards) turn-up J1: 18900 deals; tie mode 0; 0 of 8 starts reached a pure Nash equilibrium (mean rounds 100.0); distinct value vectors: 0
+deck 3x3+1W+1J (11 cards) turn-up W1: 18900 deals; tie mode 0; 0 of 4 starts reached a pure Nash equilibrium (mean rounds 100.0); distinct value vectors: 0
+
+real	0m59.480s
+user	0m35.822s
+sys	0m0.024s

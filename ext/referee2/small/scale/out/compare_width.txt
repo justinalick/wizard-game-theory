@@ -1,0 +1,13 @@
+== 64-bit build as shipped  vs  32-bit card sets (src/wz2_w32.c)
+   log.csv: 9 evaluations, 90 printed numbers compared (iteration, NashConv, conditional NashConv, 3 values, 3 gains, nc_cur): all identical
+   result.json: 20 non-timing fields: all identical
+   cert      (eval of its own saved profile, mask-based terminal evaluation): byte-identical: {"root":0,"root_weight":0.166666666667,"nashconv":0.00059891,"value":[2.56529234,3.19437941,3.55362758],"br_value":[2.56549156,3.19451739,3.55388928],"br_gain":[0.00019922,0.00013798,0.00026170]}
+   cert_fast (eval of its own saved profile, fast terminal evaluation): byte-identical: {"root":0,"root_weight":0.166666666667,"nashconv":0.00059891,"value":[2.56529234,3.19437941,3.55362758],"br_value":[2.56549156,3.19451739,3.55388928],"br_gain":[0.00019922,0.00013798,0.00026170]}
+   saved average strategy (6,388,161 doubles): md5 091033283c10a5b5167a4eebd4d0621b vs 091033283c10a5b5167a4eebd4d0621b: bit-identical
+== 64-bit build as shipped  vs  64-bit card sets, cards on bits 40..63 (src/wz2_hi.c)
+   log.csv: 9 evaluations, 90 printed numbers compared (iteration, NashConv, conditional NashConv, 3 values, 3 gains, nc_cur): all identical
+   result.json: 20 non-timing fields: all identical
+   cert      (eval of its own saved profile, mask-based terminal evaluation): byte-identical: {"root":0,"root_weight":0.166666666667,"nashconv":0.00059891,"value":[2.56529234,3.19437941,3.55362758],"br_value":[2.56549156,3.19451739,3.55388928],"br_gain":[0.00019922,0.00013798,0.00026170]}
+   cert_fast (eval of its own saved profile, fast terminal evaluation): byte-identical: {"root":0,"root_weight":0.166666666667,"nashconv":0.00059891,"value":[2.56529234,3.19437941,3.55362758],"br_value":[2.56549156,3.19451739,3.55388928],"br_gain":[0.00019922,0.00013798,0.00026170]}
+   saved average strategy (6,388,161 doubles): md5 091033283c10a5b5167a4eebd4d0621b vs 091033283c10a5b5167a4eebd4d0621b: bit-identical
+OVERALL: exact agreement everywhere

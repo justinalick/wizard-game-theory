@@ -1,0 +1,599 @@
+OFFPATH ne7_p_uJ1_m0_0.txt T1 sets 396 pass 392 FAIL 4 one_shot_FAIL 4 no_entry 0 not_evaluable 0 | T2 sets 1123 pass 645 pass_among_evaluable 422 FAIL 56 worse_at_every_node 35 no_entry 0 not_evaluable 0
+   T1 P seat0 pass                             99
+   T1 P seat0 sets                             99
+   T1 P seat1 FAIL                             4
+   T1 P seat1 one_shot_FAIL                    4
+   T1 P seat1 pass                             141
+   T1 P seat1 sets                             145
+   T1 P seat2 pass                             152
+   T1 P seat2 sets                             152
+   T2 B seat1 pass_among_evaluable             10
+   T2 B seat1 sets                             10
+   T2 B seat1 some_alternative_not_evaluable   10
+   T2 B seat2 pass_among_evaluable             88
+   T2 B seat2 sets                             88
+   T2 B seat2 some_alternative_not_evaluable   88
+   T2 P seat0 pass                             3
+   T2 P seat0 pass_among_evaluable             95
+   T2 P seat0 sets                             98
+   T2 P seat0 some_alternative_not_evaluable   95
+   T2 P seat1 FAIL                             20
+   T2 P seat1 pass                             67
+   T2 P seat1 pass_among_evaluable             229
+   T2 P seat1 sets                             316
+   T2 P seat1 some_alternative_not_evaluable   229
+   T2 P seat1 worse_at_every_node              15
+   T2 P seat2 FAIL                             36
+   T2 P seat2 pass                             575
+   T2 P seat2 sets                             611
+   T2 P seat2 worse_at_every_node              20
+   T1 FAIL example: P 1 a2.W1 none 002 b1  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 a1.W1 none 002 b1  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 a1.W2 none 002 b1  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 a1.b2 none 120 W1  deals 1  profile action gives -20, best gives -10
+   T2 FAIL example: P 1 b1.W1 none 110 a1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b1.W1 none 110 a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b1.W2 none 111 a2  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 1 b1.W2 none 112 a2  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 1 b1.W2 none 210 a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b2.W1 none 210 a1  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_uJ1_m0_1.txt T1 sets 411 pass 400 FAIL 11 one_shot_FAIL 11 no_entry 0 not_evaluable 0 | T2 sets 1100 pass 614 pass_among_evaluable 433 FAIL 53 worse_at_every_node 30 no_entry 0 not_evaluable 0
+   T1 P seat0 FAIL                             3
+   T1 P seat0 one_shot_FAIL                    3
+   T1 P seat0 pass                             115
+   T1 P seat0 sets                             118
+   T1 P seat1 FAIL                             8
+   T1 P seat1 one_shot_FAIL                    8
+   T1 P seat1 pass                             134
+   T1 P seat1 sets                             142
+   T1 P seat2 pass                             151
+   T1 P seat2 sets                             151
+   T2 B seat1 pass_among_evaluable             10
+   T2 B seat1 sets                             10
+   T2 B seat1 some_alternative_not_evaluable   10
+   T2 B seat2 pass_among_evaluable             95
+   T2 B seat2 sets                             95
+   T2 B seat2 some_alternative_not_evaluable   95
+   T2 P seat0 FAIL                             1
+   T2 P seat0 pass                             5
+   T2 P seat0 pass_among_evaluable             88
+   T2 P seat0 sets                             94
+   T2 P seat0 some_alternative_not_evaluable   88
+   T2 P seat1 FAIL                             13
+   T2 P seat1 pass                             49
+   T2 P seat1 pass_among_evaluable             240
+   T2 P seat1 sets                             302
+   T2 P seat1 some_alternative_not_evaluable   240
+   T2 P seat1 worse_at_every_node              10
+   T2 P seat2 FAIL                             39
+   T2 P seat2 pass                             560
+   T2 P seat2 sets                             599
+   T2 P seat2 worse_at_every_node              20
+   T1 FAIL example: P 0 b1.W2 none 200 -  deals 1  profile action gives -10, best gives 40
+   T1 FAIL example: P 1 b1.W2 none 102 a2  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 b2.W2 none 102 a2  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 a1.W2 none 102 a2  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 b1.W2 none 022 a1  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 1 b2.W2 none 000 a2  deals 1  profile action gives -20, best gives -10
+   T2 FAIL example: P 1 b1.W2 none 112 a1  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 2 b2.W2 none 011 a1,W1  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 2 b2.W2 none 021 a1,W1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 2 b2.W1 none 011 a2,W2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 2 b2.W1 none 021 a1,W2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 2 b2.W1 none 111 a1,W2  deals 2  profile action gives 20, best gives 60
+OFFPATH ne7_p_uW1_m0_0.txt T1 sets 700 pass 696 FAIL 4 one_shot_FAIL 4 no_entry 0 not_evaluable 0 | T2 sets 1410 pass 723 pass_among_evaluable 672 FAIL 15 worse_at_every_node 12 no_entry 0 not_evaluable 0
+   T1 B seat2 pass                             53
+   T1 B seat2 sets                             53
+   T1 P seat0 FAIL                             3
+   T1 P seat0 one_shot_FAIL                    3
+   T1 P seat0 pass                             148
+   T1 P seat0 sets                             151
+   T1 P seat1 FAIL                             1
+   T1 P seat1 one_shot_FAIL                    1
+   T1 P seat1 pass                             152
+   T1 P seat1 sets                             153
+   T1 P seat2 pass                             343
+   T1 P seat2 sets                             343
+   T2 B seat0 pass_among_evaluable             1
+   T2 B seat0 sets                             1
+   T2 B seat0 some_alternative_not_evaluable   1
+   T2 B seat1 pass_among_evaluable             36
+   T2 B seat1 sets                             36
+   T2 B seat1 some_alternative_not_evaluable   36
+   T2 B seat2 pass_among_evaluable             84
+   T2 B seat2 sets                             84
+   T2 B seat2 some_alternative_not_evaluable   84
+   T2 P seat0 pass                             8
+   T2 P seat0 pass_among_evaluable             186
+   T2 P seat0 sets                             194
+   T2 P seat0 some_alternative_not_evaluable   186
+   T2 P seat1 FAIL                             15
+   T2 P seat1 pass                             145
+   T2 P seat1 pass_among_evaluable             365
+   T2 P seat1 sets                             525
+   T2 P seat1 some_alternative_not_evaluable   365
+   T2 P seat1 worse_at_every_node              12
+   T2 P seat2 pass                             570
+   T2 P seat2 sets                             570
+   T1 FAIL example: P 1 b1.J1 b 110 W2  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: P 0 a2.b2 a 011 -  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 0 a1.J1 a 220 -  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 0 a2.W2 b 000 -  deals 1  profile action gives -20, best gives -10
+   T2 FAIL example: P 1 b1.W2 b 010 J1  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 a1.W2 a 122 b1  deals 1  profile action gives -10, best gives 40
+   T2 FAIL example: P 1 b1.W2 b 011 a2  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 1 a2.b1 a 110 J1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 a2.W2 b 011 J1  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 1 a1.b2 b 110 J1  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_uW1_m0_1.txt T1 sets 703 pass 700 FAIL 3 one_shot_FAIL 3 no_entry 0 not_evaluable 0 | T2 sets 1423 pass 707 pass_among_evaluable 697 FAIL 19 worse_at_every_node 17 no_entry 0 not_evaluable 0
+   T1 B seat2 FAIL                             1
+   T1 B seat2 one_shot_FAIL                    1
+   T1 B seat2 pass                             57
+   T1 B seat2 sets                             58
+   T1 P seat0 FAIL                             1
+   T1 P seat0 one_shot_FAIL                    1
+   T1 P seat0 pass                             142
+   T1 P seat0 sets                             143
+   T1 P seat1 FAIL                             1
+   T1 P seat1 one_shot_FAIL                    1
+   T1 P seat1 pass                             144
+   T1 P seat1 sets                             145
+   T1 P seat2 pass                             357
+   T1 P seat2 sets                             357
+   T2 B seat0 pass_among_evaluable             1
+   T2 B seat0 sets                             1
+   T2 B seat0 some_alternative_not_evaluable   1
+   T2 B seat1 pass_among_evaluable             36
+   T2 B seat1 sets                             36
+   T2 B seat1 some_alternative_not_evaluable   36
+   T2 B seat2 pass_among_evaluable             88
+   T2 B seat2 sets                             88
+   T2 B seat2 some_alternative_not_evaluable   88
+   T2 P seat0 FAIL                             1
+   T2 P seat0 pass                             8
+   T2 P seat0 pass_among_evaluable             197
+   T2 P seat0 sets                             206
+   T2 P seat0 some_alternative_not_evaluable   197
+   T2 P seat0 worse_at_every_node              1
+   T2 P seat1 FAIL                             18
+   T2 P seat1 pass                             130
+   T2 P seat1 pass_among_evaluable             375
+   T2 P seat1 sets                             523
+   T2 P seat1 some_alternative_not_evaluable   375
+   T2 P seat1 worse_at_every_node              16
+   T2 P seat2 pass                             569
+   T2 P seat2 sets                             569
+   T1 FAIL example: P 0 a1.b1 b 120 -  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: P 1 b2.W2 a 110 b1  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: B 2 a1.b2 a 11  deals 3  profile action gives 0, best gives 10
+   T2 FAIL example: P 1 b1.W2 b 121 a2  deals 1  profile action gives -10, best gives 40
+   T2 FAIL example: P 1 a2.W2 b 121 J1  deals 1  profile action gives -10, best gives 40
+   T2 FAIL example: P 1 b1.W2 b 012 a1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b2.W2 a 012 a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 a2.J1 a 112 b2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 a2.J1 a 210 b2  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_uW2_m0_0.txt T1 sets 709 pass 705 FAIL 4 one_shot_FAIL 4 no_entry 0 not_evaluable 0 | T2 sets 1436 pass 724 pass_among_evaluable 689 FAIL 23 worse_at_every_node 17 no_entry 0 not_evaluable 0
+   T1 B seat2 pass                             61
+   T1 B seat2 sets                             61
+   T1 P seat0 FAIL                             3
+   T1 P seat0 one_shot_FAIL                    3
+   T1 P seat0 pass                             146
+   T1 P seat0 sets                             149
+   T1 P seat1 FAIL                             1
+   T1 P seat1 one_shot_FAIL                    1
+   T1 P seat1 pass                             141
+   T1 P seat1 sets                             142
+   T1 P seat2 pass                             357
+   T1 P seat2 sets                             357
+   T2 B seat0 pass_among_evaluable             1
+   T2 B seat0 sets                             1
+   T2 B seat0 some_alternative_not_evaluable   1
+   T2 B seat1 pass_among_evaluable             35
+   T2 B seat1 sets                             35
+   T2 B seat1 some_alternative_not_evaluable   35
+   T2 B seat2 FAIL                             1
+   T2 B seat2 pass_among_evaluable             90
+   T2 B seat2 sets                             91
+   T2 B seat2 some_alternative_not_evaluable   91
+   T2 B seat2 worse_at_every_node              1
+   T2 P seat0 FAIL                             2
+   T2 P seat0 pass                             5
+   T2 P seat0 pass_among_evaluable             189
+   T2 P seat0 sets                             196
+   T2 P seat0 some_alternative_not_evaluable   189
+   T2 P seat1 FAIL                             20
+   T2 P seat1 pass                             149
+   T2 P seat1 pass_among_evaluable             374
+   T2 P seat1 sets                             543
+   T2 P seat1 some_alternative_not_evaluable   374
+   T2 P seat1 worse_at_every_node              16
+   T2 P seat2 pass                             570
+   T2 P seat2 sets                             570
+   T1 FAIL example: P 0 a1.W1 a 000 -  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 1 a2.b2 b 122 W1  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 0 a1.J1 a 200 -  deals 2  profile action gives -40, best gives -30
+   T1 FAIL example: P 0 b1.W1 b 000 -  deals 1  profile action gives -20, best gives -10
+   T2 FAIL example: B 2 a2.b2 b 21  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 b2.W1 a 012 a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b2.W1 a 110 a1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 a2.W1 b 010 a1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b2.J1 b 010 b1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 a2.W1 b 210 b2  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_uW2_m0_1.txt T1 sets 711 pass 711 FAIL 0 one_shot_FAIL 0 no_entry 0 not_evaluable 0 | T2 sets 1421 pass 701 pass_among_evaluable 701 FAIL 19 worse_at_every_node 16 no_entry 0 not_evaluable 0
+   T1 B seat2 pass                             54
+   T1 B seat2 sets                             54
+   T1 P seat0 pass                             152
+   T1 P seat0 sets                             152
+   T1 P seat1 pass                             145
+   T1 P seat1 sets                             145
+   T1 P seat2 pass                             360
+   T1 P seat2 sets                             360
+   T2 B seat0 pass_among_evaluable             1
+   T2 B seat0 sets                             1
+   T2 B seat0 some_alternative_not_evaluable   1
+   T2 B seat1 FAIL                             1
+   T2 B seat1 pass_among_evaluable             35
+   T2 B seat1 sets                             36
+   T2 B seat1 some_alternative_not_evaluable   36
+   T2 B seat2 pass_among_evaluable             92
+   T2 B seat2 sets                             92
+   T2 B seat2 some_alternative_not_evaluable   92
+   T2 P seat0 pass                             4
+   T2 P seat0 pass_among_evaluable             196
+   T2 P seat0 sets                             200
+   T2 P seat0 some_alternative_not_evaluable   196
+   T2 P seat1 FAIL                             18
+   T2 P seat1 pass                             129
+   T2 P seat1 pass_among_evaluable             377
+   T2 P seat1 sets                             524
+   T2 P seat1 some_alternative_not_evaluable   377
+   T2 P seat1 worse_at_every_node              16
+   T2 P seat2 pass                             568
+   T2 P seat2 sets                             568
+   T2 FAIL example: P 1 b1.J1 b 002 a2  deals 3  profile action gives 0, best gives 60
+   T2 FAIL example: P 1 b1.W1 b 121 a2  deals 1  profile action gives -10, best gives 40
+   T2 FAIL example: P 1 b2.W1 a 220 a2  deals 1  profile action gives -10, best gives 40
+   T2 FAIL example: P 1 b2.W1 a 222 J1  deals 1  profile action gives -10, best gives 40
+   T2 FAIL example: P 1 b1.W1 b 010 a1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b1.W1 b 012 a1  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_ua1_m0_0.txt T1 sets 444 pass 434 FAIL 10 one_shot_FAIL 10 no_entry 0 not_evaluable 0 | T2 sets 1243 pass 739 pass_among_evaluable 472 FAIL 32 worse_at_every_node 24 no_entry 0 not_evaluable 0
+   T1 P seat0 FAIL                             3
+   T1 P seat0 one_shot_FAIL                    3
+   T1 P seat0 pass                             117
+   T1 P seat0 sets                             120
+   T1 P seat1 FAIL                             7
+   T1 P seat1 one_shot_FAIL                    7
+   T1 P seat1 pass                             156
+   T1 P seat1 sets                             163
+   T1 P seat2 pass                             161
+   T1 P seat2 sets                             161
+   T2 B seat1 pass_among_evaluable             10
+   T2 B seat1 sets                             10
+   T2 B seat1 some_alternative_not_evaluable   10
+   T2 B seat2 pass_among_evaluable             91
+   T2 B seat2 sets                             91
+   T2 B seat2 some_alternative_not_evaluable   91
+   T2 P seat0 pass                             1
+   T2 P seat0 pass_among_evaluable             94
+   T2 P seat0 sets                             95
+   T2 P seat0 some_alternative_not_evaluable   94
+   T2 P seat1 FAIL                             16
+   T2 P seat1 pass                             71
+   T2 P seat1 pass_among_evaluable             277
+   T2 P seat1 sets                             364
+   T2 P seat1 some_alternative_not_evaluable   277
+   T2 P seat1 worse_at_every_node              12
+   T2 P seat2 FAIL                             16
+   T2 P seat2 pass                             667
+   T2 P seat2 sets                             683
+   T2 P seat2 worse_at_every_node              12
+   T1 FAIL example: P 1 b2.W2 a 102 W1  deals 2  profile action gives -20, best gives 40
+   T1 FAIL example: P 0 b2.W1 a 211 -  deals 1  profile action gives -10, best gives 40
+   T1 FAIL example: P 1 b2.W1 a 102 b1  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 b1.W1 a 002 b2  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 0 b2.W1 a 002 -  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 b2.W2 a 121 W1  deals 1  profile action gives -20, best gives -10
+   T2 FAIL example: P 1 b1.W2 a 210 W1  deals 3  profile action gives -30, best gives 90
+   T2 FAIL example: P 2 W2.J1 a 021 b1,b2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b2.W2 a 111 b1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 2 W1.J1 a 111 b1,b2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 W1.J1 a 010 a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 W1.J1 a 012 b1  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_ua1_m0_1.txt T1 sets 433 pass 421 FAIL 12 one_shot_FAIL 12 no_entry 0 not_evaluable 0 | T2 sets 1236 pass 732 pass_among_evaluable 471 FAIL 33 worse_at_every_node 28 no_entry 0 not_evaluable 0
+   T1 P seat0 FAIL                             2
+   T1 P seat0 one_shot_FAIL                    2
+   T1 P seat0 pass                             110
+   T1 P seat0 sets                             112
+   T1 P seat1 FAIL                             10
+   T1 P seat1 one_shot_FAIL                    10
+   T1 P seat1 pass                             145
+   T1 P seat1 sets                             155
+   T1 P seat2 pass                             166
+   T1 P seat2 sets                             166
+   T2 B seat1 pass_among_evaluable             10
+   T2 B seat1 sets                             10
+   T2 B seat1 some_alternative_not_evaluable   10
+   T2 B seat2 pass_among_evaluable             85
+   T2 B seat2 sets                             85
+   T2 B seat2 some_alternative_not_evaluable   85
+   T2 P seat0 pass                             1
+   T2 P seat0 pass_among_evaluable             92
+   T2 P seat0 sets                             93
+   T2 P seat0 some_alternative_not_evaluable   92
+   T2 P seat1 FAIL                             13
+   T2 P seat1 pass                             58
+   T2 P seat1 pass_among_evaluable             284
+   T2 P seat1 sets                             355
+   T2 P seat1 some_alternative_not_evaluable   284
+   T2 P seat1 worse_at_every_node              10
+   T2 P seat2 FAIL                             20
+   T2 P seat2 pass                             673
+   T2 P seat2 sets                             693
+   T2 P seat2 worse_at_every_node              18
+   T1 FAIL example: P 1 b2.W1 a 102 W2  deals 2  profile action gives -20, best gives 40
+   T1 FAIL example: P 1 a2.W2 a 011 b2  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: P 1 a2.W2 a 011 J1  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: P 1 W2.J1 a 100 a2  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 0 b1.W1 a 002 -  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 b2.W2 a 002 b1  deals 2  profile action gives -20, best gives 0
+   T2 FAIL example: P 1 W1.J1 a 112 b2  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 W2.J1 a 212 b2  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 b2.W1 a 010 b1  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 2 W2.J1 a 021 b1,b2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b2.W1 a 112 b1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 2 W1.J1 a 021 b1,b2  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_ua2_m0_0.txt T1 sets 438 pass 432 FAIL 6 one_shot_FAIL 6 no_entry 0 not_evaluable 0 | T2 sets 1251 pass 724 pass_among_evaluable 493 FAIL 34 worse_at_every_node 28 no_entry 0 not_evaluable 0
+   T1 P seat0 FAIL                             1
+   T1 P seat0 one_shot_FAIL                    1
+   T1 P seat0 pass                             114
+   T1 P seat0 sets                             115
+   T1 P seat1 FAIL                             5
+   T1 P seat1 one_shot_FAIL                    5
+   T1 P seat1 pass                             156
+   T1 P seat1 sets                             161
+   T1 P seat2 pass                             162
+   T1 P seat2 sets                             162
+   T2 B seat1 pass_among_evaluable             10
+   T2 B seat1 sets                             10
+   T2 B seat1 some_alternative_not_evaluable   10
+   T2 B seat2 pass_among_evaluable             91
+   T2 B seat2 sets                             91
+   T2 B seat2 some_alternative_not_evaluable   91
+   T2 P seat0 pass                             1
+   T2 P seat0 pass_among_evaluable             92
+   T2 P seat0 sets                             93
+   T2 P seat0 some_alternative_not_evaluable   92
+   T2 P seat1 FAIL                             17
+   T2 P seat1 pass                             62
+   T2 P seat1 pass_among_evaluable             300
+   T2 P seat1 sets                             379
+   T2 P seat1 some_alternative_not_evaluable   300
+   T2 P seat1 worse_at_every_node              15
+   T2 P seat2 FAIL                             17
+   T2 P seat2 pass                             661
+   T2 P seat2 sets                             678
+   T2 P seat2 worse_at_every_node              13
+   T1 FAIL example: P 1 a1.W2 a 020 b1  deals 1  profile action gives -10, best gives 40
+   T1 FAIL example: P 1 a1.J1 a 110 W2  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: P 1 b2.W2 a 102 W1  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 a1.J1 a 120 W2  deals 2  profile action gives -40, best gives -20
+   T1 FAIL example: P 1 b2.W1 a 022 J1  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 0 b2.W2 a 000 -  deals 2  profile action gives -30, best gives -20
+   T2 FAIL example: P 1 W1.J1 a 012 b1  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 W2.J1 a 012 b1  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 b1.W2 a 210 W1  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 2 W2.J1 a 021 b1,b2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b2.W2 a 012 a1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 2 W1.J1 a 111 b1,b2  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_ua2_m0_1.txt T1 sets 445 pass 438 FAIL 7 one_shot_FAIL 7 no_entry 0 not_evaluable 0 | T2 sets 1224 pass 729 pass_among_evaluable 473 FAIL 22 worse_at_every_node 14 no_entry 0 not_evaluable 0
+   T1 P seat0 FAIL                             2
+   T1 P seat0 one_shot_FAIL                    2
+   T1 P seat0 pass                             125
+   T1 P seat0 sets                             127
+   T1 P seat1 FAIL                             5
+   T1 P seat1 one_shot_FAIL                    5
+   T1 P seat1 pass                             146
+   T1 P seat1 sets                             151
+   T1 P seat2 pass                             167
+   T1 P seat2 sets                             167
+   T2 B seat1 pass_among_evaluable             10
+   T2 B seat1 sets                             10
+   T2 B seat1 some_alternative_not_evaluable   10
+   T2 B seat2 pass_among_evaluable             89
+   T2 B seat2 sets                             89
+   T2 B seat2 some_alternative_not_evaluable   89
+   T2 P seat0 pass_among_evaluable             95
+   T2 P seat0 sets                             95
+   T2 P seat0 some_alternative_not_evaluable   95
+   T2 P seat1 FAIL                             7
+   T2 P seat1 pass                             62
+   T2 P seat1 pass_among_evaluable             279
+   T2 P seat1 sets                             348
+   T2 P seat1 some_alternative_not_evaluable   279
+   T2 P seat1 worse_at_every_node              5
+   T2 P seat2 FAIL                             15
+   T2 P seat2 pass                             667
+   T2 P seat2 sets                             682
+   T2 P seat2 worse_at_every_node              9
+   T1 FAIL example: P 1 a1.W1 a 011 b1  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: P 1 W2.J1 a 002 b1  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 0 b2.W2 a 020 -  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 b2.W2 a 000 a1  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 1 a1.W1 a 001 J1  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 1 a1.b1 a 120 W1  deals 1  profile action gives -20, best gives -10
+   T2 FAIL example: P 2 W2.J1 a 011 b1,b2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 2 W1.J1 a 001 b1,b2  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 1 W1.J1 a 010 b1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 W1.J1 a 110 b1  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 1 W2.J1 a 010 b1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 W2.J1 a 012 b2  deals 2  profile action gives 20, best gives 60
+OFFPATH ne7_p_ub1_m0_0.txt T1 sets 447 pass 439 FAIL 8 one_shot_FAIL 8 no_entry 0 not_evaluable 0 | T2 sets 1237 pass 749 pass_among_evaluable 453 FAIL 35 worse_at_every_node 24 no_entry 0 not_evaluable 0
+   T1 P seat0 FAIL                             3
+   T1 P seat0 one_shot_FAIL                    3
+   T1 P seat0 pass                             115
+   T1 P seat0 sets                             118
+   T1 P seat1 FAIL                             5
+   T1 P seat1 one_shot_FAIL                    5
+   T1 P seat1 pass                             157
+   T1 P seat1 sets                             162
+   T1 P seat2 pass                             167
+   T1 P seat2 sets                             167
+   T2 B seat1 pass_among_evaluable             10
+   T2 B seat1 sets                             10
+   T2 B seat1 some_alternative_not_evaluable   10
+   T2 B seat2 pass_among_evaluable             91
+   T2 B seat2 sets                             91
+   T2 B seat2 some_alternative_not_evaluable   91
+   T2 P seat0 pass_among_evaluable             97
+   T2 P seat0 sets                             97
+   T2 P seat0 some_alternative_not_evaluable   97
+   T2 P seat1 FAIL                             21
+   T2 P seat1 pass                             76
+   T2 P seat1 pass_among_evaluable             255
+   T2 P seat1 sets                             352
+   T2 P seat1 some_alternative_not_evaluable   255
+   T2 P seat1 worse_at_every_node              15
+   T2 P seat2 FAIL                             14
+   T2 P seat2 pass                             673
+   T2 P seat2 sets                             687
+   T2 P seat2 worse_at_every_node              9
+   T1 FAIL example: P 0 a1.b2 b 110 -  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: P 1 a2.W1 b 002 a1  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 0 a1.W1 b 002 -  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 a2.W2 b 101 W1  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 1 a2.W1 b 101 W2  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 0 W1.J1 b 002 -  deals 1  profile action gives -10, best gives 20
+   T2 FAIL example: P 1 a2.W1 b 211 W2  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 b2.J1 b 100 W1  deals 3  profile action gives 0, best gives 60
+   T2 FAIL example: P 1 b2.W1 b 011 a2  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 1 W1.J1 b 210 a1  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 W2.J1 b 110 a1  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 1 W2.J1 b 110 a2  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_ub1_m0_1.txt T1 sets 438 pass 433 FAIL 5 one_shot_FAIL 5 no_entry 0 not_evaluable 0 | T2 sets 1224 pass 740 pass_among_evaluable 449 FAIL 35 worse_at_every_node 27 no_entry 0 not_evaluable 0
+   T1 P seat0 FAIL                             2
+   T1 P seat0 one_shot_FAIL                    2
+   T1 P seat0 pass                             119
+   T1 P seat0 sets                             121
+   T1 P seat1 FAIL                             3
+   T1 P seat1 one_shot_FAIL                    3
+   T1 P seat1 pass                             149
+   T1 P seat1 sets                             152
+   T1 P seat2 pass                             165
+   T1 P seat2 sets                             165
+   T2 B seat1 pass_among_evaluable             10
+   T2 B seat1 sets                             10
+   T2 B seat1 some_alternative_not_evaluable   10
+   T2 B seat2 pass_among_evaluable             88
+   T2 B seat2 sets                             88
+   T2 B seat2 some_alternative_not_evaluable   88
+   T2 P seat0 pass                             2
+   T2 P seat0 pass_among_evaluable             92
+   T2 P seat0 sets                             94
+   T2 P seat0 some_alternative_not_evaluable   92
+   T2 P seat1 FAIL                             22
+   T2 P seat1 pass                             64
+   T2 P seat1 pass_among_evaluable             259
+   T2 P seat1 sets                             345
+   T2 P seat1 some_alternative_not_evaluable   259
+   T2 P seat1 worse_at_every_node              17
+   T2 P seat2 FAIL                             13
+   T2 P seat2 pass                             674
+   T2 P seat2 sets                             687
+   T2 P seat2 worse_at_every_node              10
+   T1 FAIL example: P 1 a1.b2 b 110 W1  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: P 1 a1.b2 b 120 W1  deals 2  profile action gives -40, best gives -20
+   T1 FAIL example: P 1 a2.W1 b 000 b2  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 0 a2.W2 b 000 -  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 0 a2.W2 b 011 -  deals 2  profile action gives -30, best gives -20
+   T2 FAIL example: P 1 W2.J1 b 212 a1  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 a2.W1 b 211 W2  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 b2.W2 b 110 a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 W1.J1 b 011 a2  deals 3  profile action gives 50, best gives 90
+   T2 FAIL example: P 1 W2.J1 b 110 a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 W2.J1 b 212 a2  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_ub2_m0_0.txt T1 sets 445 pass 438 FAIL 7 one_shot_FAIL 7 no_entry 0 not_evaluable 0 | T2 sets 1263 pass 758 pass_among_evaluable 470 FAIL 35 worse_at_every_node 27 no_entry 0 not_evaluable 0
+   T1 P seat0 FAIL                             6
+   T1 P seat0 one_shot_FAIL                    6
+   T1 P seat0 pass                             113
+   T1 P seat0 sets                             119
+   T1 P seat1 FAIL                             1
+   T1 P seat1 one_shot_FAIL                    1
+   T1 P seat1 pass                             163
+   T1 P seat1 sets                             164
+   T1 P seat2 pass                             162
+   T1 P seat2 sets                             162
+   T2 B seat1 pass_among_evaluable             10
+   T2 B seat1 sets                             10
+   T2 B seat1 some_alternative_not_evaluable   10
+   T2 B seat2 pass_among_evaluable             88
+   T2 B seat2 sets                             88
+   T2 B seat2 some_alternative_not_evaluable   88
+   T2 P seat0 pass                             2
+   T2 P seat0 pass_among_evaluable             96
+   T2 P seat0 sets                             98
+   T2 P seat0 some_alternative_not_evaluable   96
+   T2 P seat1 FAIL                             16
+   T2 P seat1 pass                             79
+   T2 P seat1 pass_among_evaluable             276
+   T2 P seat1 sets                             371
+   T2 P seat1 some_alternative_not_evaluable   276
+   T2 P seat1 worse_at_every_node              12
+   T2 P seat2 FAIL                             19
+   T2 P seat2 pass                             677
+   T2 P seat2 sets                             696
+   T2 P seat2 worse_at_every_node              15
+   T1 FAIL example: P 0 a2.W1 b 002 -  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 0 W1.J1 b 002 -  deals 1  profile action gives -10, best gives 20
+   T1 FAIL example: P 0 a1.W2 b 210 -  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 1 b1.W1 b 000 J1  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 0 a2.W2 b 201 -  deals 2  profile action gives -30, best gives -20
+   T1 FAIL example: P 0 a2.W2 b 202 -  deals 1  profile action gives -20, best gives -10
+   T2 FAIL example: P 1 W1.J1 b 212 a2  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 W1.J1 b 212 W2  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 a1.W1 b 210 W2  deals 2  profile action gives -20, best gives 60
+   T2 FAIL example: P 1 b1.W1 b 010 a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 b1.W2 b 111 a2  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 1 W1.J1 b 012 a1  deals 1  profile action gives -10, best gives 30
+OFFPATH ne7_p_ub2_m0_1.txt T1 sets 436 pass 429 FAIL 7 one_shot_FAIL 7 no_entry 0 not_evaluable 0 | T2 sets 1232 pass 738 pass_among_evaluable 468 FAIL 26 worse_at_every_node 19 no_entry 0 not_evaluable 0
+   T1 P seat0 FAIL                             5
+   T1 P seat0 one_shot_FAIL                    5
+   T1 P seat0 pass                             107
+   T1 P seat0 sets                             112
+   T1 P seat1 FAIL                             2
+   T1 P seat1 one_shot_FAIL                    2
+   T1 P seat1 pass                             158
+   T1 P seat1 sets                             160
+   T1 P seat2 pass                             164
+   T1 P seat2 sets                             164
+   T2 B seat1 pass_among_evaluable             10
+   T2 B seat1 sets                             10
+   T2 B seat1 some_alternative_not_evaluable   10
+   T2 B seat2 pass_among_evaluable             88
+   T2 B seat2 sets                             88
+   T2 B seat2 some_alternative_not_evaluable   88
+   T2 P seat0 pass                             3
+   T2 P seat0 pass_among_evaluable             93
+   T2 P seat0 sets                             96
+   T2 P seat0 some_alternative_not_evaluable   93
+   T2 P seat1 FAIL                             12
+   T2 P seat1 pass                             62
+   T2 P seat1 pass_among_evaluable             277
+   T2 P seat1 sets                             351
+   T2 P seat1 some_alternative_not_evaluable   277
+   T2 P seat1 worse_at_every_node              8
+   T2 P seat2 FAIL                             14
+   T2 P seat2 pass                             673
+   T2 P seat2 sets                             687
+   T2 P seat2 worse_at_every_node              11
+   T1 FAIL example: P 0 a2.W1 b 210 -  deals 1  profile action gives -10, best gives 40
+   T1 FAIL example: P 1 b1.J1 b 110 W1  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: P 1 a1.b1 b 110 W1  deals 1  profile action gives -10, best gives 30
+   T1 FAIL example: P 0 a1.W2 b 010 -  deals 2  profile action gives -20, best gives 10
+   T1 FAIL example: P 0 a1.b1 b 210 -  deals 1  profile action gives -20, best gives -10
+   T1 FAIL example: P 0 a2.W1 b 000 -  deals 3  profile action gives -50, best gives -40
+   T2 FAIL example: P 1 W1.J1 b 110 a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 W1.J1 b 112 a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 W1.J1 b 210 a2  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 1 W2.J1 b 110 a1  deals 2  profile action gives 20, best gives 60
+   T2 FAIL example: P 2 W2.J1 b 021 a1,a2  deals 1  profile action gives -10, best gives 30
+   T2 FAIL example: P 1 a2.W1 b 111 a1  deals 2  profile action gives 20, best gives 60

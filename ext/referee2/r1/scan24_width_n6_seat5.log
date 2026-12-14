@@ -1,0 +1,4 @@
+n=6, seat 5, over theory2's own 21 exact value vectors (scan_conventions.log):
+  min 94150719797/4866207192 = 19.3478649967
+  max 21045611/1072797 = 19.6175147768
+  width 1312171699/4866207192 = 0.269649780050  -> to 6 decimals 0.269650, to 4 decimals 0.2696 (REPORT.md Section 2.4 prints 0.2697; scan_ranges.txt prints 0.269650)

@@ -1,0 +1,4 @@
+root 0 it    20 cpu     0.5s (cfr 0.4 maint 0.1 eval 0.0)  nc 0.000021  conditional 0.000111  nc_cur 0.000021  v=17.1903 20.2730 23.2104 
+final: root 0 iterations 20 NashConv contribution 0.00002081 (conditional 0.00011100) target reached
+root 5 it    20 cpu     0.6s (cfr 0.4 maint 0.1 eval 0.0)  nc 0.000449  conditional 0.003588  nc_cur 0.000449  v=15.7692 18.1433 19.5526 
+final: root 5 iterations 20 NashConv contribution 0.00044854 (conditional 0.00358828) target reached

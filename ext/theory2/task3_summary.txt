@@ -1,0 +1,85 @@
+==============================================================================================================
+7-card deck: 2 suits x 2 ranks, 2 Wizards, 1 Jester, three players, hand size two, round objective
+verified pure Nash equilibria by turn-up subgame (seat 1, seat 2, seat 3 = dealer):
+   turn-up a1  p_ua1_m0_0.txt         80/3 = 26.66667  80/3 = 26.66667  80/3 = 26.66667
+   turn-up a1  p_ua1_m0_1.txt         80/3 = 26.66667  76/3 = 25.33333  80/3 = 26.66667
+   turn-up a2  p_ua2_m0_0.txt         80/3 = 26.66667  80/3 = 26.66667  80/3 = 26.66667
+   turn-up a2  p_ua2_m0_1.txt         80/3 = 26.66667  76/3 = 25.33333  80/3 = 26.66667
+   turn-up b1  p_ub1_m0_0.txt         80/3 = 26.66667  80/3 = 26.66667  80/3 = 26.66667
+   turn-up b1  p_ub1_m0_1.txt         80/3 = 26.66667  76/3 = 25.33333  80/3 = 26.66667
+   turn-up b2  p_ub2_m0_0.txt         80/3 = 26.66667  80/3 = 26.66667  80/3 = 26.66667
+   turn-up b2  p_ub2_m0_1.txt         80/3 = 26.66667  76/3 = 25.33333  80/3 = 26.66667
+   turn-up W1  p_uW1_m0_0.txt         67/3 = 22.33333  209/9 = 23.22222  266/9 = 29.55556
+   turn-up W1  p_uW1_m0_1.txt         67/3 = 22.33333  71/3 = 23.66667  275/9 = 30.55556
+   turn-up W2  p_uW2_m0_0.txt         197/9 = 21.88889  70/3 = 23.33333  88/3 = 29.33333
+   turn-up W2  p_uW2_m0_1.txt         202/9 = 22.44444  212/9 = 23.55556  92/3 = 30.66667
+   turn-up J1  p_uJ1_m0_0.txt         236/9 = 26.22222  79/3 = 26.33333  80/3 = 26.66667
+   turn-up J1  p_uJ1_m0_1.txt         80/3 = 26.66667  80/3 = 26.66667  80/3 = 26.66667
+assembled over the SUITED turn-ups (4 of 7 turn-ups; each turn-up is equally likely):
+   S1: file _0 after every suited turn-up                     80/3 = 26.66667  80/3 = 26.66667  80/3 = 26.66667
+   S2: as S1, but file _1 after turn-up a1                    80/3 = 26.66667  79/3 = 26.33333  80/3 = 26.66667
+   S3: file _1 after every suited turn-up                     80/3 = 26.66667  76/3 = 25.33333  80/3 = 26.66667
+   S2 - S1: 0  -1/3  0     S3 - S1: 0  -4/3  0
+assembled over ALL turn-ups = the whole round:
+   E1: file _0 after every turn-up                            1594/63 = 25.30159  1616/63 = 25.65079  1730/63 = 27.46032
+   E2: as E1, but file _1 after turn-up a1                    1594/63 = 25.30159  1604/63 = 25.46032  1730/63 = 27.46032
+   E3: file _1 after every turn-up                            229/9 = 25.44444  1577/63 = 25.03175  1751/63 = 27.79365
+   E2 - E1: 0  -4/21  0     E3 - E1: 1/7  -13/21  1/3
+==============================================================================================================
+8-card deck: 3 suits x 2 ranks, 1 Wizard, 1 Jester, three players, hand size two, round objective
+verified pure Nash equilibria by turn-up subgame (seat 1, seat 2, seat 3 = dealer):
+   turn-up a1  p_ua1_m0_0.txt         146/7 = 20.85714  208/9 = 23.11111  1625/63 = 25.79365
+   turn-up a1  p_ua1_m0_1.txt         446/21 = 21.23810  478/21 = 22.76190  1622/63 = 25.74603
+   turn-up a2  p_ua2_m0_0.txt         21 = 21.00000  1423/63 = 22.58730  178/7 = 25.42857
+   turn-up a2  p_ua2_m0_1.txt         439/21 = 20.90476  1462/63 = 23.20635  1597/63 = 25.34921
+   turn-up b1  p_ub1_m0_0.txt         442/21 = 21.04762  1454/63 = 23.07937  536/21 = 25.52381
+   turn-up b1  p_ub1_m0_1.txt         1328/63 = 21.07937  479/21 = 22.80952  1609/63 = 25.53968
+   turn-up b2  p_ub2_m0_0.txt         1349/63 = 21.41270  1478/63 = 23.46032  541/21 = 25.76190
+   turn-up b2  p_ub2_m0_1.txt         1336/63 = 21.20635  1448/63 = 22.98413  1615/63 = 25.63492
+   turn-up c1  p_uc1_m0_0.txt         1328/63 = 21.07937  1465/63 = 23.25397  1613/63 = 25.60317
+   turn-up c1  p_uc1_m0_1.txt         1327/63 = 21.06349  1462/63 = 23.20635  232/9 = 25.77778
+   turn-up c2  p_uc2_m0_0.txt         1315/63 = 20.87302  1454/63 = 23.07937  229/9 = 25.44444
+   turn-up c2  p_uc2_m0_1.txt         1334/63 = 21.17460  1451/63 = 23.03175  1627/63 = 25.82540
+   turn-up W1  p_uW1_m0_0.txt         409/21 = 19.47619  146/7 = 20.85714  1889/63 = 29.98413
+   turn-up W1  p_uW1_m0_1.txt         1210/63 = 19.20635  1298/63 = 20.60317  1889/63 = 29.98413
+   turn-up J1  p_uJ1_m0_0.txt         173/9 = 19.22222  193/9 = 21.44444  1507/63 = 23.92063
+   turn-up J1  p_uJ1_m0_1.txt         1157/63 = 18.36508  442/21 = 21.04762  1478/63 = 23.46032
+assembled over the SUITED turn-ups (6 of 8 turn-ups; each turn-up is equally likely):
+   S1: file _0 after every suited turn-up                     7955/378 = 21.04497  485/21 = 23.09524  691/27 = 25.59259
+   S2: as S1, but file _1 after turn-up a1                    7979/378 = 21.10847  622/27 = 23.03704  9671/378 = 25.58466
+   S3: file _1 after every suited turn-up                     190/9 = 21.11111  23 = 23.00000  4847/189 = 25.64550
+   S2 - S1: 4/63  -11/189  -1/126     S3 - S1: 25/378  -2/21  10/189
+assembled over ALL turn-ups = the whole round:
+   E1: file _0 after every turn-up                            10393/504 = 20.62103  11395/504 = 22.60913  6535/252 = 25.93254
+   E2: as E1, but file _1 after turn-up a1                    10417/504 = 20.66865  3791/168 = 22.56548  13067/504 = 25.92659
+   E3: file _1 after every turn-up                            3449/168 = 20.52976  5659/252 = 22.45635  13061/504 = 25.91468
+   E2 - E1: 1/21  -11/252  -1/168     E3 - E1: -23/252  -11/72  -1/56
+==============================================================================================================
+W11: 3 suits x 3 ranks, 1 Wizard, 1 Jester, three players, hand size two, round objective
+verified pure Nash equilibria by turn-up subgame (seat 1, seat 2, seat 3 = dealer):
+   turn-up a1  p_ua1_m0_0.txt.gz      34771/1890 = 18.39735  7885/378 = 20.85979  14993/630 = 23.79841
+   turn-up a1  p_ua1_m0_1.txt.gz      17068/945 = 18.06138  2621/126 = 20.80159  44941/1890 = 23.77831
+   turn-up a2  p_ua2_m0_0.txt.gz      34253/1890 = 18.12328  6577/315 = 20.87937  22466/945 = 23.77354
+   turn-up a2  p_ua2_m0_1.txt.gz      4933/270 = 18.27037  19847/945 = 21.00212  2497/105 = 23.78095
+   turn-up a3  p_ua3_m0_0.txt.gz      17513/945 = 18.53228  39647/1890 = 20.97725  15137/630 = 24.02698
+   turn-up a3  p_ua3_m0_1.txt.gz      1271/70 = 18.15714  6574/315 = 20.86984  3199/135 = 23.69630
+   turn-up b1  p_ub1_m0_0.txt.gz      34067/1890 = 18.02487  4369/210 = 20.80476  71/3 = 23.66667
+   turn-up b1  p_ub1_m0_1.txt.gz      34709/1890 = 18.36455  19777/945 = 20.92804  2477/105 = 23.59048
+   turn-up b2  p_ub2_m0_0.txt.gz      5729/315 = 18.18730  1318/63 = 20.92063  8993/378 = 23.79101
+   turn-up b2  p_ub2_m0_1.txt.gz      17177/945 = 18.17672  19759/945 = 20.90899  6413/270 = 23.75185
+   turn-up b3  p_ub3_m0_0.txt.gz      17258/945 = 18.26243  938/45 = 20.84444  22454/945 = 23.76085
+   turn-up b3  p_ub3_m0_1.txt.gz      5752/315 = 18.26032  6553/315 = 20.80317  44539/1890 = 23.56561
+   turn-up c1  p_uc1_m0_0.txt.gz      553/30 = 18.43333  293/14 = 20.92857  1661/70 = 23.72857
+   turn-up c1  p_uc1_m0_1.txt.gz      11467/630 = 18.20159  19532/945 = 20.66878  22313/945 = 23.61164
+   turn-up c2  p_uc2_m0_0.txt.gz      17413/945 = 18.42646  19756/945 = 20.90582  44867/1890 = 23.73915
+   turn-up c2  p_uc2_m0_1.txt.gz      3439/189 = 18.19577  19963/945 = 21.12487  6401/270 = 23.70741
+   turn-up c3  p_uc3_m0_0.txt.gz      17272/945 = 18.27725  19874/945 = 21.03069  8975/378 = 23.74339
+   turn-up c3  p_uc3_m0_1.txt.gz      386/21 = 18.38095  731/35 = 20.88571  22417/945 = 23.72169
+   turn-up W1  NO verified equilibrium (see REPORT.md)
+   turn-up J1  NO verified equilibrium (see REPORT.md)
+assembled over the SUITED turn-ups (9 of 11 turn-ups; each turn-up is equally likely):
+   S1: file _0 after every suited turn-up                     155608/8505 = 18.29606  177803/8505 = 20.90570  2497/105 = 23.78095
+   S2: as S1, but file _1 after turn-up a1                    11503/630 = 18.25873  177748/8505 = 20.89924  202238/8505 = 23.77872
+   S3: file _1 after every suited turn-up                     31009/1701 = 18.22986  355307/17010 = 20.88812  201478/8505 = 23.68936
+   S2 - S1: -127/3402  -11/1701  -19/8505     S3 - S1: -563/8505  -299/17010  -779/8505
+whole round: not assembled, because no pure equilibrium was found after turn-up(s) W1, J1

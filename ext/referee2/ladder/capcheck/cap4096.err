@@ -1,0 +1,2 @@
+REFSTAT bid  decisions with bid-informed pool: 113; pool 4096; kept 640; mean effective pool size 1853.8 (0.453 of the pool); mean distinct deals among the kept 596.6; share of decisions with effective size < kept/4, < kept/2, < kept, < 2 kept, >= 2 kept: 0.027 0.044 0.071 0.212 0.646
+REFSTAT card decisions with bid-informed pool: 958; pool 1280; kept 160; mean effective pool size 452.7 (0.354 of the pool); mean distinct deals among the kept 149.3; share of decisions with effective size < kept/4, < kept/2, < kept, < 2 kept, >= 2 kept: 0.025 0.028 0.105 0.213 0.628

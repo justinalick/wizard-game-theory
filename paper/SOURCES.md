@@ -1,6 +1,7 @@
 # Where each number in the paper comes from
 
-The paper is `paper/paper.md` (main tab of the document) and `paper/appendix.md`. Paths are relative to the bundle root.
+The paper is `paper/paper.md` (main tab of the document) and `paper/appendix.md`. Paths are relative to the repository
+root. The first table covers the first version (December 13, 2026); the second covers the sections added on December 14.
 Rules used everywhere: `shared/RULES.md`; reference engine `shared/wizard.h`.
 
 | Paper section | Source of the numbers | Notes |
@@ -27,6 +28,24 @@ Rules used everywhere: `shared/RULES.md`; reference engine `shared/wizard.h`.
 Referee checks: `referees/numbers/` holds the numerical referee's own recomputations (round 1 by brute force, small-game
 certificates, fresh-seed tournaments, match-level scripts) and `referees/theory/` the theory referee's scripts. Their
 large intermediate files (strategy dumps) are not included.
+
+## Second round (December 14, 2026)
+
+Each package has a `REPORT.md`; the referee's report on it is under `ext/referee2/`.
+
+| Paper section | Source of the numbers | Referee check | Notes |
+|---|---|---|---|
+| 3, 4.1, 4.5, 10, 11 (who knew the 3/7 rule, non-uniqueness in games with three or more players, what "solved" means, new references) | `ext/lit2/REPORT.md`, `search_log.tsv`, `api_queries.tsv` | spot checks of seven sources by the coordinator | a negative finding ("none found") is not proof of absence |
+| 5.3, Appendix A (other equilibria after a Wizard turn-up for 4, 5 and 6 players) | `ext/theory2/task1_summary.txt`, `prof_n*.txt`, `scan_ranges.txt` | `ext/referee2/r1/REPORT.md`: all twelve profiles, three engines | |
+| 5.3, Appendix A (three-player family: 113 of 225 and 20,769 of 207,025 grid points, ranges of seat values) | `ext/theory2/grid_n3_D12.txt`, `grid_n3_D24.txt`, `task2_ranges.txt` | `ext/referee2/r1/` (`fam.c`, `fam.py`, `probe_grid.log`) | the dealer's maximum 799220/32509 is the referee's (`probe_argmax.log`, `exact_regions.log`); the ends for seats 1 and 2 are from grids up to sixtieths |
+| 5.3, Appendix A (Proposition 7 and its proof) | `ext/theory2/REPORT.md` Section 5, `task4_segments.log` | `ext/referee2/r1/REPORT.md` (`step5_*`): added the condition on the dealer's rule | proof written out by the coordinator in Appendix A |
+| 6.6, Appendix B (exact Nash equilibria at hand size two) | `ext/theory2/ne7/`, `ne8/`, `ne11/`, `task3_summary.txt`, `task3_kingmaker.txt`; verifier `verify_ne.py` | `ext/referee2/play/REPORT.md`; corrected profiles in `repaired/` | the last step of 6.6 (restricted game) is the coordinator's and was not refereed |
+| 6.7, Appendix B (decks of 20 to 36 cards, cost law) | `ext/scale/REPORT.md` Section 3, `ext/scale/out/*_cert.json`, `cpu_ledger.csv` | `ext/referee2/small/REPORT.md` Part B: W24 suited game, cost law | W24 after a Wizard or Jester turn-up and W28 to W36 have no separate check |
+| 6.7, 9.7, Appendix B (real deck, hand size two, three players) | `ext/scale/REPORT.md` Section 3.8, `ext/scale/out/r60_*` (certificates `r60_r0_cert.json` suited, `r60_r14_cert.json` Jester; bids `r60_bids.md`, `r60_seat1_by_rank_suited.csv`) | none at this size; two evaluation routines of the solver agree to eight decimals | the table of Section 9.7 was written by the coordinator from the bid files |
+| 6.8, Appendix B (hand size three; nine-, twelve- and ten-card games) | `ext/mini/REPORT.md`, `ext/mini/out/summary.json`, `tables.txt` | `ext/referee2/small/REPORT.md` Part A: rounds 2 and 3 of the nine-card game | |
+| 7.8, Appendix C (search with 40 to 160 deals, second-generation heuristic) | `ext/ladder/REPORT.md`, `t1/results_t1.txt`, `t2/results_t2.txt`, per-game files beside them | `ext/referee2/ladder/REPORT.md`, `referee.py` -> `results_referee.txt` | |
+| 8.6, Appendix D (match game on six and nine cards) | `ext/matchgame/REPORT.md`, `runs/m6_summary.txt`, `runs/m9_main.txt`, `runs/m9_main_digest.txt` | `ext/referee2/match/REPORT.md`: all of the six-card match in exact arithmetic, one score position of the nine-card match | the range of the cost of playing for points is the referee's (`claim4_robustness.log`) |
+| Appendix E (compute used) | the CPU totals stated in each report | | |
 
 Small-game headline numbers (all in `small/out/summary.json`):
 NashConv W11 0.00037, W16 0.00048, W20 0.0059 (hand size two); W16 seat values 17.2063 / 19.9736 / 23.3895;

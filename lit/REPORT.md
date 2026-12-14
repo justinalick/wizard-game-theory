@@ -429,3 +429,13 @@ A plain web search on 14 December 2026 found four items that the searches of Sec
 
 Consequence for Section 4 above. "Nobody has published ... an equilibrium computation for a reduced Wizard" still stands as far as these searches reach. For Oh Hell the statement is now narrower: equilibria have been computed for two-player relatives (open-handed in [Littman2006], zero-sum in [Waitman2025]); no computation, best response or exploitability figure was found for an exact-bid game with hidden hands and three or more players.
 
+## Second pass, 14 December 2026
+
+A wider search by a second literature agent is in `ext/lit2/REPORT.md`, with its search logs. It supersedes this report where they differ. What changed:
+
+- The negative claim above survives as "none found". arXiv, OpenAlex, Semantic Scholar, Crossref and DBLP were queried this time; Google Scholar still was not, and the publisher's forum was read only through the threads a web search returned.
+- The rule that a single doubtful trick should be bid above 3/7 has been on the English Wikipedia page of the game since March 2012. The paper no longer presents it as new.
+- That equilibria of games with three or more players differ in value is established (Luckhardt and Irani, 1986; Sturtevant, 2003; Szafron et al., 2013). The paper now cites this and claims only its Wizard examples.
+- [PANES2026] is no longer unverified: it has a Zenodo record with five authors (Lalwani et al., doi:10.5281/zenodo.23610371) and is cited in the paper.
+- Two more theses were found and cited: Snelleman (2020) and Arnaus Comellas (2023).
+

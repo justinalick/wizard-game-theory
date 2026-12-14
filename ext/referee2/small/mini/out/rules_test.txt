@@ -1,0 +1,6 @@
+deck 3x2+2W+1J: tricks checked 2016, legality checks 13509, score checks 16, mismatches 0
+deck 3x2+2W+3J: tricks checked 3960, legality checks 42306, score checks 16, mismatches 0
+deck 4x4+2W+2J: tricks checked 34200, legality checks 130740, score checks 9, mismatches 0
+deck 4x5+2W+2J: tricks checked 60720, legality checks 280440, score checks 9, mismatches 0
+deck 4x4+4W+4J: tricks checked 60720, legality checks 280440, score checks 9, mismatches 0
+deck 4x13+4W+4J: tricks checked 1026600, legality checks 12121020, score checks 9, mismatches 0

@@ -1,0 +1,1 @@
+{"leaftest_trials":50000,"max_relative_difference":5.866e-15,"terms_per_card":1.169,"intervals_per_card":4.829,"result":"OK"}

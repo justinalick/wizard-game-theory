@@ -1,0 +1,30 @@
+grid 1/12: 169 cells without a tie, 10 distinct rules (masks of seats 1 and 2)
+grid 1/24: 624 cells without a tie, 10 distinct rules (masks of seats 1 and 2)
+grid 1/36: 1368 cells without a tie, 10 distinct rules (masks of seats 1 and 2)
+grid 1/48: 2400 cells without a tie, 10 distinct rules (masks of seats 1 and 2)
+grid 1/60: 3720 cells without a tie, 10 distinct rules (masks of seats 1 and 2)
+grid 1/72: 5327 cells without a tie, 10 distinct rules (masks of seats 1 and 2)
+grid 1/84: 7222 cells without a tie, 10 distinct rules (masks of seats 1 and 2)
+grid 1/96: 9405 cells without a tie, 10 distinct rules (masks of seats 1 and 2)
+
+rules found on any grid: 10
+  seat 1 from 7 | seat 2 6 / K : S = 530585/1653 = 320.983061, Wizard-holder value 15040/551 = 27.295826
+  seat 1 from 8 | seat 2 6 / K : S = 530710/1653 = 321.058681, Wizard-holder value 45130/1653 = 27.301875
+  seat 1 from 8 | seat 2 7 / K : S = 532220/1653 = 321.972172, Wizard-holder value 45130/1653 = 27.301875
+  seat 1 from 8 | seat 2 8 / K : S = 532535/1653 = 322.162734, Wizard-holder value 45130/1653 = 27.301875
+  seat 1 from 9 | seat 2 8 / K : S = 531850/1653 = 321.748336, Wizard-holder value 45140/1653 = 27.307925
+  seat 1 from T | seat 2 9 / A : S = 176355/551 = 320.063521, Wizard-holder value 45200/1653 = 27.344223
+  seat 1 from 9 | seat 2 9 / A : S = 177085/551 = 321.388385, Wizard-holder value 15070/551 = 27.350272
+  seat 1 from 9 | seat 2 7 / A : S = 177195/551 = 321.588022, Wizard-holder value 15070/551 = 27.350272
+  seat 1 from 9 | seat 2 8 / A : S = 177295/551 = 321.769510, Wizard-holder value 15070/551 = 27.350272
+  seat 1 from 8 | seat 2 7 / A : S = 177385/551 = 321.932849, Wizard-holder value 2380/87 = 27.356322
+
+multisets of four rules whose dealer value exceeds the report's maximum 799020/32509 = 24.578424: 8
+  dealer 2397770/97527 = 24.585704  rules 8|8/K + 8|8/K + 8|8/K + 8|8/K  realized by a grid equilibrium on 1/D for D in none of the grids
+  dealer 799220/32509 = 24.584577  rules 8|8/K + 8|8/K + 8|8/K + 8|7/A  realized by a grid equilibrium on 1/D for D in [36, 72]
+  dealer 2397455/97527 = 24.582475  rules 8|7/K + 8|8/K + 8|8/K + 8|8/K  realized by a grid equilibrium on 1/D for D in [48, 60, 72, 84, 96]
+  dealer 799120/32509 = 24.581501  rules 8|8/K + 8|8/K + 8|8/K + 9|8/A  realized by a grid equilibrium on 1/D for D in none of the grids
+  dealer 799115/32509 = 24.581347  rules 8|7/K + 8|8/K + 8|8/K + 8|7/A  realized by a grid equilibrium on 1/D for D in none of the grids
+  dealer 2397280/97527 = 24.580680  rules 8|8/K + 8|8/K + 8|7/A + 8|7/A  realized by a grid equilibrium on 1/D for D in none of the grids
+  dealer 82660/3363 = 24.579245  rules 8|7/K + 8|7/K + 8|8/K + 8|8/K  realized by a grid equilibrium on 1/D for D in [36, 48, 60, 72, 84, 96]
+  dealer 2397115/97527 = 24.578988  rules 8|8/K + 8|8/K + 8|8/K + 9|8/K  realized by a grid equilibrium on 1/D for D in none of the grids

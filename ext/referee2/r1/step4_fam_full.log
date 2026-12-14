@@ -1,0 +1,5 @@
+subset               profiles 225, equilibria by the full verifier 113, disagreements with the cell method 0
+extreme              profiles   3, equilibria by the full verifier   3, disagreements with the cell method 0
+random               profiles 150, equilibria by the full verifier  19, disagreements with the cell method 0
+random equilibrium   profiles 150, equilibria by the full verifier 150, disagreements with the cell method 0
+full-profile checks: 528, of which not equilibria: 243; disagreements (verdict or any exact seat value): 0

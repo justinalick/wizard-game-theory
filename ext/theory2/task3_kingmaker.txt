@@ -1,0 +1,52 @@
+ne7/p_ua1_m0_0.txt (A) vs ne7/p_ua1_m0_1.txt (B)
+   trick-1 information sets on the path with a real choice: A 179, B 180; of these the mover is exactly indifferent: A 110, B 114
+   on the path in both: 109; the two profiles pick different cards at 51; mover exactly indifferent in both profiles at 40 of those;
+   and at 4 of these the choice changes an opponent's payoff sum (within A): kingmaker decisions on the equilibrium path
+   example: seat 1 holding b1.J1, trump a, bids 011, cards played before him: -  (4 deals in the set under A)
+        within A, playing b1  gives payoff sums (seat 1, 2, 3) = (80, 120, 120)   <- A plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (80, 40, 40)   <- B plays this
+   example: seat 1 holding b2.J1, trump a, bids 011, cards played before him: -  (4 deals in the set under A)
+        within A, playing b2  gives payoff sums (seat 1, 2, 3) = (80, -40, -40)   <- B plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (80, 120, 120)   <- A plays this
+   example: seat 2 holding b1.J1, trump a, bids 101, cards played before him: a2  (2 deals in the set under A)
+        within A, playing b1  gives payoff sums (seat 1, 2, 3) = (60, 40, 60)   <- A plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (-20, 40, -20)   <- B plays this
+ne8/p_ua1_m0_0.txt (A) vs ne8/p_ua1_m0_1.txt (B)
+   trick-1 information sets on the path with a real choice: A 644, B 606; of these the mover is exactly indifferent: A 419, B 417
+   on the path in both: 404; the two profiles pick different cards at 151; mover exactly indifferent in both profiles at 122 of those;
+   and at 11 of these the choice changes an opponent's payoff sum (within A): kingmaker decisions on the equilibrium path
+   example: seat 1 holding W1.J1, trump a, bids 101, cards played before him: -  (13 deals in the set under A)
+        within A, playing W1  gives payoff sums (seat 1, 2, 3) = (390, 260, 390)   <- A plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (390, 20, 70)   <- B plays this
+   example: seat 2 holding b1.J1, trump a, bids 101, cards played before him: W1  (8 deals in the set under A)
+        within A, playing b1  gives payoff sums (seat 1, 2, 3) = (80, 160, 80)   <- B plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (200, 160, 200)   <- A plays this
+   example: seat 2 holding b1.J1, trump a, bids 002, cards played before him: c1  (6 deals in the set under A)
+        within A, playing b1  gives payoff sums (seat 1, 2, 3) = (90, 120, 190)   <- B plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (120, 120, 240)   <- A plays this
+ne11/p_ua1_m0_0.txt.gz (A) vs ne11/p_ua1_m0_1.txt.gz (B)
+   trick-1 information sets on the path with a real choice: A 5627, B 5819; of these the mover is exactly indifferent: A 3589, B 3665
+   on the path in both: 4295; the two profiles pick different cards at 1372; mover exactly indifferent in both profiles at 1197 of those;
+   and at 174 of these the choice changes an opponent's payoff sum (within A): kingmaker decisions on the equilibrium path
+   example: seat 1 holding b1.J1, trump a, bids 020, cards played before him: -  (72 deals in the set under A)
+        within A, playing b1  gives payoff sums (seat 1, 2, 3) = (1440, 2780, 1380)   <- B plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (1440, 2880, 1440)   <- A plays this
+   example: seat 1 holding b1.c1, trump a, bids 020, cards played before him: -  (67 deals in the set under A)
+        within A, playing b1  gives payoff sums (seat 1, 2, 3) = (1340, 2580, 1280)   <- A plays this
+        within A, playing c1  gives payoff sums (seat 1, 2, 3) = (1340, 2480, 1220)   <- B plays this
+   example: seat 2 holding b1.J1, trump a, bids 101, cards played before him: b3  (50 deals in the set under A)
+        within A, playing b1  gives payoff sums (seat 1, 2, 3) = (1380, 1000, 1380)   <- A plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (1300, 1000, 1300)   <- B plays this
+ne11/p_ub2_m0_0.txt.gz (A) vs ne11/p_ub2_m0_1.txt.gz (B)
+   trick-1 information sets on the path with a real choice: A 5686, B 5442; of these the mover is exactly indifferent: A 3601, B 3393
+   on the path in both: 4324; the two profiles pick different cards at 1406; mover exactly indifferent in both profiles at 1258 of those;
+   and at 173 of these the choice changes an opponent's payoff sum (within A): kingmaker decisions on the equilibrium path
+   example: seat 1 holding W1.J1, trump b, bids 101, cards played before him: -  (139 deals in the set under A)
+        within A, playing W1  gives payoff sums (seat 1, 2, 3) = (4170, 2510, 3810)   <- A plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (4170, 2120, 3290)   <- B plays this
+   example: seat 1 holding a1.J1, trump b, bids 002, cards played before him: -  (75 deals in the set under A)
+        within A, playing a1  gives payoff sums (seat 1, 2, 3) = (1500, 1430, 2890)   <- B plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (1500, 1340, 2760)   <- A plays this
+   example: seat 2 holding W1.J1, trump b, bids 011, cards played before him: c1  (61 deals in the set under A)
+        within A, playing W1  gives payoff sums (seat 1, 2, 3) = (1100, 1830, 1670)   <- A plays this
+        within A, playing J1  gives payoff sums (seat 1, 2, 3) = (890, 1830, 1390)   <- B plays this

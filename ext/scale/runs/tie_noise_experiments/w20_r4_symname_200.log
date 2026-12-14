@@ -1,0 +1,5 @@
+root 4 it    50 cpu    11.4s (cfr 8.5 maint 2.0 eval 0.9)  nc 0.008206  conditional 0.082059  nc_cur 0.007189  v=17.9034 19.8408 28.5155 
+root 4 it   100 cpu    22.4s (cfr 16.6 maint 4.0 eval 1.8)  nc 0.006918  conditional 0.069184  nc_cur 0.005270  v=18.0735 20.0221 28.5734 
+root 4 it   150 cpu    33.1s (cfr 24.4 maint 6.0 eval 2.7)  nc 0.006400  conditional 0.063999  nc_cur 0.005363  v=18.1279 20.0774 28.5936 
+root 4 it   200 cpu    44.6s (cfr 32.9 maint 8.0 eval 3.7)  nc 0.005515  conditional 0.055146  nc_cur 0.005515  v=18.2573 20.1929 28.6240 
+final: root 4 iterations 200 NashConv contribution 0.00551456 (conditional 0.05514560) target NOT reached

@@ -1,0 +1,6 @@
+iter 10 nashconv 0.415330 gain 0.194510 0.121433 0.099387 value 29.5634 28.9304 28.2573 solve_cpu 4.9s total_cpu 5.8s
+iter 30 nashconv 0.073923 gain 0.018787 0.023324 0.031812 value 29.8404 29.1090 28.3680 solve_cpu 13.0s total_cpu 14.7s
+iter 100 nashconv 0.003830 gain 0.001071 0.001310 0.001450 value 29.8889 29.1387 28.3822 solve_cpu 41.5s total_cpu 44.1s
+iter 200 nashconv 0.011082 gain 0.001765 0.008036 0.001281 value 29.7822 29.1609 28.3456 solve_cpu 83.4s total_cpu 86.9s
+iter 217 nashconv 0.009111 gain 0.002002 0.006726 0.000383 value 29.7880 29.1624 28.3520 solve_cpu 90.3s total_cpu 94.7s
+final iters 217 raw nashconv 0.009111 ; thresholds 1e-3 0.008961 1e-2 0.008321 5e-2 0.008334 ; chosen thr 0.01 nashconv 0.008321 value 29.7887 29.1626 28.3523

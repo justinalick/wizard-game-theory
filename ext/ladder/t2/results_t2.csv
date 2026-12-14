@@ -1,0 +1,193 @@
+section,item,seed,games,value,ci95,unit
+t2_heur,H2 among three H1, minus H1,9201,10000,-0.0976,0.1255,points per round
+t2_heur,H2 among three H1, minus H1 (games won),9201,10000,0.2438,0.0083,share
+t2_heur,H2 among three H1, minus H1,9202,10000,-0.1211,0.1235,points per round
+t2_heur,H2 among three H1, minus H1 (games won),9202,10000,0.2530,0.0084,share
+t2_heur,H2 among three H1, minus H1,pooled,20000,-0.1093,0.0880,points per round
+t2_heur,H2 among three H1, minus H1 (games won),pooled,20000,0.2484,0.0059,share
+t2_heur,H1 among three H2, minus H2,9201,10000,0.1119,0.1258,points per round
+t2_heur,H1 among three H2, minus H2 (games won),9201,10000,0.2478,0.0083,share
+t2_heur,H1 among three H2, minus H2,9202,10000,0.1463,0.1248,points per round
+t2_heur,H1 among three H2, minus H2 (games won),9202,10000,0.2585,0.0084,share
+t2_heur,H1 among three H2, minus H2,pooled,20000,0.1291,0.0886,points per round
+t2_heur,H1 among three H2, minus H2 (games won),pooled,20000,0.2532,0.0059,share
+t2_heur,H2e (engine rule) among three H1, minus H1,9201,10000,-0.2103,0.1281,points per round
+t2_heur,H2e (engine rule) among three H1, minus H1 (games won),9201,10000,0.2415,0.0082,share
+t2_heur,H2e (engine rule) among three H1, minus H1,9202,10000,-0.2369,0.1277,points per round
+t2_heur,H2e (engine rule) among three H1, minus H1 (games won),9202,10000,0.2480,0.0083,share
+t2_heur,H2e (engine rule) among three H1, minus H1,pooled,20000,-0.2236,0.0904,points per round
+t2_heur,H2e (engine rule) among three H1, minus H1 (games won),pooled,20000,0.2448,0.0059,share
+t2_heur,H1 among three H2e (engine rule), minus H2e,9201,10000,0.3103,0.1277,points per round
+t2_heur,H1 among three H2e (engine rule), minus H2e (games won),9201,10000,0.2533,0.0084,share
+t2_heur,H1 among three H2e (engine rule), minus H2e,9202,10000,0.3131,0.1299,points per round
+t2_heur,H1 among three H2e (engine rule), minus H2e (games won),9202,10000,0.2621,0.0085,share
+t2_heur,H1 among three H2e (engine rule), minus H2e,pooled,20000,0.3117,0.0911,points per round
+t2_heur,H1 among three H2e (engine rule), minus H2e (games won),pooled,20000,0.2577,0.0060,share
+t2_heur,C (control: H1 self-play, H2's rule) among three H1, minus H1,9201,10000,-0.0320,0.0824,points per round
+t2_heur,C (control: H1 self-play, H2's rule) among three H1, minus H1 (games won),9201,10000,0.2484,0.0083,share
+t2_heur,C (control: H1 self-play, H2's rule) among three H1, minus H1,9202,10000,-0.0862,0.0833,points per round
+t2_heur,C (control: H1 self-play, H2's rule) among three H1, minus H1 (games won),9202,10000,0.2548,0.0084,share
+t2_heur,C (control: H1 self-play, H2's rule) among three H1, minus H1,pooled,20000,-0.0591,0.0586,points per round
+t2_heur,C (control: H1 self-play, H2's rule) among three H1, minus H1 (games won),pooled,20000,0.2516,0.0059,share
+t2_heur,H1 among three C (control: H1 self-play, H2's rule), minus C,9201,10000,0.0076,0.0823,points per round
+t2_heur,H1 among three C (control: H1 self-play, H2's rule), minus C (games won),9201,10000,0.2482,0.0083,share
+t2_heur,H1 among three C (control: H1 self-play, H2's rule), minus C,9202,10000,0.0674,0.0826,points per round
+t2_heur,H1 among three C (control: H1 self-play, H2's rule), minus C (games won),9202,10000,0.2495,0.0083,share
+t2_heur,H1 among three C (control: H1 self-play, H2's rule), minus C,pooled,20000,0.0375,0.0583,points per round
+t2_heur,H1 among three C (control: H1 self-play, H2's rule), minus C (games won),pooled,20000,0.2488,0.0059,share
+t2_heur,Ce (control: H1 self-play, engine rule) among three H1, minus H1,9201,10000,-0.1085,0.0895,points per round
+t2_heur,Ce (control: H1 self-play, engine rule) among three H1, minus H1 (games won),9201,10000,0.2450,0.0083,share
+t2_heur,Ce (control: H1 self-play, engine rule) among three H1, minus H1,9202,10000,-0.1740,0.0885,points per round
+t2_heur,Ce (control: H1 self-play, engine rule) among three H1, minus H1 (games won),9202,10000,0.2514,0.0084,share
+t2_heur,Ce (control: H1 self-play, engine rule) among three H1, minus H1,pooled,20000,-0.1412,0.0629,points per round
+t2_heur,Ce (control: H1 self-play, engine rule) among three H1, minus H1 (games won),pooled,20000,0.2482,0.0059,share
+t2_heur,H1 among three Ce (control: H1 self-play, engine rule), minus Ce,9201,10000,0.0968,0.0893,points per round
+t2_heur,H1 among three Ce (control: H1 self-play, engine rule), minus Ce (games won),9201,10000,0.2515,0.0084,share
+t2_heur,H1 among three Ce (control: H1 self-play, engine rule), minus Ce,9202,10000,0.1791,0.0890,points per round
+t2_heur,H1 among three Ce (control: H1 self-play, engine rule), minus Ce (games won),9202,10000,0.2557,0.0084,share
+t2_heur,H1 among three Ce (control: H1 self-play, engine rule), minus Ce,pooled,20000,0.1380,0.0630,points per round
+t2_heur,H1 among three Ce (control: H1 self-play, engine rule), minus Ce (games won),pooled,20000,0.2536,0.0059,share
+t2_heur_undamped,H2u among three H1, minus H1,9201,10000,-0.0927,0.1257,points per round
+t2_heur_undamped,H2u among three H1, minus H1 (games won),9201,10000,0.2481,0.0083,share
+t2_heur_undamped,H2u among three H1, minus H1,9202,10000,-0.1141,0.1238,points per round
+t2_heur_undamped,H2u among three H1, minus H1 (games won),9202,10000,0.2547,0.0084,share
+t2_heur_undamped,H2u among three H1, minus H1,pooled,20000,-0.1034,0.0882,points per round
+t2_heur_undamped,H2u among three H1, minus H1 (games won),pooled,20000,0.2514,0.0059,share
+t2_heur_undamped,H1 among three H2u, minus H2u,9201,10000,0.1063,0.1254,points per round
+t2_heur_undamped,H1 among three H2u, minus H2u (games won),9201,10000,0.2474,0.0083,share
+t2_heur_undamped,H1 among three H2u, minus H2u,9202,10000,0.0491,0.1272,points per round
+t2_heur_undamped,H1 among three H2u, minus H2u (games won),9202,10000,0.2548,0.0084,share
+t2_heur_undamped,H1 among three H2u, minus H2u,pooled,20000,0.0777,0.0893,points per round
+t2_heur_undamped,H1 among three H2u, minus H2u (games won),pooled,20000,0.2511,0.0059,share
+t2_heur_undamped,H2eu among three H1, minus H1,9201,10000,-0.2129,0.1285,points per round
+t2_heur_undamped,H2eu among three H1, minus H1 (games won),9201,10000,0.2458,0.0083,share
+t2_heur_undamped,H2eu among three H1, minus H1,9202,10000,-0.2370,0.1278,points per round
+t2_heur_undamped,H2eu among three H1, minus H1 (games won),9202,10000,0.2485,0.0083,share
+t2_heur_undamped,H2eu among three H1, minus H1,pooled,20000,-0.2250,0.0906,points per round
+t2_heur_undamped,H2eu among three H1, minus H1 (games won),pooled,20000,0.2471,0.0059,share
+t2_heur_undamped,H1 among three H2eu, minus H2eu,9201,10000,0.2601,0.1291,points per round
+t2_heur_undamped,H1 among three H2eu, minus H2eu (games won),9201,10000,0.2545,0.0084,share
+t2_heur_undamped,H1 among three H2eu, minus H2eu,9202,10000,0.2858,0.1310,points per round
+t2_heur_undamped,H1 among three H2eu, minus H2eu (games won),9202,10000,0.2659,0.0085,share
+t2_heur_undamped,H1 among three H2eu, minus H2eu,pooled,20000,0.2729,0.0920,points per round
+t2_heur_undamped,H1 among three H2eu, minus H2eu (games won),pooled,20000,0.2602,0.0060,share
+t2_heur_undamped,Cu among three H1, minus H1,9201,10000,-0.1028,0.0803,points per round
+t2_heur_undamped,Cu among three H1, minus H1 (games won),9201,10000,0.2504,0.0084,share
+t2_heur_undamped,Cu among three H1, minus H1,9202,10000,-0.0999,0.0806,points per round
+t2_heur_undamped,Cu among three H1, minus H1 (games won),9202,10000,0.2505,0.0084,share
+t2_heur_undamped,Cu among three H1, minus H1,pooled,20000,-0.1013,0.0569,points per round
+t2_heur_undamped,Cu among three H1, minus H1 (games won),pooled,20000,0.2504,0.0059,share
+t2_heur_undamped,H1 among three Cu, minus Cu,9201,10000,0.0354,0.0806,points per round
+t2_heur_undamped,H1 among three Cu, minus Cu (games won),9201,10000,0.2511,0.0084,share
+t2_heur_undamped,H1 among three Cu, minus Cu,9202,10000,0.0890,0.0800,points per round
+t2_heur_undamped,H1 among three Cu, minus Cu (games won),9202,10000,0.2510,0.0083,share
+t2_heur_undamped,H1 among three Cu, minus Cu,pooled,20000,0.0622,0.0568,points per round
+t2_heur_undamped,H1 among three Cu, minus Cu (games won),pooled,20000,0.2510,0.0059,share
+t2_heur_undamped,Ceu among three H1, minus H1,9201,10000,-0.1317,0.0874,points per round
+t2_heur_undamped,Ceu among three H1, minus H1 (games won),9201,10000,0.2475,0.0083,share
+t2_heur_undamped,Ceu among three H1, minus H1,9202,10000,-0.1587,0.0862,points per round
+t2_heur_undamped,Ceu among three H1, minus H1 (games won),9202,10000,0.2491,0.0083,share
+t2_heur_undamped,Ceu among three H1, minus H1,pooled,20000,-0.1452,0.0614,points per round
+t2_heur_undamped,Ceu among three H1, minus H1 (games won),pooled,20000,0.2483,0.0059,share
+t2_heur_undamped,H1 among three Ceu, minus Ceu,9201,10000,0.0964,0.0876,points per round
+t2_heur_undamped,H1 among three Ceu, minus Ceu (games won),9201,10000,0.2540,0.0084,share
+t2_heur_undamped,H1 among three Ceu, minus Ceu,9202,10000,0.1907,0.0870,points per round
+t2_heur_undamped,H1 among three Ceu, minus Ceu (games won),9202,10000,0.2575,0.0084,share
+t2_heur_undamped,H1 among three Ceu, minus Ceu,pooled,20000,0.1436,0.0617,points per round
+t2_heur_undamped,H1 among three Ceu, minus Ceu (games won),pooled,20000,0.2557,0.0060,share
+t2_heur,four H2 minus four H1, table mean,pooled,20000,-0.2479,0.0568,points per round
+t2_heur,four H2e minus four H1, table mean,pooled,20000,-0.3707,0.0577,points per round
+t2_heur,four C minus four H1, table mean,pooled,20000,-0.0332,0.0451,points per round
+t2_heur,four Ce minus four H1, table mean,pooled,20000,-0.1147,0.0484,points per round
+t2_heur,four H2u minus four H1, table mean,pooled,20000,-0.2459,0.0567,points per round
+t2_heur,four H2eu minus four H1, table mean,pooled,20000,-0.3409,0.0578,points per round
+t2_heur,four Cu minus four H1, table mean,pooled,20000,-0.0596,0.0441,points per round
+t2_heur,four Ceu minus four H1, table mean,pooled,20000,-0.0957,0.0474,points per round
+t2_edge,K=10 generation 1 edge (MCI(H1) - H1 | 3 H1), common games,1001,1500,1.9711,0.4235,points per round
+t2_edge,K=10 gen 2 edge,1001,1500,2.4716,0.4086,points per round
+t2_edge,K=10 gen 2 edge minus generation 1 edge,1001,1500,0.5004,0.5640,points per round
+t2_edge,K=10 generation 1 edge (MCI(H1) - H1 | 3 H1), common games,7103,1500,2.5129,0.4385,points per round
+t2_edge,K=10 gen 2 edge,7103,1500,2.5636,0.4207,points per round
+t2_edge,K=10 gen 2 edge minus generation 1 edge,7103,1500,0.0507,0.5723,points per round
+t2_edge,K=10 generation 1 edge (MCI(H1) - H1 | 3 H1), common games,pooled,3000,2.2420,0.3049,points per round
+t2_edge,K=10 gen 2 edge,pooled,3000,2.5176,0.2932,points per round
+t2_edge,K=10 gen 2 edge minus generation 1 edge,pooled,3000,0.2756,0.4018,points per round
+t2_edge,K=20 generation 1 edge (MCI(H1) - H1 | 3 H1), common games,1001,1000,3.5933,0.5042,points per round
+t2_edge,K=20 gen 2 edge,1001,1000,4.4827,0.5088,points per round
+t2_edge,K=20 gen 2 edge minus generation 1 edge,1001,1000,0.8893,0.6904,points per round
+t2_edge,K=20 generation 1 edge (MCI(H1) - H1 | 3 H1), common games,7104,1000,4.5200,0.5046,points per round
+t2_edge,K=20 gen 2 edge,7104,1000,4.0313,0.5115,points per round
+t2_edge,K=20 gen 2 edge minus generation 1 edge,7104,1000,-0.4887,0.6772,points per round
+t2_edge,K=20 generation 1 edge (MCI(H1) - H1 | 3 H1), common games,pooled,2000,4.0567,0.3571,points per round
+t2_edge,K=20 gen 2 edge,pooled,2000,4.2570,0.3608,points per round
+t2_edge,K=20 gen 2 edge minus generation 1 edge,pooled,2000,0.2003,0.4844,points per round
+t2_edge_control,K=10 generation 1 edge (MCI(H1) - H1 | 3 H1), common games,1001,1000,2.0173,0.5136,points per round
+t2_edge_control,K=10 control edge,1001,1000,2.0573,0.5372,points per round
+t2_edge_control,K=10 control edge minus generation 1 edge,1001,1000,0.0400,0.6481,points per round
+t2_edge_control,K=10 generation 1 edge (MCI(H1) - H1 | 3 H1), common games,7103,1000,2.6007,0.5385,points per round
+t2_edge_control,K=10 control edge,7103,1000,2.1213,0.5484,points per round
+t2_edge_control,K=10 control edge minus generation 1 edge,7103,1000,-0.4793,0.6772,points per round
+t2_edge_control,K=10 generation 1 edge (MCI(H1) - H1 | 3 H1), common games,pooled,2000,2.3090,0.3722,points per round
+t2_edge_control,K=10 control edge,pooled,2000,2.0893,0.3837,points per round
+t2_edge_control,K=10 control edge minus generation 1 edge,pooled,2000,-0.2197,0.4687,points per round
+t2_edge_control,K=10 generation 2 edge minus control edge, common games,pooled,2000,0.4610,0.5106,points per round
+t2_cross,MCI:10(H2) among three H1, minus H1,1001,1500,1.5636,0.4147,points per round
+t2_cross,MCI:10(H2) among three H1, minus H1 (games won),1001,1500,0.3356,0.0235,share
+t2_cross,MCI:10(H2) among three H1, minus H1,7103,1500,2.2658,0.4325,points per round
+t2_cross,MCI:10(H2) among three H1, minus H1 (games won),7103,1500,0.3316,0.0235,share
+t2_cross,MCI:10(H2) among three H1, minus H1,pooled,3000,1.9147,0.2998,points per round
+t2_cross,MCI:10(H2) among three H1, minus H1 (games won),pooled,3000,0.3336,0.0166,share
+t2_cross,MCI:20(H2) among three H1, minus H1,1001,1000,3.0693,0.5194,points per round
+t2_cross,MCI:20(H2) among three H1, minus H1 (games won),1001,1000,0.3873,0.0297,share
+t2_cross,MCI:20(H2) among three H1, minus H1,7104,1000,4.4600,0.5074,points per round
+t2_cross,MCI:20(H2) among three H1, minus H1 (games won),7104,1000,0.4368,0.0303,share
+t2_cross,MCI:20(H2) among three H1, minus H1,pooled,2000,3.7647,0.3642,points per round
+t2_cross,MCI:20(H2) among three H1, minus H1 (games won),pooled,2000,0.4121,0.0212,share
+t2_cross,MCI:10(H2) minus MCI:10(H1), both among three H1,1001,1500,-0.4076,0.4066,points per round
+t2_cross,MCI:10(H2) minus MCI:10(H1), both among three H1,7103,1500,-0.2471,0.4215,points per round
+t2_cross,MCI:10(H2) minus MCI:10(H1), both among three H1,pooled,3000,-0.3273,0.2928,points per round
+t2_cross,MCI:20(H2) minus MCI:20(H1), both among three H1,1001,1000,-0.5240,0.5006,points per round
+t2_cross,MCI:20(H2) minus MCI:20(H1), both among three H1,7104,1000,-0.0600,0.4653,points per round
+t2_cross,MCI:20(H2) minus MCI:20(H1), both among three H1,pooled,2000,-0.2920,0.3418,points per round
+t2_cross,MCI:10(H1) among three H2, minus H2,1001,1000,2.6680,0.5086,points per round
+t2_cross,MCI:10(H1) among three H2, minus H2 (games won),1001,1000,0.3410,0.0289,share
+t2_cross,MCI:10(H1) among three H2, minus H2,7103,1000,2.1180,0.5417,points per round
+t2_cross,MCI:10(H1) among three H2, minus H2 (games won),7103,1000,0.3615,0.0294,share
+t2_cross,MCI:10(H1) among three H2, minus H2,pooled,2000,2.3930,0.3716,points per round
+t2_cross,MCI:10(H1) among three H2, minus H2 (games won),pooled,2000,0.3513,0.0206,share
+t2_cross,H2 among three MCI:10(H1), minus MCI:10(H1),1003,400,-0.5317,0.9151,points per round
+t2_cross,H2 among three MCI:10(H1), minus MCI:10(H1) (games won),1003,400,0.2025,0.0390,share
+t2_cross,H2 among three MCI:10(H1), minus MCI:10(H1),7203,400,-0.7083,0.8677,points per round
+t2_cross,H2 among three MCI:10(H1), minus MCI:10(H1) (games won),7203,400,0.1983,0.0386,share
+t2_cross,H2 among three MCI:10(H1), minus MCI:10(H1),pooled,800,-0.6200,0.6302,points per round
+t2_cross,H2 among three MCI:10(H1), minus MCI:10(H1) (games won),pooled,800,0.2004,0.0274,share
+t2_cross,H1 among three MCI:10(H1), minus MCI:10(H1),1003,400,-0.7633,0.8442,points per round
+t2_cross,H1 among three MCI:10(H1), minus MCI:10(H1) (games won),1003,400,0.2188,0.0396,share
+t2_cross,H1 among three MCI:10(H1), minus MCI:10(H1),7203,400,-0.6450,0.8225,points per round
+t2_cross,H1 among three MCI:10(H1), minus MCI:10(H1) (games won),7203,400,0.2069,0.0393,share
+t2_cross,H1 among three MCI:10(H1), minus MCI:10(H1),pooled,800,-0.7042,0.5890,points per round
+t2_cross,H1 among three MCI:10(H1), minus MCI:10(H1) (games won),pooled,800,0.2128,0.0279,share
+t2_cross,MCI:10(H2) among three MCI:10(H1), minus MCI:10(H1),1003,400,-0.7767,0.8234,points per round
+t2_cross,MCI:10(H2) among three MCI:10(H1), minus MCI:10(H1) (games won),1003,400,0.2175,0.0399,share
+t2_cross,MCI:10(H2) among three MCI:10(H1), minus MCI:10(H1),7203,400,-0.8117,0.7836,points per round
+t2_cross,MCI:10(H2) among three MCI:10(H1), minus MCI:10(H1) (games won),7203,400,0.2250,0.0401,share
+t2_cross,MCI:10(H2) among three MCI:10(H1), minus MCI:10(H1),pooled,800,-0.7942,0.5680,points per round
+t2_cross,MCI:10(H2) among three MCI:10(H1), minus MCI:10(H1) (games won),pooled,800,0.2213,0.0283,share
+t2_cross,MCI:20(H2) among three MCI:10(H1), minus MCI:10(H1),1003,400,0.8350,0.8719,points per round
+t2_cross,MCI:20(H2) among three MCI:10(H1), minus MCI:10(H1) (games won),1003,400,0.3300,0.0452,share
+t2_cross,MCI:20(H2) among three MCI:10(H1), minus MCI:10(H1),7203,400,0.8783,0.8154,points per round
+t2_cross,MCI:20(H2) among three MCI:10(H1), minus MCI:10(H1) (games won),7203,400,0.3146,0.0446,share
+t2_cross,MCI:20(H2) among three MCI:10(H1), minus MCI:10(H1),pooled,800,0.8567,0.5965,points per round
+t2_cross,MCI:20(H2) among three MCI:10(H1), minus MCI:10(H1) (games won),pooled,800,0.3223,0.0318,share
+t2_paired,MCI:10(H2) minus MCI:10(H1), both among three H2,1001,1000,-0.0560,0.4941,points per round
+t2_paired,MCI:10(H2) minus MCI:10(H1), both among three H2,7103,1000,0.3707,0.5060,points per round
+t2_paired,MCI:10(H2) minus MCI:10(H1), both among three H2,pooled,2000,0.1573,0.3536,points per round
+t2_paired,H2 minus H1, both among three MCI:10(H1),1003,400,0.2317,0.8182,points per round
+t2_paired,H2 minus H1, both among three MCI:10(H1),7203,400,-0.0633,0.7980,points per round
+t2_paired,H2 minus H1, both among three MCI:10(H1),pooled,800,0.0842,0.5712,points per round
+t2_paired,MCI:10(H2) minus H2, both among three MCI:10(H1),1003,400,-0.2450,0.8694,points per round
+t2_paired,MCI:10(H2) minus H2, both among three MCI:10(H1),7203,400,-0.1033,0.8828,points per round
+t2_paired,MCI:10(H2) minus H2, both among three MCI:10(H1),pooled,800,-0.1742,0.6191,points per round
+t2_paired,MCI:20(H2) minus MCI:10(H2), both among three MCI:10(H1),1003,400,1.6117,0.8495,points per round
+t2_paired,MCI:20(H2) minus MCI:10(H2), both among three MCI:10(H1),7203,400,1.6900,0.8415,points per round
+t2_paired,MCI:20(H2) minus MCI:10(H2), both among three MCI:10(H1),pooled,800,1.6508,0.5975,points per round

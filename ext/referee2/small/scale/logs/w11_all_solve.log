@@ -1,0 +1,2 @@
+root -1 it    40 cpu     1.6s (cfr 1.2 maint 0.3 eval 0.1)  nc 0.008034  conditional 0.008034  nc_cur -1.000000  v=18.1044 20.6176 23.7420 
+final: root -1 iterations 40 NashConv contribution 0.00803393 (conditional 0.00803393) target NOT reached

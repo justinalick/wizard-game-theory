@@ -1,0 +1,4 @@
+deck 2x2+1W+1J: tricks 500000, legal-set comparisons 1500000 (restricted by follow-suit 77372), wizard-won 250572, jester-won 0, trump-won 144261 | legal mismatches 0, winner mismatches 0, score mismatches 0
+deck 3x2+2W+1J: tricks 500000, legal-set comparisons 1500000 (restricted by follow-suit 111379), wizard-won 296146, jester-won 0, trump-won 102770 | legal mismatches 0, winner mismatches 0, score mismatches 0
+deck 4x5+4W+4J: tricks 500000, legal-set comparisons 2251127 (restricted by follow-suit 470819), wizard-won 285467, jester-won 162, trump-won 95098 | legal mismatches 0, winner mismatches 0, score mismatches 0
+deck 4x6+3W+3J: tricks 500000, legal-set comparisons 2249862 (restricted by follow-suit 654420), wizard-won 233714, jester-won 37, trump-won 117861 | legal mismatches 0, winner mismatches 0, score mismatches 0

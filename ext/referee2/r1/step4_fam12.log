@@ -1,0 +1,48 @@
+== n = 3, family F, grid denominator D = 12: 169 cells ==
+distinct bidding rules of seats 1 and 2: 10
+  id | seat 1 from | seat 2 after pass / after bid | Wizard-holder value(s) | first cell (w,j)/D | cells | cells with a tie
+   0 | 9 | 8 / K | 45140/1653 = 27.307925 | (0, 0) | 3 | 0
+   1 | 8 | 8 / K | 45130/1653 = 27.301875 | (0, 1) | 1 | 0
+   2 | 8 | 7 / K | 45130/1653 = 27.301875 | (0, 2) | 65 | 0
+   3 | 7 | 6 / K | 15040/551 = 27.295826 | (0, 8) | 17 | 0
+   4 | 8 | 6 / K | 45130/1653 = 27.301875 | (1, 8) | 10 | 0
+   5 | 9 | 8 / A | 15070/551 = 27.350272 | (2, 0) | 58 | 0
+   6 | 9 | 7 / A | 15070/551 = 27.350272 | (7, 6) | 4 | 0
+   7 | 9 | 9 / A | 15070/551 = 27.350272 | (8, 0) | 1 | 0
+   8 | T | 9 / A | 45200/1653 = 27.344223 | (9, 0) | 9 | 0
+   9 | 8 | 7 / A | 2380/87 = 27.356322 | (12, 10) | 1 | 0
+grid_n3_D12.txt: rule table (10 rules: thresholds, Wizard-holder value as fraction and decimal, cell counts, tie counts) and the 13 x 13 rule map (169 cells) compared: IDENTICAL
+REPORT.md Section 3.2 table: 10 rows (thresholds, Wizard-holder value, example cell) compared
+smallest (own suit) - (other suit) value of a suited dealer over all pairs of cells: 5/29 = 0.172414 points (rank 2; own suit's cell (w,j) = (9, 0), other suit's cell (0, 0))
+  attained at 1521 (rank, own cell, other cell) triples: [('2', (9, 0), (0, 0)), ('2', (9, 0), (0, 1)), ('2', (9, 0), (0, 2)), ('2', (9, 0), (0, 3)), ('2', (9, 0), (0, 4)), ('2', (9, 0), (0, 5))] ...
+condition (S) holds strictly for every pair of cells: True
+profiles on the grid: 207025;  exact equilibria: 20769
+  up to renaming suits: 972;  with an exact 3/7 tie at some information set of positive probability: 0
+  distinct seat-value vectors among the equilibria: 163
+  seat 1: min 1819415/97527 = 18.655501 (attained by 1 equilibria, e.g. J=(3, 3, 3, 3) W=(3, 3, 3, 3));  max 608155/32509 = 18.707281 (12 equilibria, e.g. J=(0, 0, 0, 12) W=(0, 0, 12, 0));  width 5050/97527 = 0.051781; distinct values 66
+  seat 2: min 1896515/97527 = 19.446051 (attained by 1 equilibria, e.g. J=(3, 3, 3, 3) W=(3, 3, 3, 3));  max 1903090/97527 = 19.513468 (12 equilibria, e.g. J=(0, 0, 0, 12) W=(0, 0, 12, 0));  width 6575/97527 = 0.067417; distinct values 158
+  seat 3: min 2391190/97527 = 24.518236 (attained by 36 equilibria, e.g. J=(0, 0, 0, 12) W=(0, 0, 12, 0));  max 799020/32509 = 24.578424 (4 equilibria, e.g. J=(1, 1, 1, 9) W=(0, 0, 0, 12));  width 5870/97527 = 0.060188; distinct values 42
+  claimed minima and maxima (REPORT.md Section 3.3): IDENTICAL
+  all-deal columns of the range table: arithmetic (A's all-deal value from r1exact/seat_values.csv + 4/60 of the difference) reproduced
+  dealer's minimum is attained by 36 equilibria; 12 of them are 'Jester holder one suit, Wizard holder one other suit'; examples of the others: [((0, 0, 1, 11), (0, 0, 12, 0)), ((0, 0, 2, 10), (0, 0, 12, 0)), ((0, 0, 10, 2), (0, 0, 0, 12))]
+  dealer's maximum is attained by: [((1, 1, 1, 9), (0, 0, 0, 12)), ((1, 1, 9, 1), (0, 0, 12, 0)), ((1, 9, 1, 1), (0, 12, 0, 0)), ((9, 1, 1, 1), (12, 0, 0, 0))];  exceeds A by 550/97527 = 0.005639
+subset conventions (Jester rule and Wizard rule each even on a subset of suits): 225, 26 up to renaming suits; exact equilibria: 113, 14 up to renaming suits
+the 14 rows of REPORT.md Section 3.3:
+  J on (0, 1, 2, 3) W on (0, 1, 2, 3) equilibrium True  values 1819415/97527 1896515/97527 2396510/97527 = 18.655501 19.446051 24.572785  seat-1 thresholds 8888 : AS REPORTED
+  J on (0, 1, 2, 3) W on (1, 2, 3)    equilibrium True  values 1820045/97527 1898255/97527 2395745/97527 = 18.661960 19.463892 24.564941  seat-1 thresholds 8999 : AS REPORTED
+  J on (0, 1, 2, 3) W on (2, 3)       equilibrium True  values 1820690/97527 1898440/97527 2396080/97527 = 18.668574 19.465789 24.568376  seat-1 thresholds 8899 : AS REPORTED
+  J on (0, 1, 2, 3) W on (3,)         equilibrium True  values 1821335/97527 632875/32509 27545/1121 = 18.675187 19.467686 24.571811  seat-1 thresholds 8889 : AS REPORTED
+  J on (1, 2, 3)    W on (0,)         equilibrium True  values 607660/32509 633570/32509 797855/32509 = 18.692055 19.489065 24.542588  seat-1 thresholds T888 : AS REPORTED
+  J on (1, 2, 3)    W on (0, 3)       equilibrium True  values 607080/32509 5697080/292581 2396080/97527 = 18.674213 19.471804 24.568376  seat-1 thresholds 9889 : AS REPORTED
+  J on (1, 2, 3)    W on (2, 3)       equilibrium True  values 1820320/97527 5695750/292581 42030/1711 = 18.664780 19.467259 24.564582  seat-1 thresholds 9899 : AS REPORTED
+  J on (1, 2, 3)    W on (3,)         equilibrium True  values 607080/32509 5697185/292581 2396045/97527 = 18.674213 19.472163 24.568017  seat-1 thresholds 9889 : AS REPORTED
+  J on (2, 3)       W on (0, 1)       equilibrium True  values 1822340/97527 633400/32509 2396080/97527 = 18.685492 19.483835 24.568376  seat-1 thresholds 9988 : AS REPORTED
+  J on (2, 3)       W on (1,)         equilibrium True  values 607720/32509 1901440/97527 2393195/97527 = 18.693900 19.496550 24.538794  seat-1 thresholds 9T88 : AS REPORTED
+  J on (2, 3)       W on (3,)         equilibrium True  values 1820870/97527 1899205/97527 2395675/97527 = 18.670419 19.473633 24.564223  seat-1 thresholds 9989 : AS REPORTED
+  J on (3,)         W on (0, 1, 2)    equilibrium True  values 1823645/97527 1901815/97527 2394110/97527 = 18.698873 19.500395 24.548176  seat-1 thresholds 9997 : AS REPORTED
+  J on (3,)         W on (1, 2)       equilibrium True  values 1823645/97527 633950/32509 798025/32509 = 18.698873 19.500754 24.547818  seat-1 thresholds 9997 : AS REPORTED
+  J on (3,)         W on (2,)         equilibrium True  values 608155/32509 1903090/97527 2391190/97527 = 18.707281 19.513468 24.518236  seat-1 thresholds 99T7 : AS REPORTED
+  grid_n3_D12.txt: 14 'subset pair' lines compared as exact fractions
+famcheck_list.txt written: 528 profiles for the full-profile check (fam_full.py)
+
+TOTAL DISCREPANCIES: 0

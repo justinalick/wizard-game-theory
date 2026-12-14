@@ -1,0 +1,28 @@
+Check of realdeck.py, hitprob and bidvalues on a regenerated W20 profile (tag w20v), where deal enumeration is available
+suited upcard: bid distribution by seat, inclusion-exclusion against deal enumeration (stats): max |difference| 1.81e-06; sum of bids below/equal/above: 7.67e-07
+jester upcard: bid distribution by seat, inclusion-exclusion against deal enumeration (stats): max |difference| 4.14e-06; sum of bids below/equal/above: 4.23e-06
+rule first_W_T_bid2                                   realdeck.py 0.999997   deal enumeration 0.999997   |difference| 1.1e-16
+rule first_J_T_bid1                                   realdeck.py 0.999991   deal enumeration 0.999991   |difference| 2.2e-16
+rule first_W_side_or_J_bid1                           realdeck.py 0.785684   deal enumeration 0.785684   |difference| 6.5e-11
+rule dealer_two_trumps_below_top_meanbid_after_sum0   realdeck.py 2.000000   deal enumeration 2.000000   |difference| 0.0e+00
+rule dealer_two_trumps_below_top_meanbid_after_sum1   realdeck.py 1.999954   deal enumeration 1.999954   |difference| 1.1e-15
+rule dealer_two_trumps_below_top_meanbid_after_sum2   realdeck.py 1.000000   deal enumeration 1.000000   |difference| 0.0e+00
+rule seat1_bid0_with_wizard                           realdeck.py 0.000000   deal enumeration 0.000000   |difference| 0.0e+00
+rule seat2_bid0_with_wizard                           realdeck.py 0.000000   deal enumeration 0.000000   |difference| 0.0e+00
+rule seat3_bid0_with_wizard                           realdeck.py 0.000000   deal enumeration 0.000000   |difference| 1.0e-12
+rule leader_W_plus_A_bid1_leadW                       realdeck.py 1.000000   deal enumeration: no such situation with reach >= 1e-7 in the dump
+rule leader_W_plus_x_bid1_leadW                       realdeck.py 0.571846   deal enumeration 0.571846   |difference| 3.1e-11
+rule leader_W_plus_J_bid1_leadW                       realdeck.py 1.000000   deal enumeration 1.000000   |difference| 0.0e+00
+rule leader_W_plus_x_bid1_leadW_dealer_bid0           realdeck.py 0.409114   deal enumeration 0.409114   |difference| 1.7e-12
+rule leader_W_plus_x_bid1_leadW_dealer_bid1           realdeck.py 0.756194   deal enumeration 0.756194   |difference| 1.0e-10
+suited upcard: hitprob (traversal with indicator payoffs) against stats (deal enumeration): max |difference| 4.8e-07
+jester upcard: hitprob (traversal with indicator payoffs) against stats (deal enumeration): max |difference| 2.2e-07
+largest difference: 4.2e-06 (the stats files carry 6 decimals of numbers that are then divided by the upcard probability 0.2 or 0.1)
+suited upcard, second player with bid 0 after a Wizard lead throws the stronger card: realdeck.py 0.903608 (probability of the situation 0.054487)   deal enumeration, all information sets 0.903608 (0.054487)   |difference| 4.5e-12, of the probability 1.4e-11
+   the same from deal enumeration with the payoff-relevance filter of rules.py: 0.921343 (probability 0.052193); the filter moves the figure by 0.0177
+   largest difference for this rule: 1.4e-11
+jester upcard, second player with bid 0 after a Wizard lead throws the stronger card: realdeck.py 0.925762 (probability of the situation 0.121896)   deal enumeration, all information sets 0.925762 (0.121896)   |difference| 4.7e-11, of the probability 3.8e-11
+   the same from deal enumeration with the payoff-relevance filter of rules.py: 0.974132 (probability 0.109460); the filter moves the figure by 0.0484
+   largest difference for this rule: 4.7e-11
+suited upcard, values of the bids: over a seat's bid decisions the profile's bid values sum to its value (max |difference| to the certificate 0.0e+00) and the best bid values to its best-response value (0.0e+00); forced-bid check at 40 hands of seat 1: max |difference| 1.1e-15; mean loss per decision in realdeck.py against the certificate's conditional gain: 2.1e-08 (the certificate has 8 decimals of a number divided by 0.2)
+jester upcard, values of the bids: over a seat's bid decisions the profile's bid values sum to its value (max |difference| to the certificate 0.0e+00) and the best bid values to its best-response value (0.0e+00); forced-bid check at 40 hands of seat 1: max |difference| 4.6e-16; mean loss per decision in realdeck.py against the certificate's conditional gain: 4.4e-08 (the certificate has 8 decimals of a number divided by 0.1)

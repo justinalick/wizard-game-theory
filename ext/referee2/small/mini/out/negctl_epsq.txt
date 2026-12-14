@@ -1,0 +1,4 @@
+line 82139: reach 0.001785714, counterfactual reach 0.001785714, Q Wz=0.071428571 c1=-0.017857143
+predicted loss of the seat's own value: 0.000089285714 (= 0.001 x flip loss)
+before: 1 P - - c1,Wz 2,0,1 b2,c2,Wz,b1 c1=0 Wz=1
+after : 1 P - - c1,Wz 2,0,1 b2,c2,Wz,b1 c1=0.001 Wz=0.999

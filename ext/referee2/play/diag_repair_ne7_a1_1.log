@@ -1,0 +1,5 @@
+   seat 2 holding a2.W2: file 60, best response 180, gain 120 over 6 deals -> ROBUST (no FREE entry used)
+      deal b1.b2 | a2.W2 | W1.J1: file line: trump a bids 021 cards b2 a2 W1 scores (20, -10, 30); plan: trump a bids 011 cards b1 W2 J1 scores (20, 30, 30); entries used after the deviation: card of seat 1 ON, bid of seat 3 ON, card of seat 3 FORCED
+      deal b1.J1 | a2.W2 | b2.W1: file line: trump a bids 021 cards J1 W2 b2 scores (20, -10, 30); plan: trump a bids 011 cards J1 W2 b2 scores (20, 30, 30); entries used after the deviation: card of seat 1 ON, bid of seat 3 ON, card of seat 3 FORCED
+      deal b2.J1 | a2.W2 | b1.W1: file line: trump a bids 021 cards J1 W2 b1 scores (20, -10, 30); plan: trump a bids 011 cards b2 W2 b1 scores (20, 30, 30); entries used after the deviation: card of seat 1 ON, bid of seat 3 ON, card of seat 3 FORCED
+REPAIRDIAG ne7 p_ua1_m0_1: flips 149 (not confirmed by the Python definition: 0; dominated entries left: 0); gain sums by seat [0, 120, 0]; of which from plans that use only path entries and forced cards (robust): [0, 120, 0] -> PATH PLAY NOT SUPPORTABLE without a strictly dominated card

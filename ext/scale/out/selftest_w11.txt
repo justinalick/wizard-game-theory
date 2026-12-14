@@ -1,0 +1,2 @@
+W11, all roots, WZ_FAST=0: SELFTEST OK (0 failures)
+W11, all roots, WZ_FAST=1: SELFTEST OK (0 failures)

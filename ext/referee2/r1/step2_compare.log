@@ -1,0 +1,34 @@
+== (a) task1_summary.txt ==
+  n=3 A       verdict, margin 1/7315, ties 0, gain 0, 3 exact seat values: IDENTICAL
+  n=3 B       verdict, margin 4/1071, ties 0, gain 0, 3 exact seat values: IDENTICAL
+  n=3 C       verdict, margin 33/3059, ties 0, gain 0, 3 exact seat values: IDENTICAL
+  n=4 A       verdict, margin 1/7315, ties 0, gain 0, 4 exact seat values: IDENTICAL
+  n=4 B_even  verdict, margin 57/11942, ties 0, gain 0, 4 exact seat values: IDENTICAL
+  n=4 B_to0   verdict, margin 1/623, ties 0, gain 0, 4 exact seat values: IDENTICAL
+  n=5 A       verdict, margin 1049/174405, ties 0, gain 0, 5 exact seat values: IDENTICAL
+  n=5 B_even  verdict, margin 1181/2806594, ties 0, gain 0, 5 exact seat values: IDENTICAL
+  n=5 B_to0   verdict, margin 281/68684, ties 0, gain 0, 5 exact seat values: IDENTICAL
+  n=6 A       verdict, margin 743/213213, ties 0, gain 0, 6 exact seat values: IDENTICAL
+  n=6 B_even  verdict, margin 541/487179, ties 0, gain 0, 6 exact seat values: IDENTICAL
+  n=6 B_to0   verdict, margin 1/1386, ties 0, gain 0, 6 exact seat values: IDENTICAL
+  profiles compared: 12
+== (b) REPORT.md Section 2.3 ==
+  (no row 'C - A, all deals' in the report's table for n=3)
+  seat-value fractions compared: 54, decimals compared (values and difference rows): 123
+  margins table: 12 entries compared (margin fraction and decimal, ties, dealer gain, information-set counts)
+  dealer cards indifferent to a suit outside their rule: n=3 A: 0, n=3 B: 4, n=3 C: 4, n=4 A: 0, n=4 B: 4, n=4 B': 13, n=5 A: 0, n=5 B: 4, n=5 B': 19, n=6 A: 0, n=6 B: 4, n=6 B': 22
+== (c) REPORT.md Section 2.2: conventions in words, thresholds, Wizard-holder values ==
+  n=3 A   Jester 1/4/1/4/1/4/1/4 Wizard 1/4/1/4/1/4/1/4 | own suit named by spades: 2,3,4,5,6,7,8,9,10,Jack,Queen,King,Ace | hearts: 2,3,4,5,6,7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 8,8,8,8 | Wizard-holder value by suit: 27.3019 27.3019 27.3019 27.3019
+  n=3 B   Jester 1/0/0/0 Wizard 0/1/3/1/3/1/3 | own suit named by spades: 2,3,4,5,6,7,8,9,10,Jack,Queen,King,Ace | hearts: 2,3,4,5,6,7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 7,9,9,9 | Wizard-holder value by suit: 27.2958 27.3503 27.3503 27.3503
+  n=3 C   Jester 1/2/1/2/0/0 Wizard 0/0/1/2/1/2 | own suit named by spades: 2,3,4,5,6,7,8,9,10,Jack,Queen,King,Ace | hearts: 2,3,4,5,6,7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 8,8,9,9 | Wizard-holder value by suit: 27.3019 27.3019 27.3503 27.3503
+  n=4 A   Jester 1/4/1/4/1/4/1/4 Wizard 1/4/1/4/1/4/1/4 | own suit named by spades: 4,5,6,7,8,9,10,Jack,Queen,King,Ace | hearts: 4,5,6,7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 9,9,9,9 | Wizard-holder value by suit: 26.1814 26.1814 26.1814 26.1814
+  n=4 B   Jester 1/0/0/0 Wizard 0/1/3/1/3/1/3 | own suit named by spades: 2,3,4,5,6,7,8,9,10,Jack,Queen,King,Ace | hearts: 4,5,6,7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 8,10,10,10 | Wizard-holder value by suit: 26.0156 26.1702 26.1702 26.1702
+  n=4 B'  Jester 1/0/0/0 Wizard 0/1/3/1/3/1/3 | own suit named by spades: 2,3,4,5,6,7,8,9,10,Jack,Queen,King,Ace | hearts: 5,6,7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 6,Jack,Jack,Jack | Wizard-holder value by suit: 25.9463 26.1878 26.1878 26.1878
+  n=5 A   Jester 1/4/1/4/1/4/1/4 Wizard 1/4/1/4/1/4/1/4 | own suit named by spades: 5,6,7,8,9,10,Jack,Queen,King,Ace | hearts: 5,6,7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 10,10,10,10 | Wizard-holder value by suit: 25.0816 25.0816 25.0816 25.0816
+  n=5 B   Jester 1/0/0/0 Wizard 0/1/3/1/3/1/3 | own suit named by spades: 4,5,6,7,8,9,10,Jack,Queen,King,Ace | hearts: 6,7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 9,Jack,Jack,Jack | Wizard-holder value by suit: 24.9220 25.0933 25.0933 25.0933
+  n=5 B'  Jester 1/0/0/0 Wizard 0/1/3/1/3/1/3 | own suit named by spades: 2,3,4,5,6,7,8,Jack,Queen,King,Ace | hearts: 7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 7,Queen,Queen,Queen | Wizard-holder value by suit: 24.7305 25.0599 25.0599 25.0599
+  n=6 A   Jester 1/4/1/4/1/4/1/4 Wizard 1/4/1/4/1/4/1/4 | own suit named by spades: 6,7,8,9,10,Jack,Queen,King,Ace | hearts: 6,7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: Jack,Jack,Jack,Jack | Wizard-holder value by suit: 24.1056 24.1056 24.1056 24.1056
+  n=6 B   Jester 1/0/0/0 Wizard 0/1/3/1/3/1/3 | own suit named by spades: 5,6,7,8,9,10,Jack,Queen,King,Ace | hearts: 7,8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 10,Queen,Queen,Queen | Wizard-holder value by suit: 23.9568 24.0688 24.0688 24.0688
+  n=6 B'  Jester 1/0/0/0 Wizard 0/1/3/1/3/1/3 | own suit named by spades: 2,3,4,5,6,7,King,Ace | hearts: 8,9,10,Jack,Queen,King,Ace | seat-1 thresholds s,h,d,c: 8,Queen,Queen,Queen | Wizard-holder value by suit: 23.6046 24.0381 24.0381 24.0381
+
+TOTAL DISCREPANCIES: 0

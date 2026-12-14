@@ -1,0 +1,20 @@
+W20 Jester root, two-table mode with the best current strategy written to disk (--noavg --savebest), 100 iterations, evaluation every 10
+  root 5 it    10 cpu     0.6s (cfr 0.5 maint 0.0 eval 0.1)  nc 0.001492  conditional 0.014922  nc_cur 0.001492  v=15.0179 17.3084 18.7772 
+  root 5 it    20 cpu     1.2s (cfr 1.0 maint 0.1 eval 0.2)  nc 0.002782  conditional 0.027817  nc_cur 0.002782  v=15.0286 17.3808 18.7996 
+  root 5 it    30 cpu     1.8s (cfr 1.4 maint 0.1 eval 0.3)  nc 0.001917  conditional 0.019169  nc_cur 0.001917  v=15.0431 17.3921 18.8080 
+  root 5 it    40 cpu     2.4s (cfr 1.9 maint 0.2 eval 0.4)  nc 0.001606  conditional 0.016062  nc_cur 0.001606  v=15.0509 17.3942 18.8112 
+  root 5 it    50 cpu     3.0s (cfr 2.3 maint 0.2 eval 0.5)  nc 0.001333  conditional 0.013332  nc_cur 0.001333  v=15.0326 17.3926 18.8097 
+  root 5 it    60 cpu     3.6s (cfr 2.8 maint 0.3 eval 0.6)  nc 0.000983  conditional 0.009831  nc_cur 0.000983  v=15.0358 17.3930 18.8113 
+  root 5 it    70 cpu     4.2s (cfr 3.2 maint 0.3 eval 0.6)  nc 0.000933  conditional 0.009334  nc_cur 0.000933  v=15.0154 17.3917 18.8132 
+  root 5 it    80 cpu     4.8s (cfr 3.7 maint 0.4 eval 0.7)  nc 0.000876  conditional 0.008759  nc_cur 0.000876  v=15.0355 17.3920 18.8129 
+  root 5 it    90 cpu     5.4s (cfr 4.2 maint 0.4 eval 0.8)  nc 0.001030  conditional 0.010305  nc_cur 0.001030  v=15.0241 17.3933 18.8099 
+  root 5 it   100 cpu     6.0s (cfr 4.6 maint 0.5 eval 0.9)  nc 0.001516  conditional 0.015159  nc_cur 0.001516  v=15.0266 17.3654 18.8074 
+  final: root 5 iterations 80 NashConv contribution 0.00087593 (conditional 0.00875932) target NOT reached
+result file of the run:
+  {"profile":"cur","fast_leaf":1,"symmetric_naming":0,"snap_tolerance":1.0e-09,"deck":[4,4,2,2],"cards":20,"root":5,"root_weight":0.100000000000,"algo":"lcfr","iters":80,"iterations_run":100,"evaluations":10,"target":0.00020000,"reached":0,"nashconv":0.0008759320,"nashconv_conditional":0.0087593203,"value":[1.5035463110,1.7391977529,1.8812850154],"br_gain":[0.0003153533,0.0002920088,0.0002685699],"cpu_cfr":4.63,"cpu_maint":0.48,"cpu_eval":0.92,"cpu_total":6.04,"maxrss_MB":51,"table_entries":2876955,"table_infosets":1437470}
+eval of the saved best profile, mask-based evaluation (must equal the result file):
+  {"root":5,"root_weight":0.100000000000,"nashconv":0.00087593,"value":[1.50354631,1.73919775,1.88128502],"br_value":[1.50386166,1.73948976,1.88155359],"br_gain":[0.00031535,0.00029201,0.00026857]}
+the same run with three tables and --evalcur (current-strategy NashConv per evaluation must be the same sequence; column nc_cur):
+iter,nc_cur 10,0.00149223 20,0.00278167 30,0.00191689 40,0.00160617 50,0.00133315 60,0.00098309 70,0.00093341 80,0.00087593 90,0.00103048 100,0.00151587 
+two-table run, column nc_cur:
+iter,nc_cur 10,0.00149223 20,0.00278167 30,0.00191689 40,0.00160617 50,0.00133315 60,0.00098309 70,0.00093341 80,0.00087593 90,0.00103048 100,0.00151587 

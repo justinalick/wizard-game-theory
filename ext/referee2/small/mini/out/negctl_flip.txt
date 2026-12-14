@@ -1,0 +1,3 @@
+line 113955, reach probability 0.003012
+before: 1 P - - b2,Wz 3,0,0 Wz,a2,c2 b2=1 Wz=0
+after : 1 P - - b2,Wz 3,0,0 Wz,a2,c2 b2=0 Wz=1

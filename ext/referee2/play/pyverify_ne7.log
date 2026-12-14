@@ -1,0 +1,18 @@
+PYRESULT p_uJ1_m0_0.txt deals 90 header_matches | value 2360 2370 2400 | best_response 2360 2370 2400 | NASH
+PYRESULT p_uJ1_m0_1.txt deals 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | NASH
+PYRESULT p_uW1_m0_0.txt deals 90 header_matches | value 2010 2090 2660 | best_response 2010 2090 2660 | NASH
+PYRESULT p_uW1_m0_1.txt deals 90 header_matches | value 2010 2130 2750 | best_response 2010 2130 2750 | NASH
+PYRESULT p_uW2_m0_0.txt deals 90 header_matches | value 1970 2100 2640 | best_response 1970 2100 2640 | NASH
+PYRESULT p_uW2_m0_1.txt deals 90 header_matches | value 2020 2120 2760 | best_response 2020 2120 2760 | NASH
+PYRESULT p_ua1_m0_0.txt deals 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | NASH
+PYRESULT p_ua1_m0_1.txt deals 90 header_matches | value 2400 2280 2400 | best_response 2400 2280 2400 | NASH
+PYRESULT p_ua2_m0_0.txt deals 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | NASH
+PYRESULT p_ua2_m0_1.txt deals 90 header_matches | value 2400 2280 2400 | best_response 2400 2280 2400 | NASH
+PYRESULT p_ub1_m0_0.txt deals 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | NASH
+PYRESULT p_ub1_m0_1.txt deals 90 header_matches | value 2400 2280 2400 | best_response 2400 2280 2400 | NASH
+PYRESULT p_ub2_m0_0.txt deals 90 header_matches | value 2400 2400 2400 | best_response 2400 2400 2400 | NASH
+PYRESULT p_ub2_m0_1.txt deals 90 header_matches | value 2400 2280 2400 | best_response 2400 2280 2400 | NASH
+
+real	0m0.360s
+user	0m0.208s
+sys	0m0.008s

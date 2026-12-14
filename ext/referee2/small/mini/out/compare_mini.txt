@@ -1,0 +1,28 @@
+== M9 round 3 (last round), run A
+  regenerated certificate file vs the agent's: 41 fields, fields that differ: ['solve_cpu_s', 'cpu_s']
+  iteration log (NashConv, gains, values at every checkpoint) vs the agent's: identical
+  profile: threshold 0.05, iteration 100; dump_lines 1125084 forced_rows_skipped 384689 duplicate_visits 1030541 missing_nodes 61068 dump_cpu_s 1.11
+  referee: 1680 deals, 14312448 terminal histories in the full tree, 1125084 dump lines read, 535693 used, 3161683 lookups (legal action set compared at each), 2.9 CPU-s
+  value     referee  29.892185045589 29.140305284283 28.383523533853
+            solver   29.892185045590 29.140305284284 28.383523533854   max |difference| 1.29e-12
+            claimed  29.89218505 29.14030528 28.38352353   max |difference| 4.4e-09 (8 decimals in the file)
+  BR value  referee  29.892529033289 29.140678828469 28.383818292307
+            solver   29.892529033288 29.140678828469 28.383818292307   max |difference| 8.24e-13
+            claimed  29.89252903 29.14067883 28.38381829   max |difference| 3.3e-09
+  gain      referee  0.000343988 0.000373544 0.000294758   claimed 0.00034399 0.00037354 0.00029476
+  NashConv  referee  0.001012290341   solver 0.001012290337   |difference| 4.37e-12   claimed 0.00101229
+  statistics (all three make bid, sum of bids below/equal/above, made bid by seat, bid distributions): max |difference| to the agent's file 0.0e+00 (6 decimals)
+== M9 round 2, run A
+  regenerated certificate file vs the agent's: 40 fields, fields that differ: ['solve_cpu_s', 'cpu_s']
+  iteration log (NashConv, gains, values at every checkpoint) vs the agent's: identical
+  profile: threshold 0.01, iteration 800; dump_lines 36916 forced_rows_skipped 8271 duplicate_visits 13152 missing_nodes 0 dump_cpu_s 0.03
+  referee: 22680 deals, 6040008 terminal histories in the full tree, 36916 dump lines read, 28276 used, 2572985 lookups (legal action set compared at each), 0.7 CPU-s
+  value     referee  19.580178497995 22.423783451849 26.782583808480
+            solver   19.580178497997 22.423783451859 26.782583808491   max |difference| 1.08e-11
+            claimed  19.58017850 22.42378345 26.78258381   max |difference| 2.0e-09 (8 decimals in the file)
+  BR value  referee  19.580234582465 22.423815812176 26.782692634313
+            solver   19.580234582463 22.423815812175 26.782692634315   max |difference| 2.47e-12
+            claimed  19.58023458 22.42381581 26.78269263   max |difference| 4.3e-09
+  gain      referee  0.000056084 0.000032360 0.000108826   claimed 0.00005608 0.00003236 0.00010883
+  NashConv  referee  0.000197270628   solver 0.000197270606   |difference| 2.15e-11   claimed 0.00019727
+  statistics (all three make bid, sum of bids below/equal/above, made bid by seat, bid distributions): max |difference| to the agent's file 0.0e+00 (6 decimals)

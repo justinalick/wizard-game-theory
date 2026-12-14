@@ -1,0 +1,196 @@
+diff -u src/Makefile srcx/Makefile
+--- src/Makefile	2026-12-14 03:33:32.097769385 +0000
++++ srcx/Makefile	2026-12-14 03:39:26.846160812 +0000
+@@ -1,14 +1,10 @@
+-# wizsim -- full-deck Wizard simulator.  `make` builds it;  `make HOOK=my_hook.c` links another bidder hook.
++# wizsimx -- the engine of full/ plus the extension described in ../make_srcx.py
+ CC      = gcc
+ CFLAGS  = -O3 -march=native -std=gnu11 -Wall -Wextra -Wno-unused-function -Wno-misleading-indentation -Wno-parentheses
+-HOOK   ?= hook_default.c
+-SRC     = main.c engine.h h1.h mc.h players.h tests.h hook.h ../shared/wizard.h
++SRC     = main.c engine.h h1.h mc.h players.h tests.h hook.h ladder.h ../shared/wizard.h
+ 
+-wizsim: $(SRC) $(HOOK)
+-	$(CC) $(CFLAGS) -o $@ main.c $(HOOK) -lm
+-
+-wizsim_hookdemo: $(SRC) hook_example.c
+-	$(CC) $(CFLAGS) -o $@ main.c hook_example.c -lm
++wizsimx: $(SRC) hook_default.c
++	$(CC) $(CFLAGS) -o $@ main.c hook_default.c -lm
+ 
+ clean:
+-	rm -f wizsim wizsim_hookdemo
++	rm -f wizsimx
+diff -u src/h1.h srcx/h1.h
+--- src/h1.h	2026-12-14 03:33:32.098052671 +0000
++++ srcx/h1.h	2026-12-14 03:39:26.845631340 +0000
+@@ -40,9 +40,10 @@
+     int scell[NCARD][MAXR+1];
+ } Recorder;
+ 
+-static Tables TB[MAXN+1];
++#define NSET 4                                   /* table sets: set k (1-based) for n players is TB[(k-1)*(MAXN+1)+n] */
++static Tables TB[NSET*(MAXN+1)];
+ #define NLF 72                                   /* fine grid of the threat measure: step 1/8 */
+-static float SIGF[MAXN+1][2][NRB][NTYPE*NAUX*NWZ][NLF];   /* play tables interpolated between bucket centres */
++static float SIGF[NSET*(MAXN+1)][2][NRB][NTYPE*NAUX*NWZ][NLF];   /* play tables interpolated between bucket centres */
+ static float ZT[MAXR+1][NCARD+1][21];   /* ZT[h][N][k] = P(a hand of h cards drawn from N unseen cards holds none of k given cards) */
+ 
+ static void init_ztable(void){
+@@ -71,7 +72,7 @@
+     for (int ro=0;ro<2;ro++) for (int rb=0;rb<NRB;rb++) for (int ty=0;ty<NTYPE;ty++) for (int a=0;a<NAUX;a++) for (int z=0;z<NWZ;z++) for (int g=0;g<NLF;g++){
+         int i0; float t; lam_interp(ty==0?0.f:(float)g/8.f,&i0,&t);
+         const float *S=T->sig[ro][rb]; int k0=((ty*NLB+i0)*NAUX+a)*NWZ+z, k1=k0+NAUX*NWZ;
+-        SIGF[T->n][ro][rb][(ty*NAUX+a)*NWZ+z][g]=S[k0]+t*(S[k1]-S[k0]);
++        SIGF[T-TB][ro][rb][(ty*NAUX+a)*NWZ+z][g]=S[k0]+t*(S[k1]-S[k0]);
+     }
+ }
+ static inline int card_class(int c,int trump){
+@@ -268,7 +269,8 @@
+     return e->hitval*hit-10.0*ad;
+ }
+ 
+-static int h1_play(const Tables *T,const Pub *p,int seat,wiz_set hand,Recorder *rec,CalAcc *acc){
++/* forced>=0: do not choose; record as if card `forced` had been chosen (replay of logged play) */
++static int h1_play_x(const Tables *T,const Pub *p,int seat,wiz_set hand,Recorder *rec,CalAcc *acc,int forced){
+     const wiz_set legal=wiz_legal(hand,p->tk.led);
+     const int single=!(legal&(legal-1));
+     if (single && !rec) return lowbit(legal);
+@@ -284,7 +286,7 @@
+     int ruffvoid=0;
+     if (trump>=0) for (int s=0;s<4;s++) if (s!=trump && !(hand&SUITMASK(s)) && ux[s]>0) ruffvoid=1;
+     const int rbu=rb_of(R>1?R-1:1), wzb=wz_b((float)w*frac);
+-    const float (*SW)[NLF]=SIGF[n][1][rbu], (*SL)[NLF]=SIGF[n][0][rbu];
++    const float (*SW)[NLF]=SIGF[T-TB][1][rbu], (*SL)[NLF]=SIGF[T-TB][0][rbu];
+     int cd[MAXR],key[MAXR],ord[MAXR],pos[MAXR],nc=0; float sw[MAXR],sl[MAXR];
+     for (wiz_set h=hand;h;h&=h-1){
+         int c=lowbit(h); cd[nc]=c;
+@@ -314,6 +316,7 @@
+     }
+     int choice;
+     if (single) choice=lowbit(legal);
++    else if (forced>=0) choice=forced;
+     else {
+         H1Eval e; e.nc=nc; e.need=need; e.hitval=20.0+10.0*p->bid[seat]; e.sw=sw; e.sl=sl; e.ord=ord; e.pos=pos;
+         e.have[0]=e.have[1]=e.have[2]=0; e.EW=0; e.EL=0;
+@@ -343,6 +346,10 @@
+     return choice;
+ }
+ 
++static inline int h1_play(const Tables *T,const Pub *p,int seat,wiz_set hand,Recorder *rec,CalAcc *acc){
++    return h1_play_x(T,p,seat,hand,rec,acc,-1);
++}
++
+ /* ---------- calibration update: tables <- smoothed self-play frequencies ---------- */
+ static double cal_update(Tables *T,const CalAcc *A,int n,double damp){   /* damp<1: move only part of the way */
+     double chg=0,wt=0; int Rmax=NCARD/n;
+Only in src: hook_example.c
+Only in srcx: ladder.h
+diff -u src/main.c srcx/main.c
+--- src/main.c	2026-12-14 03:33:32.097885291 +0000
++++ srcx/main.c	2026-12-14 03:39:26.846129082 +0000
+@@ -21,6 +21,18 @@
+     for (int i=2;i+1<argc;i++) if (!strcmp(argv[i],key)) return argv[i+1];
+     return def;
+ }
++/* extension: table sets 2..NSET for n players from the files given by --t2 .. --t4 */
++static int load_extra_sets(int argc,char **argv,int n){
++    for (int k=2;k<=NSET;k++){ char key[8]; snprintf(key,sizeof key,"--t%d",k); const char *fn=arg_s(argc,argv,key,NULL);
++        if (!fn) continue; Tables *T=&TB[(k-1)*(MAXN+1)+n];
++        if (tables_load(T,fn) || T->n!=n){ fprintf(stderr,"cannot load table set %d for n=%d from %s\n",k,n,fn); return 1; }
++        tables_finalize(T); }
++    return 0;
++}
++static int check_tset(const PCfg *c,int n){
++    if (TB[c->tset*(MAXN+1)+n].n==n) return 0;
++    fprintf(stderr,"player %s: table set %d not loaded (use --t%d FILE)\n",c->name,c->tset+1,c->tset+1); return 1;
++}
+ static long arg_l(int argc,char **argv,const char *key,long def){ const char *v=arg_s(argc,argv,key,NULL); return v?atol(v):def; }
+ 
+ typedef struct { double s,ss; long n; } Acc;
+@@ -140,6 +152,8 @@
+     const char *fhum=arg_s(argc,argv,"--hum",NULL);
+     if (n<3 || n>MAXN || rmin<1 || rmax>NCARD/n || rmin>rmax){ fprintf(stderr,"bad --n/--rmin/--rmax\n"); return 1; }
+     ensure_tables(n);
++    if (load_extra_sets(argc,argv,n)) return 1;
++    const long g0=arg_l(argc,argv,"--g0",0);
+     if (fhum && hum_load(fhum)){ fprintf(stderr,"cannot read %s\n",fhum); return 1; }
+     PCfg cfgs[MAXN], basecfg; int grp[MAXN], ngrp=0, gsize[MAXN]={0}, grep[MAXN];
+     { char buf[512]; snprintf(buf,sizeof buf,"%s",pl); char *tok=strtok(buf,","); char last[64]="H1";
+@@ -149,6 +163,8 @@
+         if (k<0){ k=ngrp++; grep[k]=i; } grp[i]=k; gsize[k]++; }
+     int hasbase=0; if (basespec){ if (parse_player(basespec,&basecfg)){ fprintf(stderr,"unknown baseline spec\n"); return 1; } hasbase=1; }
+     for (int i=0;i<n;i++) if ((cfgs[i].bidder==BID_HUM) && !HUM.loaded){ fprintf(stderr,"HUM player needs --hum file\n"); return 1; }
++    for (int i=0;i<n;i++) if (check_tset(&cfgs[i],n)) return 1;
++    if (hasbase && check_tset(&basecfg,n)) return 1;
+     const int nrot=rotate?n:1, ntab=nrot+hasbase, T=rmax-rmin+1;
+     static CalAcc cards; memset(&cards,0,sizeof cards);
+     RoundOpt opt={fagg?&cards:NULL,0};
+@@ -162,7 +178,7 @@
+     memset(rP,0,sizeof rP); memset(rH,0,sizeof rH); memset(rDel,0,sizeof rDel); memset(rBase,0,sizeof rBase); memset(rD,0,sizeof rD);
+     if (fagg){ memset(g_pos,0,sizeof g_pos); memset(g_bs,0,sizeof g_bs); memset(g_joint,0,sizeof g_joint); }
+     double t0=cpu_now(); g_mc_worlds=g_mc_constrained=g_mc_rejfail=g_mc_ignored=0;
+-    for (long g=0;g<G;g++){
++    for (long g=g0;g<g0+G;g++){
+         double dP[MAXN]={0},dH[MAXN]={0},dW[MAXN]={0},dB[MAXN]={0},dT[MAXN]={0},bP=0,bH=0,bPk[MAXN]={0},bHk[MAXN]={0},bRPk[MAXN][MAXR+1];
+         memset(bRPk,0,sizeof bRPk);
+         double dRP[MAXN][MAXR+1],dRH[MAXN][MAXR+1],bRP[MAXR+1];
+@@ -356,6 +372,8 @@
+ }
+ 
+ int mode_test(int argc,char **argv);
++int mode_poplog(int argc,char **argv);
++int mode_fit(int argc,char **argv);
+ int main(int argc,char **argv){
+     init_cards(); init_ztable();
+     if (argc<2){ fprintf(stderr,"usage: wizsim test|calib|play|bidcmp|dump|speed [options]   (see REPORT.md)\n"); return 1; }
+@@ -366,6 +384,9 @@
+     if (!strcmp(argv[1],"dump")) return mode_dump(argc,argv);
+     if (!strcmp(argv[1],"speed")) return mode_speed(argc,argv);
+     if (!strcmp(argv[1],"test")) return mode_test(argc,argv);
++    if (!strcmp(argv[1],"poplog")) return mode_poplog(argc,argv);
++    if (!strcmp(argv[1],"fit")) return mode_fit(argc,argv);
+     fprintf(stderr,"unknown mode %s\n",argv[1]); return 1;
+ }
+ #include "tests.h"
++#include "ladder.h"
+diff -u src/players.h srcx/players.h
+--- src/players.h	2026-12-14 03:33:32.098275209 +0000
++++ srcx/players.h	2026-12-14 03:39:26.845909094 +0000
+@@ -6,7 +6,7 @@
+ 
+ enum { BID_RAND, BID_H0, BID_H1, BID_MC, BID_HUM, BID_HOOK };
+ enum { PLAY_RAND, PLAY_H0, PLAY_H1, PLAY_MC };
+-typedef struct { int bidder, rule, player; MCParams mc; char name[48]; } PCfg;
++typedef struct { int bidder, rule, player; MCParams mc; char name[48]; int tset; } PCfg;   /* tset: table set, 0-based */
+ 
+ /* ---------- H0 "naive counter" ---------- */
+ static int h0_bid(const Pub *p,int seat,wiz_set hand){
+@@ -123,6 +123,7 @@
+     c->rule=RULE_EV; c->mc.K=20; c->mc.Kbid=80; c->mc.z=0;
+     char head[48]; double a[3]={-1,-1,-1}; int na=0;
+     snprintf(head,sizeof head,"%s",spec);
++    { char *at=strchr(head,'@'); if (at){ c->tset=atoi(at+1)-1; *at=0; if (c->tset<0 || c->tset>=NSET) return -1; } }
+     char *q=strchr(head,':');
+     if (q){ *q=0; q++; while (q && na<3){ a[na++]=atof(q); q=strchr(q,':'); if (q) q++; } }
+     if (!strcmp(head,"RAND")){ c->bidder=BID_RAND; c->player=PLAY_RAND; }
+@@ -147,7 +148,7 @@
+     return 0;
+ }
+ static int do_bid(const PCfg *c,const Pub *p,int seat,wiz_set hand,Rng *rng){
+-    const Tables *T=&TB[p->n];
++    const Tables *T=&TB[c->tset*(MAXN+1)+p->n];
+     switch (c->bidder){
+       case BID_RAND: { int f=forbid_of(p,seat), b; do b=(int)rng_below(rng,(uint32_t)(p->r+1)); while (b==f); return b; }
+       case BID_H0:   return h0_bid(p,seat,hand);
+@@ -158,7 +159,7 @@
+     }
+ }
+ static int do_play(const PCfg *c,const Pub *p,int seat,wiz_set hand,Rng *rng,Recorder *rec,CalAcc *acc){
+-    const Tables *T=&TB[p->n];
++    const Tables *T=&TB[c->tset*(MAXN+1)+p->n];
+     switch (c->player){
+       case PLAY_RAND: { wiz_set l=wiz_legal(hand,p->tk.led); int k=(int)rng_below(rng,(uint32_t)popc(l)); while (k--) l&=l-1; return lowbit(l); }
+       case PLAY_H0:   return h0_play(p,seat,hand);
+Only in src: wizsim
+Only in srcx: wizsimx

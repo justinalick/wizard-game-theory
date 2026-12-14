@@ -1,0 +1,49 @@
+== engines rebuilt from the stored sources (gcc flags of the Makefiles)
+IDENTICAL  src/wizsim (unmodified engine) is byte-identical to a rebuild from src/
+IDENTICAL  srcx/wizsimx (extended engine) is byte-identical to a rebuild from srcx/
+IDENTICAL  every file of src/ equals its counterpart in full/ (sources and tables)
+== Task 1 (claims 1, 2, 6)
+IDENTICAL  K=160 seed 8101, games 0-29, per-game file (the brief's rerun; command of REPORT.md Section 8)
+IDENTICAL  K=160 seed 8101, games 0-29, per-round file (3,600 seat-rounds)
+IDENTICAL  K=160 seed 8101, games 245-249
+IDENTICAL  K=160 seed 8102, games 0-4
+IDENTICAL  K=160 seed 8102, games 245-249
+IDENTICAL  K=80 seed 8101, games 0-9
+IDENTICAL  K=80 seed 8102, games 390-399
+IDENTICAL  K=40 seed 8101, games 390-399
+IDENTICAL  K=40 seed 8102, games 0-9
+== heuristic tournaments (claim 3), complete
+IDENTICAL  H2 among three H1, seed 9201, all 10,000 games
+IDENTICAL  H1 among three H2, seed 9201, all 10,000 games
+IDENTICAL  H2 among three H1, seed 9202, all 10,000 games
+IDENTICAL  H1 among three H2, seed 9202, all 10,000 games
+== generation 2 (claim 4)
+IDENTICAL  gen2/h2_n4.tbl refitted from gen2/pop_MCI10.bin with the command of run_gen2.sh
+IDENTICAL  MCI:10(H2) among three H2, seed 7103, games 0-39 (the brief's rerun; command of REPORT.md Section 8)
+IDENTICAL  MCI:10(H2) among three H2, seed 7103, games 490-509 in one run (across the chunk 0 / chunk 1 boundary)
+IDENTICAL  MCI:10(H2) among three H2, seed 1001, games 0-39
+IDENTICAL  MCI:20(H2) among three H2, seed 1001, games 0-39
+IDENTICAL  MCI:20(H2) among three H2, seed 7104, games 0-39
+IDENTICAL  committed generation 1, MCI:10 seed 1001, games 0-19
+IDENTICAL  committed generation 1, MCI:10 seed 7103, games 0-19
+IDENTICAL  committed generation 1, MCI:20 seed 1001, games 0-19
+IDENTICAL  committed generation 1, MCI:20 seed 7104, games 0-19
+IDENTICAL  trump and upcard of all 150 rounds: generation-1 run against generation-2 run, seed 7103, games 0-9
+== search field (claim 5)
+IDENTICAL  committed all-MCI:10 run, seed 1003, games 0-14
+IDENTICAL  all-MCI:10 run, seed 7203, games 200-214
+IDENTICAL  H1 among three MCI:10, seed 1003, games 0-14
+IDENTICAL  MCI:20(H2) among three MCI:10, seed 7203, games 200-214
+IDENTICAL  H2 among three MCI:10, seed 7203, games 0-14
+IDENTICAL  MCI:10(H2) among three MCI:10, seed 1003, games 200-214
+IDENTICAL  trump and upcard of all 75 rounds: all-MCI:10 run against H1 among three MCI:10, seed 1003, games 0-4
+== calibration sample (46,000 rounds of MCI:10 self-play, seed 51001), three short segments regenerated
+poplog i0=0 rounds=3: 69 rounds (1584 card plays, 276 bids) compared with the stored sample, 0 differ
+poplog i0=998 rounds=4: 92 rounds (2112 card plays, 368 bids) compared with the stored sample, 0 differ
+poplog i0=1997 rounds=3: 69 rounds (1584 card plays, 276 bids) compared with the stored sample, 0 differ
+== engine self-test rerun (stored binary)
+== T6 mixed tables (H0, H1, H1mean, MC:4, MCbid:16, MCI:4, RAND, HOOK), all asserts on; leak statistic for MC sampling
+   696 rounds ok. Overlap of sampled opponent hands with the true hands / chance level = 1.001 over 276924 hand samples (1.00 = no leak; a leak would give ~4) ok
+== ALL TESTS PASSED (0 failures)
+== pool-cap check: the instrumented copy with the cap of 4,096 reproduces the stored games
+IDENTICAL  K=160 seed 8101, games 0-9, instrumented build (passive instrumentation)

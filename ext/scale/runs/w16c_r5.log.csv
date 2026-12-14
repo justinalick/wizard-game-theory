@@ -1,0 +1,2 @@
+iter,cpu_sec,cpu_cfr,cpu_maint,cpu_eval,nc_avg,nc_avg_conditional,v0,v1,v2,gain0,gain1,gain2,nc_cur
+20,0.55,0.44,0.07,0.04,0.00044854,0.00358828,1.971154,2.267918,2.444070,0.00018928,0.00001842,0.00024083,0.00044854

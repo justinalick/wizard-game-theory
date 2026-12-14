@@ -1,0 +1,244 @@
+DOMINATED p_uJ1_m0_0.txt strictly dominated off-path card entries 134 (of these at sets reached when exactly one other seat deviates: 134) | after flipping them: value sums [2360, 2370, 2400] (before [2360, 2370, 2400]), best-response gains ['0', '0', '0'] -> NASH
+   seat0 one_other_deviates   entries_off_path           98
+   seat0 one_other_deviates   not_all_nodes_evaluable    98
+   seat0 own_deviation_only   entries_off_path           99
+   seat0 own_deviation_only   not_all_nodes_evaluable    99
+   seat1 one_other_deviates   entries_off_path           316
+   seat1 one_other_deviates   not_all_nodes_evaluable    310
+   seat1 one_other_deviates   weakly_dominated           2
+   seat1 own_deviation_only   entries_off_path           145
+   seat1 own_deviation_only   not_all_nodes_evaluable    135
+   seat2 one_other_deviates   STRICTLY_DOMINATED         134
+   seat2 one_other_deviates   entries_off_path           611
+   seat2 one_other_deviates   weakly_dominated           56
+   seat2 own_deviation_only   entries_off_path           152
+   seat2 own_deviation_only   weakly_dominated           6
+   example: P 2 b2.W2 none 011 a2,b1  (1 nodes) file plays b2, W2 is strictly better at every node
+   example: P 2 b2.W1 none 011 a1,b1  (1 nodes) file plays b2, W1 is strictly better at every node
+   example: P 2 b2.W1 none 112 a2,b1  (1 nodes) file plays b2, W1 is strictly better at every node
+DOMINATED p_uJ1_m0_1.txt strictly dominated off-path card entries 122 (of these at sets reached when exactly one other seat deviates: 122) | after flipping them: value sums [2400, 2400, 2400] (before [2400, 2400, 2400]), best-response gains ['0', '0', '0'] -> NASH
+   seat0 one_other_deviates   entries_off_path           94
+   seat0 one_other_deviates   not_all_nodes_evaluable    94
+   seat0 own_deviation_only   entries_off_path           118
+   seat0 own_deviation_only   not_all_nodes_evaluable    118
+   seat1 one_other_deviates   entries_off_path           302
+   seat1 one_other_deviates   not_all_nodes_evaluable    293
+   seat1 one_other_deviates   weakly_dominated           3
+   seat1 own_deviation_only   entries_off_path           142
+   seat1 own_deviation_only   not_all_nodes_evaluable    134
+   seat1 own_deviation_only   weakly_dominated           1
+   seat2 one_other_deviates   STRICTLY_DOMINATED         122
+   seat2 one_other_deviates   entries_off_path           599
+   seat2 one_other_deviates   weakly_dominated           60
+   seat2 own_deviation_only   entries_off_path           151
+   seat2 own_deviation_only   weakly_dominated           8
+   example: P 2 b2.W2 none 000 a1,b1  (1 nodes) file plays W2, b2 is strictly better at every node
+   example: P 2 b2.W2 none 210 a1,b1  (1 nodes) file plays W2, b2 is strictly better at every node
+   example: P 2 b2.W2 none 210 a2,b1  (1 nodes) file plays W2, b2 is strictly better at every node
+DOMINATED p_uW1_m0_0.txt strictly dominated off-path card entries 125 (of these at sets reached when exactly one other seat deviates: 125) | after flipping them: value sums [2010, 2090, 2660] (before [2010, 2090, 2660]), best-response gains ['0', '70', '0'] -> NOT_NASH
+   seat0 one_other_deviates   entries_off_path           194
+   seat0 one_other_deviates   not_all_nodes_evaluable    194
+   seat0 own_deviation_only   entries_off_path           151
+   seat0 own_deviation_only   not_all_nodes_evaluable    151
+   seat1 one_other_deviates   entries_off_path           525
+   seat1 one_other_deviates   not_all_nodes_evaluable    519
+   seat1 one_other_deviates   weakly_dominated           1
+   seat1 own_deviation_only   entries_off_path           153
+   seat1 own_deviation_only   not_all_nodes_evaluable    148
+   seat2 one_other_deviates   STRICTLY_DOMINATED         125
+   seat2 one_other_deviates   entries_off_path           570
+   seat2 own_deviation_only   entries_off_path           343
+   example: P 2 b2.J1 b 001 a2,b1  (1 nodes) file plays J1, b2 is strictly better at every node
+   example: P 2 b2.J1 b 001 a2,W2  (2 nodes) file plays b2, J1 is strictly better at every node
+   example: P 2 b2.J1 b 011 a1,b1  (1 nodes) file plays J1, b2 is strictly better at every node
+DOMINATED p_uW1_m0_1.txt strictly dominated off-path card entries 121 (of these at sets reached when exactly one other seat deviates: 120) | after flipping them: value sums [2010, 2130, 2750] (before [2010, 2130, 2750]), best-response gains ['0', '30', '0'] -> NOT_NASH
+   seat0 one_other_deviates   entries_off_path           206
+   seat0 one_other_deviates   not_all_nodes_evaluable    206
+   seat0 own_deviation_only   entries_off_path           143
+   seat0 own_deviation_only   not_all_nodes_evaluable    143
+   seat1 one_other_deviates   entries_off_path           523
+   seat1 one_other_deviates   not_all_nodes_evaluable    519
+   seat1 own_deviation_only   entries_off_path           145
+   seat1 own_deviation_only   not_all_nodes_evaluable    140
+   seat2 one_other_deviates   STRICTLY_DOMINATED         120
+   seat2 one_other_deviates   entries_off_path           569
+   seat2 own_deviation_only   STRICTLY_DOMINATED         1
+   seat2 own_deviation_only   entries_off_path           357
+   example: P 2 b2.J1 b 002 a2,W2  (2 nodes) file plays b2, J1 is strictly better at every node
+   example: P 2 b2.J1 b 010 a1,W2  (2 nodes) file plays J1, b2 is strictly better at every node
+   example: P 2 b2.J1 b 011 a2,b1  (1 nodes) file plays J1, b2 is strictly better at every node
+DOMINATED p_uW2_m0_0.txt strictly dominated off-path card entries 127 (of these at sets reached when exactly one other seat deviates: 127) | after flipping them: value sums [1970, 2100, 2640] (before [1970, 2100, 2640]), best-response gains ['40', '60', '0'] -> NOT_NASH
+   seat0 one_other_deviates   entries_off_path           196
+   seat0 one_other_deviates   not_all_nodes_evaluable    196
+   seat0 own_deviation_only   entries_off_path           149
+   seat0 own_deviation_only   not_all_nodes_evaluable    149
+   seat1 one_other_deviates   entries_off_path           543
+   seat1 one_other_deviates   not_all_nodes_evaluable    534
+   seat1 own_deviation_only   entries_off_path           142
+   seat1 own_deviation_only   not_all_nodes_evaluable    135
+   seat2 one_other_deviates   STRICTLY_DOMINATED         127
+   seat2 one_other_deviates   entries_off_path           570
+   seat2 own_deviation_only   entries_off_path           357
+   example: P 2 b2.J1 b 001 a2,b1  (1 nodes) file plays J1, b2 is strictly better at every node
+   example: P 2 b2.J1 b 011 a1,b1  (1 nodes) file plays J1, b2 is strictly better at every node
+   example: P 2 b2.J1 b 011 a2,W1  (2 nodes) file plays b2, J1 is strictly better at every node
+DOMINATED p_uW2_m0_1.txt strictly dominated off-path card entries 127 (of these at sets reached when exactly one other seat deviates: 127) | after flipping them: value sums [2020, 2120, 2760] (before [2020, 2120, 2760]), best-response gains ['30', '60', '0'] -> NOT_NASH
+   seat0 one_other_deviates   entries_off_path           200
+   seat0 one_other_deviates   not_all_nodes_evaluable    200
+   seat0 own_deviation_only   entries_off_path           152
+   seat0 own_deviation_only   not_all_nodes_evaluable    152
+   seat1 one_other_deviates   entries_off_path           524
+   seat1 one_other_deviates   not_all_nodes_evaluable    516
+   seat1 one_other_deviates   weakly_dominated           1
+   seat1 own_deviation_only   entries_off_path           145
+   seat1 own_deviation_only   not_all_nodes_evaluable    139
+   seat2 one_other_deviates   STRICTLY_DOMINATED         127
+   seat2 one_other_deviates   entries_off_path           568
+   seat2 own_deviation_only   entries_off_path           360
+   example: P 2 b2.J1 b 002 a1,W1  (2 nodes) file plays b2, J1 is strictly better at every node
+   example: P 2 b2.J1 b 002 a2,W1  (2 nodes) file plays b2, J1 is strictly better at every node
+   example: P 2 b2.J1 b 011 a2,b1  (1 nodes) file plays J1, b2 is strictly better at every node
+DOMINATED p_ua1_m0_0.txt strictly dominated off-path card entries 142 (of these at sets reached when exactly one other seat deviates: 142) | after flipping them: value sums [2400, 2400, 2400] (before [2400, 2400, 2400]), best-response gains ['0', '0', '0'] -> NASH
+   seat0 one_other_deviates   entries_off_path           95
+   seat0 one_other_deviates   not_all_nodes_evaluable    95
+   seat0 own_deviation_only   entries_off_path           120
+   seat0 own_deviation_only   not_all_nodes_evaluable    120
+   seat1 one_other_deviates   STRICTLY_DOMINATED         1
+   seat1 one_other_deviates   entries_off_path           364
+   seat1 one_other_deviates   not_all_nodes_evaluable    359
+   seat1 own_deviation_only   entries_off_path           163
+   seat1 own_deviation_only   not_all_nodes_evaluable    160
+   seat2 one_other_deviates   STRICTLY_DOMINATED         141
+   seat2 one_other_deviates   entries_off_path           683
+   seat2 one_other_deviates   weakly_dominated           30
+   seat2 own_deviation_only   entries_off_path           161
+   seat2 own_deviation_only   weakly_dominated           3
+   example: P 2 W2.J1 a 001 a2,b2  (2 nodes) file plays J1, W2 is strictly better at every node
+   example: P 2 W2.J1 a 001 b1,W1  (2 nodes) file plays W2, J1 is strictly better at every node
+   example: P 2 W2.J1 a 011 b1,W1  (2 nodes) file plays W2, J1 is strictly better at every node
+DOMINATED p_ua1_m0_1.txt strictly dominated off-path card entries 149 (of these at sets reached when exactly one other seat deviates: 149) | after flipping them: value sums [2400, 2280, 2400] (before [2400, 2280, 2400]), best-response gains ['0', '120', '0'] -> NOT_NASH
+   seat0 one_other_deviates   entries_off_path           93
+   seat0 one_other_deviates   not_all_nodes_evaluable    93
+   seat0 own_deviation_only   entries_off_path           112
+   seat0 own_deviation_only   not_all_nodes_evaluable    112
+   seat1 one_other_deviates   entries_off_path           355
+   seat1 one_other_deviates   not_all_nodes_evaluable    350
+   seat1 one_other_deviates   weakly_dominated           2
+   seat1 own_deviation_only   entries_off_path           155
+   seat1 own_deviation_only   not_all_nodes_evaluable    153
+   seat2 one_other_deviates   STRICTLY_DOMINATED         149
+   seat2 one_other_deviates   entries_off_path           693
+   seat2 one_other_deviates   weakly_dominated           29
+   seat2 own_deviation_only   entries_off_path           166
+   seat2 own_deviation_only   weakly_dominated           3
+   example: P 2 W2.J1 a 000 a2,b2  (2 nodes) file plays W2, J1 is strictly better at every node
+   example: P 2 W2.J1 a 011 a2,b2  (2 nodes) file plays J1, W2 is strictly better at every node
+   example: P 2 W2.J1 a 011 b1,W1  (2 nodes) file plays W2, J1 is strictly better at every node
+DOMINATED p_ua2_m0_0.txt strictly dominated off-path card entries 145 (of these at sets reached when exactly one other seat deviates: 145) | after flipping them: value sums [2400, 2400, 2400] (before [2400, 2400, 2400]), best-response gains ['0', '0', '0'] -> NASH
+   seat0 one_other_deviates   entries_off_path           93
+   seat0 one_other_deviates   not_all_nodes_evaluable    93
+   seat0 own_deviation_only   entries_off_path           115
+   seat0 own_deviation_only   not_all_nodes_evaluable    115
+   seat1 one_other_deviates   entries_off_path           379
+   seat1 one_other_deviates   not_all_nodes_evaluable    375
+   seat1 one_other_deviates   weakly_dominated           2
+   seat1 own_deviation_only   entries_off_path           161
+   seat1 own_deviation_only   not_all_nodes_evaluable    158
+   seat2 one_other_deviates   STRICTLY_DOMINATED         145
+   seat2 one_other_deviates   entries_off_path           678
+   seat2 one_other_deviates   weakly_dominated           29
+   seat2 own_deviation_only   entries_off_path           162
+   seat2 own_deviation_only   weakly_dominated           2
+   example: P 2 W2.J1 a 001 a1,b2  (2 nodes) file plays J1, W2 is strictly better at every node
+   example: P 2 W2.J1 a 001 b1,W1  (2 nodes) file plays W2, J1 is strictly better at every node
+   example: P 2 W2.J1 a 011 a1,W1  (2 nodes) file plays W2, J1 is strictly better at every node
+DOMINATED p_ua2_m0_1.txt strictly dominated off-path card entries 139 (of these at sets reached when exactly one other seat deviates: 139) | after flipping them: value sums [2400, 2280, 2400] (before [2400, 2280, 2400]), best-response gains ['0', '120', '0'] -> NOT_NASH
+   seat0 one_other_deviates   entries_off_path           95
+   seat0 one_other_deviates   not_all_nodes_evaluable    95
+   seat0 own_deviation_only   entries_off_path           127
+   seat0 own_deviation_only   not_all_nodes_evaluable    127
+   seat1 one_other_deviates   entries_off_path           348
+   seat1 one_other_deviates   not_all_nodes_evaluable    344
+   seat1 one_other_deviates   weakly_dominated           1
+   seat1 own_deviation_only   entries_off_path           151
+   seat1 own_deviation_only   not_all_nodes_evaluable    139
+   seat2 one_other_deviates   STRICTLY_DOMINATED         139
+   seat2 one_other_deviates   entries_off_path           682
+   seat2 one_other_deviates   weakly_dominated           19
+   seat2 own_deviation_only   entries_off_path           167
+   seat2 own_deviation_only   weakly_dominated           1
+   example: P 2 W2.J1 a 000 a1,W1  (2 nodes) file plays J1, W2 is strictly better at every node
+   example: P 2 W2.J1 a 011 a1,W1  (2 nodes) file plays W2, J1 is strictly better at every node
+   example: P 2 W2.J1 a 111 a1,b2  (2 nodes) file plays J1, W2 is strictly better at every node
+DOMINATED p_ub1_m0_0.txt strictly dominated off-path card entries 142 (of these at sets reached when exactly one other seat deviates: 142) | after flipping them: value sums [2400, 2400, 2400] (before [2400, 2400, 2400]), best-response gains ['0', '0', '0'] -> NASH
+   seat0 one_other_deviates   entries_off_path           97
+   seat0 one_other_deviates   not_all_nodes_evaluable    97
+   seat0 own_deviation_only   entries_off_path           118
+   seat0 own_deviation_only   not_all_nodes_evaluable    118
+   seat1 one_other_deviates   entries_off_path           352
+   seat1 one_other_deviates   not_all_nodes_evaluable    345
+   seat1 one_other_deviates   weakly_dominated           4
+   seat1 own_deviation_only   entries_off_path           162
+   seat1 own_deviation_only   not_all_nodes_evaluable    156
+   seat2 one_other_deviates   STRICTLY_DOMINATED         142
+   seat2 one_other_deviates   entries_off_path           687
+   seat2 one_other_deviates   weakly_dominated           26
+   seat2 own_deviation_only   entries_off_path           167
+   example: P 2 W2.J1 b 011 a1,b2  (1 nodes) file plays J1, W2 is strictly better at every node
+   example: P 2 W2.J1 b 011 a2,b2  (1 nodes) file plays J1, W2 is strictly better at every node
+   example: P 2 W2.J1 b 111 a2,b2  (1 nodes) file plays J1, W2 is strictly better at every node
+DOMINATED p_ub1_m0_1.txt strictly dominated off-path card entries 149 (of these at sets reached when exactly one other seat deviates: 147) | after flipping them: value sums [2400, 2280, 2400] (before [2400, 2280, 2400]), best-response gains ['0', '120', '0'] -> NOT_NASH
+   seat0 one_other_deviates   entries_off_path           94
+   seat0 one_other_deviates   not_all_nodes_evaluable    94
+   seat0 own_deviation_only   entries_off_path           121
+   seat0 own_deviation_only   not_all_nodes_evaluable    121
+   seat1 one_other_deviates   entries_off_path           345
+   seat1 one_other_deviates   not_all_nodes_evaluable    338
+   seat1 one_other_deviates   weakly_dominated           2
+   seat1 own_deviation_only   entries_off_path           152
+   seat1 own_deviation_only   not_all_nodes_evaluable    147
+   seat2 one_other_deviates   STRICTLY_DOMINATED         147
+   seat2 one_other_deviates   entries_off_path           687
+   seat2 one_other_deviates   weakly_dominated           26
+   seat2 own_deviation_only   STRICTLY_DOMINATED         2
+   seat2 own_deviation_only   entries_off_path           165
+   seat2 own_deviation_only   weakly_dominated           1
+   example: P 2 W2.J1 b 000 a1,b2  (1 nodes) file plays W2, J1 is strictly better at every node
+   example: P 2 W2.J1 b 021 a1,W1  (2 nodes) file plays W2, J1 is strictly better at every node
+   example: P 2 W2.J1 b 021 a2,W1  (2 nodes) file plays W2, J1 is strictly better at every node
+DOMINATED p_ub2_m0_0.txt strictly dominated off-path card entries 135 (of these at sets reached when exactly one other seat deviates: 135) | after flipping them: value sums [2400, 2400, 2400] (before [2400, 2400, 2400]), best-response gains ['0', '0', '0'] -> NASH
+   seat0 one_other_deviates   entries_off_path           98
+   seat0 one_other_deviates   not_all_nodes_evaluable    98
+   seat0 own_deviation_only   entries_off_path           119
+   seat0 own_deviation_only   not_all_nodes_evaluable    119
+   seat1 one_other_deviates   entries_off_path           371
+   seat1 one_other_deviates   not_all_nodes_evaluable    366
+   seat1 one_other_deviates   weakly_dominated           1
+   seat1 own_deviation_only   entries_off_path           164
+   seat1 own_deviation_only   not_all_nodes_evaluable    161
+   seat2 one_other_deviates   STRICTLY_DOMINATED         135
+   seat2 one_other_deviates   entries_off_path           696
+   seat2 one_other_deviates   weakly_dominated           29
+   seat2 own_deviation_only   entries_off_path           162
+   seat2 own_deviation_only   weakly_dominated           1
+   example: P 2 W2.J1 b 000 a1,b1  (1 nodes) file plays W2, J1 is strictly better at every node
+   example: P 2 W2.J1 b 000 a2,W1  (2 nodes) file plays J1, W2 is strictly better at every node
+   example: P 2 W2.J1 b 011 a1,b1  (1 nodes) file plays J1, W2 is strictly better at every node
+DOMINATED p_ub2_m0_1.txt strictly dominated off-path card entries 140 (of these at sets reached when exactly one other seat deviates: 140) | after flipping them: value sums [2400, 2280, 2400] (before [2400, 2280, 2400]), best-response gains ['0', '90', '0'] -> NOT_NASH
+   seat0 one_other_deviates   entries_off_path           96
+   seat0 one_other_deviates   not_all_nodes_evaluable    96
+   seat0 own_deviation_only   entries_off_path           112
+   seat0 own_deviation_only   not_all_nodes_evaluable    112
+   seat1 one_other_deviates   entries_off_path           351
+   seat1 one_other_deviates   not_all_nodes_evaluable    346
+   seat1 own_deviation_only   entries_off_path           160
+   seat1 own_deviation_only   not_all_nodes_evaluable    153
+   seat1 own_deviation_only   weakly_dominated           1
+   seat2 one_other_deviates   STRICTLY_DOMINATED         140
+   seat2 one_other_deviates   entries_off_path           687
+   seat2 one_other_deviates   weakly_dominated           24
+   seat2 own_deviation_only   entries_off_path           164
+   seat2 own_deviation_only   weakly_dominated           2
+   example: P 2 W2.J1 b 011 a1,W1  (2 nodes) file plays W2, J1 is strictly better at every node
+   example: P 2 W2.J1 b 111 a2,W1  (2 nodes) file plays W2, J1 is strictly better at every node
+   example: P 2 W2.J1 b 210 a2,W1  (2 nodes) file plays J1, W2 is strictly better at every node

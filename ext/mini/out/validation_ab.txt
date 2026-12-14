@@ -1,0 +1,22 @@
+logs/valid_m12r2.log: 1 profiles, terminal histories per profile 115514424
+  (a) values, mz vs brute force: 1 profiles x 3 seats, largest difference 0.000e+00
+  (b) best-response values, mz vs brute force: 1 profiles x 3 seats, largest difference 9.983e-13
+  mz table lookup vs mz functional profile (values and best responses), largest difference 1.110e-16
+logs/valid_m9r2.log: 20 profiles, terminal histories per profile 6040008
+  (a) values, mz vs brute force: 20 profiles x 3 seats, largest difference 1.000e-12
+  (b) best-response values, mz vs brute force: 5 profiles x 3 seats, largest difference 0.000e+00
+  mz table lookup vs mz functional profile (values and best responses), largest difference 7.105e-15
+logs/valid_m9r3.log: 20 profiles, terminal histories per profile 14312448
+  (a) values, mz vs brute force: 20 profiles x 3 seats, largest difference 2.000e-12
+  (b) best-response values, mz vs brute force: 2 profiles x 3 seats, largest difference 0.000e+00
+  mz table lookup vs mz functional profile (values and best responses), largest difference 1.421e-14
+logs/valid_sparse_m9r2.log: 6 profiles, terminal histories per profile 6040008
+  (a) values, mz vs brute force: 6 profiles x 3 seats, largest difference 0.000e+00
+  (b) best-response values, mz vs brute force: 6 profiles x 3 seats, largest difference 0.000e+00
+  mz table lookup vs mz functional profile (values and best responses), largest difference 3.553e-15
+logs/valid_sparse_m9r3.log: 4 profiles, terminal histories per profile 14312448
+  (a) values, mz vs brute force: 4 profiles x 3 seats, largest difference 0.000e+00
+  (b) best-response values, mz vs brute force: 4 profiles x 3 seats, largest difference 0.000e+00
+  mz table lookup vs mz functional profile (values and best responses), largest difference 7.105e-15
+tricks 1000000 legality_checks 4001921 mismatches 0
+tricks 1000000 legality_checks 5496248 mismatches 0

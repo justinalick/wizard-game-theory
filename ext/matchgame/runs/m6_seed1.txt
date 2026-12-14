@@ -1,0 +1,97 @@
+# mg: deck 2x2+1W+1J (6 cards), 3 players, 2 rounds, objective=match (tie split), convention at indifferent sets=round-objective strategy, seed=1
+# iterations: last round max 2000 (tol 0.0e+00), earlier rounds max 2000 (tol 0.0e+00), first check at 250, round objective 1000
+# round 1: 1 score states
+# round 2: 19 score states
+# round 2: 90 id-level deals, 48 deal orbits, 16500 tree nodes, 3168 information sets (270 with a non-trivial stabilizer), build 0.00s
+# round 2 round-objective profile: 1000 iterations, values by seat 22.1667 24.0000 24.4444 points; best-response gains 0.00000 0.00000 0.00000 (sum 0.00000 points), 0.11s
+STATEX 2 0 0 0 0.361111111118 0.327777777718 0.311111111164 0.361111111424 0.327777778080 0.311111111429
+STATEX 2 0 0 10 0.240703102740 0.255555555410 0.503741341850 0.240703103117 0.255555556013 0.503741342519
+STATEX 2 0 0 30 0.026041973697 0.054358419631 0.919599606672 0.026042204460 0.054358419714 0.919599852296
+STATEX 2 0 0 40 0.014934146614 0.031501167640 0.953564685746 0.014934146655 0.031501306042 0.953564685970
+STATEX 2 0 0 -30 0.510288479054 0.486486105142 0.003225415804 0.510493893387 0.486671063733 0.009159650288
+STATEX 2 0 10 0 0.214865375301 0.520766521990 0.264368102708 0.214865377383 0.520766524109 0.264368103030
+STATEX 2 0 10 -30 0.292103478847 0.702355542397 0.005540978756 0.292103906540 0.702356900958 0.011470066535
+STATEX 2 0 30 0 0.049624733241 0.891024223093 0.059351043666 0.049624733366 0.891024228024 0.059351043810
+STATEX 2 0 30 30 0.003703703882 0.515738607757 0.480557688361 0.003703703924 0.515753886574 0.480557688859
+STATEX 2 0 30 40 0.011111110531 0.300519645096 0.688369244373 0.011111110803 0.300519661040 0.688369385662
+STATEX 2 0 40 0 0.028516070388 0.940002448029 0.031481481583 0.028516070400 0.940002448278 0.031481481662
+STATEX 2 0 40 30 0.000000000091 0.693196167131 0.306803832778 0.000000000102 0.693196681929 0.306804262862
+STATEX 2 0 -40 -40 0.847935430173 0.071224797495 0.080839772332 0.847935431797 0.071224797584 0.080839772393
+STATEX 2 0 -40 -10 0.601893326322 0.000000000381 0.398106673297 0.601893327410 0.000000000405 0.398106673654
+STATEX 2 0 -30 0 0.467499148959 0.000000000209 0.532500850833 0.467499155768 0.000000000283 0.532500851535
+STATEX 2 0 -30 10 0.310517753918 0.035032917936 0.654449328146 0.310517777376 0.035032921771 0.654449328550
+STATEX 2 0 -30 -30 0.708616259140 0.128811702183 0.162572038676 0.708617082512 0.128812242928 0.162572038894
+STATEX 2 0 -10 -40 0.703604481029 0.294758422265 0.001637096707 0.703604483652 0.294758424217 0.002423901272
+STATEX 2 0 -10 -10 0.487324882606 0.244444430430 0.268230686964 0.487324888950 0.244444430682 0.270196073729
+# round 2 match objective: 19 states solved, 38000 iterations in total, largest local gain of one seat 5.93e-03, 5.95s
+# round 1: 360 id-level deals, 180 deal orbits, 3180 tree nodes, 129 information sets (1 with a non-trivial stabilizer), build 0.00s
+# round 1 round-objective profile: 1000 iterations, values by seat 18.6667 20.3333 23.3333 points; best-response gains 0.00000 0.00000 0.00000 (sum 0.00000 points), 0.02s
+STATEX 1 0 0 0 0.313274809256 0.310053785766 0.376671404978 0.314212548787 0.310061233515 0.376678408206
+# round 1 match objective: 1 states solved, 2000 iterations in total, largest local gain of one seat 7.41e-10, 0.04s
+
+RESULT win probability by starting position (seat in round 1; seat 3 deals first)
+RESULT start seat 1: win 0.313275  best-response win 0.314213  gain 0.0938 pp
+RESULT start seat 2: win 0.310054  best-response win 0.310061  gain 0.0007 pp
+RESULT start seat 3: win 0.376671  best-response win 0.376678  gain 0.0007 pp
+RESULT total best-response gain (sum over starting positions) 0.0952 pp
+
+MIXED profiles (R = round-objective strategy in every round, M = match profile); win probability by starting seat
+MIXED MMM 0.313275 0.310054 0.376671
+MIXED RMM 0.276932 0.324736 0.398332
+MIXED MRM 0.329957 0.273292 0.396751
+MIXED RRM 0.276201 0.311221 0.412578
+MIXED MMR 0.325383 0.327164 0.347454
+MIXED RMR 0.304096 0.335928 0.359976
+MIXED MRR 0.297485 0.354187 0.348328
+MIXED RRR 0.263843 0.384522 0.351636
+COST of playing R at start seat 1 among M players: 3.6342 pp (0.313275 -> 0.276932)
+COST of playing R at start seat 2 among M players: 3.6762 pp (0.310054 -> 0.273292)
+COST of playing R at start seat 3 among M players: 2.9218 pp (0.376671 -> 0.347454)
+GAIN of playing M at start seat 1 among R players: 3.3642 pp (0.263843 -> 0.297485)
+GAIN of playing M at start seat 2 among R players: -4.8594 pp (0.384522 -> 0.335928)
+GAIN of playing M at start seat 3 among R players: 6.0942 pp (0.351636 -> 0.412578)
+
+STATS by round and score category of the bidder (weights = reach under the match profile)
+STATS round category | share of bid decisions | bid differs from round-objective bid (expected total variation) | P(higher) | P(lower) | mean bid change | play differs (TV, per play decision)
+STATS 1 tied for the lead      | 1.0000 | 0.0407 | 0.0407 | 0.0000 | +0.0407 | 0.0000
+STATS 2 sole leader            | 0.3167 | 0.2092 | 0.1425 | 0.0709 | +0.0808 | 0.2025
+STATS 2 tied for the lead      | 0.0333 | 0.1577 | 0.0905 | 0.0682 | +0.0295 | 0.2335
+STATS 2 trailer within reach   | 0.6500 | 0.2669 | 0.1871 | 0.0817 | +0.1266 | 0.1745
+
+KINGMAKER decisions (a player with no way left to win has two or more legal actions; 'decides' = his choice changes another player's win probability)
+KINGMAKER round 1: expected players out of contention before the round 0.0000; expected decisions by a player who cannot win 0.0000 per match, of which deciding 0.0000; mean swing when deciding 0.0000
+KINGMAKER round 2: expected players out of contention before the round 0.0000; expected decisions by a player who cannot win 0.4614 per match, of which deciding 0.0812; mean swing when deciding 0.5926
+KINGMAKER probability that a match contains at least one deciding kingmaker decision: 0.0771
+
+NEVER-MADE bids (bid chosen with positive probability that the bidder never makes under the profile, at a decision where his win probability depends on his play)
+NEVERMADE round 1: 0.00000 of bid decisions per seat-round (sum over seats 0.00000), strictly better than every other bid: 0.00000
+NEVERMADE round 2: 0.06625 of bid decisions per seat-round (sum over seats 0.19876), strictly better than every other bid: 0.00050
+EXAMPLE round 2 scores 0 30 30 (state reach 0.01389, mass in match 0.000500, gain 0.0004): seat 2 hand [a0 J] no trump earlier bids [1] | bids 1 (prob 0.511, never made) | P(win) by bid: 0:0.0000 1:0.0004 2:0.0000 | round-objective bids: 0:1.00 1:0.00 2:0.00
+EXAMPLE round 2 scores 0 0 10 (state reach 0.29167, mass in match 0.000000, gain 0.0034): seat 3 hand [a0 b0] no trump earlier bids [0,2] | bids 1 (prob 0.257, never made) | P(win) by bid: 0:0.0000 1:0.0034 2:0.0000 | round-objective bids: 0:1.00 1:0.00 2:0.00
+EXAMPLE round 2 scores 0 30 40 (state reach 0.00000, mass in match 0.000000, gain 0.0648): seat 3 hand [a0 a1] no trump earlier bids [0,2] | bids 1 (prob 1.000, never made) | P(win) by bid: 0:0.0926 1:0.1574 2:0.0787 | round-objective bids: 0:1.00 1:0.00 2:0.00
+EXAMPLE round 2 scores 0 -30 10 (state reach 0.00000, mass in match 0.000000, gain 0.0599): seat 3 hand [a1 b0] no trump earlier bids [2,1] | bids 2 (prob 1.000, never made) | P(win) by bid: 0:0.3573 1:0.9338 2:0.9937 | round-objective bids: 0:0.33 1:0.33 2:0.33
+EXAMPLE round 2 scores 0 -30 0 (state reach 0.00000, mass in match 0.000000, gain 0.1251): seat 3 hand [a1 b0] no trump earlier bids [2,1] | bids 2 (prob 1.000, never made) | P(win) by bid: 0:0.1514 1:0.1829 2:0.3080 | round-objective bids: 0:0.33 1:0.33 2:0.33
+
+STATE table (round, scores by seat x10 relative to seat 1, reach, iterations, win probability by seat, local best-response gain by seat, cumulative gain by seat, categories)
+STATE 1 0 0 0 1.000000 2000 0.313275 0.310054 0.376671 5.13e-11 7.41e-10 1.60e-10 9.38e-04 7.45e-06 7.00e-06 1 1 1 0.0000 0.9229
+STATE 2 0 0 0 0.000000 2000 0.361111 0.327778 0.311111 3.06e-10 3.62e-10 2.64e-10 3.06e-10 3.62e-10 2.64e-10 1 1 1 0.0000 1.0000
+STATE 2 0 0 10 0.291667 2000 0.240703 0.255556 0.503741 3.77e-10 6.03e-10 6.69e-10 3.77e-10 6.03e-10 6.69e-10 2 2 0 0.0070 0.9930
+STATE 2 0 0 30 0.005556 2000 0.026042 0.054358 0.919600 2.31e-07 8.29e-11 2.46e-07 2.31e-07 8.29e-11 2.46e-07 2 2 0 0.0685 0.9315
+STATE 2 0 0 40 0.000000 2000 0.014934 0.031501 0.953565 4.04e-11 1.38e-07 2.25e-10 4.04e-11 1.38e-07 2.25e-10 2 2 0 0.0022 0.9978
+STATE 2 0 0 -30 0.036111 2000 0.510288 0.486486 0.003225 2.05e-04 1.85e-04 5.93e-03 2.05e-04 1.85e-04 5.93e-03 1 1 2 0.3035 0.7338
+STATE 2 0 10 0 0.238889 2000 0.214865 0.520767 0.264368 2.08e-09 2.12e-09 3.21e-10 2.08e-09 2.12e-09 3.21e-10 2 0 2 0.0147 0.9853
+STATE 2 0 10 -30 0.050000 2000 0.292103 0.702356 0.005541 4.28e-07 1.36e-06 5.93e-03 4.28e-07 1.36e-06 5.93e-03 2 0 2 0.3264 0.7084
+STATE 2 0 30 0 0.000000 2000 0.049625 0.891024 0.059351 1.25e-10 4.93e-09 1.44e-10 1.25e-10 4.93e-09 1.44e-10 2 0 2 0.0180 0.9820
+STATE 2 0 30 30 0.013889 2000 0.003704 0.515739 0.480558 4.19e-11 1.53e-05 4.99e-10 4.19e-11 1.53e-05 4.99e-10 2 1 1 0.1376 0.8624
+STATE 2 0 30 40 0.000000 2000 0.011111 0.300520 0.688369 2.73e-10 1.59e-08 1.41e-07 2.73e-10 1.59e-08 1.41e-07 2 2 0 0.0363 0.9637
+STATE 2 0 40 0 0.000000 2000 0.028516 0.940002 0.031481 1.25e-11 2.48e-10 7.88e-11 1.25e-11 2.48e-10 7.88e-11 2 0 2 0.0333 0.9667
+STATE 2 0 40 30 0.077778 2000 0.000000 0.693196 0.306804 1.07e-11 5.15e-07 4.30e-07 1.07e-11 5.15e-07 4.30e-07 2 0 2 0.1384 0.8616
+STATE 2 0 -40 -40 0.000000 2000 0.847935 0.071225 0.080840 1.62e-09 8.89e-11 6.06e-11 1.62e-09 8.89e-11 6.06e-11 0 2 2 0.0646 0.9354
+STATE 2 0 -40 -10 0.033333 2000 0.601893 0.000000 0.398107 1.09e-09 2.48e-11 3.57e-10 1.09e-09 2.48e-11 3.57e-10 0 2 2 0.2003 0.7997
+STATE 2 0 -30 0 0.000000 2000 0.467499 0.000000 0.532501 6.81e-09 7.43e-11 7.02e-10 6.81e-09 7.43e-11 7.02e-10 1 2 1 0.2021 0.7979
+STATE 2 0 -30 10 0.000000 2000 0.310518 0.035033 0.654449 2.35e-08 3.84e-09 4.03e-10 2.35e-08 3.84e-09 4.03e-10 2 2 0 0.1222 0.8778
+STATE 2 0 -30 -30 0.005556 2000 0.708616 0.128812 0.162572 8.23e-07 5.41e-07 2.17e-10 8.23e-07 5.41e-07 2.17e-10 0 2 2 0.0122 0.9878
+STATE 2 0 -10 -40 0.050000 2000 0.703604 0.294758 0.001637 2.62e-09 1.95e-09 7.87e-04 2.62e-09 1.95e-09 7.87e-04 0 2 2 0.4497 0.5709
+STATE 2 0 -10 -10 0.197222 2000 0.487325 0.244444 0.268231 6.34e-09 2.52e-10 1.97e-03 6.34e-09 2.52e-10 1.97e-03 0 2 2 0.0309 0.9691
+
+# total CPU 6.1 s

@@ -1,0 +1,246 @@
+label,cpu_s,wall_s,maxrss_MB,exit,command
+orig_w16_pimc_gen,7.9,8.0,197,0,bin/orig_w16 base pimc tmp/w16_pimc.strat
+orig_w16_pimc_eval,0.7,0.7,160,0,bin/orig_w16 eval tmp/w16_pimc.strat --decomp
+orig_w16_pimcb_gen,19.0,19.1,327,0,bin/orig_w16 base pimcb tmp/w16_pimcb.strat
+orig_w16_pimcb_eval,0.9,0.9,160,0,bin/orig_w16 eval tmp/w16_pimcb.strat --decomp
+orig_w20_pimc_gen,55.8,56.2,595,0,bin/orig_w20 base pimc tmp/w20_pimc.strat
+orig_w20_pimc_eval,1.9,1.9,472,0,bin/orig_w20 eval tmp/w20_pimc.strat --decomp
+orig_w20_pimcb_gen,133.2,136.5,990,0,bin/orig_w20 base pimcb tmp/w20_pimcb.strat
+orig_w20_pimcb_eval,2.0,2.1,477,0,bin/orig_w20 eval tmp/w20_pimcb.strat --decomp
+test_equiv_w11,16.3,16.5,119,0,sh test_equiv.sh
+test_equiv_w11,16.1,22.3,119,0,sh test_equiv.sh
+solve_w16_r0,8.4,8.7,28,0,bin/w16 solve --algo lcfr --iters 700 --ctarget 0.002 --evalfrom 400 --evalevery 100 --out tmp/w16_r0 --save
+stats_w16_r0,0.2,0.2,17,0,bin/w16 stats tmp/w16_r0.avg.strat --json out/w16_r0_stats.json --csv tmp/w16_r0_reach.csv --minreach 1e-12
+solve_w16_r4,43.1,43.5,81,0,bin/w16 solve --algo lcfr --iters 700 --ctarget 0.002 --evalfrom 400 --evalevery 100 --out tmp/w16_r4 --save
+stats_w16_r4,0.4,0.4,46,0,bin/w16 stats tmp/w16_r4.avg.strat --json out/w16_r4_stats.json --csv tmp/w16_r4_reach.csv --minreach 1e-12
+solve_w16_r5,9.5,9.6,29,0,bin/w16 solve --algo lcfr --iters 700 --ctarget 0.002 --evalfrom 400 --evalevery 100 --out tmp/w16_r5 --save
+stats_w16_r5,0.2,0.2,17,0,bin/w16 stats tmp/w16_r5.avg.strat --json out/w16_r5_stats.json --csv tmp/w16_r5_reach.csv --minreach 1e-12
+iso_w16_q0,1.4,1.4,29,0,bin/w16 solve --iters 60 --evalfrom 60 --evalevery 60 --out tmp/iso_w16_q0
+iso_w16_q3,1.3,1.3,29,0,bin/w16 solve --iters 60 --evalfrom 60 --evalevery 60 --out tmp/iso_w16_q3
+solve_w16_r0,12.3,12.4,29,0,bin/w16 solve --algo lcfr --iters 600 --target 0 --evalfrom 600 --evalevery 600 --out tmp/w16_r0 --save
+stats_w16_r0,0.2,0.2,17,0,bin/w16 stats tmp/w16_r0.avg.strat --json out/w16_r0_stats.json --csv tmp/w16_r0_reach.csv --minreach 1e-12
+solve_w16_r5,14.8,20.6,29,0,bin/w16 solve --algo lcfr --iters 600 --target 0 --evalfrom 600 --evalevery 600 --out tmp/w16_r5 --save
+stats_w16_r5,0.2,0.3,17,0,bin/w16 stats tmp/w16_r5.avg.strat --json out/w16_r5_stats.json --csv tmp/w16_r5_reach.csv --minreach 1e-12
+solve_w20_r0,68.4,111.6,73,0,bin/w20 solve --algo lcfr --iters 2400 --target 0.0001 --evalfrom 800 --evalevery 100 --out tmp/w20_r0 --save
+stats_w20_r0,0.8,1.4,40,0,bin/w20 stats tmp/w20_r0.avg.strat --json out/w20_r0_stats.json --csv tmp/w20_r0_reach.csv --minreach 1e-12
+stats_w20_r4,0.0,0.0,13,1,bin/w20 stats tmp/w20_r4.avg.strat --json out/w20_r4_stats.json --csv tmp/w20_r4_reach.csv --minreach 1e-12
+solve_w20_r4_killed,136.13,136.13,0,-9,bin/w20 solve --algo lcfr --iters 1200 --target 0.00045 --evalfrom 500 --evalevery 100 (killed by hand after the last logged evaluation; CPU is that of the last log line and a lower bound)
+test_w20_r4_symname,44.7,73.5,286,0,bin/w20 solve --iters 200 --evalfrom 50 --evalevery 50 --evalcur --out tmp/w20_r4_sym
+solve_w20_r4,115.6,278.7,286,0,bin/w20 solve --algo lcfr --iters 600 --target 0 --evalfrom 600 --evalevery 600 --out tmp/w20_r4 --save --evalcur
+stats_w20_r4,0.8,2.0,134,0,bin/w20 stats tmp/w20_r4.avg.strat --json out/w20_r4_stats.json --csv tmp/w20_r4_reach.csv --minreach 1e-7
+stats_w20_r5,0.0,0.0,13,1,bin/w20 stats tmp/w20_r5.avg.strat --json out/w20_r5_stats.json --csv tmp/w20_r5_reach.csv --minreach 1e-7
+test_w20_r5_snap,23.2,70.8,74,0,bin/x_w20 solve --iters 300 --evalfrom 100 --evalevery 100 --out tmp/w20_r5_snap
+solve_w20_r5_killed,45,100,0,-9,bin/w20 solve --algo lcfr --iters 1000 --target 0.00015 (killed by hand near iteration 650; CPU estimated from 34.2 s at iteration 500)
+test_w20_r4_snap,48.0,121.0,286,0,bin/x_w20 solve --iters 200 --evalfrom 50 --evalevery 50 --evalcur --out tmp/w20_r4_snap
+timing_probe_w32_fast0,6.9,17.4,504,0,bin/t_w32 solve --iters 8 --noeval --out tmp/tp0
+timing_probe_w32_fast1,3.7,9.1,504,0,bin/t_w32 solve --iters 8 --noeval --out tmp/tp1
+solve_w20_r0,11.2,29.0,73,0,bin/w20 solve --algo lcfr --iters 1200 --target 0.0001 --evalfrom 200 --evalevery 100 --out tmp/w20_r0 --save
+cert_w20_r0,0.2,0.5,29,0,bin/w20 eval tmp/w20_r0.avg.strat
+stats_w20_r0,0.8,2.0,40,0,bin/w20 stats tmp/w20_r0.avg.strat --json out/w20_r0_stats.json --csv tmp/w20_r0_reach.csv --minreach 1e-7
+solve_w20_r4,29.8,76.5,286,0,bin/w20 solve --algo lcfr --iters 600 --target 0.0004 --evalfrom 100 --evalevery 50 --out tmp/w20_r4 --save --evalcur
+cert_w20_r4,0.4,1.2,109,0,bin/w20 eval tmp/w20_r4.avg.strat
+stats_w20_r4,0.8,2.3,140,0,bin/w20 stats tmp/w20_r4.avg.strat --json out/w20_r4_stats.json --csv tmp/w20_r4_reach.csv --minreach 1e-7
+solve_w20_r5,15.4,41.9,74,0,bin/w20 solve --algo lcfr --iters 800 --target 0.00015 --evalfrom 100 --evalevery 50 --out tmp/w20_r5 --save
+cert_w20_r5,0.2,0.4,30,0,bin/w20 eval tmp/w20_r5.avg.strat
+stats_w20_r5,0.8,2.1,42,0,bin/w20 stats tmp/w20_r5.avg.strat --json out/w20_r5_stats.json --csv tmp/w20_r5_reach.csv --minreach 1e-7
+orig_eval_roots_x4,12,12,480,0,bin/orig_w16|w20 eval tmp/{w16,w20}_{pimc,pimcb}.strat --roots (four runs, CPU estimated)
+cert_w24_r0,0.0,0.0,13,1,bin/w24 eval tmp/w24_r0.avg.strat
+stats_w24_r0,0.0,0.0,13,1,bin/w24 stats tmp/w24_r0.avg.strat --json out/w24_r0_stats.json --csv tmp/w24_r0_reach.csv --minreach 1e-7
+test_w24_r0_mask_snap,20.6,41.4,160,0,bin/w24 solve --iters 120 --evalfrom 40 --evalevery 20 --out tmp/w24_r0_mask
+solve_w24_r0_killed,30,75,0,-9,bin/w24 solve root 0 (WZ_FAST=1 WZ_SNAP=1e-9; killed by hand at about iteration 230; CPU estimated from the log)
+solve_w24_r0,33.0,87.4,159,0,bin/w24 solve --algo lcfr --iters 600 --target 0.0006 --evalfrom 100 --evalevery 20 --out tmp/w24_r0 --save
+cert_w24_r0,0.4,0.8,62,0,bin/w24 eval tmp/w24_r0.avg.strat
+stats_w24_r0,2.5,5.1,85,0,bin/w24 stats tmp/w24_r0.avg.strat --json out/w24_r0_stats.json --csv tmp/w24_r0_reach.csv --minreach 1e-7
+solve_w24_r5,9.6,19.4,629,0,bin/w24 solve --algo lcfr --iters 300 --target 0.006 --evalfrom 20 --evalevery 10 --out tmp/w24_r5 --save --evalcur
+cert_w24_r5,0.8,1.8,239,0,bin/w24 eval tmp/w24_r5.avg.strat
+stats_w24_r5,2.5,6.5,306,0,bin/w24 stats tmp/w24_r5.avg.strat --json out/w24_r5_stats.json --csv tmp/w24_r5_reach.csv --minreach 1e-7
+solve_w24_r6,5.6,14.1,160,0,bin/w24 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 20 --evalevery 20 --out tmp/w24_r6 --save
+cert_w24_r6,0.5,1.1,63,0,bin/w24 eval tmp/w24_r6.avg.strat
+stats_w24_r6,2.5,6.2,89,0,bin/w24 stats tmp/w24_r6.avg.strat --json out/w24_r6_stats.json --csv tmp/w24_r6_reach.csv --minreach 1e-7
+solve_w28_r0,35.3,87.7,307,0,bin/w28 solve --algo lcfr --iters 600 --target 0.0005 --evalfrom 150 --evalevery 25 --out tmp/w28_r0 --save
+cert_w28_r0,0.9,1.8,118,0,bin/w28 eval tmp/w28_r0.avg.strat
+solve_w28_r6,19.4,39.0,1208,0,bin/w28 solve --algo lcfr --iters 300 --target 0.006 --evalfrom 20 --evalevery 10 --out tmp/w28_r6 --save --evalcur --evalcur
+cert_w28_r6,1.8,3.5,461,0,bin/w28 eval tmp/w28_r6.avg.strat
+solve_w28_r7,9.1,18.6,304,0,bin/w28 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 40 --evalevery 20 --out tmp/w28_r7 --save --evalcur
+cert_w28_r7,0.6,1.1,117,0,bin/w28 eval tmp/w28_r7.avg.strat
+time_w20_fast0,0.5,1.1,68,0,bin/w20 solve --iters 6 --noeval --out tmp/time_w20_fast0
+time_w20_fast1,0.4,0.9,68,0,bin/w20 solve --iters 6 --noeval --out tmp/time_w20_fast1
+time_w24_fast0,1.3,2.8,149,0,bin/w24 solve --iters 6 --noeval --out tmp/time_w24_fast0
+time_w24_fast1,0.9,1.9,149,0,bin/w24 solve --iters 6 --noeval --out tmp/time_w24_fast1
+time_w28_fast0,2.8,5.6,287,0,bin/w28 solve --iters 6 --noeval --out tmp/time_w28_fast0
+time_w28_fast1,1.7,3.5,287,0,bin/w28 solve --iters 6 --noeval --out tmp/time_w28_fast1
+time_w32_fast0,5.5,12.2,504,0,bin/w32 solve --iters 6 --noeval --out tmp/time_w32_fast0
+time_w32_fast1,2.9,5.8,504,0,bin/w32 solve --iters 6 --noeval --out tmp/time_w32_fast1
+time_w36_fast0,10.7,21.6,821,0,bin/w36 solve --iters 6 --noeval --out tmp/time_w36_fast0
+time_w36_fast1,4.6,8.4,821,0,bin/w36 solve --iters 6 --noeval --out tmp/time_w36_fast1
+time_w40_fast0,18.1,36.6,1274,0,bin/w40 solve --iters 6 --noeval --out tmp/time_w40_fast0
+time_w40_fast1,7.1,14.4,1274,0,bin/w40 solve --iters 6 --noeval --out tmp/time_w40_fast1
+cert_w16s_r0,0.0,0.0,13,1,bin/w16 eval tmp/w16s_r0.avg.strat
+stats_w16s_r0,0.0,0.0,13,1,bin/w16 stats tmp/w16s_r0.avg.strat --json out/w16s_r0_stats.json --csv tmp/w16s_r0_reach.csv --minreach 1e-7
+solve_w16s_r0,1.5,3.8,28,0,bin/w16 solve --algo lcfr --iters 600 --target 0.00075 --evalfrom 20 --evalevery 20 --out tmp/w16s_r0 --save
+cert_w16s_r0,0.1,0.3,13,0,bin/w16 eval tmp/w16s_r0.avg.strat
+stats_w16s_r0,0.2,0.5,17,0,bin/w16 stats tmp/w16s_r0.avg.strat --json out/w16s_r0_stats.json --csv tmp/w16s_r0_reach.csv --minreach 1e-7
+solve_w16s_r4,1.5,3.7,81,0,bin/w16 solve --algo lcfr --iters 400 --target 0.006 --evalfrom 20 --evalevery 10 --out tmp/w16s_r4 --save --evalcur
+cert_w16s_r4,0.1,0.5,32,0,bin/w16 eval tmp/w16s_r4.avg.strat
+stats_w16s_r4,0.2,0.5,42,0,bin/w16 stats tmp/w16s_r4.avg.strat --json out/w16s_r4_stats.json --csv tmp/w16s_r4_reach.csv --minreach 1e-7
+solve_w16s_r5,1.7,4.1,29,0,bin/w16 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 20 --evalevery 20 --out tmp/w16s_r5 --save
+cert_w16s_r5,0.1,0.2,13,0,bin/w16 eval tmp/w16s_r5.avg.strat
+stats_w16s_r5,0.2,0.5,17,0,bin/w16 stats tmp/w16s_r5.avg.strat --json out/w16s_r5_stats.json --csv tmp/w16s_r5_reach.csv --minreach 1e-7
+solve_w20p_r0,5.1,11.9,73,0,bin/w20 solve --algo lcfr --iters 600 --target 0.00075 --evalfrom 20 --evalevery 20 --out tmp/w20p_r0 --save
+cert_w20p_r0,0.2,0.4,29,0,bin/w20 eval tmp/w20p_r0.avg.strat
+solve_w20p_r4,4.6,10.1,285,0,bin/w20 solve --algo lcfr --iters 400 --target 0.006 --evalfrom 20 --evalevery 10 --out tmp/w20p_r4 --save --evalcur
+cert_w20p_r4,0.4,0.6,109,0,bin/w20 eval tmp/w20p_r4.avg.strat
+solve_w20p_r5,5.4,10.7,73,0,bin/w20 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 20 --evalevery 20 --out tmp/w20p_r5 --save
+cert_w20p_r5,0.2,0.4,30,0,bin/w20 eval tmp/w20p_r5.avg.strat
+solve_w32_r0,16.7,37.9,538,0,bin/w32 solve --algo lcfr --iters 500 --target 0.00043 --evalfrom 40 --evalevery 20 --out tmp/w32_r0 --save --evalcur
+cert_w32_r0,1.2,3.0,204,0,bin/w32 eval tmp/w32_r0.avg.strat
+solve_w32_r7,31.1,76.0,2110,0,bin/w32 solve --algo lcfr --iters 300 --target 0.006 --evalfrom 20 --evalevery 10 --out tmp/w32_r7 --save --evalcur
+cert_w32_r7,3.0,6.0,810,0,bin/w32 eval tmp/w32_r7.avg.strat
+solve_w32_r8,9.5,19.3,531,0,bin/w32 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 20 --evalevery 20 --out tmp/w32_r8 --save --evalcur
+cert_w32_r8,1.1,2.3,206,0,bin/w32 eval tmp/w32_r8.avg.strat
+dump_w20_r0,0.5,1.0,24,0,bin/w20 dump tmp/w20_r0.avg.strat tmp/w20_r0.csv
+evalroots_w20_r0,0.3,0.7,29,0,bin/w20 eval tmp/w20_r0.avg.strat --roots
+dump_w20_r4,2.5,5.1,90,0,bin/w20 dump tmp/w20_r4.avg.strat tmp/w20_r4.csv
+evalroots_w20_r4,0.7,1.4,109,0,bin/w20 eval tmp/w20_r4.avg.strat --roots
+dump_w20_r5,0.6,1.3,24,0,bin/w20 dump tmp/w20_r5.avg.strat tmp/w20_r5.csv
+evalroots_w20_r5,0.4,0.8,30,0,bin/w20 eval tmp/w20_r5.avg.strat --roots
+naive_w20_u0,28.3,60.7,156,0,bin/naive_w20 tmp/w20_r0.csv --upcard 0
+naive_w20_uq,29.4,71.1,156,0,bin/naive_w20 tmp/w20_r0_q.csv --upcard 7
+naive_w20_uW,36.9,78.9,1234,0,bin/naive_w20 tmp/w20_r4.csv --upcard 16
+naive_w20_uJ,29.7,58.9,310,0,bin/naive_w20 tmp/w20_r5.csv --upcard 18
+solve_d24_r0,7.9,16.1,73,0,bin/d24 solve --algo lcfr --iters 600 --target 0.00075 --evalfrom 20 --evalevery 20 --out tmp/d24_r0 --save
+cert_d24_r0,0.4,0.8,29,0,bin/d24 eval tmp/d24_r0.avg.strat
+stats_d24_r0,2.3,4.2,40,0,bin/d24 stats tmp/d24_r0.avg.strat --json out/d24_r0_stats.json --csv tmp/d24_r0_reach.csv --minreach 1e-7
+solve_d24_r4,7.2,14.2,283,0,bin/d24 solve --algo lcfr --iters 400 --target 0.006 --evalfrom 20 --evalevery 10 --out tmp/d24_r4 --save --evalcur
+cert_d24_r4,0.7,1.4,109,0,bin/d24 eval tmp/d24_r4.avg.strat
+stats_d24_r4,2.3,4.8,138,0,bin/d24 stats tmp/d24_r4.avg.strat --json out/d24_r4_stats.json --csv tmp/d24_r4_reach.csv --minreach 1e-7
+solve_d24_r5,36.6,72.4,71,0,bin/d24 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 20 --evalevery 20 --out tmp/d24_r5 --save
+cert_d24_r5,0.4,0.8,30,0,bin/d24 eval tmp/d24_r5.avg.strat
+stats_d24_r5,2.4,4.9,42,0,bin/d24 stats tmp/d24_r5.avg.strat --json out/d24_r5_stats.json --csv tmp/d24_r5_reach.csv --minreach 1e-7
+pimcgen_w24_r0,36.8,77.2,197,0,bin/w24 base pimcb tmp/w24_r0_pimcb.strat --pimc tmp/w24_r0_pimc.strat
+pimceval_w24_r0_pimc,0.5,1.1,61,0,bin/w24 eval tmp/w24_r0_pimc.strat --decomp
+pimceval_w24_r0_pimcb,0.6,1.1,61,0,bin/w24 eval tmp/w24_r0_pimcb.strat --decomp
+pimcgen_w24_r6,35.4,70.4,197,0,bin/w24 base pimcb tmp/w24_r6_pimcb.strat --pimc tmp/w24_r6_pimc.strat
+pimceval_w24_r6_pimc,0.5,1.1,62,0,bin/w24 eval tmp/w24_r6_pimc.strat --decomp
+pimceval_w24_r6_pimcb,0.6,1.2,61,0,bin/w24 eval tmp/w24_r6_pimcb.strat --decomp
+solve_w28c_r0,10.8,20.7,307,0,bin/w28 solve --algo lcfr --iters 600 --target 0.0005 --evalfrom 20 --evalevery 20 --out tmp/w28c_r0 --save --evalcur
+cert_w28c_r0,0.6,1.2,117,0,bin/w28 eval tmp/w28c_r0.avg.strat
+stats_w28_r0,7.0,14.2,160,0,bin/w28 stats tmp/w28_r0.avg.strat --json out/w28_r0_stats.json --csv tmp/w28_r0_reach.csv --minreach 1e-7
+stats_w28_r6,6.7,13.6,579,0,bin/w28 stats tmp/w28_r6.avg.strat --json out/w28_r6_stats.json --csv tmp/w28_r6_reach.csv --minreach 1e-7
+stats_w28_r7,4.5,9.1,142,0,bin/w28 stats tmp/w28_r7.avg.strat --json out/w28_r7_stats.json --csv tmp/w28_r7_reach.csv --minreach 1e-7
+solve_w36_r0,14.3,28.8,876,0,bin/w36 solve --algo lcfr --iters 400 --target 0.000375 --evalfrom 20 --evalevery 20 --out tmp/w36_r0 --save --evalcur
+cert_w36_r0,2.2,4.5,334,0,bin/w36 eval tmp/w36_r0.avg.strat
+solve_w36_r8,45.2,90.6,2435,0,bin/w36 solve --algo lcfr --iters 200 --target 0.006 --evalfrom 20 --evalevery 10 --out tmp/w36_r8 --save --noavg
+cert_w36_r8,5.6,10.2,1329,0,bin/w36 eval tmp/w36_r8.avg.strat
+solve_w36_r9,14.1,28.6,866,0,bin/w36 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 20 --evalevery 20 --out tmp/w36_r9 --save --evalcur
+cert_w36_r9,2.1,4.2,334,0,bin/w36 eval tmp/w36_r9.avg.strat
+time_w44_fast1,10.6,21.3,1886,0,bin/w44 solve --iters 6 --noeval --out tmp/time_w44_fast1
+validate_misc,22.2,44.4,116,0,sh validate_misc.sh
+solve_chk_r0,1.5,3.0,29,0,bin/w16 solve --algo lcfr --iters 60 --target 0 --evalfrom 60 --evalevery 60 --out tmp/chk_r0 --save
+cert_chk_r0,0.1,0.1,13,0,bin/w16 eval tmp/chk_r0.avg.strat
+solve_w24c_r0,5.6,11.4,159,0,bin/w24 solve --algo lcfr --iters 600 --target 0.0006 --evalfrom 20 --evalevery 20 --out tmp/w24c_r0 --save --evalcur
+cert_w24c_r0,0.3,0.6,61,0,bin/w24 eval tmp/w24c_r0.avg.strat
+solve_w24c_r6,2.7,5.4,159,0,bin/w24 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 20 --evalevery 20 --out tmp/w24c_r6 --save --evalcur
+cert_w24c_r6,0.3,0.6,62,0,bin/w24 eval tmp/w24c_r6.avg.strat
+solve_w20c_r0,1.3,2.7,73,0,bin/w20 solve --algo lcfr --iters 600 --target 0.00075 --evalfrom 20 --evalevery 20 --out tmp/w20c_r0 --save --evalcur
+cert_w20c_r0,0.1,0.3,29,0,bin/w20 eval tmp/w20c_r0.avg.strat
+solve_w20c_r5,4.0,7.3,74,0,bin/w20 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 20 --evalevery 20 --out tmp/w20c_r5 --save --evalcur
+cert_w20c_r5,0.1,0.3,29,0,bin/w20 eval tmp/w20c_r5.avg.strat
+solve_w16c_r0,0.5,0.8,28,0,bin/w16 solve --algo lcfr --iters 600 --target 0.00075 --evalfrom 20 --evalevery 20 --out tmp/w16c_r0 --save --evalcur
+cert_w16c_r0,0.0,0.2,13,0,bin/w16 eval tmp/w16c_r0.avg.strat
+solve_w16c_r5,0.6,1.1,28,0,bin/w16 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 20 --evalevery 20 --out tmp/w16c_r5 --save --evalcur
+cert_w16c_r5,0.1,0.1,13,0,bin/w16 eval tmp/w16c_r5.avg.strat
+solve_w16x_r0,4.4,8.8,29,0,bin/w16 solve --algo lcfr --iters 1200 --target 0.0001 --evalfrom 100 --evalevery 50 --out tmp/w16x_r0 --save
+cert_w16x_r0,0.1,0.1,13,0,bin/w16 eval tmp/w16x_r0.avg.strat
+stats_w16x_r0,0.2,0.3,17,0,bin/w16 stats tmp/w16x_r0.avg.strat --json out/w16x_r0_stats.json --csv tmp/w16x_r0_reach.csv --minreach 1e-7
+solve_w16x_r4,6.5,12.6,81,0,bin/w16 solve --algo lcfr --iters 800 --target 0.0004 --evalfrom 100 --evalevery 50 --out tmp/w16x_r4 --save --evalcur
+cert_w16x_r4,0.1,0.3,32,0,bin/w16 eval tmp/w16x_r4.avg.strat
+stats_w16x_r4,0.2,0.3,42,0,bin/w16 stats tmp/w16x_r4.avg.strat --json out/w16x_r4_stats.json --csv tmp/w16x_r4_reach.csv --minreach 1e-7
+solve_w16x_r5,4.9,10.0,29,0,bin/w16 solve --algo lcfr --iters 800 --target 0.00015 --evalfrom 100 --evalevery 50 --out tmp/w16x_r5 --save
+cert_w16x_r5,0.1,0.1,13,0,bin/w16 eval tmp/w16x_r5.avg.strat
+stats_w16x_r5,0.2,0.4,17,0,bin/w16 stats tmp/w16x_r5.avg.strat --json out/w16x_r5_stats.json --csv tmp/w16x_r5_reach.csv --minreach 1e-7
+rules_py,9.2,18.7,802,0,python3 rules.py w16x 3 4 2 2 w20 4 4 2 2 w24 4 5 2 2 w28 4 6 2 2 d24 4 4 4 4
+# ---- follow-up (real deck) starts here
+solve_d24v_r0,7.9,11.2,73,0,bin/d24 solve --algo lcfr --iters 600 --target 0.00075 --evalfrom 20 --evalevery 20 --out tmp/d24v_r0 --save
+cert_d24v_r0,0.4,0.5,29,0,bin/d24 eval tmp/d24v_r0.avg.strat
+solve_d24v_r4,7.2,7.3,283,0,bin/d24 solve --algo lcfr --iters 400 --target 0.006 --evalfrom 20 --evalevery 10 --out tmp/d24v_r4 --save --evalcur
+cert_d24v_r4,0.7,0.7,109,0,bin/d24 eval tmp/d24v_r4.avg.strat
+solve_d24v_r5,36.5,38.6,71,0,bin/d24 solve --algo lcfr --iters 400 --target 0.001 --evalfrom 20 --evalevery 20 --out tmp/d24v_r5 --save
+cert_d24v_r5,0.4,0.4,30,0,bin/d24 eval tmp/d24v_r5.avg.strat
+dump_d24v_r0,0.5,0.5,24,0,bin/d24 dump tmp/d24v_r0.avg.strat tmp/d24v_r0.csv
+naive_d24v_suited,79.0,96.9,156,0,bin/naive_d24 tmp/d24v_r0.csv --upcard 0
+dump_d24v_r5,0.7,1.2,24,0,bin/d24 dump tmp/d24v_r5.avg.strat tmp/d24v_r5.csv
+naive_d24v_jester,85.6,93.5,310,0,bin/naive_d24 tmp/d24v_r5.csv --upcard 20
+time_r60_r0,18.0,18.2,3516,0,bin/r60 solve --algo lcfr --iters 3 --noavg --noeval --out /tmp/wizscale/time_r60_r0
+solve_w20v_r0,11.3,12.4,73,0,bin/w20 solve --algo lcfr --iters 1200 --target 0.0001 --evalfrom 200 --evalevery 100 --out tmp/w20v_r0 --save
+cert_w20v_r0,0.2,0.2,29,0,bin/w20 eval tmp/w20v_r0.avg.strat
+stats_w20v_r0,0.7,0.7,40,0,bin/w20 stats tmp/w20v_r0.avg.strat --json out/w20v_r0_stats.json --csv tmp/w20v_r0_reach.csv --minreach 1e-7
+solve_w20v_r5,15.1,15.2,74,0,bin/w20 solve --algo lcfr --iters 800 --target 0.00015 --evalfrom 100 --evalevery 50 --out tmp/w20v_r5 --save
+cert_w20v_r5,0.2,0.2,30,0,bin/w20 eval tmp/w20v_r5.avg.strat
+stats_w20v_r5,0.8,0.8,42,0,bin/w20 stats tmp/w20v_r5.avg.strat --json out/w20v_r5_stats.json --csv tmp/w20v_r5_reach.csv --minreach 1e-7
+solve_r60_r0,202.3,210.0,3832,0,bin/r60 solve --algo lcfr --iters 100 --ctarget 0.003 --evalfrom 10 --evalevery 10 --noavg --savebest --out /tmp/wizscale/r60_r0
+cert_r60_r0,33.7,35.7,2076,0,bin/r60 eval /tmp/wizscale/r60_r0.best.strat
+certfast_r60_r0,8.1,8.1,2076,0,bin/r60 eval /tmp/wizscale/r60_r0.best.strat
+hit_r60_r0,33.3,34.4,1762,0,bin/r60 hitprob /tmp/wizscale/r60_r0.best.strat
+bids_r60_r0,0.9,1.1,1761,0,bin/r60 biddump /tmp/wizscale/r60_r0.best.strat out/r60_r0_bids.csv
+validate_followup,14.7,22.4,74,0,sh validate_followup.sh
+solve_r60_r14,291.3,332.8,3835,0,bin/r60 solve --algo lcfr --iters 100 --ctarget 0.005 --evalfrom 10 --evalevery 10 --noavg --savebest --out /tmp/wizscale/r60_r14
+cert_r60_r14,34.7,34.9,2073,0,bin/r60 eval /tmp/wizscale/r60_r14.best.strat
+certfast_r60_r14,8.0,8.4,2073,0,bin/r60 eval /tmp/wizscale/r60_r14.best.strat
+hit_r60_r14,34.7,35.1,1762,0,bin/r60 hitprob /tmp/wizscale/r60_r14.best.strat
+bids_r60_r14,0.9,0.9,1761,0,bin/r60 biddump /tmp/wizscale/r60_r14.best.strat out/r60_r14_bids.csv
+dump_d24v_r4,2.6,3.5,90,0,bin/d24 dump tmp/d24v_r4.avg.strat tmp/d24v_r4.csv
+naive_d24v_wizard,89.0,96.4,1234,0,bin/naive_d24 tmp/d24v_r4.csv --upcard 16
+hit_w20v_r0,0.2,0.2,24,0,bin/w20 hitprob tmp/w20v_r0.avg.strat
+bids_w20v_r0,0.0,0.0,24,0,bin/w20 biddump tmp/w20v_r0.avg.strat out/w20v_r0_bids.csv
+reach0_w20v_r0,1.2,1.2,40,0,bin/w20 stats tmp/w20v_r0.avg.strat --csv tmp/w20v_r0_reach0.csv --minreach 0
+hit_w20v_r5,0.2,0.2,24,0,bin/w20 hitprob tmp/w20v_r5.avg.strat
+bids_w20v_r5,0.0,0.0,24,0,bin/w20 biddump tmp/w20v_r5.avg.strat out/w20v_r5_bids.csv
+reach0_w20v_r5,1.3,1.3,42,0,bin/w20 stats tmp/w20v_r5.avg.strat --csv tmp/w20v_r5_reach0.csv --minreach 0
+realdeck_w20v,0.2,0.2,36,0,python3 realdeck.py w20v 4 4 2 2
+recheck_r60_r0,8.2,8.3,2076,0,bin/r60 eval /tmp/wizscale/r60_r0.best.strat
+bids_r60_r0,1.0,1.0,1761,0,bin/r60 biddump /tmp/wizscale/r60_r0.best.strat out/r60_r0_bids.csv
+recheck_r60_r14,8.0,8.1,2073,0,bin/r60 eval /tmp/wizscale/r60_r14.best.strat
+bids_r60_r14,1.0,1.0,1761,0,bin/r60 biddump /tmp/wizscale/r60_r14.best.strat out/r60_r14_bids.csv
+realdeck_r60,3.5,3.5,63,0,python3 realdeck.py r60 4 13 4 4
+final_equiv,14.4,14.6,119,0,sh test_equiv.sh
+final_selftest,4.4,4.4,116,0,bin/w11 selftest
+final_selftest,4.0,4.0,116,0,bin/w11 selftest
+followup_unledgered_estimate,100.0,100.0,0,0,estimate not measured: about 14 compiles of wz2.c (3.5 s each) + leaftest at 60 cards + first runs of realdeck.py and realdeck_check.py + a second run of validate_followup.sh (15 s) + test runs of bidvalues on W20 + report scripts
+realdeck_r60,3.3,3.4,63,0,python3 realdeck.py r60 4 13 4 4
+hit_w20v_r0,0.2,0.2,24,0,bin/w20 hitprob tmp/w20v_r0.avg.strat
+bids_w20v_r0,0.0,0.0,24,0,bin/w20 biddump tmp/w20v_r0.avg.strat out/w20v_r0_bids.csv
+reach0_w20v_r0,1.2,1.2,40,0,bin/w20 stats tmp/w20v_r0.avg.strat --csv tmp/w20v_r0_reach0.csv --minreach 0
+hit_w20v_r5,0.2,0.2,24,0,bin/w20 hitprob tmp/w20v_r5.avg.strat
+bids_w20v_r5,0.0,0.0,24,0,bin/w20 biddump tmp/w20v_r5.avg.strat out/w20v_r5_bids.csv
+reach0_w20v_r5,1.3,1.3,42,0,bin/w20 stats tmp/w20v_r5.avg.strat --csv tmp/w20v_r5_reach0.csv --minreach 0
+realdeck_w20v,0.2,0.2,36,0,python3 realdeck.py w20v 4 4 2 2
+bidvalues_w20v_r0,3.0,4.6,51,0,bin/w20 bidvalues tmp/w20v_r0.avg.strat out/w20v_r0_bidvalues.csv --check 40
+bidvalues_w20v_r5,3.6,6.0,52,0,bin/w20 bidvalues tmp/w20v_r5.avg.strat out/w20v_r5_bidvalues.csv --check 40
+hit_w20v_r0,0.2,0.2,24,0,bin/w20 hitprob tmp/w20v_r0.avg.strat
+bids_w20v_r0,0.0,0.0,24,0,bin/w20 biddump tmp/w20v_r0.avg.strat out/w20v_r0_bids.csv
+reach0_w20v_r0,1.2,1.2,41,0,bin/w20 stats tmp/w20v_r0.avg.strat --csv tmp/w20v_r0_reach0.csv --minreach 0
+bidvalues_w20v_r0,3.1,3.1,51,0,bin/w20 bidvalues tmp/w20v_r0.avg.strat out/w20v_r0_bidvalues.csv --check 40
+hit_w20v_r5,0.2,0.2,24,0,bin/w20 hitprob tmp/w20v_r5.avg.strat
+bids_w20v_r5,0.0,0.0,24,0,bin/w20 biddump tmp/w20v_r5.avg.strat out/w20v_r5_bids.csv
+reach0_w20v_r5,1.4,1.4,42,0,bin/w20 stats tmp/w20v_r5.avg.strat --csv tmp/w20v_r5_reach0.csv --minreach 0
+bidvalues_w20v_r5,3.7,3.7,52,0,bin/w20 bidvalues tmp/w20v_r5.avg.strat out/w20v_r5_bidvalues.csv --check 40
+realdeck_w20v,0.3,0.3,38,0,python3 realdeck.py w20v 4 4 2 2
+final_equiv,14.9,15.3,119,0,sh test_equiv.sh
+final_selftest,4.4,4.5,116,0,bin/w11 selftest
+final_selftest,3.9,3.9,116,0,bin/w11 selftest
+recheck_r60_r0,8.3,8.4,2076,0,bin/r60 eval /tmp/wizscale/r60_r0.best.strat
+bidvalues_r60_r0,35.2,35.6,2077,0,bin/r60 bidvalues /tmp/wizscale/r60_r0.best.strat out/r60_r0_bidvalues.csv
+recheck_r60_r14,8.2,8.3,2073,0,bin/r60 eval /tmp/wizscale/r60_r14.best.strat
+bidvalues_r60_r14,36.5,36.7,2073,0,bin/r60 bidvalues /tmp/wizscale/r60_r14.best.strat out/r60_r14_bidvalues.csv
+realdeck_r60,3.8,3.8,80,0,python3 realdeck.py r60 4 13 4 4
+realdeck_r60,3.9,3.9,90,0,python3 realdeck.py r60 4 13 4 4
+hit_w20v_r0,0.2,0.2,24,0,bin/w20 hitprob tmp/w20v_r0.avg.strat
+bids_w20v_r0,0.0,0.0,24,0,bin/w20 biddump tmp/w20v_r0.avg.strat out/w20v_r0_bids.csv
+reach0_w20v_r0,1.2,1.2,41,0,bin/w20 stats tmp/w20v_r0.avg.strat --csv tmp/w20v_r0_reach0.csv --minreach 0
+bidvalues_w20v_r0,3.0,3.0,51,0,bin/w20 bidvalues tmp/w20v_r0.avg.strat out/w20v_r0_bidvalues.csv --check 40
+hit_w20v_r5,0.2,0.2,24,0,bin/w20 hitprob tmp/w20v_r5.avg.strat
+bids_w20v_r5,0.0,0.0,24,0,bin/w20 biddump tmp/w20v_r5.avg.strat out/w20v_r5_bids.csv
+reach0_w20v_r5,1.3,1.3,42,0,bin/w20 stats tmp/w20v_r5.avg.strat --csv tmp/w20v_r5_reach0.csv --minreach 0
+bidvalues_w20v_r5,3.7,3.7,52,0,bin/w20 bidvalues tmp/w20v_r5.avg.strat out/w20v_r5_bidvalues.csv --check 40
+realdeck_w20v,0.3,0.3,39,0,python3 realdeck.py w20v 4 4 2 2

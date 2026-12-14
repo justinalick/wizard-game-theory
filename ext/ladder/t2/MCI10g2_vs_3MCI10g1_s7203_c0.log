@@ -1,0 +1,22 @@
+== MCI10g2_vs_3MCI10g1_s7203_c0: n=4 deals=200 tables/deal=1 rounds/game=15 (r=1..15) variant=0 players=MCI:10@2,MCI:10,MCI:10,MCI:10 cpu=34.0s
+  MCI:10@2               points_per_round              21.7100 +- 1.0181
+  MCI:10@2               points_per_game              325.6500 +- 15.2712
+  MCI:10@2               hit_rate                       0.6790 +- 0.0175
+  MCI:10@2               win_share_per_player           0.2450 +- 0.0585
+  MCI:10@2               mean_bid                       1.9737 +- 0.0470
+  MCI:10@2               mean_tricks                    1.9720 +- 0.0471
+  MCI:10@2               seats                          1.0000 +- 0.0000
+  MCI:10                 points_per_round              21.8467 +- 0.5452
+  MCI:10                 points_per_game              327.7000 +- 8.1778
+  MCI:10                 hit_rate                       0.6731 +- 0.0095
+  MCI:10                 win_share_per_player           0.2517 +- 0.0195
+  MCI:10                 mean_bid                       2.0536 +- 0.0187
+  MCI:10                 mean_tricks                    2.0093 +- 0.0157
+  MCI:10                 seats                          3.0000 +- 0.0000
+  first_minus_second     points_per_round              -0.1367 +- 1.1045
+  first_minus_second     hit_rate                       0.0059 +- 0.0191
+  run                    cpu_seconds                   34.0258 +- 0.0000
+  run                    mc_worlds                  8801680.0000 +- 0.0000
+  run                    mc_worlds_with_void_info   3290960.0000 +- 0.0000
+  run                    mc_rejection_failed        461914.0000 +- 0.0000
+  run                    mc_voids_ignored             472.0000 +- 0.0000

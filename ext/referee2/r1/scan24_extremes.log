@@ -1,0 +1,12 @@
+n=4: 24 equilibria, 16 distinct value vectors; widths (exact rounding): 0.4218 0.2182 0.2766 0.2824; report: 0.4218 0.2182 0.2766 0.2824 -> IDENTICAL
+n=5: 18 equilibria, 12 distinct value vectors; widths (exact rounding): 0.2580 0.1425 0.2381 0.3162 0.2098; report: 0.2580 0.1425 0.2381 0.3162 0.2098 -> IDENTICAL
+n=6: 21 equilibria, 15 distinct value vectors; widths (exact rounding): 0.3634 0.0922 0.1161 0.2078 0.2696 0.1109; report: 0.3634 0.0922 0.1161 0.2078 0.2697 0.1109 -> DIFFERENT
+  scan_n6_J0-4-4-4_even.prof attains an extreme of some seat: engines m1 and m3 agree on all tables; equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 48737/17885154)
+  scan_n6_J0-4-4-4_to0.prof attains an extreme of some seat: engines m1 and m3 agree on all tables; equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 19/12936)
+  scan_n6_J12-0-0-0_first.prof attains an extreme of some seat: engines m1 and m3 agree on all tables; equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 1/1386)
+  scan_n6_J12-0-0-0_to0.prof attains an extreme; it is A, B or B' (m1 in step 2)
+  scan_n6_J3-3-3-3_cyc.prof attains an extreme of some seat: engines m1 and m3 agree on all tables; equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 743/213213)
+  scan_n6_J6-6-0-0_even.prof attains an extreme of some seat: engines m1 and m3 agree on all tables; equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 32003/15762285)
+  scan_n6_J6-6-0-0_last.prof attains an extreme of some seat: engines m1 and m3 agree on all tables; equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 19/12936)
+smallest and largest width over all deals (x 4/60): 0.006 and 0.028 (report: 0.006 to 0.028)
+problems: 1

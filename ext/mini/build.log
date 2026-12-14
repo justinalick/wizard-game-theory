@@ -1,0 +1,174 @@
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In function 'init_ps',
+    inlined from 'namen' at mz.c:307:92,
+    inlined from 'run_pass' at mz.c:329:21:
+mz.c:300:96: warning: array subscript -1 is below array bounds of 'Branch[16]' [-Warray-bounds=]
+  300 | static void init_ps(PS*ps,const Root*rt,int B){ memset(ps,0,sizeof *ps); ps->B=B; ps->trump=BRN[B].trump; ps->bid[0]=ps->bid[1]=ps->bid[2]=-1; ps->led=WIZ_LED_NONE; ps->left=R; ps->U=rt->U0; ps->cw=rt->w/rt->ndeals; }
+      |                                                                                             ~~~^~~
+mz.c: In function 'run_pass':
+mz.c:82:15: note: while referencing 'BRN'
+   82 | static Branch BRN[16]; static int NBR, WIZB=-1;
+      |               ^~~
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In function 'init_ps',
+    inlined from 'namen' at mz.c:307:92,
+    inlined from 'run_pass' at mz.c:329:21:
+mz.c:300:96: warning: array subscript -1 is below array bounds of 'Branch[16]' [-Warray-bounds=]
+  300 | static void init_ps(PS*ps,const Root*rt,int B){ memset(ps,0,sizeof *ps); ps->B=B; ps->trump=BRN[B].trump; ps->bid[0]=ps->bid[1]=ps->bid[2]=-1; ps->led=WIZ_LED_NONE; ps->left=R; ps->U=rt->U0; ps->cw=rt->w/rt->ndeals; }
+      |                                                                                             ~~~^~~
+mz.c: In function 'run_pass':
+mz.c:82:15: note: while referencing 'BRN'
+   82 | static Branch BRN[16]; static int NBR, WIZB=-1;
+      |               ^~~
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^
+In file included from mz.c:38:
+In function 'wiz_trick_winner',
+    inlined from 'get_strat' at mz.c:173:16,
+    inlined from 'play' at mz.c:257:19:
+wizard.h:74:13: warning: 't' may be used uninitialized [-Wmaybe-uninitialized]
+   74 |         int c = t->cards[i];
+      |             ^
+mz.c: In function 'play':
+mz.c:172:23: note: 't' declared here
+  172 |             wiz_trick t; wiz_trick_init(&t); for(int j=0;j<=pos;j++) wiz_trick_play(&t,cs[j]);
+      |                       ^

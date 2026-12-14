@@ -1,0 +1,7 @@
+w11: {"leaftest_trials":100000,"max_relative_difference":6.051e-15,"terms_per_card":1.045,"intervals_per_card":3.894,"result":"OK"}
+w16: {"leaftest_trials":100000,"max_relative_difference":2.006e-14,"terms_per_card":1.057,"intervals_per_card":3.984,"result":"OK"}
+w20: {"leaftest_trials":100000,"max_relative_difference":9.825e-15,"terms_per_card":1.093,"intervals_per_card":4.373,"result":"OK"}
+w24: {"leaftest_trials":100000,"max_relative_difference":4.815e-15,"terms_per_card":1.122,"intervals_per_card":4.522,"result":"OK"}
+w28: {"leaftest_trials":100000,"max_relative_difference":1.571e-15,"terms_per_card":1.143,"intervals_per_card":4.629,"result":"OK"}
+w32: {"leaftest_trials":100000,"max_relative_difference":8.573e-15,"terms_per_card":1.158,"intervals_per_card":4.708,"result":"OK"}
+d24: {"leaftest_trials":100000,"max_relative_difference":4.815e-15,"terms_per_card":1.022,"intervals_per_card":4.172,"result":"OK"}

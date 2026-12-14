@@ -1,0 +1,95 @@
+{
+ "deck": "w20",
+ "first_W_Ttop_bid2": [
+  1.0,
+  0.009825421409999998
+ ],
+ "first_W_T_bid2": [
+  0.9534058624466168,
+  0.020119539070799997
+ ],
+ "first_W_side_or_J_bid1": [
+  0.7989616023773958,
+  0.13964568298600002
+ ],
+ "first_J_Ttop_bid1": [
+  1.0,
+  0.010294117662000004
+ ],
+ "first_J_T_bid1": [
+  0.9128969133811656,
+  0.021525627826
+ ],
+ "first_top_two_trumps_bid2": [
+  0.9999929228723236,
+  0.0050180598424000005
+ ],
+ "first_other_two_trumps_bid2": [
+  0.8577389109119542,
+  0.0110552115312
+ ],
+ "seat1_bid0_with_wizard": [
+  0.0,
+  0.17426900602679996
+ ],
+ "seat2_bid0_with_wizard": [
+  0.0,
+  0.17426900575335
+ ],
+ "seat3_bid0_with_wizard": [
+  1.449813898834197e-09,
+  0.17426899547034802
+ ],
+ "dealer_two_trumps_below_top_meanbid_after_sum0": [
+  2.0,
+  0.0031382868059999995
+ ],
+ "dealer_two_trumps_below_top_meanbid_after_sum1": [
+  1.5325755875713056,
+  0.0058767270126
+ ],
+ "dealer_two_trumps_below_top_meanbid_after_sum2": [
+  1.0,
+  0.0024400593182
+ ],
+ "dealer_two_trumps_below_top_meanbid_after_sum3": [
+  0.06665692647120704,
+  0.0002383757776
+ ],
+ "leader_W_plus_Ttop_bid1_leadW": [
+  null,
+  0.0
+ ],
+ "leader_W_plus_T_bid1_leadW": [
+  0.2893289261856086,
+  0.00093739250152
+ ],
+ "leader_W_plus_A_bid1_leadW": [
+  1.0,
+  0.0018699936085640003
+ ],
+ "leader_W_plus_x_bid1_leadW": [
+  0.5737824526875456,
+  0.089816377250872
+ ],
+ "leader_W_plus_J_bid1_leadW": [
+  0.9705959894016737,
+  0.019882713326980002
+ ],
+ "leader_W_plus_x_bid1_leadW_dealer_bid0": [
+  0.4121621306683684,
+  0.04749328845265201
+ ],
+ "leader_W_plus_x_bid1_leadW_dealer_bid1": [
+  0.7480713388887328,
+  0.03893968151901999
+ ],
+ "seat2_bid0_under_wizard_throws_stronger": [
+  0.9243571640708116,
+  0.04590654767704601
+ ],
+ "seat3_bid0_under_wizard_throws_stronger": [
+  0.9790000636925668,
+  0.041865037797916005
+ ]
+}

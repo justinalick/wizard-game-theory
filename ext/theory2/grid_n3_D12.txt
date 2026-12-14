@@ -1,0 +1,53 @@
+n=3, Wizard turned up, grid denominator D=12: 169 cells (w,j), 10 distinct bidding rules for seats 1 and 2
+
+rule id | seat 1: lowest trump bidding 1 | seat 2 lowest trump after 0 / after 1 | Wizard-holder value | example (w,j)/D | cells | cells with an exact 3/7 tie
+    0 | 9 | 8 / K | 27.307925 = 45140/1653 | (0,0) | 3 | 0
+    1 | 8 | 8 / K | 27.301875 = 45130/1653 | (0,1) | 1 | 0
+    2 | 8 | 7 / K | 27.301875 = 45130/1653 | (0,2) | 65 | 0
+    3 | 7 | 6 / K | 27.295826 = 15040/551 | (0,8) | 17 | 0
+    4 | 8 | 6 / K | 27.301875 = 45130/1653 | (1,8) | 10 | 0
+    5 | 9 | 8 / A | 27.350272 = 15070/551 | (2,0) | 58 | 0
+    6 | 9 | 7 / A | 27.350272 = 15070/551 | (7,6) | 4 | 0
+    7 | 9 | 9 / A | 27.350272 = 15070/551 | (8,0) | 1 | 0
+    8 | T | 9 / A | 27.344223 = 45200/1653 | (9,0) | 9 | 0
+    9 | 8 | 7 / A | 27.356322 = 2380/87 | (12,10) | 1 | 0
+
+rule id by (w = Wizard weight on the named suit, rows) x (j = Jester weight, columns), each 0..12:
+  w= 0:  0  1  2  2  2  2  2  2  3  3  3  3  3
+  w= 1:  0  0  2  2  2  2  2  2  4  3  3  3  3
+  w= 2:  5  5  5  2  2  2  2  2  2  4  3  3  3
+  w= 3:  5  5  5  2  2  2  2  2  2  4  4  3  3
+  w= 4:  5  5  5  5  2  2  2  2  2  2  4  3  3
+  w= 5:  5  5  5  5  5  2  2  2  2  2  2  4  3
+  w= 6:  5  5  5  5  5  5  2  2  2  2  2  4  4
+  w= 7:  5  5  5  5  5  5  6  2  2  2  2  2  4
+  w= 8:  7  5  5  5  5  5  5  2  2  2  2  2  4
+  w= 9:  8  5  5  5  5  5  5  5  2  2  2  2  2
+  w=10:  8  8  5  5  5  5  5  5  6  2  2  2  2
+  w=11:  8  8  8  5  5  5  5  5  5  6  2  2  2
+  w=12:  8  8  8  5  5  5  5  5  5  6  9  2  2
+
+smallest (own suit) - (other suit) value of any suited dealer over all pairs of cells: 0.172414 points = 5/29  (rank 2; own suit's cell (w,j)=(9,0), other suit's cell (0,0))  => condition (S) always holds strictly on this grid
+Jester-holding dealer's value: min 20.000000 max 20.000000 over all cells
+  subset pair J=(0,0,0,12)/12 W=(0,0,12,0)/12: seat values 18.707281 19.513468 24.518236  exact 608155/32509 1903090/97527 2391190/97527  seat-1 thresholds 99T7
+  subset pair J=(0,0,0,12)/12 W=(0,6,6,0)/12: seat values 18.698873 19.500754 24.547818  exact 1823645/97527 633950/32509 798025/32509  seat-1 thresholds 9997
+  subset pair J=(0,0,0,12)/12 W=(4,4,4,0)/12: seat values 18.698873 19.500395 24.548176  exact 1823645/97527 1901815/97527 2394110/97527  seat-1 thresholds 9997
+  subset pair J=(0,0,6,6)/12 W=(0,0,0,12)/12: seat values 18.670419 19.473633 24.564223  exact 1820870/97527 1899205/97527 2395675/97527  seat-1 thresholds 9989
+  subset pair J=(0,0,6,6)/12 W=(0,12,0,0)/12: seat values 18.693900 19.496550 24.538794  exact 607720/32509 1901440/97527 2393195/97527  seat-1 thresholds 9T88
+  subset pair J=(0,0,6,6)/12 W=(6,6,0,0)/12: seat values 18.685492 19.483835 24.568376  exact 1822340/97527 633400/32509 2396080/97527  seat-1 thresholds 9988
+  subset pair J=(0,4,4,4)/12 W=(0,0,0,12)/12: seat values 18.674213 19.472163 24.568017  exact 607080/32509 5697185/292581 2396045/97527  seat-1 thresholds 9889
+  subset pair J=(0,4,4,4)/12 W=(0,0,6,6)/12: seat values 18.664780 19.467259 24.564582  exact 1820320/97527 5695750/292581 42030/1711  seat-1 thresholds 9899
+  subset pair J=(0,4,4,4)/12 W=(6,0,0,6)/12: seat values 18.674213 19.471804 24.568376  exact 607080/32509 5697080/292581 2396080/97527  seat-1 thresholds 9889
+  subset pair J=(0,4,4,4)/12 W=(12,0,0,0)/12: seat values 18.692055 19.489065 24.542588  exact 607660/32509 633570/32509 797855/32509  seat-1 thresholds T888
+  subset pair J=(3,3,3,3)/12 W=(0,0,0,12)/12: seat values 18.675187 19.467686 24.571811  exact 1821335/97527 632875/32509 27545/1121  seat-1 thresholds 8889
+  subset pair J=(3,3,3,3)/12 W=(0,0,6,6)/12: seat values 18.668574 19.465789 24.568376  exact 1820690/97527 1898440/97527 2396080/97527  seat-1 thresholds 8899
+  subset pair J=(3,3,3,3)/12 W=(0,4,4,4)/12: seat values 18.661960 19.463892 24.564941  exact 1820045/97527 1898255/97527 2395745/97527  seat-1 thresholds 8999
+  subset pair J=(3,3,3,3)/12 W=(3,3,3,3)/12: seat values 18.655501 19.446051 24.572785  exact 1819415/97527 1896515/97527 2396510/97527  seat-1 thresholds 8888
+
+profiles on the grid (j,w), D=12: 207025;  exact equilibria: 20769 (972 up to renaming suits);  of these with an exact 3/7 tie at some information set: 0
+in every one of these equilibria each suited dealer strictly prefers his own suit, by at least 0.172414 points
+subset pairs with even mixing (15 x 15 = 225, 26 up to renaming suits): exact equilibria 113 (14 up to renaming suits)
+distinct seat-value vectors among the grid equilibria: 163
+seat 1, Wizard turned up: min 18.655501 = 1819415/97527 at J=(3,3,3,3) W=(3,3,3,3);  max 18.707281 = 608155/32509 at J=(0,0,0,12) W=(0,0,12,0);  width 0.051781, over all deals (x 4/60) 0.003452
+seat 2, Wizard turned up: min 19.446051 = 1896515/97527 at J=(3,3,3,3) W=(3,3,3,3);  max 19.513468 = 1903090/97527 at J=(0,0,0,12) W=(0,0,12,0);  width 0.067417, over all deals (x 4/60) 0.004494
+seat 3, Wizard turned up: min 24.518236 = 2391190/97527 at J=(0,0,0,12) W=(0,0,12,0);  max 24.578424 = 799020/32509 at J=(1,1,1,9) W=(0,0,0,12);  width 0.060188, over all deals (x 4/60) 0.004013

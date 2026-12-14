@@ -1,19 +1,20 @@
 # The game theory of Wizard: an exact opening-round solution, small-game equilibria and computational play
 
-Dec 13, 2026 · @Justin Alick
+Dec 14, 2026 · @Justin Alick
 
-**Abstract.** Wizard is a trick-taking card game for three to six players in which each player bids the exact number of tricks he will take. We ask what optimal play is and how much of it can be computed. Three results are exact. First, the score-maximizing bid for a given trick distribution satisfies an explicit marginal condition; in its simplest case a single doubtful trick should be bid when it is more than 3/7 likely. Second, optimal play is not unique with three or more players: we exhibit a position in which an indifferent player decides which opponent makes his bid. Third, round 1 is solved for every table size, including what later bidders infer from earlier bids and which suit the dealer should name; the solution is unique except after a Wizard turn-up, where it depends on how an indifferent dealer breaks ties. Two results are computational. On decks of 11 to 20 cards we compute three-player near-equilibria at hand size two whose total exact best-response gain is at most 0.0005 points per round on 11 and 16 cards and 0.006 on 20; runs from different starting points reach profiles with different seat values. Open-hand search is exploitable there: on the 16-card deck a best-responding seat gains 1.5 to 4.0 points per round against it, mostly because the search ignores what the bids reveal. In the full 60-card game with four players, a search player that samples deals in proportion to the likelihood of the bids outscores a calibrated heuristic by 2.4 to 5.3 points per round with 10 to 40 sampled deals per decision, a margin specific to that opponent, whose play the search also uses as its model. Bidding for the win in the final round alone raises a player's share of games won from 24.6% to 27.5%. The full game remains unsolved. We state what is proved, what is certified and what is only measured.
+**Abstract.** Wizard is a trick-taking card game for three to six players in which each player bids the exact number of tricks he will take. We ask what optimal play is and how much of it can be computed. Some results are exact. The score-maximizing bid for a given trick distribution satisfies an explicit marginal condition; its simplest case, that a single doubtful trick should be bid when it is more than 3/7 likely, has long been known to players. Round 1 is solved for every table size, including what later bidders infer from earlier bids and which suit the dealer should name. Its outcome is unique except after a Wizard turn-up, where the equilibria form a continuum with different seat values. Optimal play is not unique in rounds with card play either, as is known for games with three or more players: we give a position in which an indifferent player decides which opponent makes his bid, and exact Nash equilibria with different seat values on decks of 7 to 11 cards. Other results are computed and certified by an exact best response. For three players at hand size two we find profiles whose total best-response gain is at most 0.0061 points per round on eight decks of 11 to 36 cards, and 0.003 on the real 60-card deck for the 56 of 60 turn-ups that are not a Wizard; runs from different starting points reach profiles with different seat values. Open-hand search is exploitable there: on the 16-card deck a best-responding seat gains 1.5 to 4.0 points per round against it, mostly because the search ignores what the bids reveal. A nine-card game has such profiles in every round, hand size three included, and for the objective of winning the match, where a player who plays for points loses win probability, 3 to 12 points with the strategies computed, and bids that are not meant to be made occur in equilibrium. The rest is measured. In the full game with four players, a search player that samples deals in proportion to the likelihood of the bids outscores a calibrated heuristic by 2.4 to 7.2 points per round with 10 to 160 sampled deals per decision, a margin specific to that opponent, whose play the search also uses as its model. Bidding for the win in the final round alone raises a player's share of games won from 24.6% to 27.5%. The full game remains unsolved. We state what is proved, what is certified and what is only measured.
 
 ## 1. Introduction
 
 Wizard rewards predicting your own trick count, not taking tricks. In each round a player bids a number, scores 20 points plus 10 per trick if he takes exactly that many, and loses 10 points per trick of error otherwise. Hands are hidden, there are three to six players, and the hand size grows from one card in the first round to the whole deck in the last. This paper asks what optimal play is in such a game, and how much of it can be computed.
 
-The answer has four parts.
+The answer has five parts.
 
-1. **Optimal play is not one thing.** With three or more players equilibria exist but need not agree. We exhibit a position in which an indifferent player decides which opponent makes his bid (Section 4.5). In small games, solver runs from different starting points reach near-equilibria whose seat values differ by far more than their certified error (Section 6.3). That is evidence of the same thing for rounds with card play, not a proof. For round 1 it is exact: at a table of three there are several equilibria with different seat values (Section 5.3). The useful questions are which strategies are equilibria and how far other strategies are from one.
-2. **Round 1 is solved exactly.** For three to six players we give an equilibrium in full: what every seat bids with every card after every sequence of earlier bids that can occur, and which suit the dealer names when a Wizard is turned up. With a suited card or a Jester turned up, 56 deals in 60, the equilibrium outcome is unique. After a Wizard turn-up it depends on how an indifferent dealer breaks ties; we report the even-handed convention, and an alternative checked for three players moves the seat values by less than 0.004 points (Section 5). The first bidder's rule is one inequality. Later seats read the bids, which raises the chance that the whole table makes its bid from 42–49% to 52–56%.
-3. **Small versions of Wizard are solved numerically.** On decks of 11 to 20 cards, with three players and two-card hands, we compute profiles whose total exact best-response gain is at most 0.0005 points per round on 11 and 16 cards and 0.006 on 20, and we measure exactly how exploitable simpler strategies are. Open-hand search, the standard method for trick-taking games, can be exploited for 1.5 to 4.0 points per round by a single seat on the 16-card deck, 7.3 summed over the three seats, and two thirds of that is failure to read the bids (Section 6).
-4. **The full game is measured, not solved.** With four players, a search player that reads the bids outscores a calibrated heuristic by 2.4 to 5.3 points per round as its sample grows from 10 to 40 deals per decision. Each doubling added 1.1 to 1.7 points; the increments fall in the point estimates but not beyond their intervals, and the last doubling still added about a point. Bidding for the win in the last round alone raises a player's share of games won from 24.6% to 27.5% (Sections 7 and 8).
+1. **Optimal play is not one thing.** With three or more players equilibria exist but need not agree, as is known for such games in general (Section 3). In Wizard we exhibit a position in which an indifferent player decides which opponent makes his bid (Section 4.5). Round 1 after a Wizard turn-up has a continuum of equilibria with different seat values at every table size (Section 5.3). And rounds with card play on decks of 7 to 11 cards have exact Nash equilibria with different seat values (Section 6.6). The useful questions are which strategies are equilibria and how far other strategies are from one.
+2. **Round 1 is solved exactly.** For three to six players we give an equilibrium in full: what every seat bids with every card after every sequence of earlier bids that can occur, and which suit the dealer names when a Wizard is turned up. With a suited card or a Jester turned up, 56 deals in 60, the equilibrium outcome is unique. After a Wizard turn-up it depends on how an indifferent dealer breaks ties; we report the even-handed convention, and the other conventions examined move the seat values by at most 0.03 points over all deals (Section 5). The first bidder's rule is one inequality. Later seats read the bids, which raises the chance that the whole table makes its bid from 42–49% to 52–56%.
+3. **Rounds with card play have certified near-equilibria on small decks, and on the real deck for most of round 2.** For three players with two-card hands we compute profiles whose total exact best-response gain is at most 0.0061 points per round on eight decks of 11 to 36 cards. On the real 60-card deck the same holds, at 0.003, for the 56 of 60 turn-ups that are not a Wizard, which gives the first bidder's equilibrium bids in round 2 at a table of three (Section 9.7). We measure exactly how exploitable simpler strategies are: open-hand search, the standard method for trick-taking games, can be exploited for 1.5 to 4.0 points per round by a single seat on the 16-card deck, 7.3 summed over the three seats, and two thirds of that is failure to read the bids (Section 6).
+4. **The full game is measured, not solved.** With four players, a search player that reads the bids outscores a calibrated heuristic by 2.4 to 7.2 points per round as its sample grows from 10 to 160 deals per decision. Each doubling added 1.6 to 1.7 points up to 20 deals and about 1 point beyond 40, so returns had bent but not vanished. The heuristic can therefore be exploited by at least 7 points per round, and no upper bound is known for any full-game player (Section 7).
+5. **Playing for the win changes the end of the game.** In the full game, bidding for the win in the last round alone raises a player's share of games won from 24.6% to 27.5%. In two miniature games computed to a certified near-equilibrium of the match itself, early rounds are played almost as for points, a third or more of last-round bids differ, and bids that are not meant to be made occur in equilibrium (Section 8).
 
 Two general results underlie these. The optimal bid for a known trick distribution is fixed by an explicit marginal condition (Proposition 1). And the value of a hand is convex in its trick distribution (Proposition 2), which is why information and position are worth points: the dealer's seat is worth 2.7 to 5.3 points more than the first bidder's in round 1, and 2.6 points per round over a whole four-player game of heuristic self-play.
 
@@ -61,19 +62,19 @@ Round 1 has no play decisions and can be solved exactly. From round 2 on, the tr
 
 ## 3. Related work
 
-We found no earlier work that computes an equilibrium, a best response or an exploitability number for Wizard, or for any exact-bid game with hidden hands and three or more players. Two earlier computations treat two-player relatives of its ancestor Oh Hell. Littman et al. (2006) compute subgame-perfect equilibria of an open-handed two-player Oh Hell with four and five cards a hand, and report more than one equilibrium in 30% and 52% of random deals. Waitman (2025) computes optimal strategies for a two-player zero-sum variant of Contract Whist, the British name of Oh Hell, by linear programming; we read its abstract only. The search covered the academic indexes, theses, code repositories and player forums; it could not query DBLP or Google Scholar, and its first pass missed both of those, so the claim is "none found", not "none exists".
+We found no earlier work that computes an equilibrium, a best response or an exploitability number for Wizard, or for any exact-bid game with hidden hands and three or more players. Two earlier computations treat two-player relatives of its ancestor Oh Hell. Littman et al. (2006) compute subgame-perfect equilibria of an open-handed two-player Oh Hell with four and five cards a hand, and report more than one equilibrium in 30% and 52% of random deals. Waitman (2025) computes optimal strategies for a two-player zero-sum variant of Contract Whist, the British name of Oh Hell, by linear programming; we read its abstract only. The nearest work with more players is a learning paper: Lalwani et al. (2026) train four neural fictitious self-play agents for one 13-card round of Judgement, an Indian name of Oh Hell, and describe the result as approaching an equilibrium, but report bid accuracy and no best-response gain. The searches covered the academic indexes including DBLP, theses in six languages, code repositories and player forums. They did not include Google Scholar, and the first pass missed several of the items cited here, so the claim is "none found", not "none exists".
 
-**Wizard and its relatives.** Ken Fisher of Toronto devised Wizard in the mid-1980s by adding eight cards to Oh Hell, and first published it in 1986 ([publisher history](https://www.usgamesinc.com/The-Development-of-Wizard-Card-Game.html)). The academic treatments are learning papers. Backhus et al. (2013, 2014) trained a reinforcement learner and report 25.7% and then 26.7% of games won at a table of four, which is chance level; in the 2014 report the opponents are three copies of a rule-based player. Schumacher and Pleines (2022) trained deep Q-networks in self-play. They report that bid and result agree in 66% to 87% of rounds depending on the round, and that one trained agent wins 80% of games against three rule-based agents. Their environment treats a turned-up Wizard or Jester as no trump, so the dealer's choice studied in Section 5 does not arise. They also observe that the points objective is not strictly competitive. An unpublished course project (Waters et al., 2019) chooses the bid that maximizes expected score under a predicted trick distribution, and Cohensius et al. (2020) do the same for Spades. Proposition 1 writes that rule out as a marginal condition; the idea is theirs. Solinas et al. (2023) use Oh Hell as a test bed for sampling histories, not as a game to solve.
+**Wizard and its relatives.** Ken Fisher of Toronto devised Wizard in the mid-1980s by adding eight cards to Oh Hell, and first published it in 1986 ([publisher history](https://www.usgamesinc.com/The-Development-of-Wizard-Card-Game.html)). The academic treatments are learning papers. Backhus et al. (2013, 2014) trained a reinforcement learner and report 25.7% and then 26.7% of games won at a table of four, which is chance level; in the 2014 report the opponents are three copies of a rule-based player. Schumacher and Pleines (2022) trained deep Q-networks in self-play. They report that bid and result agree in 66% to 87% of rounds depending on the round, and that one trained agent wins 80% of games against three rule-based agents. Their environment treats a turned-up Wizard or Jester as no trump, so the dealer's choice studied in Section 5 does not arise. They also observe that the points objective is not strictly competitive. Choosing the bid with the highest expected score under an estimated distribution is an old idea. Ginsberg's Bridge program (2001) picks the bid with the best total result over deals sampled to fit the auction; an unpublished course project (Waters et al., 2019) does the same for Wizard with a learned trick distribution, and Cohensius et al. (2020) for Spades. Proposition 1 writes the rule out as a marginal condition for the Wizard score. Solinas et al. (2023) use three-player Oh Hell on very small decks as a test bed for sampling histories, not as a game to solve. Search and learning players for Oh Hell under other names appear in student theses (Snelleman, 2020, for the Dutch game; Arnaus Comellas, 2023, for the Spanish one); they report results against rule-based and random players only.
 
-**Earlier analysis of the first deal.** Neustifter (2016), in a diploma thesis, tabulates the chance that selected cards win the first trick, by seat, for three players and a fixed trump suit, and gives no bidding rule. Her values for suited cards in the first two seats equal ours to the printed digit. Her third-seat values for a side-suit card are lower than ours, by exactly the deals in which the second player holds a plain card of another suit. The 3/7 break-even and card thresholds for the first bidder appear in a 2023 reply on the publisher's [community forum](https://www.wizardcards.com/viewthread.php?tid=3880), reproduced on [Wikipedia](<https://en.wikipedia.org/wiki/Wizard_(card_game)>). That analysis covers seat 1 only, ignores what bids reveal and the dealer's trump choice, and its five-player threshold does not follow from its own formula. Section 5 gives an equilibrium in full: every seat, every bid history that can occur, the trump choice, in exact arithmetic.
+**Earlier analysis of the first deal.** The break-even is not new. Since March 2012 the English [Wikipedia article](<https://en.wikipedia.org/wiki/Wizard_(card_game)>) on Wizard has carried a section, without a source, which observes that a bid of one beats a bid of zero when the trick is won more than 42.86% of the time, and lists the cards on which the first bidder should bid one at tables of three to six; a 2023 reply on the publisher's [community forum](https://www.wizardcards.com/viewthread.php?tid=3880) repeats it. That analysis covers the player on lead only, as it says itself, ignores what bids reveal and the dealer's trump choice, and its five-player threshold does not follow from its own formula. Neustifter (2016), in a diploma thesis, tabulates the chance that selected cards win the first trick, by seat, for three players and a fixed trump suit, and gives no bidding rule. Her values for suited cards in the first two seats equal ours to the printed digit. Her third-seat values for a side-suit card are lower than ours, by exactly the deals in which the second player holds a plain card of another suit. Ledoux (2024) estimates the same chances by simulation for every seat at tables of three to six, without conditioning on earlier bids; he tabulates the expected score of a bid of one but not of a bid of zero, and his suggested bids are not the score-maximizing ones. Section 5 gives an equilibrium in full: every seat, every bid history that can occur, the trump choice, in exact arithmetic.
 
 **Search under hidden information.** Strong programs for Bridge and Skat sample deals consistent with what is known and solve each as an open-hand game (Ginsberg, 2001; Buro et al., 2009). Frank and Basin (1998) showed why that is not optimal in principle, and Long et al. (2010) why it works in practice. Information-set tree search (Cowling et al., 2012) and max^n (Luckhardt and Irani, 1986; Sturtevant and Korf, 2000) extend search to hidden information and to several self-interested players. Section 6 measures how exploitable sampled open-hand search is in a Wizard small enough to check.
 
-**Equilibrium computation.** Counterfactual regret minimization converges to equilibrium in two-player zero-sum games (Zinkevich et al., 2007; Lanctot et al., 2009; Tammelin, 2014). With three or more players the guarantee is lost (Risk and Szafron, 2010; Gibson, 2014), although the method underlies superhuman six-player poker (Brown and Sandholm, 2019). We therefore certify every computed profile by its exact best-response gain. Open-hand trick-taking is PSPACE-complete in general (Bonnet et al., 2013), with tractable single-suit cases (Kahn et al., 1987; Wästlund, 2005).
+**Equilibrium computation.** Counterfactual regret minimization converges to equilibrium in two-player zero-sum games (Zinkevich et al., 2007; Lanctot et al., 2009; Tammelin, 2014). With three or more players the guarantee is lost (Risk and Szafron, 2010; Gibson, 2014), although the method underlies superhuman six-player poker (Brown and Sandholm, 2019). Exact equilibria of games with three players are known only for very small games: Szafron et al. (2013) derive a family of equilibria of three-player Kuhn poker by hand and leave open whether there are others. We therefore certify every computed profile by its exact best-response gain. Open-hand trick-taking is PSPACE-complete in general (Bonnet et al., 2013), with tractable single-suit cases (Kahn et al., 1987; Wästlund, 2005).
 
 **Foundations.** Equilibria exist in finite games (Nash, 1951), in behavior strategies under perfect recall (Kuhn, 1953). The Wizard score is a scoring function for a point forecast of one's own trick count in the sense of Gneiting (2011). Convexity of the value of a decision problem in beliefs, and hence the value of information, goes back to Blackwell (1953).
 
-**Contests and kingmakers.** In models of contests with a choice of risk, a leader plays safe and a trailer gambles (Cabral, 2003; Anderson and Cabral, 2007), and rank-order prizes can push every contestant toward too much risk (Hvide, 2002). When fewer than half of the contestants win, more variance pays (Gaba et al., 2004), which fits a Wizard match. Nijssen (2013) names the kingmaker problem of multi-player games. The tournament regulations of Wizard Cards International and of AMIGO answer it by decree: players must bid honestly and keep playing for their own result ([Wizard Cards International](https://www.wizardcards.com/viewthread.php?tid=191); [AMIGO](https://blog.amigo-spiele.de/wp-content/uploads/2026/04/Turnierrichtlinien_Wizard_2026.pdf)).
+**Contests and kingmakers.** In models of contests with a choice of risk, a leader plays safe and a trailer gambles (Cabral, 2003; Anderson and Cabral, 2007), and rank-order prizes can push every contestant toward too much risk (Hvide, 2002). When fewer than half of the contestants win, more variance pays (Gaba et al., 2004), which fits a Wizard match. That a game with three or more players can have equilibria with different values, selected by a player who is indifferent, is well known. Luckhardt and Irani (1986) note that a game tree may have more than one equilibrium point; Sturtevant (2003) gives a tree with two backed-up values that differ only in how a tie is broken, and a Hearts position in which a player who takes no points either way decides whether an opponent takes thirteen; in the family of Szafron et al. (2013) one player can move value between the other two at no cost to himself. Proposition 5 is an instance in Wizard. Nijssen (2013) names the kingmaker problem of multi-player games. The tournament regulations of Wizard Cards International and of AMIGO answer it by decree: players must bid honestly and keep playing for their own result ([Wizard Cards International](https://www.wizardcards.com/viewthread.php?tid=191); [AMIGO](https://blog.amigo-spiele.de/wp-content/uploads/2026/04/Turnierrichtlinien_Wizard_2026.pdf)). Players' own advice goes the other way: a strategy thread on the publisher's forum recommends, once one's bid is lost, giving up further points when that makes a rival miss ([Strategies](https://www.wizardcards.com/viewthread.php?tid=507), 2005).
 
 ## 4. Theory
 
@@ -97,12 +98,12 @@ Raising the bid from b to b + 1 pays exactly when Δ(b) > 0. EV(b) need not be s
 
 Four consequences follow.
 
-1. **The 3/7 rule and its extension.** With k certain tricks and one doubtful card that wins with probability q, count the doubtful card exactly when q > (3 + k) / (7 + 2k). The threshold is 3/7 = 42.9% for k = 0, then 44.4%, 45.5%, 46.2%, and tends to 1/2. It is always below one half.
+1. **The 3/7 rule and its extension.** With k certain tricks and one doubtful card that wins with probability q, count the doubtful card exactly when q > (3 + k) / (7 + 2k). The threshold is 3/7 = 42.9% for k = 0, then 44.4%, 45.5%, 46.2%, and tends to 1/2. It is always below one half. The case k = 0 is the break-even printed on Wikipedia since 2012 (Section 3).
 2. **Ties go up, below the median.** If the next count is at least as likely (p\_{b+1} ≥ p\_b) and at most half of the distribution lies at or below b (F(b) ≤ 1/2), then Δ(b) ≥ 10 p\_b + 10(1 − 2F(b)) ≥ 0 and the higher bid is at least as good. At the median or above it this can fail: for p = (0.2, 0.2, 0.3, 0.3) the counts 2 and 3 are equally likely and the better bid is 2.
 3. **Hit rates trade against bid size.** If misses are by one trick, EV(b) = (30 + 10b) h\_b − 10, where h\_b is the probability of making bid b. A bid of b + 1 beats b when h\_{b+1} / h\_b > (3 + b) / (4 + b): 0.75 from 0 to 1, 0.80 from 1 to 2, 0.83 from 2 to 3. The break-even hit rate of a bid is 1 / (3 + b).
 4. **Neither mode, median nor mean.** A flat bonus for an exact hit would be maximized by the mode, and the distance penalty alone by the median (Gneiting, 2011). The Wizard rule combines the two with a bonus that grows with the bid. In 2,400 simulated hands the expected-score bid was never below the median or the mode, and exactly one above when they differed (Section 7.3).
 
-The distribution of X depends on the bid, because a player steers toward his target. Since playing for b + 1 is at least as good for that target as any other line, Δ(b) computed under the b-targeted distribution understates the gain from raising, holding the opponents' behavior fixed.
+The distribution of X depends on the bid, because a player steers toward his target. Since playing for b + 1 is at least as good for that target as any other line, Δ(b) computed under the b-targeted distribution understates the gain from raising, holding the opponents' behavior fixed. The same algebra gives the rule for a single doubtful card that its holder can influence: if it wins with probability q when he plays to win it and d when he plays to lose it, a bid of one beats a bid of zero exactly when q > (3/4)(1 − d). The 3/7 rule is the case d = q, where he has no control, as in round 1.
 
 ### 4.2 The value of a hand is convex
 
@@ -152,9 +153,9 @@ No player can gain by a misleading bid in round 1, since no other player's bid a
 
 C scores the same either way, so both leads, and every mixture of them, are equilibrium play. An exhaustive search of the position confirms the table. ∎
 
-Equilibria exist (Nash, 1951), but with three or more players they need not share a value and their strategies are not interchangeable. "Optimal play" therefore means one of two things: a best response to how the table actually plays, or an equilibrium selected by a stated convention. This paper reports equilibria and measures how far other strategies are from one.
+Equilibria exist (Nash, 1951), but with three or more players they need not share a value and their strategies are not interchangeable (Sturtevant, 2003; Szafron et al., 2013). "Optimal play" therefore means one of two things: a best response to how the table actually plays, or an equilibrium selected by a stated convention. This paper reports equilibria and measures how far other strategies are from one.
 
-The example is a position, not a whole round. Two further results bear on whole rounds. Round 1 with three players has several equilibria with different seat values, verified in exact arithmetic (Section 5.3). For rounds with card play the evidence is numerical (Section 6.3).
+The example is a position, not a whole round. Two further results bear on whole rounds. Round 1 after a Wizard turn-up has a continuum of equilibria with different seat values at every table size (Section 5.3). And three-player rounds with card play on small decks have exact Nash equilibria with different seat values (Section 6.6).
 
 ### 4.6 The match objective turns the last round into a threshold problem
 
@@ -166,7 +167,7 @@ A trailing player faces a *minimum bid* and expected score is irrelevant to him.
 
 ## 5. Exact solution of round 1
 
-Round 1 has a perfect Bayesian equilibrium for every table size from three to six in which every bid is a pure function of what the bidder knows, computed here in exact rational arithmetic. With a suited card or a Jester turned up, which covers 56 of every 60 deals, its outcome is the only equilibrium outcome. With a Wizard turned up there can be others, which differ in how an indifferent dealer chooses among suits; Section 5.3 exhibits them for three players.
+Round 1 has a perfect Bayesian equilibrium for every table size from three to six in which every bid is a pure function of what the bidder knows, computed here in exact rational arithmetic. With a suited card or a Jester turned up, which covers 56 of every 60 deals, its outcome is the only equilibrium outcome. With a Wizard turned up there can be others, which differ in how an indifferent dealer chooses among suits; Section 5.3 shows that they form a continuum at every table size.
 
 **Method.** Bids follow from forward recursion on exact posteriors (Proposition 4). Each posterior is a ratio of two integer counts of card assignments consistent with the earlier bids. When a Wizard is turned up, the dealer's trump rule and the other players' beliefs must agree with each other. We enumerated all 8,192 pure rules of the form "name my own suit when my card has one of these ranks" and found exactly one fixed point for each n, under the convention that the dealer randomizes evenly among suits he is indifferent between. No information set has an exact tie at 3/7.
 
@@ -229,7 +230,15 @@ The gap between the two rules is the value of bidding last. Take four players an
 
 **Other equilibria after a Wizard turn-up.** A dealer holding a Jester cannot win the trick and scores 20 whatever he names. The table assumes that he, like a dealer holding a Wizard, picks a suit at random. Suppose instead that with three players a Jester-holding dealer always names spades and a Wizard-holding dealer names one of the other three suits at random. Every bid is still a best response at its posterior and no dealer can gain by naming a different suit, so this is also an equilibrium, verified in exact arithmetic. Seat 1 now bids on the 7 or higher when spades are named and on the 9 or higher otherwise, instead of the 8 in every suit. The seat values after a Wizard turn-up become 18.70, 19.50 and 24.55 instead of 18.66, 19.45 and 24.57, and over all deals they move by 0.003, 0.004 and −0.002 points.
 
-The Wizard turn-up results in this section are therefore the equilibrium selected by the symmetric convention, and at a table of three it is one of at least three (Appendix A). Larger tables were not examined for others. The differences are small, but they show that even the simplest round of Wizard has no unique value.
+The same construction works at every table size. With four, five and six players three equilibria each were verified by brute force over the deals, by two programs written separately: the symmetric one of the table, the one just described, and a third in which a dealer holding a low card of another suit also names spades (Appendix A). The values differ more than at a table of three: by up to 0.32 points for the first seat after a Wizard turn-up, which is 0.02 points over all deals. These tables have a second source of freedom. A dealer whose own card is too low to name is exactly indifferent among the three other suits: with any of them as trump he bids zero, and his chance of winning the trick does not depend on which one it is.
+
+**Proposition 7 (a continuum of equilibria).** Take two equilibria of round 1 after a Wizard turn-up in which the seats before the dealer bid alike, no bid is an exact tie, and every suit is named by at least n of the dealer's possible cards. Then every mixture of the two dealer rules is an equilibrium with the same bids, and each seat's expected score is linear in the mixing weight. A dealer holding a Jester scores 20 whatever he names, so every such equilibrium lies in a continuum of equilibria that differ in how he chooses.
+
+*Proof sketch.* Given the bids of the earlier seats, the number of deals consistent with what a bidder knows and the number of those he wins are linear in the dealer's naming probabilities. A strict inequality that holds at both ends of a segment holds along it, so by induction on the seat the bids do not change. The dealer's expected score from naming a suit depends only on how the others bid after it, so every suit used by either rule stays optimal. Appendix A has the details. ∎
+
+So the seat values after a Wizard turn-up fill intervals. For three players one family was mapped: every suited dealer names his own suit, and Jester and Wizard holders choose among suits with fixed probabilities. With probabilities in twelfths, 20,769 of the 207,025 such rules are equilibria. Across the family seat 1's expected score after a Wizard turn-up ranges from 18.656 to 18.707 and seat 2's from 19.446 to 19.513 on grids as fine as sixtieths, and the dealer's from 24.518 to 24.585, where the upper end is exact. The widths are 0.05 to 0.07 points, or 0.003 to 0.004 over all deals. On the grids searched, no rule gives the two seats before the dealer less than the symmetric convention used in this paper. The ranges describe this family, not every equilibrium. A mixture of two equilibria with different bids is in general not an equilibrium: halfway between the symmetric convention and the one described above is not one at any table size.
+
+The Wizard turn-up results in this section are therefore the equilibrium selected by the symmetric convention, one point of a continuum. The differences are small, but they show that even the simplest round of Wizard has no unique value.
 
 ### 5.4 Seat values and the value of listening
 
@@ -250,7 +259,7 @@ Some rule sets forbid the dealer from making the bids sum to the number of trick
 
 ## 6. Small-game equilibria
 
-Three-player Wizard on reduced decks can be solved numerically at hand size two. The profiles reported here have a total exact best-response gain of 0.0004 to 0.0005 points per round on 11 and 16 cards and 0.006 on 20. They show what near-equilibrium play looks like once cards must be chosen, and how far simpler strategies are from it.
+Three-player Wizard on reduced decks has near-equilibria that can be certified at hand size two. The profiles reported here have a total exact best-response gain of 0.0004 to 0.0005 points per round on 11 and 16 cards and 0.006 on 20, which Section 6.7 lowers to 0.0009. They show what near-equilibrium play looks like once cards must be chosen, and how far simpler strategies are from it. Sections 6.6 to 6.8 add exact equilibria on smaller decks, larger decks including the real one, and hand size three.
 
 ### 6.1 Games, method and certificate
 
@@ -262,9 +271,9 @@ The quality measure is NashConv: the sum over the three seats of what each could
 | W16 | 3 suits × 4 ranks, 2 Wizards, 2 Jesters | 7,207,200 | 4.90 million | 0 (exact) | 0.00048 |
 | W20 | 4 suits × 4 ranks, 2 Wizards, 2 Jesters | 48,837,600 | 19.5 million | not run | 0.0059 |
 
-The solver is linear counterfactual regret minimization on the public tree, with reach probabilities held as vectors over private hands. Regret minimization has no convergence guarantee with three players, so nothing is claimed from the algorithm. Each profile is certified afterward by an exact best-response computation over the full tree. Hand size three was not attempted.
+The solver is linear counterfactual regret minimization on the public tree, with reach probabilities held as vectors over private hands. Regret minimization has no convergence guarantee with three players, so nothing is claimed from the algorithm. Each profile is certified afterward by an exact best-response computation over the full tree. Hand size three is taken up in Section 6.8.
 
-Four checks passed. A two-player zero-sum version of W11 converges to NashConv below 0.0001. At hand size one the solver reproduces the posterior rule of Section 5 at every reachable information set, 410 in W11 and 657 in W16. A separate brute-force evaluator over all 7,207,200 deals of W16 reproduces values and best-response values to eight decimals; the W20 profile has no such independent check. The open-hand search baseline was re-derived from its definition in a second language and matched at every information set sampled.
+Four checks passed. A two-player zero-sum version of W11 converges to NashConv below 0.0001. At hand size one the solver reproduces the posterior rule of Section 5 at every reachable information set, 410 in W11 and 657 in W16. A separate brute-force evaluator over all 7,207,200 deals of W16 reproduces values and best-response values to eight decimals; the W20 profile has no such independent check, and Section 6.7 replaces it with one that has. The open-hand search baseline was re-derived from its definition in a second language and matched at every information set sampled.
 
 ### 6.2 Equilibrium play at hand size two
 
@@ -288,7 +297,7 @@ The bids sum to the two tricks in 65.8% of deals, to less in 15.9% and to more i
 
 Runs from different starting points and with different regret-minimization variants converge to different profiles, each certified separately. The total best-response gain is 0.0007 to 0.0027 points per round for the three alternative W16 profiles and 0.0013 to 0.0089 for the seven alternative W11 profiles. Seat values differ across profiles by up to 0.23 points in W16 and 0.26 in W11, about 85 and 45 times the larger certificate error of the two profiles compared. Bidding is nearly identical across profiles; card play is not. Fixing the convention at kingmaker decisions, where the card cannot change the mover's own trick count, moves the seat values by about 0.1 point.
 
-This is what Proposition 5 would look like at the scale of a whole round. It is numerical evidence, not a proof: an approximate equilibrium need not lie near an exact one, so two approximate equilibria with different values do not establish two exact ones.
+This is what Proposition 5 would look like at the scale of a whole round. It is numerical evidence, not a proof: an approximate equilibrium need not lie near an exact one, so two approximate equilibria with different values do not establish two exact ones. Section 6.6 finds exact ones on smaller decks.
 
 ### 6.4 How exploitable simpler strategies are
 
@@ -308,9 +317,73 @@ Open-hand search is the method behind strong Bridge and Skat programs, here run 
 
 A best responder who is forbidden to condition on the other players' bids loses 0.21, 1.64 and 4.03 points in seats 1, 2 and 3 of W16. About 62% of the dealer's 6.2-point edge over the first bidder is information carried by the bids. Weighting the search's deals by the bids removes 66% of its exploitability on W16 and 74% on W11. The lesson for the full game is direct: a player who treats the bids only as targets, and not as evidence about the hands, gives up most of what separates search from equilibrium.
 
+### 6.6 Exact equilibria with card play
+
+Section 6.3 compared approximate equilibria. At hand size two exact ones can be found by another route. Fix the turned-up card. Start from a random pure strategy for each seat and let the seats take turns switching to an exact best response, keeping the current action wherever a seat is indifferent. If the process stops, the profile is a pure Nash equilibrium of the round after that turn-up. The turned-up card is public before anyone acts, so an equilibrium of the whole round is one equilibrium per turn-up.
+
+This produced 48 equilibria: two after every turn-up of a 7-card deck (2 suits of 2 ranks, 2 Wizards, 1 Jester) and of an 8-card deck (3 suits of 2 ranks, 1 Wizard, 1 Jester), and two after each of the nine suited turn-ups of W11. After the Jester and the Wizard turn-up of W11 the process never stopped. A referee confirmed all 48 in exact arithmetic with three programs of its own, and every seat value matched.
+
+They are Nash equilibria and no more than that. As found, each one has the dealer play a strictly dominated card at some information sets that are reached only when another player deviates: he threatens to throw away a trick he needs. For 15 of the 48 the play on the path cannot be supported without such a card, and every whole-round profile assembled for the two smallest decks contains one of those 15. Correcting the dominated cards leaves 25 equilibria with unchanged values. Among them are seven pairs with different values after the same turn-up:
+
+| Deck | Turned-up card | First equilibrium, seats 1 / 2 / 3 | Second equilibrium |
+| --- | --- | --- | --- |
+| 7 cards | Jester | 26.222 / 26.333 / 26.667 | 26.667 / 26.667 / 26.667 |
+| 8 cards | Jester | 19.222 / 21.444 / 23.921 | 18.365 / 21.048 / 23.460 |
+| W11 | middle card of a suit | 18.123 / 20.879 / 23.774 | 18.270 / 21.002 / 23.781 |
+
+The other four W11 pairs are in Appendix B. So in rounds with card play on these decks the value is not unique. That is exact, not an artifact of approximation, and it does not rest on that one kind of threat. Two equilibria after one turn-up give two equilibria of the whole round, because Nash's theorem supplies an equilibrium after every other turn-up. The same holds with the dealer barred from strictly dominated first-trick cards: an equilibrium of the game without those cards is an equilibrium of the game with them.
+
+Three limits remain. No search was made for equilibria that are sequentially rational everywhere, and the corrected profiles still fail a stricter test off the path. The searches were not exhaustive. And the two equilibria of a pair differ in bids as well as in cards, so the differences cannot be traced to kingmaker decisions alone. Such decisions do occur on the path of play. On the 8-card deck, after bids of 1, 0 and 1, the first seat holds the Wizard and the Jester and takes exactly one trick however he leads. In one of the equilibria his choice of lead is worth 240 and 320 points to the other two seats, summed over the 13 deals consistent with what he knows.
+
+### 6.7 Larger decks, and round 2 on the real deck
+
+A second round of work pushed the method of Section 6.1 to larger decks. Four changes made that possible. The round splits into separate games by turned-up card, and all suited turn-ups are the same game once ranks are relabelled, so a deck has three games to solve: a suited card, a Jester or a Wizard turned up. Each is solved alone, which cuts memory. The last trick is evaluated with prefix sums, which lowers the cost of an iteration from about the fifth to the fourth power of the deck size. And regrets are left untouched at decisions where every action has the same value up to rounding error. Without that step, rounding noise at exactly tied decisions turns into pure choices that flip from one iteration to the next, and the W20 solver stalled near NashConv 0.004.
+
+| Deck | Cards | Deals | NashConv | Seat values | Checked by separate code |
+| --- | --- | --- | --- | --- | --- |
+| W20 | 20 | 4.9 × 10^7 | 0.00086 | 15.74 / 19.34 / 22.11 | brute force, all three games |
+| W24 | 24 | 2.2 × 10^8 | 0.0042 | 15.55 / 19.00 / 21.62 | the suited game, by brute force and by a referee's evaluator |
+| W28 | 28 | 7.5 × 10^8 | 0.0029 | 15.23 / 18.75 / 21.26 | no |
+| W32 | 32 | 2.1 × 10^9 | 0.0030 | 14.99 / 18.65 / 21.04 | no |
+| W36 | 36 | 5.3 × 10^9 | 0.0043 | 14.85 / 18.59 / 20.83 | no |
+
+W24 to W36 have four suits of five to eight ranks, two Wizards and two Jesters. The W20 profile replaces the one of Section 6.1, which stood at 0.0059 without a check. The larger decks were run only until each game met a loose target, so several of their profiles are the nearly pure strategies of an early iteration. A 24-card deck with four Wizards and four Jesters, the kinds of special card the real deck has, was solved to 0.0061 and agrees with brute force on all three games.
+
+**Round 2 of the real game.** The cost of an iteration grew as the fourth power of the deck size from 20 to 44 cards, which put two of the three games of the real deck within reach of an 8 GB machine. For three players at hand size two on the 60-card deck:
+
+| Turned-up card | Share of deals | Iterations | NashConv given that turn-up | Largest gain of one seat | Seat values | CPU and memory |
+| --- | --- | --- | --- | --- | --- | --- |
+| Suited card | 52 of 60 | 40 | 0.0028 | 0.0012 | 14.35 / 18.55 / 20.55 | 4 minutes, 4.0 GB |
+| Jester | 4 of 60 | 60 | 0.0039 | 0.0016 | 15.23 / 15.60 / 16.44 | 5 minutes, 4.0 GB |
+| Wizard | 4 of 60 | not run |  |  |  | needs 17 GB |
+
+The suited game has 115 million information sets. This is a certified near-equilibrium of round 2 of three-player Wizard for 56 of the 60 possible turn-ups: given a suited card or a Jester turned up, no seat can gain more than 0.0016 points per round by any deviation. It is the only result in this paper about rounds with card play on the real deck, and it has limits. No separate program can check it at this size, because brute force would have to walk 4 × 10^9 deals per turn-up. What stands in for that is the agreement of two evaluation routines to eight decimals on both profiles, and the agreement of the same solver with brute force on decks of 16, 20 and 24 cards. The Wizard turn-up was not run, so the round as a whole has no certificate. Both profiles are the best strategy of an early iteration, not the average of a long run. And each is one near-equilibrium: Section 6.3 applies.
+
+After a suited turn-up all three players make their bid in 45.7% of deals, and the bids sum to the two tricks in 53.5%. The first bidder bids zero on 34% of hands, one on 51% and two on 15%. After a Jester turn-up there is no trump and the lead is worth more: the first bidder bids two on 67% of hands. Section 9.7 turns the first bidder's part of the suited profile into a table.
+
+**What changes with deck size.** The dealer's edge over the first bidder after a suited turn-up stays near 6 points from 20 cards to the real deck, where it is 6.2. Seat values fall as the deck grows, and so does the chance that all three players make their bid. Some bidding rules of Section 6.2 hold on every deck tried, the real one included: nobody bids zero with a Wizard, a Wizard beside a trump bids two, and a Jester beside a trump bids one. Others were rules of the three-suit deck: on four-suit decks two trumps usually bid two even when they are not the top two, and the dealer follows his own hand more than the bids before him.
+
+Open-hand search neither improves nor worsens with deck size: its NashConv is 7.3 and 7.6 on 16 and 20 cards, and 7.1, 7.5 and 7.1 on the suited-turn-up games of 16, 20 and 24 cards.
+
+A four-player version is out of reach of this method. Its largest table would hold 1.5 × 10^11 entries, about 3.9 TB.
+
+### 6.8 Hand size three, and one complete small game
+
+Hand size three was solved on one deck. M9 has three suits of two ranks, two Wizards and a Jester. Three players can play rounds of one, two and three cards with it, and the last round deals the whole deck, with no trump. A certified profile exists for each round: NashConv 0 in round 1, 0.0002 in round 2 and 0.0010 in round 3. A referee recomputed the last two with an evaluator of its own that read only a listing of the strategies, and they agree to eleven decimals. Under the round objective the rounds are separate games, so this is a certified near-equilibrium of the whole nine-card game, with total NashConv 0.0012 points. Expected totals by starting position are 73.3 for the first dealer, 73.9 for the player on his left and 67.7 for the player on his right, who bids first in round 2 and deals the last round.
+
+Three things differ at hand size three. They come from one last round on nine cards, where no card stays hidden from the three hands together, and should not be read as facts about larger decks.
+
+- **The round is close to a coordination game.** The bids sum to the three tricks in 95.9% of deals and all three players make their bid in 94.5%, against 72.9% in round 2.
+- **The seat order reverses.** The first bidder has the highest value, 29.9, and the dealer the lowest, 28.4. This held in all six runs.
+- **A Wizard is held back.** A leader who needs tricks leads his Wizard 49% of the time at the first trick, against 73% at hand size two.
+
+Regret minimization did not converge there. In one run NashConv fell to 0.0046 and then rose to 0.035, as the iterates left one near-equilibrium for another. The certified profile is a checkpoint with small probabilities removed, and two other runs stopped at 0.0055 and 0.0062 with seat values up to 0.7 points away. On a 12-card deck with three ranks per suit, rounds 1 and 2 were certified, at NashConv 0 and 0.00001, and rounds 3 and 4 did not fit in memory.
+
+Open-hand search is no more exploitable at hand size three than at two on the two decks where both could be computed exactly: NashConv 9.0 against 9.6 on M9, and 5.6 against 6.8 on a 10-card deck with two suits. The bid-weighted version does get worse, 5.2 against 2.7 on M9, because card play matters more.
+
 ## 7. Computational play in the full game
 
-In the full four-player game a search player that reads the bids outscores a calibrated heuristic by 2.4 to 5.3 points per round with 10 to 40 sampled deals per decision, and its edge was still growing at the largest search size we could afford. None of the players in this section is an equilibrium strategy, and the search's rollouts assume the very heuristic it is tested against. Every number is relative to the population it was measured in.
+In the full four-player game a search player that reads the bids outscores a calibrated heuristic by 2.4 to 5.3 points per round with 10 to 40 sampled deals per decision and by 7.2 with 160 (Section 7.8), and its edge was still growing at the largest search size we could afford. None of the players in this section is an equilibrium strategy, and the search's rollouts assume the very heuristic it is tested against. Every number is relative to the population it was measured in.
 
 ### 7.1 Players and engine
 
@@ -394,9 +467,27 @@ The US rulebook says a master player "can consistently win regardless of the car
 
 If the dealer may never make the bids sum to the number of tricks, he loses 4.2 points per round in heuristic self-play, and 10.3 in rounds of one to three cards. The other seats lose 0.8 to 1.0. The dealer's seat falls from the best at the table, at 23.4 points per round, to the worst, at 19.2. The players were not re-tuned for the variant.
 
+### 7.8 A lower bound on what the heuristic gives up
+
+How far is H1 from unexploitable in the full game? A tournament can only answer from below: if one seat gains a given amount against three copies of a player, that player can be exploited by at least that much. With more sampled deals the search player of Section 7.2 keeps gaining.
+
+| Sampled deals per decision | 40 | 80 | 160 |
+| --- | --- | --- | --- |
+| Gain over H1 in the same chair, points per round | 5.44 ± 0.57 | 6.21 ± 0.55 | 7.22 ± 0.69 |
+| Games | 800 | 800 | 500 |
+| Share of games won | 50% | 56% | 62% |
+
+These runs use two new sets of deals. A referee recomputed them from the per-game files and regenerated samples of them from their seeds. One seat can therefore take at least 7.2 ± 0.7 points per round from a table of H1 players; the lower end of the interval, 6.5, is the figure to rely on. Returns to search have bent but not flattened. A doubling of the sample added 1.6 to 1.7 points up to 20 deals. From 40 to 160 two doublings together added 1.8 ± 0.6, and the last one alone 1.2 ± 0.6. The gain grows with the hand: 1.0 point in rounds of one to three cards, 8.4 in rounds of eight to eleven and 16.9 in the last round. No effect of bidding position was detected.
+
+A second generation did not close the gap. H2 is H1 with its tables refitted to the play of search players. It is 0.1 points weaker than H1 against either population. A search player built on H2 gains as much over three H2 players as the original gains over three H1 players, to within about 0.3 points: 2.5 ± 0.3 against 2.2 ± 0.3 with 10 deals, and 4.3 ± 0.4 against 4.1 ± 0.4 with 20. One round of refitting a heuristic of this form does not move it toward a fixed point.
+
+Against three search players the available exploiters do little. Of four tried on the same deals only one gained, a search player with twice their sample, by 0.9 ± 0.6. That shows the exploiters are weak against search, not that search is close to equilibrium: each of them models its opponents as heuristics.
+
+No upper bound exists for any full-game player. That would take a bound on the best response and not another opponent: an exact best response as in Section 6, or a relaxation in which the deviator sees all hands.
+
 ## 8. Match-level strategy
 
-A player who bids for the win in the final round alone, with everyone else unchanged, raises his share of games won from 24.6% to 27.5%. He gives up 4 points of final score to do it. All experiments in this section use four heuristic players and full games of 15 rounds.
+A player who bids for the win in the final round alone, with everyone else unchanged, raises his share of games won from 24.6% to 27.5%. He gives up 4 points of final score to do it. All experiments in this section use four heuristic players and full games of 15 rounds, except Section 8.6, which computes equilibria of the match game on decks of six and nine cards.
 
 ### 8.1 How safe a lead is
 
@@ -447,11 +538,31 @@ If all four players use the last-round bidder, the final round changes character
 
 ### 8.5 What the experiment leaves out
 
-Before the final round 29% of players are 150 points or more behind and have no realistic chance of winning. Under the match objective they are indifferent among all their plays, and Proposition 5 applies with full force: their choices decide which contender makes his bid. Tournament regulations handle this by requiring everyone to keep playing for his own score. An equilibrium analysis of the match game would have to model it.
+Before the final round 29% of players are 150 points or more behind and have no realistic chance of winning. Under the match objective they are indifferent among all their plays, and Proposition 5 applies with full force: their choices decide which contender makes his bid. Tournament regulations handle this by requiring everyone to keep playing for his own score. An equilibrium analysis of the match game has to model it; Section 8.6 does so in miniature.
+
+### 8.6 Equilibrium under the match objective, in miniature
+
+Sections 8.2 to 8.4 let players bid for the win while everyone followed one fixed rule. In two miniature games we computed profiles in which all three players maximize their probability of winning the match and respond to each other. M6 has six cards, two suits of two ranks, a Wizard and a Jester, and rounds of one and two cards. M9 is the nine-card deck of Section 6.8, with rounds of one, two and three. A match is solved backward: the last round once for every score position that can arise, and each earlier round with the values of the next as payoffs. The certificate is the exact gain in win probability open to one deviating player over the whole match: 0.0001 percentage points in M6 and 0.08 in M9. A referee recomputed all of M6 in exact arithmetic and, for M9, the last round at level scores. The certificate of the whole M9 match rests on the solver's own code.
+
+| Quantity | M6 | M9 |
+| --- | --- | --- |
+| Win probability by starting seat: first bidder, second, first dealer | 31.6% / 30.7% / 37.7% | 37.4% / 31.9% / 30.8% |
+| Loss in win probability from playing for points among players who play for the win | 3.0 to 3.6 points | 6.4 to 12.3 points |
+| Last-round bids that differ from the expected-score bid | 21% to 29% | 34% to 45% |
+| Matches in which a player who can no longer win decides who does | 6.1% | 24.1% |
+
+Four things follow.
+
+1. **Playing for points is costly once the others play for the win.** The losses in the table belong to one particular points strategy. What it does in situations that points players never reach among themselves is arbitrary, and in M6 the loss ranges from 1.7 to 10.9 points over all ways of filling those in. Whatever it does there, it loses at least 1.7 to 2.6 points, depending on the seat.
+2. **The objective bites in the last round.** In M9 the bids differ from expected-score bids in 1% of decisions in round 1, 5% to 8% in round 2 and 34% to 45% in round 3. This agrees with Section 8.3.
+3. **Leaders shade down and trailers reach up in M9.** In the last round a sole leader bids lower than the expected-score bid more often than higher, and a trailer the reverse, as Proposition 6 suggests. M6 does not show it; there leaders also bid higher more often.
+4. **Bids that are not meant to be made occur in equilibrium play.** In the last round of M9 at level scores, the first bidder with two low cards and the Jester cannot win a trick. Expected-score play bids zero. The match profile bids one: he wins the match 15.7% of the time after it, against 9.7% after the honest zero even with his best card play. He bids one with 8 of his 19 kinds of hand there, so the others cannot tell the empty hand from a real one.
+
+These are small games, and the sizes should not be carried over to the real deck. M9 has one full run. The eight runs of M6 reach profiles whose win probabilities differ by up to 0.9 points, far more than their certificates, so the match game has several near-equilibria too. And an equilibrium strategy of the match game is not a best response to expected-score players: in one seat of M6 it does 5 points worse against them than expected-score play does.
 
 ## 9. Practical strategy
 
-Six habits carry most of what this analysis offers a human player at a table of four. Each is tied to the section that supports it.
+Six habits carry most of what this analysis offers a human player at a table of four. Each is tied to the section that supports it. Section 9.7 adds the opening bids of round 2 at a table of three, read off a computed equilibrium.
 
 ### 9.1 Bid from card values
 
@@ -484,7 +595,7 @@ Add the values of your cards for the current hand size, apply the three adjustme
 
 Par is the hand size times the number of players who have already bid, divided by four. The values are regression coefficients of tricks taken on cards held, fitted on 300,000 hands of heuristic self-play. With identical card play this rule loses 0.11 ± 0.06 points per round to the full heuristic tables, while counting Wizards and Aces loses 5.5 ± 0.1 (Section 7.2). It matches the search player's bid on 66% of hands and is within one trick on 98%.
 
-For close calls use Proposition 1. If your misses are by a single trick, a higher bid is right when you would make it at least 75% as often as the lower one going from 0 to 1, 80% from 1 to 2 and 83% from 2 to 3. When two neighboring counts look equally likely, bid the higher, unless you expect to finish at or below the lower one more than half the time.
+For close calls use Proposition 1. If your misses are by a single trick, a higher bid is right when you would make it at least 75% as often as the lower one going from 0 to 1, 80% from 1 to 2 and 83% from 2 to 3. When two neighboring counts look equally likely, bid the higher, unless you expect to finish at or below the lower one more than half the time. That rule is for a count that does not depend on the bid, as in round 1. Where you could usually get rid of a doubtful card after passing on it, the bar is higher: count it only when q > (3/4)(1 − d), with q its chance of winning when you play to win it and d its chance of winning when you try to lose it. With d = 0.2 the bar is 60%. Players' usual advice, to bid the lower number when unsure, amounts to the judgment that d is small.
 
 ### 9.2 Play round 1 by the exact solution
 
@@ -492,11 +603,11 @@ These are the four-player rules after a suited turn-up. First to bid, bid 1 with
 
 ### 9.3 Treat every bid as evidence
 
-Bids tell you where the strong cards are. Ignoring them costs the last bidder 4 points per round in the solved small game, and it is the main reason open-hand search is exploitable there (Sections 6.4 and 6.5). In the full game the dealer's seat is worth 2.6 points per round more than the first seat (Section 7.5).
+Bids tell you where the strong cards are. Ignoring them costs the last bidder 4 points per round in the small game, and it is the main reason open-hand search is exploitable there (Sections 6.4 and 6.5). In the full game the dealer's seat is worth 2.6 points per round more than the first seat (Section 7.5).
 
 ### 9.4 Play to your number
 
-Steering the play is worth more than the bid itself: 9.1 points per round against 5.5 (Section 7.2). The players that earn those points do two things. Once they have their tricks they get rid of the cards most likely to win another, as zero-bidders do in the solved small game (Section 6.2). While short, they count cards to judge which of theirs will still win. A side Ace is good in a short suit and poor in a long one; a small trump is the reverse (Section 7.4). When to play a Wizard depends on the bids behind you in the small game, but no timing rule was tested in the full game.
+Steering the play is worth more than the bid itself: 9.1 points per round against 5.5 (Section 7.2). The players that earn those points do two things. Once they have their tricks they get rid of the cards most likely to win another, as zero-bidders do in the small game (Section 6.2). While short, they count cards to judge which of theirs will still win. Under the players tested, a side Ace wins more often in a short suit than in a long one, and a small trump the reverse (Section 7.4); that is a frequency, not a statement about control of the suit. When to play a Wizard depends on the bids behind you in the small game, but no timing rule was tested in the full game.
 
 ### 9.5 Watch the bid total
 
@@ -506,60 +617,94 @@ When the bids add up to the tricks, 73% of players make their bid; when the tabl
 
 Expected score is the wrong target at the end (Section 8). Trailing the leader by 50 to 150 points before the last round, bid about one trick more than your hand is worth. Leading by 20 to 90, bid the number you are most likely to make, which is usually lower. Beyond 150 points either way the bid no longer matters. These adjustments were measured against opponents who keep maximizing expected score. When all four players bid for the win the final round is overbid six times in ten (Section 8.4), and the right adjustment at such a table was not computed.
 
+### 9.7 Round 2 at a table of three
+
+For three players the first bidder's bids in round 2 can be read off the real-deck profile of Section 6.7. After a suited card is turned up, with trumps ranked among the twelve still unseen:
+
+| Hand | Bid |
+| --- | --- |
+| Two Wizards; Wizard and any trump; Wizard and a side King or Ace | 2 |
+| Wizard and a side card up to the Queen; Wizard and Jester | 1 |
+| Two trumps | 2, except nine pairs of low trumps, which bid 1 |
+| Trump and side Ace | 2, but 1 with one of the three lowest trumps |
+| Trump and a lower side card | 1, but 2 when both are high: from the fifth-lowest trump with a King or Queen up to the top trump with an 8 or better |
+| Trump and Jester; Jester and a side King or Ace | 1 |
+| Side Ace and another side card | 1, but 0 with the 2, 3 or 4 of the Ace's own suit |
+| Two side cards below the Ace, different suits | 1 with a King or Queen, or a Jack beside a 6 or better; otherwise 0 |
+| Two side cards below the Ace, one suit | 1 with King and 7 or better, Queen and 8 or better, or Jack and 9 or better; otherwise 0 |
+| Jester and a side card up to the Queen; two Jesters | 0 |
+
+In this profile the first bidder never bids zero with a Wizard or a trump, and all but 2 of his 1,380 kinds of hand have a single bid. The seats behind him bid lower with the same cards: holding a trump and a low side card, the dealer bids zero 23% of the time. The full tables are in Appendix B.
+
+Two cautions. Like every result of Section 6 this is one near-equilibrium, for three players, and its bids are best against opponents who play their part of it. And its certificate allows a gain of about 0.001 points per round, which leaves room for either bid at hands where two bids are almost equally good, so the thresholds should not be read as sharp.
+
 ## 10. Limitations and open problems
 
-Wizard is not solved, and this paper does not solve it. The table states what kind of evidence stands behind each result.
+Wizard is not solved, and this paper does not solve it.
+
+**What "solved" would mean.** For two-player zero-sum games the word has settled meanings. A game is ultra-weakly solved when its value is known, weakly solved when a strategy that secures the value from the start is known, and strongly solved when one is known from every position (Allis, 1994). Heads-up limit hold'em was called essentially weakly solved once a strategy was computed whose losses could not be told from zero in a lifetime of play (Bowling et al., 2015). None of these carries over to Wizard. With three or more players there is no value to know: equilibria differ in value, and a player's part of one equilibrium is no protection when the others play their parts of another (Sections 4.5, 5.3 and 6.6). What can be offered is narrower: exact equilibria where they can be computed, profiles with a computed bound on what any one player could gain where they cannot, and an account of how many different ones were found. The table states what kind of evidence stands behind each result.
 
 | Result | Game | Status |
 | --- | --- | --- |
 | Optimal-bid rule, convexity, conflict lemma | any | proved |
 | Last-round threshold | any | proved for a known target that the player's own tricks do not move |
-| Non-uniqueness of optimal play | any, three or more players | proved by example for a position; verified in exact arithmetic for round 1 with three players; numerical evidence for rounds with card play |
-| Round 1 equilibrium | 60 cards, 3 to 6 players | exact; outcome unique for 56 of 60 turn-ups; for a Wizard turn-up, the equilibrium selected by even tie-breaking, with two others verified for three players |
-| Equilibrium at hand size two | 11, 16 and 20 cards, 3 players | total best-response gain 0.0004 to 0.0005 points per round, and 0.006 on 20 cards without an independent check; one near-equilibrium of several |
-| Exploitability of heuristics and search | 11, 16 and 20 cards, 3 players | exact |
+| Non-uniqueness of optimal play | any, three or more players | known in general; here proved by example for a position, proved for round 1 after a Wizard turn-up at every table size, and shown by exact Nash equilibria for rounds with card play on 7, 8 and 11 cards |
+| Round 1 equilibrium | 60 cards, 3 to 6 players | exact; outcome unique for 56 of 60 turn-ups; for a Wizard turn-up one point of a continuum, selected by even tie-breaking |
+| Near-equilibrium at hand size two, reduced decks | 11 to 36 cards, 3 players | total best-response gain 0.0004 to 0.0061 points per round; confirmed by separate code up to 24 cards; one near-equilibrium of several |
+| Near-equilibrium at hand size two, real deck | 60 cards, 3 players, 56 of 60 turn-ups | best-response gain 0.0028 after a suited turn-up and 0.0039 after a Jester; no separate check at this size; Wizard turn-up not run |
+| Near-equilibrium at hand size three | 9 cards, 3 players, last round | best-response gain 0.0010, confirmed by a referee's evaluator; the solver did not converge |
+| Exploitability of heuristics and open-hand search | 9 to 24 cards, 3 players | exact |
+| Near-equilibrium of the match game | 6 and 9 cards, 3 players | gain 0.0001 and 0.08 percentage points of win probability; the 6-card match confirmed in exact arithmetic, the 9-card match at one score position |
 | Strength of players, card values, position, skill and luck | 60 cards, mainly 4 players | simulation with confidence intervals; relative to the players simulated |
+| Exploitability of the heuristic | 60 cards, 4 players | at least 7.2 ± 0.7 points per round for one seat; no upper bound |
 | Match-level bidding | 60 cards, 4 players | simulation of one deviating player, and of all four using the same bidder, which is not an equilibrium |
 
 **What is missing.**
 
-1. **Rounds with real play on the real deck.** Equilibrium at hand size two was computed only on decks of at most 20 cards, and hand size three not at all. The 60-card game at hand size two has 2.4 × 10^11 deals for three players, beyond the exact best-response computation used here.
-2. **Exploitability in the full game.** The full-game players are heuristics and search built on them. Their distance from equilibrium is unknown. In the small game a single seat can gain 1.5 to 4 points per round against open-hand search, which suggests the distance is not small. The search players were measured mainly against the heuristic they use internally as their model of the opponents, and against naive players they did worse than the heuristic.
-3. **Equilibrium selection.** With three or more players there are many equilibria. The structure reported in Section 6.2 describes one near-equilibrium. The round-1 solution after a Wizard turn-up assumes the dealer randomizes evenly among suits he is indifferent between. Section 5.3 and Appendix A verify two other conventions for three players; the full set of equilibria after a Wizard turn-up was not mapped.
-4. **The match objective.** Section 8 studies one player who departs from expected-score play near the end, and four players who all use that same bidder. An equilibrium of the match game, in which each player responds to the others doing so and bids may be used to mislead, was not computed.
-5. **Conventions in the full-game experiments.** The dealer's trump choice after a Wizard turn-up is fixed by rule rather than optimized. The three-player heuristic did not calibrate stably without damping. The variant experiment did not re-tune the players.
-6. **Tournament formats.** Official tournaments play ten deals per game with a bid-sum restriction. Apart from round 1 and Section 7.7 these formats were not analyzed.
+1. **Most of the real game.** Rounds with card play on the real deck are certified only at hand size two, for three players, and not after a Wizard turn-up, which needs 17 GB with this solver. Four players would need a table of about 4 TB. Hand size three was reached only in the last round of a nine-card deck, where regret minimization did not converge. A real game has 10 to 20 rounds.
+2. **Checks by separate code stop at 24 cards.** The certificates for 28 to 36 cards and for the real deck come from the solver's own evaluation code. That code agrees with brute force on 16, 20 and 24 cards, and its two evaluation routines agree on the real deck, but no second program has walked the larger games. The certificate of the nine-card match game was confirmed at one score position only.
+3. **Exploitability in the full game.** The full-game players are heuristics and search built on them. One seat can take at least 7 points per round from the heuristic, and nothing bounds the figure from above. Search players resisted the exploiters tried, which model their opponents as heuristics; how exploitable they are is unknown.
+4. **Equilibrium selection.** With three or more players there are many equilibria. Round 1 after a Wizard turn-up has a continuum of them, and the set was mapped only within one family for three players. The structure reported in Sections 6.2 and 9.7 describes one near-equilibrium each. The exact equilibria of Section 6.6 are plain Nash equilibria: none was shown to be sequentially rational, and as found each contained a threat that a rational dealer would not carry out.
+5. **The match objective.** An equilibrium of the match game was computed only for six and nine cards, with one full run for nine. Section 8 otherwise studies one player who departs from expected-score play near the end, and four players who all use that same bidder. How large the effects of Section 8.6 are on the real deck is unknown.
+6. **Conventions in the full-game experiments.** The dealer's trump choice after a Wizard turn-up is fixed by rule rather than optimized. The three-player heuristic did not calibrate stably without damping. The variant experiment did not re-tune the players.
+7. **Tournament formats.** Official tournaments play ten deals per game with a bid-sum restriction. Apart from round 1 and Section 7.7 these formats were not analyzed.
 
-**Open problems.** (i) A certified equilibrium of hand size two on the full deck. (ii) Exact exploitability of sampled search at hand size three or more. (iii) The equilibrium of the final round under the match objective. (iv) A proof, rather than numerical evidence, that rounds with card play have equilibria with different seat values, as round 1 does after a Wizard turn-up. (v) The complexity of deciding the outcome of open-hand Wizard under the exact-bid objective, which existing trick-taking results do not cover.
+**Open problems.** (i) Hand size two on the real deck after a Wizard turn-up, and for four players. (ii) An upper bound on the exploitability of any full-game player. (iii) Hand size three with a turned-up card, and a method that converges there. (iv) Equilibria with different seat values in rounds with card play that are sequentially rational everywhere, and exact ones on the real deck. (v) An equilibrium of the final round under the match objective on the real deck. (vi) The complexity of deciding the outcome of open-hand Wizard under the exact-bid objective, which existing trick-taking results do not cover.
 
 ## 11. References
 
-Bibliographic details were checked against publisher, arXiv or Crossref records on December 13, 2026. Two page ranges (Zinkevich et al.; Lanctot et al.) come from an index only. The entries for Littman et al., Neustifter and Waitman were added on December 14, 2026 from DBLP, arXiv and the two university repositories.
+Bibliographic details were checked against publisher, arXiv or Crossref records on December 13, 2026. Two page ranges (Zinkevich et al.; Lanctot et al.) come from an index only. Entries added on December 14, 2026 (Allis, Arnaus Comellas, Bowling et al., Lalwani et al., Ledoux, Littman et al., Neustifter, Snelleman, Sturtevant, Szafron et al., Waitman, and the dates of the Wikipedia revisions) were checked against DBLP, arXiv, Crossref, Zenodo, the MediaWiki revision history, university repositories or the documents themselves.
 
 **Rules and history**
 
 - U.S. Games Systems. [Original Wizard card game rules](https://www.usgamesinc.com/files/attachments/850/2025_Wizard%20rules.pdf), revised 8/2023; [FAQ](https://www.usgamesinc.com/files/attachments/850/2025_FAQ_wizard.pdf), revised 8/19/25; [The development of Wizard card game](https://www.usgamesinc.com/The-Development-of-Wizard-Card-Game.html).
 - AMIGO Spiel + Freizeit. [Wizard, English manual](https://blog.amigo-spiele.de/content/ap/rule/06900-GB-AmigoRule.pdf), version 3.0; [Turnierrichtlinien Wizard 2026](https://blog.amigo-spiele.de/wp-content/uploads/2026/04/Turnierrichtlinien_Wizard_2026.pdf).
-- Wizard Cards International. [Tournament rules](https://www.wizardcards.com/viewthread.php?tid=191); [Guidebook 2023](https://www.wizardcards.com/viewthread.php?tid=3880), community forum thread.
-- Wikipedia. [Wizard (card game)](<https://en.wikipedia.org/wiki/Wizard_(card_game)>), section "First hand probabilities".
+- Wizard Cards International. [Tournament rules](https://www.wizardcards.com/viewthread.php?tid=191); [Guidebook 2023](https://www.wizardcards.com/viewthread.php?tid=3880) and [Strategies](https://www.wizardcards.com/viewthread.php?tid=507) (first post February 27, 2005), community forum threads.
+- Wikipedia. [Wizard (card game)](<https://en.wikipedia.org/wiki/Wizard_(card_game)>), section "First hand probabilities", added in the revisions of [March 1, 2012](<https://en.wikipedia.org/w/index.php?title=Wizard_(card_game)&oldid=479566938>) and [March 9, 2012](<https://en.wikipedia.org/w/index.php?title=Wizard_(card_game)&oldid=480951499>).
 
 **Wizard and related games**
 
+- Arnaus Comellas, M. (2023). Jugador d'un joc de cartes interactiu. Bachelor thesis, Universitat Autònoma de Barcelona. [PDF](https://ddd.uab.cat/pub/tfg/2022/tfg_1335028/Informe_Final.pdf)
 - Backhus, J. C., Nonaka, H., Yoshikawa, T., Sugimoto, M. (2013). Application of reinforcement learning to the card game Wizard. IEEE 2nd Global Conference on Consumer Electronics, 329–333. [doi:10.1109/GCCE.2013.6664846](https://doi.org/10.1109/GCCE.2013.6664846)
 - Backhus, J. C., Nonaka, H., Yoshikawa, T., Sugimoto, M. (2014). Testing of several function approximations for a partially observable card game. IPSJ SIG Technical Report 2014-EC-32(14), 1–6. [PDF](https://ipsj.ixsq.nii.ac.jp/record/101471/files/IPSJ-EC14032014.pdf)
 - Buro, M., Long, J. R., Furtak, T., Sturtevant, N. (2009). Improving state evaluation, inference, and search in trick-based card games. IJCAI-09, 1407–1413.
 - Cohensius, G., Meir, R., Oved, N., Stern, R. (2020). Bidding in Spades. ECAI 2020. [arXiv:1912.11323](https://arxiv.org/abs/1912.11323)
 - Ginsberg, M. L. (2001). GIB: imperfect information in a computationally challenging game. Journal of Artificial Intelligence Research 14, 303–358. [doi:10.1613/jair.820](https://doi.org/10.1613/jair.820)
+- Lalwani, Y., Patel, M., Gaikwad, P., Mishra, A., Shaikh, S. (2026). PANES: policy-guided asymmetric Nash equilibrium search. Preprint, Zenodo. [doi:10.5281/zenodo.23610371](https://doi.org/10.5281/zenodo.23610371)
+- Ledoux, A. (2024). Wizard (card game). Blog post, August 17, 2024. [Page](https://www.antoineledoux.com/posts/wizard/)
 - Littman, M. L., Ravi, N., Talwar, A., Zinkevich, M. (2006). An efficient optimal-equilibrium algorithm for two-player game trees. UAI 2006. [arXiv:1206.6855](https://arxiv.org/abs/1206.6855)
 - Neustifter, R. (2016). Wie man bei Wizard und anderen Kartenspielen gewinnen kann. Diploma thesis, University of Vienna. [PDF](https://utheses-gateway.univie.ac.at/api/document/get/file/38201)
 - Schumacher, J., Pleines, M. (2022). Improving bidding and playing strategies in the trick-taking game Wizard using deep Q-networks. IEEE Conference on Games, 307–314. [arXiv:2205.13834](https://arxiv.org/abs/2205.13834)
+- Snelleman, T. (2020). Strategic gambling in DiminishingBridge. Bachelor thesis, Leiden University. [PDF](https://theses.liacs.nl/pdf/2019-2020-SnellemanT.pdf)
 - Solinas, C., Rebstock, D., Sturtevant, N. R., Buro, M. (2023). History filtering in imperfect information games: algorithms and complexity. NeurIPS 36. [arXiv:2311.14651](https://arxiv.org/abs/2311.14651)
 - Waitman, K. (2025). Whist Whiz: computing optimal strategy gameplay for Contract Whist variants. Senior thesis, Princeton University. [Record](https://theses-dissertations.princeton.edu/handle/88435/dsp01n296x259m)
 - Waters, C., Dippel, J., Jeggle, K., Ullrich, T. J. (2019). Applying reinforcement learning to the game of Wizard. Unpublished course-project manuscript, TU Berlin. [Repository](https://github.com/tabularaza27/wizard)
 
 **Search and equilibrium computation**
 
+- Allis, L. V. (1994). Searching for solutions in games and artificial intelligence. PhD thesis, University of Limburg, Maastricht. [PDF](https://project.dke.maastrichtuniversity.nl/games/files/phd/SearchingForSolutions.pdf)
 - Bonnet, É., Jamain, F., Saffidine, A. (2013). On the complexity of trick-taking card games. IJCAI 2013, 482–488.
+- Bowling, M., Burch, N., Johanson, M., Tammelin, O. (2015). Heads-up limit hold'em poker is solved. Science 347(6218), 145–149. [doi:10.1126/science.1259433](https://doi.org/10.1126/science.1259433)
 - Brown, N., Sandholm, T. (2019). Superhuman AI for multiplayer poker. Science 365(6456), 885–890. [doi:10.1126/science.aay2400](https://doi.org/10.1126/science.aay2400)
 - Cowling, P. I., Powley, E. J., Whitehouse, D. (2012). Information set Monte Carlo tree search. IEEE Transactions on Computational Intelligence and AI in Games 4(2), 120–143. [doi:10.1109/TCIAIG.2012.2200894](https://doi.org/10.1109/TCIAIG.2012.2200894)
 - Frank, I., Basin, D. (1998). Search in games with incomplete information: a case study using Bridge card play. Artificial Intelligence 100(1–2), 87–123. [doi:10.1016/S0004-3702(97)00082-9](<https://doi.org/10.1016/S0004-3702(97)00082-9>)
@@ -569,7 +714,9 @@ Bibliographic details were checked against publisher, arXiv or Crossref records 
 - Long, J., Sturtevant, N., Buro, M., Furtak, T. (2010). Understanding the success of perfect information Monte Carlo sampling in game tree search. AAAI-10, 134–140. [doi:10.1609/aaai.v24i1.7562](https://doi.org/10.1609/aaai.v24i1.7562)
 - Luckhardt, C. A., Irani, K. B. (1986). An algorithmic solution of N-person games. AAAI-86, 158–162.
 - Risk, N. A., Szafron, D. (2010). Using counterfactual regret minimization to create competitive multiplayer poker agents. AAMAS 2010.
+- Sturtevant, N. R. (2003). Multi-player games: algorithms and approaches. PhD thesis, University of California, Los Angeles. [PDF](https://webdocs.cs.ualberta.ca/~nathanst/papers/multiplayergamesthesis.pdf)
 - Sturtevant, N. R., Korf, R. E. (2000). On pruning techniques for multi-player games. AAAI-00, 201–207.
+- Szafron, D., Gibson, R., Sturtevant, N. (2013). A parameterized family of equilibrium profiles for three-player Kuhn poker. AAMAS 2013, 247–254. [PDF](https://www.cs.ualberta.ca/~games/poker/publications/AAMAS13-3pkuhn.pdf)
 - Tammelin, O. (2014). Solving large imperfect information games using CFR+. [arXiv:1407.5042](https://arxiv.org/abs/1407.5042)
 - Wästlund, J. (2005). A solution of two-person single-suit whist. Electronic Journal of Combinatorics 12(1), R43. [doi:10.37236/1940](https://doi.org/10.37236/1940)
 - Zinkevich, M., Johanson, M., Bowling, M., Piccione, C. (2007). Regret minimization in games with incomplete information. NeurIPS 20, 1729–1736.
@@ -588,8 +735,10 @@ Bibliographic details were checked against publisher, arXiv or Crossref records 
 
 ## 12. Appendix and reproducibility
 
-Supporting tables are in Appendix: the complete round-1 rule for three, five and six players, the convergence, multiplicity and cross-play tables of the small games, and the full-game tables by suit length, hand size and table size.
+Supporting tables are in Appendix: the complete round-1 rule for three, five and six players, the convergence, multiplicity and cross-play tables of the small games, the full-game tables by suit length, hand size and table size, and the tables of the second round of work: other round-1 equilibria, larger decks, the real-deck bids, the tournaments with larger samples and the match game.
 
-All code and raw outputs are in the bundle delivered with this paper: the shared rule engine, the exact round-1 solver and its validators, the small-game solver, the full-game simulator and the match-level experiments. Every experiment is seeded, and the bundle's README gives the command behind each table.
+All code and raw outputs are in the repository that accompanies this paper: the shared rule engine, the exact round-1 solver and its validators, the small-game solvers, the full-game simulator, the match-level experiments, and the work packages and referee checks of the second round. Every experiment is seeded, and the README gives the command behind each table.
 
 The work was carried out on December 13, 2026 by an AI model coordinating four parallel AI agents (rules and literature, exact round-1 solution, small-game equilibria, full-game simulation). Two independent referee agents then rechecked the paper, one recomputing the numbers with its own code and one checking the theory, and a third checked the corrected text against the source files. No human has checked the proofs or the code.
+
+A second round on December 14, 2026 used six more agents: a wider literature search, exact theory, complete small games, the match objective, larger decks and full-game tournaments. Five referee agents then recomputed the headline numbers with code of their own before any of it entered this paper. They confirmed every number they recomputed and changed how four results are described: the range of round-1 equilibria, where one end was wrong; the exact equilibria with card play, which rest on threats that are not credible and whose first reported pair did not survive the removal of those threats; the cost of playing for points in the match game; and a position effect in the tournaments, which was an artifact. The literature pass corrected the attribution of the 3/7 rule and of non-uniqueness. Three things have no separate check: the real-deck computation of Section 6.7, the decks of 28 to 36 cards, and the nine-card match game beyond one score position. The last step of Section 6.6, on whole-round equilibria without dominated cards, was added after the referee reports and was not refereed. As before, no human has checked any of it.

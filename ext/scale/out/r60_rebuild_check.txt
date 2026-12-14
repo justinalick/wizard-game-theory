@@ -1,0 +1,2 @@
+root 0: rebuilt binary reproduces out/r60_r0_cert_fast.json byte for byte
+root 14: rebuilt binary reproduces out/r60_r14_cert_fast.json byte for byte

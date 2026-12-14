@@ -1,0 +1,20 @@
+D=36 seat 3: maximum over the grid equilibria of F: 799220/32509 = 24.584577 at Wizard rule [0, 0, 0, 36]/36, Jester rule [2, 2, 2, 30]/36 (cells (w,j): [(0, 2), (0, 2), (0, 2), (36, 30)])
+   bidding rule per suit (seat 1 from | seat 2 after pass / after bid) and Wizard-holder value: 8 | 8 / K, 45130/1653; 8 | 8 / K, 45130/1653; 8 | 8 / K, 45130/1653; 8 | 7 / A, 2380/87
+   full profile, forward-induction bids (ties: 0), engines m1 = m2 = m3: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 1/7315)
+   seat values: 1819415/97527  632305/32509  799220/32509 = 18.655501  19.450152  24.584577
+   value of seat 3 from the full verifier equals the cell value: True
+D=48 seat 3: maximum over the grid equilibria of F: 2397455/97527 = 24.582475 at Wizard rule [3, 3, 3, 39]/48, Jester rule [5, 5, 5, 33]/48 (cells (w,j): [(3, 5), (3, 5), (3, 5), (39, 33)])
+   bidding rule per suit (seat 1 from | seat 2 after pass / after bid) and Wizard-holder value: 8 | 8 / K, 45130/1653; 8 | 8 / K, 45130/1653; 8 | 8 / K, 45130/1653; 8 | 7 / K, 45130/1653
+   full profile, forward-induction bids (ties: 0), engines m1 = m2 = m3: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 1/7315)
+   seat values: 1819415/97527  632255/32509  2397455/97527 = 18.655501  19.448614  24.582475
+   value of seat 3 from the full verifier equals the cell value: True
+D=60 seat 3: maximum over the grid equilibria of F: 2397455/97527 = 24.582475 at Wizard rule [6, 6, 6, 42]/60, Jester rule [8, 8, 8, 36]/60 (cells (w,j): [(6, 8), (6, 8), (6, 8), (42, 36)])
+   bidding rule per suit (seat 1 from | seat 2 after pass / after bid) and Wizard-holder value: 8 | 8 / K, 45130/1653; 8 | 8 / K, 45130/1653; 8 | 8 / K, 45130/1653; 8 | 7 / K, 45130/1653
+   full profile, forward-induction bids (ties: 0), engines m1 = m2 = m3: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 1/7315)
+   seat values: 1819415/97527  1896679/97527  2397455/97527 = 18.655501  19.447732  24.582475
+   value of seat 3 from the full verifier equals the cell value: True
+D=12 seat 3: maximum over the grid equilibria of F: 799020/32509 = 24.578424 at Wizard rule [0, 0, 0, 12]/12, Jester rule [1, 1, 1, 9]/12 (cells (w,j): [(0, 1), (0, 1), (0, 1), (12, 9)])
+   bidding rule per suit (seat 1 from | seat 2 after pass / after bid) and Wizard-holder value: 8 | 8 / K, 45130/1653; 8 | 8 / K, 45130/1653; 8 | 8 / K, 45130/1653; 9 | 7 / A, 15070/551
+   full profile, forward-induction bids (ties: 0), engines m1 = m2 = m3: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 1/770)
+   seat values: 1819685/97527  1897010/97527  799020/32509 = 18.658269  19.451126  24.578424
+   value of seat 3 from the full verifier equals the cell value: True

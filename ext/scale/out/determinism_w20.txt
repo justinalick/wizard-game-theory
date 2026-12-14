@@ -1,0 +1,2 @@
+W20 root 0: certificate of the rerun (tag w20v) is byte-identical to the first run (out/w20_r0_cert.json)
+W20 root 5: certificate of the rerun (tag w20v) is byte-identical to the first run (out/w20_r5_cert.json)

@@ -1,0 +1,18 @@
+== 7-card deck, theory2 files as written: 14 files ==
+T1 (off path, reached when only the mover deviated; Bayes belief): files with no failure: 8 of 14; failing sets per file: [0, 4, 0, 2, 0, 0, 0, 6, 1, 3, 0, 2, 0, 0]; sets tested in all: 7156; no entry: 0; not evaluable: 0
+T2 (reached only when one other seat deviates; uniform belief over the single-deviator nodes; one-shot): files with no failure: 0 of 14
+   per file: sets 1100..1436; pass with every alternative evaluated 490..621; pass among the evaluable alternatives 422..701; FAIL 139..190; file action worse at every single-deviator node 138..176; no entry 0; file action itself not evaluable 0
+   T2 bid seat 2 (all files): sets 243, pass 0, pass among evaluable 242, FAIL 1, worse at every single-deviator node 1
+   T2 bid seat 3 (all files): sets 1249, pass 0, pass among evaluable 1248, FAIL 1, worse at every single-deviator node 1
+   T2 card seat 1 (all files): sets 1749, pass 43, pass among evaluable 1702, FAIL 4, worse at every single-deviator node 1
+   T2 card seat 2 (all files): sets 5598, pass 1193, pass among evaluable 4167, FAIL 238, worse at every single-deviator node 181
+   T2 card seat 3 (all files): sets 8980, pass 6884, pass among evaluable 0, FAIL 2096, worse at every single-deviator node 2030
+== 7-card deck, after flipping the strictly dominated trick-1 cards of seat 3 (repaired/): 14 files ==
+T1 (off path, reached when only the mover deviated; Bayes belief): files with no failure: 1 of 14; failing sets per file: [4, 11, 4, 3, 4, 0, 10, 12, 6, 7, 8, 5, 7, 7]; sets tested in all: 7156; no entry: 0; not evaluable: 0
+T2 (reached only when one other seat deviates; uniform belief over the single-deviator nodes; one-shot): files with no failure: 0 of 14
+   per file: sets 1100..1436; pass with every alternative evaluated 614..758; pass among the evaluable alternatives 422..701; FAIL 15..56; file action worse at every single-deviator node 12..35; no entry 0; file action itself not evaluable 0
+   T2 bid seat 2 (all files): sets 243, pass 0, pass among evaluable 242, FAIL 1, worse at every single-deviator node 0
+   T2 bid seat 3 (all files): sets 1249, pass 0, pass among evaluable 1248, FAIL 1, worse at every single-deviator node 1
+   T2 card seat 1 (all files): sets 1749, pass 43, pass among evaluable 1702, FAIL 4, worse at every single-deviator node 1
+   T2 card seat 2 (all files): sets 5598, pass 1203, pass among evaluable 4167, FAIL 228, worse at every single-deviator node 179
+   T2 card seat 3 (all files): sets 8980, pass 8777, pass among evaluable 0, FAIL 203, worse at every single-deviator node 137

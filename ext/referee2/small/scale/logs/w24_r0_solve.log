@@ -1,0 +1,10 @@
+root 0 it   100 cpu    12.0s (cfr 9.6 maint 2.1 eval 0.3)  nc 0.002023  conditional 0.012135  nc_cur -1.000000  v=15.3549 19.1781 21.3308 
+root 0 it   120 cpu    14.6s (cfr 11.5 maint 2.5 eval 0.5)  nc 0.001622  conditional 0.009735  nc_cur -1.000000  v=15.3613 19.1768 21.3304 
+root 0 it   140 cpu    17.2s (cfr 13.4 maint 3.0 eval 0.8)  nc 0.001377  conditional 0.008264  nc_cur -1.000000  v=15.3712 19.1753 21.3287 
+root 0 it   160 cpu    19.8s (cfr 15.3 maint 3.4 eval 1.1)  nc 0.001171  conditional 0.007025  nc_cur -1.000000  v=15.3783 19.1735 21.3272 
+root 0 it   180 cpu    22.4s (cfr 17.2 maint 3.8 eval 1.4)  nc 0.001009  conditional 0.006057  nc_cur -1.000000  v=15.3827 19.1712 21.3251 
+root 0 it   200 cpu    24.9s (cfr 19.1 maint 4.2 eval 1.6)  nc 0.000886  conditional 0.005318  nc_cur -1.000000  v=15.3859 19.1693 21.3236 
+root 0 it   220 cpu    27.4s (cfr 20.9 maint 4.6 eval 1.9)  nc 0.000775  conditional 0.004647  nc_cur -1.000000  v=15.3883 19.1680 21.3229 
+root 0 it   240 cpu    30.0s (cfr 22.8 maint 5.0 eval 2.2)  nc 0.000680  conditional 0.004078  nc_cur -1.000000  v=15.3902 19.1670 21.3222 
+root 0 it   260 cpu    32.6s (cfr 24.7 maint 5.5 eval 2.4)  nc 0.000599  conditional 0.003593  nc_cur -1.000000  v=15.3918 19.1663 21.3218 
+final: root 0 iterations 260 NashConv contribution 0.00059891 (conditional 0.00359344) target reached

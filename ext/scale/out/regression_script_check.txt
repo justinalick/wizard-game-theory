@@ -1,0 +1,4 @@
+Script path of the regression run (FAST=0 SNAP=0 ./solve_root.sh w16 0 0 60 60 60) against the direct 60-iteration run of the suited root of W16:
+  script: NashConv 0.0024097838 values [3.2266866234, 3.8067739003, 4.350786074]
+  direct: NashConv 0.0024097838 values [3.2266866234, 3.8067739003, 4.350786074]
+  identical: True

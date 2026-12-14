@@ -1,0 +1,20 @@
+root 0 timing: start with 7640 MB available
+final: root 0 iterations 3 NashConv contribution -1.00000000 (conditional -15.00000000) target reached
+root 0: start with 7546 MB available
+root 0 it    10 cpu    54.4s (cfr 41.8 maint 4.8 eval 7.8)  nc 0.000663  conditional 0.009940  nc_cur 0.000663  v=14.3559 18.5379 20.5665 
+root 0 it    20 cpu   102.6s (cfr 78.0 maint 8.8 eval 15.7)  nc 0.000418  conditional 0.006272  nc_cur 0.000418  v=14.3426 18.5331 20.5583 
+root 0 it    30 cpu   151.9s (cfr 114.8 maint 12.9 eval 24.2)  nc 0.000313  conditional 0.004700  nc_cur 0.000313  v=14.3413 18.5386 20.5517 
+root 0 it    40 cpu   200.9s (cfr 151.8 maint 17.1 eval 32.0)  nc 0.000189  conditional 0.002832  nc_cur 0.000189  v=14.3524 18.5482 20.5506 
+final: root 0 iterations 40 NashConv contribution 0.00018882 (conditional 0.00283234) target reached
+root 14: start with 7642 MB available
+root 14 it    10 cpu    53.4s (cfr 41.3 maint 4.5 eval 7.6)  nc 0.001681  conditional 0.025217  nc_cur 0.001681  v=15.2105 15.5903 16.4319 
+root 14 it    20 cpu   100.8s (cfr 77.1 maint 8.6 eval 15.1)  nc 0.001038  conditional 0.015564  nc_cur 0.001038  v=15.2339 15.5978 16.4339 
+root 14 it    30 cpu   147.3s (cfr 112.2 maint 12.7 eval 22.5)  nc 0.000754  conditional 0.011316  nc_cur 0.000754  v=15.2413 15.6102 16.4388 
+root 14 it    40 cpu   194.5s (cfr 148.1 maint 16.8 eval 29.6)  nc 0.000942  conditional 0.014134  nc_cur 0.000942  v=15.2383 15.6021 16.4445 
+root 14 it    50 cpu   242.3s (cfr 184.3 maint 20.9 eval 37.1)  nc 0.000542  conditional 0.008123  nc_cur 0.000542  v=15.2367 15.6040 16.4414 
+root 14 it    60 cpu   289.9s (cfr 220.4 maint 24.9 eval 44.6)  nc 0.000258  conditional 0.003868  nc_cur 0.000258  v=15.2297 15.6036 16.4423 
+final: root 14 iterations 60 NashConv contribution 0.00025789 (conditional 0.00386831) target reached
+root 0: rebuilt binary reproduces out/r60_r0_cert_fast.json byte for byte
+root 14: rebuilt binary reproduces out/r60_r14_cert_fast.json byte for byte
+root 0: rebuilt binary reproduces out/r60_r0_cert_fast.json byte for byte
+root 14: rebuilt binary reproduces out/r60_r14_cert_fast.json byte for byte

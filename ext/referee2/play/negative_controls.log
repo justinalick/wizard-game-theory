@@ -1,0 +1,48 @@
+BASE ne7/p_ua1_m0_0 (completed, seed 1) deals 90 value sums [2400, 2400, 2400] verdict NASH
+CONTROL ne7/p_ua1_m0_0  "B 0 a2.b1 a - 0" -> "B 0 a2.b1 a - 1"  (on the path in 6 of 90 deals)
+        value sums [2400, 2400, 2400] -> [2300, 2360, 2250]; best-response sums [2400, 2400, 2410]; gain per seat (points) ['10/9', '4/9', '16/9']; verdict NOT_NASH; Python verifier agrees
+CONTROL ne7/p_ua1_m0_0  "P 0 W1.W2 a 200 - W2" -> "P 0 W1.W2 a 200 - W1"  (on the path in 6 of 90 deals)
+        value sums [2400, 2400, 2400] -> [2400, 2400, 2400]; best-response sums [2400, 2400, 2400]; gain per seat (points) ['0', '0', '0']; verdict NASH; Python verifier agrees
+        still an equilibrium, trying the next information set
+CONTROL ne7/p_ua1_m0_0  "P 0 a2.b1 a 011 - a2" -> "P 0 a2.b1 a 011 - b1"  (on the path in 4 of 90 deals)
+        value sums [2400, 2400, 2400] -> [2400, 2360, 2360]; best-response sums [2400, 2400, 2400]; gain per seat (points) ['0', '4/9', '4/9']; verdict NOT_NASH; Python verifier agrees
+BASE ne7/p_uW1_m0_1 (completed, seed 1) deals 90 value sums [2010, 2130, 2750] verdict NASH
+CONTROL ne7/p_uW1_m0_1  "B 0 b1.b2 a - 0" -> "B 0 b1.b2 a - 1"  (on the path in 6 of 90 deals)
+        value sums [2010, 2130, 2750] -> [1830, 2060, 2660]; best-response sums [2010, 2180, 2750]; gain per seat (points) ['2', '4/3', '1']; verdict NOT_NASH; Python verifier agrees
+CONTROL ne7/p_uW1_m0_1  "P 0 a2.W2 b 101 - W2" -> "P 0 a2.W2 b 101 - a2"  (on the path in 4 of 90 deals)
+        value sums [2010, 2130, 2750] -> [1970, 2130, 2710]; best-response sums [2010, 2130, 2710]; gain per seat (points) ['4/9', '0', '0']; verdict NOT_NASH; Python verifier agrees
+BASE ne8/p_ua1_m0_1 (completed, seed 1) deals 630 value sums [13380, 14340, 16220] verdict NASH
+CONTROL ne8/p_ua1_m0_1  "B 0 a2.b1 a - 1" -> "B 0 a2.b1 a - 0"  (on the path in 30 of 630 deals)
+        value sums [13380, 14340, 16220] -> [12740, 14030, 15970]; best-response sums [13380, 14380, 16220]; gain per seat (points) ['64/63', '5/9', '25/63']; verdict NOT_NASH; Python verifier agrees
+CONTROL ne8/p_ua1_m0_1  "P 0 a2.W1 a 200 - W1" -> "P 0 a2.W1 a 200 - a2"  (on the path in 30 of 630 deals)
+        value sums [13380, 14340, 16220] -> [13380, 14340, 16220]; best-response sums [13380, 14340, 16220]; gain per seat (points) ['0', '0', '0']; verdict NASH; Python verifier agrees
+        still an equilibrium, trying the next information set
+CONTROL ne8/p_ua1_m0_1  "P 0 b1.c1 a 011 - b1" -> "P 0 b1.c1 a 011 - c1"  (on the path in 18 of 630 deals)
+        value sums [13380, 14340, 16220] -> [13380, 14260, 16140]; best-response sums [13380, 14300, 16200]; gain per seat (points) ['0', '4/63', '2/21']; verdict NOT_NASH; Python verifier agrees
+BASE ne8/p_uJ1_m0_0 (completed, seed 1) deals 630 value sums [12110, 13510, 15070] verdict NASH
+CONTROL ne8/p_uJ1_m0_0  "B 0 a1.a2 none - 1" -> "B 0 a1.a2 none - 0"  (on the path in 30 of 630 deals)
+        value sums [12110, 13510, 15070] -> [12080, 13290, 14870]; best-response sums [12110, 13450, 14960]; gain per seat (points) ['1/21', '16/63', '1/7']; verdict NOT_NASH; Python verifier agrees
+CONTROL ne8/p_uJ1_m0_0  "P 0 a2.W1 none 200 - a2" -> "P 0 a2.W1 none 200 - W1"  (on the path in 30 of 630 deals)
+        value sums [12110, 13510, 15070] -> [12110, 13510, 15070]; best-response sums [12110, 13510, 15070]; gain per seat (points) ['0', '0', '0']; verdict NASH; Python verifier agrees
+        still an equilibrium, trying the next information set
+CONTROL ne8/p_uJ1_m0_0  "P 0 b2.W1 none 200 - W1" -> "P 0 b2.W1 none 200 - b2"  (on the path in 30 of 630 deals)
+        value sums [12110, 13510, 15070] -> [12110, 13510, 15070]; best-response sums [12110, 13510, 15070]; gain per seat (points) ['0', '0', '0']; verdict NASH; Python verifier agrees
+        still an equilibrium, trying the next information set
+CONTROL ne8/p_uJ1_m0_0  "P 0 c1.W1 none 200 - W1" -> "P 0 c1.W1 none 200 - c1"  (on the path in 30 of 630 deals)
+        value sums [12110, 13510, 15070] -> [10910, 13150, 14710]; best-response sums [12110, 13210, 14770]; gain per seat (points) ['40/21', '2/21', '2/21']; verdict NOT_NASH; Python verifier agrees
+BASE ne11/p_ua1_m0_1 (completed, seed 1) deals 18900 value sums [341360, 393150, 449410] verdict NASH
+CONTROL ne11/p_ua1_m0_1  "B 0 a2.a3 a - 2" -> "B 0 a2.a3 a - 0"  (on the path in 420 of 18900 deals)
+        value sums [341360, 393150, 449410] -> [328760, 389700, 443680]; best-response sums [341360, 390270, 444130]; gain per seat (points) ['2/3', '19/630', '1/42']; verdict NOT_NASH; Python verifier agrees
+CONTROL ne11/p_ua1_m0_1  "P 0 a3.W1 a 200 - W1" -> "P 0 a3.W1 a 200 - a3"  (on the path in 405 of 18900 deals)
+        value sums [341360, 393150, 449410] -> [341360, 393150, 449410]; best-response sums [341360, 393150, 449410]; gain per seat (points) ['0', '0', '0']; verdict NASH; Python verifier agrees
+        still an equilibrium, trying the next information set
+CONTROL ne11/p_ua1_m0_1  "P 0 a2.W1 a 200 - W1" -> "P 0 a2.W1 a 200 - a2"  (on the path in 330 of 18900 deals)
+        value sums [341360, 393150, 449410] -> [335360, 391350, 447610]; best-response sums [341360, 392550, 448810]; gain per seat (points) ['20/63', '4/63', '4/63']; verdict NOT_NASH; Python verifier agrees
+BASE ne11/p_ub2_m0_0 (completed, seed 1) deals 18900 value sums [343740, 395400, 449650] verdict NASH
+CONTROL ne11/p_ub2_m0_0  "B 0 a1.a2 b - 0" -> "B 0 a1.a2 b - 1"  (on the path in 420 of 18900 deals)
+        value sums [343740, 395400, 449650] -> [336530, 393370, 444820]; best-response sums [343740, 394600, 446580]; gain per seat (points) ['103/270', '41/630', '88/945']; verdict NOT_NASH; Python verifier agrees
+CONTROL ne11/p_ub2_m0_0  "P 0 b3.W1 b 200 - W1" -> "P 0 b3.W1 b 200 - b3"  (on the path in 405 of 18900 deals)
+        value sums [343740, 395400, 449650] -> [343740, 395400, 449650]; best-response sums [343740, 395400, 449650]; gain per seat (points) ['0', '0', '0']; verdict NASH; Python verifier agrees
+        still an equilibrium, trying the next information set
+CONTROL ne11/p_ub2_m0_0  "P 0 b1.W1 b 200 - W1" -> "P 0 b1.W1 b 200 - b1"  (on the path in 330 of 18900 deals)
+        value sums [343740, 395400, 449650] -> [337740, 393600, 447850]; best-response sums [343740, 394800, 449050]; gain per seat (points) ['20/63', '4/63', '4/63']; verdict NOT_NASH; Python verifier agrees

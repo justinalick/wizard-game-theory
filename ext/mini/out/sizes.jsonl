@@ -1,0 +1,8 @@
+{"deck":"3x2+2W+1J","R":1,"last":0,"roots":4,"branches":6,"deals_all_branches":2016,"public_nodes":43,"table_rows":344,"table_entries":696,"prob_check":1.000000000000,"cpu_s":0.00}
+{"deck":"3x2+2W+1J","R":2,"last":0,"roots":4,"branches":6,"deals_all_branches":15120,"public_nodes":9475,"table_rows":152548,"table_entries":307308,"prob_check":1.000000000000,"cpu_s":0.01}
+{"deck":"3x2+2W+1J","R":3,"last":1,"roots":1,"branches":1,"deals_all_branches":1680,"public_nodes":676821,"table_rows":4899172,"table_entries":9963600,"prob_check":1.000000000000,"cpu_s":0.36}
+{"deck":"3x3+2W+1J","R":1,"last":0,"roots":5,"branches":7,"deals_all_branches":6930,"public_nodes":50,"table_rows":550,"table_entries":1111,"prob_check":1.000000000000,"cpu_s":0.00}
+{"deck":"3x3+2W+1J","R":2,"last":0,"roots":5,"branches":7,"deals_all_branches":291060,"public_nodes":20990,"table_rows":778718,"table_entries":1562496,"prob_check":1.000000000000,"cpu_s":0.13}
+{"deck":"3x3+1W+1J","R":2,"last":0,"roots":5,"branches":7,"deals_all_branches":132300,"public_nodes":19181,"table_rows":556965,"table_entries":1118070,"prob_check":1.000000000000,"cpu_s":0.07}
+{"deck":"2x4+1W+1J","R":2,"last":0,"roots":6,"branches":7,"deals_all_branches":52920,"public_nodes":15590,"table_rows":343512,"table_entries":690300,"prob_check":1.000000000000,"cpu_s":0.03}
+{"deck":"2x4+1W+1J","R":3,"last":0,"roots":6,"branches":7,"deals_all_branches":11760,"public_nodes":6655508,"table_rows":47990160,"table_entries":97397400,"prob_check":1.000000000000,"cpu_s":1.84}
