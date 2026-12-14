@@ -1,0 +1,4 @@
+{"deals":43680,"terminal_histories":436800,"terminal_histories_canonical_roots":174720,
+ "infosets_canonical":{"name":[0,0,14],"bid":[108,216,432],"play":[0,0,0]},
+ "infosets_full_game":{"name":[0,0,14],"bid":[212,424,848],"play":[0,0,0]},
+ "infosets_canonical_total":770,"infosets_full_game_total":1498}

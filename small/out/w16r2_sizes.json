@@ -1,0 +1,5 @@
+{"deals":7207200,"terminal_histories":1585915200,"terminal_histories_canonical_roots":630452160,
+ "infosets_canonical":{"name":[0,0,92],"bid":[688,2064,6192],"play":[18576,218592,2383128]},
+ "infosets_full_game":{"name":[0,0,92],"bid":[1328,3984,11952],"play":[35856,414288,4436856]},
+ "infosets_canonical_total":2629332,"infosets_full_game_total":4904356,
+ "play_infosets_with_two_legal_cards_canonical":[18252,160164,1707696]}

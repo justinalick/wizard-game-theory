@@ -1,0 +1,148 @@
+== config suited s0 2 (U=0 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 3) q_lo=0.5463 q(lowest trump 3)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 3) q_lo=0.7368 q(lowest trump 3)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 6) q_lo=0.4386 q(lowest trump 3)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 3) q_lo=1.0000 q(lowest trump 3)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 4) q_lo=0.4654 q(lowest trump 3)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 10) q_lo=0.4667 q(lowest trump 3)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 3)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 3 (U=1 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 6) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 4) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 10) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 4 (U=2 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 6) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 10) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 5 (U=3 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 6) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 10) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 6 (U=4 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 5) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 10) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 7 (U=5 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 5) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 10) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 8 (U=6 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 5) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 10) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 9 (U=7 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 5) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 10) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 10 (U=8 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 5) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 9) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 J (U=9 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 5) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 9) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 Q (U=10 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 5) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 9) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest K) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 K (U=11 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 5) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 9) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest Q) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config suited s0 A (U=12 trump=0)  EV eq: 13.422232 18.058691 19.064157  NI: 13.422232 17.951131 18.439612  allhit 0.4863/0.4602 sum1 0.5082/0.4677
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.5463 q(lowest trump 2)=0.5463  suit1(non-trump): 4 bid (lowest J)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=0.7368 q(lowest trump 2)=0.7368  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.8889  trumps bidding: top 9 of 12 (lowest 5) q_lo=0.4386 q(lowest trump 2)=0.3275  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 12 of 12 (lowest 2) q_lo=1.0000 q(lowest trump 2)=1.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.8875  trumps bidding: top 11 of 12 (lowest 3) q_lo=0.4654 q(lowest trump 2)=0.4197  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.8000  trumps bidding: top 5 of 12 (lowest 9) q_lo=0.4667 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:bid1 q=0.6635  trumps bidding: top 2 of 12 (lowest Q) q_lo=0.4712 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+== config jester (U=56 trump=-1)  EV eq: 18.442995 18.306315 18.006706  NI: 18.442995 17.042665 17.843059  allhit 0.7087/0.6727 sum1 0.8713/0.8305
+  seat 1 hist -  Wiz:bid1 q=1.0000  suit0(non-trump): 13 bid (lowest 2)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  suit0(non-trump): 13 bid (lowest 2)
+  seat 2 hist 1  Wiz:bid1 q=0.9455  suit0(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  suit0(non-trump): 13 bid (lowest 2)
+  seat 3 hist 10  Wiz:bid1 q=0.9445  suit0(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.9455  suit0(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:PASS q=0.0000  suit0(non-trump): 0 bid (lowest -)
+== config wizard named s0 (U=52 trump=0)  EV eq: 18.655501 19.446051 24.572785  NI: 18.655501 19.212885 19.159105  allhit 0.8266/0.6430 sum1 0.8679/0.6711
+  seat 1 hist -  Wiz:bid1 q=1.0000  trumps bidding: top 7 of 13 (lowest 8) q_lo=0.4287 q(lowest trump 2)=0.0536  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 0  Wiz:bid1 q=1.0000  trumps bidding: top 8 of 13 (lowest 7) q_lo=0.4312 q(lowest trump 2)=0.0642  suit1(non-trump): 0 bid (lowest -)
+  seat 2 hist 1  Wiz:bid1 q=0.7683  trumps bidding: top 2 of 13 (lowest K) q_lo=0.4701 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 00  Wiz:bid1 q=1.0000  trumps bidding: top 13 of 13 (lowest 2) q_lo=0.8176 q(lowest trump 2)=0.8176  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 10  Wiz:bid1 q=0.7755  trumps bidding: top 3 of 13 (lowest Q) q_lo=0.4397 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 01  Wiz:bid1 q=0.7996  trumps bidding: top 3 of 13 (lowest Q) q_lo=0.4990 q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+  seat 3 hist 11  Wiz:PASS q=0.3750  trumps bidding: top 0 of 13 (lowest -) q(lowest trump 2)=0.0000  suit1(non-trump): 0 bid (lowest -)
+DEALER VALUES n=3 (Wizard turned up, named suit 0; own = dealer card in suit 0, other = dealer card in suit 1)
+rank  V_own   V_other  q_own   q_other  nl_own  nl_other  q_own|allpass  maxq_own|any1
+2     21.8058  19.8911  0.5463  0.0036  11.8512  19.8911   0.8176   0.0000   own
+3     22.8463  19.5826  0.5723  0.0139  12.8917  19.5826   0.8565   0.0000   own
+4     23.9111  19.2559  0.5989  0.0248  13.9564  19.2559   0.8963   0.0000   own
+5     25.0000  18.9111  0.6261  0.0363  15.0454  18.9111   0.9371   0.0000   own
+6     26.1131  18.5481  0.6540  0.0484  16.1585  18.5481   0.9787   0.0000   own
+7     26.8240  18.1670  0.6824  0.0611  17.2958  18.1670   1.0000   0.0000   own
+8     26.5336  17.7677  0.7114  0.0744  18.4574  17.7677   1.0000   0.0982   own
+9     25.6443  17.3503  0.7411  0.0883  19.6431  17.3503   1.0000   0.1984   own
+10    24.7368  16.9147  0.7713  0.1028  20.8530  16.9147   1.0000   0.2986   own
+J     23.8113  16.4610  0.8022  0.1180  22.0871  16.4610   1.0000   0.3988   own
+Q     23.7084  15.9891  0.8336  0.1337  23.3454  15.9891   1.0000   0.4990   own
+K     24.9183  15.4991  0.8657  0.1500  24.6279  15.4991   1.0000   0.5992   own
+A     26.1192  14.9909  0.8984  0.1670  25.9347  14.9909   1.0000   0.6994   own
+Wizard: V=27.3019
+Jester: V=20.0000
+
+RESULT n=3 (dealer names own suit iff rank index >= 0)
+ suited turn-up: EV eq: 13.4222 18.0587 19.0642 | NI: 13.4222 17.9511 18.4396 | allhit eq 0.4863 NI 0.4602 | sum=1 eq 0.5082 NI 0.4677 | P(bid1): 0.4746 0.2475 0.2319 (w=0.866667)
+   history probs: 000=0.2737 100=0.2779 010=0.1235 110=0.0930 001=0.1068 101=0.0941 011=0.0215 111=0.0096
+ jester turn-up: EV eq: 18.4430 18.3063 18.0067 | NI: 18.4430 17.0427 17.8431 | allhit eq 0.7087 NI 0.6727 | sum=1 eq 0.8713 NI 0.8305 | P(bid1): 0.9492 0.1134 0.0661 (w=0.066667)
+   history probs: 000=0.0000 100=0.8239 010=0.0457 110=0.0643 001=0.0017 101=0.0610 011=0.0034 111=0.0000
+ wizard turn-up: EV eq: 18.6555 19.4461 24.5728 | NI: 18.6555 19.2129 19.1591 | allhit eq 0.8266 NI 0.6430 | sum=1 eq 0.8679 NI 0.6711 | P(bid1): 0.1634 0.1648 0.7134 (w=0.066667)
+   history probs: 000=0.0453 100=0.1142 010=0.1148 110=0.0124 001=0.6389 101=0.0368 011=0.0376 111=0.0000
+ ALL turn-ups: EV eq: 14.105834 18.167690 19.360902 | NI: 14.105834 17.974684 18.447808
+   dealer - seat1 = 5.2551 ; dealer eq-NI = 0.9131 ; seat2 eq-NI = 0.1930
+   allhit eq 0.5238 NI 0.4866 ; sum=1 eq 0.5564 NI 0.5054 ; P(seat1 bids 1)=0.4855 ; total weight 1.000000

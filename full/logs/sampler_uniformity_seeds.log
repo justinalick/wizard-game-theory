@@ -1,0 +1,13 @@
+   (a) no voids: max |z| over 162 card-seat cells = 3.27 ok
+   (c) card-in-hand frequencies vs exact conditional sampling in 59 states (20000 worlds each): max abs deviation 0.0154 (noise level ~0.012), 0 states above 0.03 ok
+   (a) no voids: max |z| over 162 card-seat cells = 3.14 ok
+   (c) card-in-hand frequencies vs exact conditional sampling in 60 states (20000 worlds each): max abs deviation 0.0135 (noise level ~0.012), 0 states above 0.03 ok
+   (a) no voids: max |z| over 162 card-seat cells = 3.39 ok
+   (c!) state with deviation 0.167: n=5 r=12, 11 unseen cards for 11 hand slots, 4 known voids, fallback used in 55.6% of its worlds, voids ignored in 4435
+   (c) card-in-hand frequencies vs exact conditional sampling in 60 states (20000 worlds each): max abs deviation 0.1674 (noise level ~0.012), 1 states above 0.03 CHECK
+   (a) no voids: max |z| over 162 card-seat cells = 2.34 ok
+   (c) card-in-hand frequencies vs exact conditional sampling in 60 states (20000 worlds each): max abs deviation 0.0142 (noise level ~0.012), 0 states above 0.03 ok
+   (a) no voids: max |z| over 162 card-seat cells = 2.74 ok
+   (c) card-in-hand frequencies vs exact conditional sampling in 60 states (20000 worlds each): max abs deviation 0.0164 (noise level ~0.012), 0 states above 0.03 ok
+   (a) no voids: max |z| over 162 card-seat cells = 3.13 ok
+   (c) card-in-hand frequencies vs exact conditional sampling in 60 states (20000 worlds each): max abs deviation 0.0136 (noise level ~0.012), 0 states above 0.03 ok

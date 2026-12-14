@@ -1,0 +1,12 @@
+build 1
+primitive_test 21
+enumerate_rules 110
+solve 3
+brute_n3 1
+brute_n4 88
+brute_n5 337
+reduced_decks 285
+monte_carlo 60
+dealer_values_mc 23
+shared_test_engine 5
+report 0

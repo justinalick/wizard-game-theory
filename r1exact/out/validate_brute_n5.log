@@ -1,0 +1,5 @@
+brute_n5_U12_t0.txt: n=5: 1 real configurations, 1475 (seat,history,card) table entries and 295 prior entries: ALL EQUAL
+brute_n5_U18_t0.txt: n=5: 1 real configurations, 1475 (seat,history,card) table entries and 295 prior entries: ALL EQUAL
+brute_n5_U52_t2.txt: n=5: 1 real configurations, 1475 (seat,history,card) table entries and 295 prior entries: ALL EQUAL
+   dealer's trump rule is a strict best reply for every rank, checked on the brute-force tables of 1 Wizard configuration(s): True; smallest |V_own - V_other| = 0.3704 points
+brute_n5_U57_t0.txt: n=5: 1 real configurations, 1239 (seat,history,card) table entries and 295 prior entries: ALL EQUAL

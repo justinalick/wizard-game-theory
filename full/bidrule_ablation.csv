@@ -1,0 +1,5 @@
+rule,player,deals,deviator_minus_EV_rule_ppr,ci95,all_four_use_rule_ppr,all_four_ci95,all_four_hit_rate,all_four_mean_bid,share_of_hands_bid_differs_from_EV_rule,mean_bid_minus_EV_bid,deviator_hit_rate,deviator_mean_bid,effect_on_each_opponent_ppr,opp_ci95
+(i) expected-score maximizing,H1,,0.0,0.0,21.784,0.046,0.6698,1.9838,0.0,0.0,,,,
+(ii) rounded mean,H1mean,40000.0,-0.1418,0.0253,21.758,0.046,0.6688,1.9677,0.0617,-0.0192,0.6677,1.9607,0.0435,0.0125
+(iii) median,H1median,40000.0,-0.029,0.0282,21.721,0.046,0.6747,1.9334,0.0725,-0.0725,0.6788,1.9043,0.0069,0.0147
+(iv) mode,H1mode,40000.0,-0.0204,0.0365,21.39,0.044,0.6771,1.8864,0.1492,-0.1492,0.6894,1.8319,-0.0517,0.0206

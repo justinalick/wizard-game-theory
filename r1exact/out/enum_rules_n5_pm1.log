@@ -1,0 +1,11 @@
+n=5 pm1=True: 0 pure fixed point(s) among 8192 rules; time 12.9s
+    best-reply iteration from 464 starting rules ends at: a best-reply cycle through 'own suit iff rank in {}'
+    best-reply iteration from 1164 starting rules ends at: a best-reply cycle through 'own suit iff rank in {9,10,J,Q,K,A}'
+    best-reply iteration from 5437 starting rules ends at: a best-reply cycle through 'own suit iff rank in {10,J,Q,K,A}'
+    best-reply iteration from 1127 starting rules ends at: a best-reply cycle through 'own suit iff rank in {K,A}'
+    rules with the smallest expected dealer regret (points per Wizard turn-up):
+      mean 0.0564 max 0.8324 dealer EV|W 3.3982  own suit iff rank in {J,Q,K,A}
+      mean 0.2012 max 2.5543 dealer EV|W 3.4505  own suit iff rank in {Q,K,A}
+      mean 0.2077 max 3.0632 dealer EV|W 3.2470  own suit iff rank in {10,Q,K,A}
+      mean 0.3095 max 4.5650 dealer EV|W 3.1297  own suit iff rank in {9,Q,K,A}
+      mean 0.3422 max 4.6389 dealer EV|W 3.3651  own suit iff rank in {J,K,A}

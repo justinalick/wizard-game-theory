@@ -1,0 +1,192 @@
+## Bidding by hand class and seat (reach-weighted; deals with a trump suit)
+
+`freq` = probability that a seat holds a hand of that class. Entries: P(bid 0) / P(bid 1) / P(bid 2), then the mean bid.
+
+| hand class | freq | seat 1 (first bidder) | seat 2 | seat 3 (dealer) |
+|---|---|---|---|---|
+| W+W | 0.0082 | 0.00 / 0.00 / 1.00  (2.00) | 0.00 / 0.00 / 1.00  (2.00) | 0.00 / 0.00 / 1.00  (2.00) |
+| W+Ttop | 0.0174 | 0.00 / 0.00 / 1.00  (2.00) | 0.00 / 0.02 / 0.98  (1.98) | 0.00 / 0.19 / 0.81  (1.81) |
+| W+T | 0.0360 | 0.00 / 0.06 / 0.94  (1.94) | 0.00 / 0.48 / 0.52  (1.52) | 0.00 / 0.31 / 0.69  (1.69) |
+| W+A | 0.0356 | 0.00 / 1.00 / 0.00  (1.00) | 0.00 / 0.59 / 0.41  (1.41) | 0.00 / 0.86 / 0.14  (1.14) |
+| W+x | 0.1069 | 0.00 / 1.00 / 0.00  (1.00) | 0.00 / 1.00 / 0.00  (1.00) | 0.00 / 0.92 / 0.08  (1.08) |
+| W+J | 0.0354 | 0.00 / 1.00 / 0.00  (1.00) | 0.00 / 1.00 / 0.00  (1.00) | 0.00 / 1.00 / 0.00  (1.00) |
+| Ttop+T | 0.0188 | 0.00 / 0.50 / 0.50  (1.50) | 0.02 / 0.44 / 0.55  (1.53) | 0.01 / 0.58 / 0.41  (1.40) |
+| Ttop+A | 0.0188 | 0.00 / 0.87 / 0.13  (1.13) | 0.06 / 0.47 / 0.47  (1.42) | 0.01 / 0.82 / 0.17  (1.15) |
+| Ttop+x | 0.0564 | 0.00 / 1.00 / 0.00  (1.00) | 0.06 / 0.94 / 0.00  (0.94) | 0.01 / 0.90 / 0.08  (1.07) |
+| Ttop+J | 0.0186 | 0.00 / 1.00 / 0.00  (1.00) | 0.06 / 0.94 / 0.00  (0.94) | 0.01 / 0.99 / 0.00  (0.99) |
+| T+T | 0.0107 | 0.00 / 1.00 / 0.00  (1.00) | 0.05 / 0.53 / 0.41  (1.36) | 0.15 / 0.57 / 0.27  (1.12) |
+| T+A | 0.0400 | 0.00 / 1.00 / 0.00  (1.00) | 0.11 / 0.71 / 0.18  (1.08) | 0.33 / 0.50 / 0.17  (0.85) |
+| T+x | 0.1201 | 0.09 / 0.91 / 0.00  (0.91) | 0.27 / 0.73 / 0.00  (0.73) | 0.37 / 0.54 / 0.09  (0.71) |
+| T+J | 0.0394 | 0.11 / 0.89 / 0.00  (0.89) | 0.13 / 0.87 / 0.00  (0.87) | 0.34 / 0.66 / 0.00  (0.66) |
+| A+A (two suits) | 0.0098 | 0.10 / 0.90 / 0.00  (0.90) | 0.16 / 0.84 / 0.00  (0.84) | 0.47 / 0.44 / 0.09  (0.62) |
+| A+x (same suit) | 0.0587 | 1.00 / 0.00 / 0.00  (0.00) | 0.90 / 0.10 / 0.00  (0.10) | 0.82 / 0.13 / 0.05  (0.23) |
+| A+x (two suits) | 0.0587 | 0.72 / 0.28 / 0.00  (0.28) | 0.55 / 0.45 / 0.00  (0.45) | 0.51 / 0.44 / 0.05  (0.54) |
+| A+J | 0.0386 | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) | 0.93 / 0.07 / 0.00  (0.07) |
+| x+x (same suit) | 0.0587 | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) |
+| x+x (two suits) | 0.0881 | 1.00 / 0.00 / 0.00  (0.00) | 0.91 / 0.09 / 0.00  (0.09) | 0.77 / 0.20 / 0.03  (0.26) |
+| x+J | 0.1158 | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) |
+| J+J | 0.0095 | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) |
+
+## Bidding with a Jester upcard (no trump)
+
+| hand class | freq | seat 1 | seat 2 | seat 3 |
+|---|---|---|---|---|
+| W+W | 0.0095 | 0.00 / 0.00 / 1.00  (2.00) | 0.00 / 0.00 / 1.00  (2.00) | 0.00 / 0.00 / 1.00  (2.00) |
+| W+A | 0.0571 | 0.00 / 0.00 / 1.00  (2.00) | 0.00 / 0.54 / 0.46  (1.46) | 0.00 / 0.41 / 0.59  (1.59) |
+| W+x | 0.1714 | 0.00 / 0.33 / 0.67  (1.67) | 0.00 / 0.74 / 0.26  (1.26) | 0.00 / 0.87 / 0.13  (1.13) |
+| W+J | 0.0190 | 0.00 / 1.00 / 0.00  (1.00) | 0.00 / 1.00 / 0.00  (1.00) | 0.00 / 1.00 / 0.00  (1.00) |
+| A+A (two suits) | 0.0286 | 0.00 / 0.00 / 1.00  (2.00) | 0.23 / 0.31 / 0.46  (1.23) | 0.48 / 0.30 / 0.22  (0.74) |
+| A+x (same suit) | 0.0857 | 0.00 / 0.00 / 1.00  (2.00) | 0.96 / 0.00 / 0.04  (0.09) | 0.97 / 0.03 / 0.00  (0.03) |
+| A+x (two suits) | 0.1714 | 0.00 / 1.00 / 0.00  (1.00) | 0.28 / 0.57 / 0.15  (0.88) | 0.57 / 0.32 / 0.11  (0.54) |
+| A+J | 0.0286 | 0.00 / 1.00 / 0.00  (1.00) | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) |
+| x+x (same suit) | 0.0857 | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) |
+| x+x (two suits) | 0.2571 | 0.67 / 0.33 / 0.00  (0.33) | 0.93 / 0.05 / 0.02  (0.10) | 0.90 / 0.05 / 0.05  (0.15) |
+| x+J | 0.0857 | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) | 1.00 / 0.00 / 0.00  (0.00) |
+
+## How the dealer (last bidder) reacts to the earlier bids
+
+Mean bid of seat 3 by hand class and by the sum of the two earlier bids (deals with a trump suit; `-` = never reached).
+
+| hand class | earlier sum 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| W+W | 2.00 | 2.00 | 2.00 | - | - |
+| W+Ttop | 2.00 | 2.00 | 1.02 | - | - |
+| W+T | 2.00 | 1.83 | 1.04 | 1.01 | - |
+| W+A | 2.00 | 1.00 | 1.00 | 1.00 | - |
+| W+x | 1.69 | 1.00 | 1.00 | 1.00 | - |
+| W+J | 1.00 | 1.00 | 1.00 | 1.00 | - |
+| Ttop+T | 2.00 | 1.25 | 0.95 | 0.06 | - |
+| Ttop+A | 2.00 | 1.00 | 0.99 | 0.00 | - |
+| Ttop+x | 1.57 | 1.00 | 0.99 | 0.00 | - |
+| Ttop+J | 1.00 | 1.00 | 1.00 | 0.07 | - |
+| T+T | 2.00 | 1.00 | 0.32 | 0.00 | 0.00 |
+| T+A | 2.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| T+x | 1.59 | 0.98 | 0.00 | 0.00 | 0.00 |
+| T+J | 1.00 | 1.00 | 0.01 | 0.00 | 0.00 |
+| A+A (two suits) | 2.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| A+x (same suit) | 1.37 | 0.30 | 0.00 | 0.00 | 0.00 |
+| A+x (two suits) | 1.69 | 1.00 | 0.00 | 0.00 | 0.00 |
+| A+J | 1.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| x+x (same suit) | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| x+x (two suits) | 1.38 | 0.44 | 0.00 | 0.00 | 0.00 |
+| x+J | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| J+J | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+
+## First bidder versus last bidder with the same hand
+
+Over all (upcard, trump, hand) combinations, weighted by the probability of the hand: mean bid of the first bidder 0.7223, of the last bidder 0.6517; mean total-variation distance between their bid distributions 0.2540; the last bidder bids strictly lower on average in 36.2% of hands (weight), strictly higher in 33.4%, the same (|diff|<0.005) in 30.4%.
+
+Largest differences (by weight x total-variation distance):
+
+| upcard | trump | hand | first bidder P(0/1/2) | last bidder P(0/1/2), averaged over earlier bids |
+|---|---|---|---|---|
+| J | none | a2 W | 0.00 / 0.00 / 1.00 | 0.00 / 0.83 / 0.17 |
+| J | none | c2 W | 0.00 / 0.00 / 1.00 | 0.00 / 0.83 / 0.17 |
+| J | none | b2 W | 0.00 / 0.00 / 1.00 | 0.00 / 0.83 / 0.17 |
+| a1 | a | a2 W | 0.00 / 0.00 / 1.00 | 0.00 / 0.54 / 0.46 |
+| a4 | a | a1 W | 0.00 / 0.00 / 1.00 | 0.00 / 0.54 / 0.46 |
+| a3 | a | a1 W | 0.00 / 0.00 / 1.00 | 0.00 / 0.54 / 0.46 |
+| a2 | a | a1 W | 0.00 / 0.00 / 1.00 | 0.00 / 0.54 / 0.46 |
+| J | none | c3 W | 0.00 / 0.00 / 1.00 | 0.00 / 0.81 / 0.19 |
+| J | none | a3 W | 0.00 / 0.00 / 1.00 | 0.00 / 0.81 / 0.19 |
+| J | none | b3 W | 0.00 / 0.00 / 1.00 | 0.00 / 0.76 / 0.24 |
+
+## Leader holding one Wizard: probability of leading the Wizard (trick 1 of 2)
+
+Rows: own bid; columns: class of the other card. Entries: P(lead W) and, in brackets, the probability mass of the situation.
+
+| own bid | Ttop | T | A | x | J |
+|---|---|---|---|---|---|
+| 0 | - | - | - | - | - |
+| 1 | - | 0.00 (0.0020) | 1.00 (0.0312) | 0.73 (0.1006) | 0.95 (0.0333) |
+| 2 | 0.03 (0.0153) | 0.94 (0.0295) | 0.46 (0.0071) | 0.85 (0.0143) | - |
+
+## Followers holding one Wizard and another card, both legal: probability of playing the Wizard
+
+| seat | own bid | a Wizard is already in the trick | P(play W) | mass |
+|---|---|---|---|---|
+| 2 | 1 | no | 0.621 | 0.15827 |
+| 2 | 1 | yes | 0.010 | 0.02206 |
+| 2 | 2 | no | 0.457 | 0.05117 |
+| 2 | 2 | yes | 0.500 | 0.00183 |
+| 3 | 1 | no | 0.527 | 0.13497 |
+| 3 | 1 | yes | 0.039 | 0.03905 |
+| 3 | 2 | no | 0.453 | 0.05369 |
+| 3 | 2 | yes | 0.457 | 0.00562 |
+
+## Zero bidders: do they shed their stronger card when the trick is already lost?
+
+Followers with own bid 0 and two legal cards of different strength (Wizard > trump by rank > other suits by rank > Jester). "relevant" restricts to information sets where the player's own trick count can still depend on the cards of trick 1 in a deal that is reached with positive probability.
+
+| seat | a Wizard is already in the trick | P(play the stronger card) | mass | same, relevant only | mass |
+|---|---|---|---|---|---|
+| 2 | no | 0.554 | 0.25498 | 0.541 | 0.18663 |
+| 2 | yes | 0.813 | 0.10202 | 0.917 | 0.07589 |
+| 3 | no | 0.566 | 0.17423 | 0.663 | 0.07498 |
+| 3 | yes | 0.741 | 0.15529 | 0.993 | 0.07158 |
+
+## Share of properly mixed decisions (reach-weighted)
+
+A decision is counted as mixed if its second most likely action has probability >= 0.05. "relevant" = play information sets flagged payoff-relevant on the path (see above); "not uniform" excludes information sets whose two actions have exactly equal probability (|p0-p1| < 1e-6: the regrets never moved, i.e. the two cards were equivalent along the whole CFR run).
+
+| seat | phase | P(decision has >= 2 legal actions) | mixed / all decisions | mixed & relevant | mixed & relevant & not uniform |
+|---|---|---|---|---|---|
+| 1 | bid | 1.0000 | 0.0000 | 0.0000 | 0.0000 |
+| 1 | play | 0.9833 | 0.0260 | 0.0230 | 0.0207 |
+| 2 | bid | 1.0000 | 0.0012 | 0.0012 | 0.0012 |
+| 2 | play | 0.8369 | 0.0887 | 0.0274 | 0.0111 |
+| 3 | trump naming | 1.0000 | 0.0000 | 0.0000 | 0.0000 |
+| 3 | bid | 1.0000 | 0.0009 | 0.0009 | 0.0009 |
+| 3 | play | 0.8116 | 0.2334 | 0.0017 | 0.0006 |
+
+## Sure winner while needing no trick
+
+Probability that a player has bid 0 while holding a Wizard: 0.000000 (mass of such play information sets).
+Probability of bidding 0 with a Wizard in hand, by seat: seat 1: 0.00000, seat 2: 0.00000, seat 3: 0.00000.
+
+
+## Dealer naming trump after a Wizard upcard
+
+Probability that the named suit is the suit of one of the dealer's own suited cards (hands with at least one suited card): 1.0000.
+
+Two suited cards of different suits and ranks: names the suit of the higher-ranked card with probability 0.583, of the lower-ranked card 0.417.
+
+| dealer hand | P(name a) | P(name b) | P(name c) |
+|---|---|---|---|
+| a1 a2 | 1.00 | 0.00 | 0.00 |
+| a1 b4 | 0.00 | 1.00 | 0.00 |
+| a1 J | 1.00 | 0.00 | 0.00 |
+| a2 b4 | 1.00 | 0.00 | 0.00 |
+| a2 J | 1.00 | 0.00 | 0.00 |
+| a3 c1 | 1.00 | 0.00 | 0.00 |
+| a4 b1 | 1.00 | 0.00 | 0.00 |
+| a4 c3 | 1.00 | 0.00 | 0.00 |
+| b1 b4 | 0.00 | 1.00 | 0.00 |
+| b1 J | 0.00 | 1.00 | 0.00 |
+| b2 c4 | 0.00 | 1.00 | 0.00 |
+| b3 c3 | 0.00 | 1.00 | 0.00 |
+| b4 c3 | 0.00 | 1.00 | 0.00 |
+| c1 c4 | 0.00 | 0.00 | 1.00 |
+| c2 J | 0.00 | 0.00 | 1.00 |
+| W J | 0.00 | 1.00 | 0.00 |
+
+## Most frequent properly mixed information sets (two actions >= 5%; play sets only if the choice is payoff-relevant on the equilibrium path)
+
+| phase | seat | upcard | trump | hand | earlier bids / all bids | cards already in trick | action probabilities | reach |
+|---|---|---|---|---|---|---|---|---|
+| bid | 2 | J | none | a3 c2 | 0 | - | bid0 0.826, bid1 0.174, bid2 0.000 | 0.00037 |
+| bid | 2 | W | b | b2 W | 0 | - | bid0 0.000, bid1 0.500, bid2 0.500 | 0.00026 |
+| bid | 3 | J | none | b3 W | 0,1 | - | bid0 0.000, bid1 0.576, bid2 0.424 | 0.00023 |
+| bid | 2 | W | c | a4 c4 | 0 | - | bid0 0.000, bid1 0.328, bid2 0.672 | 0.00021 |
+| bid | 2 | W | a | a1 a4 | 0 | - | bid0 0.000, bid1 0.512, bid2 0.488 | 0.00019 |
+| bid | 3 | J | none | a1 b4 | 0,0 | - | bid0 0.051, bid1 0.949, bid2 0.000 | 0.00017 |
+| bid | 3 | J | none | b4 c1 | 0,0 | - | bid0 0.061, bid1 0.939, bid2 0.000 | 0.00017 |
+| bid | 2 | W | c | c1 c4 | 0 | - | bid0 0.000, bid1 0.221, bid2 0.779 | 0.00016 |
+| play | 1 | a2 | a | a3 W | 2,1,0 | - | a3 0.603, W 0.397 | 0.00055 |
+| play | 1 | a4 | a | a2 W | 2,1,0 | - | a2 0.603, W 0.397 | 0.00055 |
+| play | 1 | a3 | a | a2 W | 2,1,0 | - | a2 0.603, W 0.397 | 0.00055 |
+| play | 1 | a1 | a | a3 W | 2,1,0 | - | a3 0.603, W 0.397 | 0.00055 |
+| play | 1 | a4 | a | a2 a3 | 2,1,0 | - | a2 0.500, a3 0.500 | 0.00041 |
+| play | 1 | a3 | a | a2 a4 | 2,1,0 | - | a2 0.500, a4 0.500 | 0.00041 |
+| play | 1 | a1 | a | a3 a4 | 2,1,0 | - | a3 0.500, a4 0.500 | 0.00041 |
+| play | 1 | a2 | a | a3 a4 | 2,1,0 | - | a3 0.500, a4 0.500 | 0.00041 |

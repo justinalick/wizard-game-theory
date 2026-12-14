@@ -1,0 +1,17 @@
+== ALL_s303: n=4 deals=1500 tables/deal=2 rounds/game=15 (r=1..15) variant=0 players=HOOK,HOOK,HOOK,HOOK baseline=H1 cpu=200.0s
+  HOOK                   points_per_round              21.2397 +- 0.1656
+  HOOK                   points_per_game              318.5950 +- 2.4841
+  HOOK                   hit_rate                       0.6632 +- 0.0029
+  HOOK                   win_share_per_player           0.2500 +- 0.0000
+  HOOK                   mean_bid                       2.0078 +- 0.0034
+  HOOK                   mean_tricks                    2.0000 +- 0.0000
+  HOOK                   seats                          4.0000 +- 0.0000
+  HOOK                   ppr_minus_baseline            -0.5304 +- 0.0808
+  HOOK                   hit_minus_baseline            -0.0060 +- 0.0011
+  baseline               points_per_round              21.7701 +- 0.1662
+  baseline               hit_rate                       0.6692 +- 0.0029
+  run                    cpu_seconds                  200.0206 +- 0.0000
+  run                    mc_worlds                  1200000.0000 +- 0.0000
+  run                    mc_worlds_with_void_info       0.0000 +- 0.0000
+  run                    mc_rejection_failed            0.0000 +- 0.0000
+  run                    mc_voids_ignored               0.0000 +- 0.0000

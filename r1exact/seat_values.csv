@@ -1,0 +1,505 @@
+n,policy,turnups,seat,ev_exact,ev,p_bid1,p_hit,p_win
+3,equilibrium,ALL,1,4127099/292581,14.105834,0.485467,0.696607,0.459448
+3,equilibrium,ALL,2,5315521/292581,18.167690,0.233058,0.876599,0.264288
+3,equilibrium,ALL,3,5664632/292581,19.360902,0.252983,0.906133,0.276264
+3,equilibrium,suited,1,1309030/97527,13.422232,0.474576,0.677823,0.465112
+3,equilibrium,suited,2,587070/32509,18.058691,0.247516,0.869241,0.279533
+3,equilibrium,suited,3,1859270/97527,19.064157,0.231946,0.903647,0.255355
+3,equilibrium,jester,1,1798690/97527,18.442995,0.949153,0.723779,0.672993
+3,equilibrium,jester,2,595120/32509,18.306315,0.113384,0.909584,0.180791
+3,equilibrium,jester,3,585380/32509,18.006706,0.066074,0.912722,0.146216
+3,equilibrium,wizard,1,1819415/97527,18.655501,0.163355,0.913639,0.172270
+3,equilibrium,wizard,2,1896515/97527,19.446051,0.164770,0.939263,0.149600
+3,equilibrium,wizard,3,2396510/97527,24.572785,0.713372,0.931865,0.678130
+3,"no_inference (prior thresholds, equilibrium trump rule)",ALL,1,4127099/292581,14.105834,0.485467,0.696607,0.459448
+3,"no_inference (prior thresholds, equilibrium trump rule)",ALL,2,584339/32509,17.974684,0.250438,0.868602,0.264288
+3,"no_inference (prior thresholds, equilibrium trump rule)",ALL,3,5397478/292581,18.447808,0.301695,0.873086,0.276264
+3,"no_inference (prior thresholds, equilibrium trump rule)",suited,1,1309030/97527,13.422232,0.474576,0.677823,0.465112
+3,"no_inference (prior thresholds, equilibrium trump rule)",suited,2,1750720/97527,17.951131,0.271186,0.862787,0.279533
+3,"no_inference (prior thresholds, equilibrium trump rule)",suited,3,1798360/97527,18.439612,0.271186,0.880197,0.255355
+3,"no_inference (prior thresholds, equilibrium trump rule)",jester,1,1798690/97527,18.442995,0.949153,0.723779,0.672993
+3,"no_inference (prior thresholds, equilibrium trump rule)",jester,2,29160/1711,17.042665,0.067797,0.879992,0.180791
+3,"no_inference (prior thresholds, equilibrium trump rule)",jester,3,580060/32509,17.843059,0.067797,0.907800,0.146216
+3,"no_inference (prior thresholds, equilibrium trump rule)",wizard,1,1819415/97527,18.655501,0.163355,0.913639,0.172270
+3,"no_inference (prior thresholds, equilibrium trump rule)",wizard,2,1873775/97527,19.212885,0.163355,0.932803,0.149600
+3,"no_inference (prior thresholds, equilibrium trump rule)",wizard,3,31670/1653,19.159105,0.932203,0.745927,0.678130
+3,no_inference + dealer trump rule optimal for a non-listener,ALL,1,4025543/292581,13.758730,0.485467,0.685037,0.471018
+3,no_inference + dealer trump rule optimal for a non-listener,ALL,2,580231/32509,17.848319,0.250438,0.864389,0.268500
+3,no_inference + dealer trump rule optimal for a non-listener,ALL,3,603710/32509,18.570550,0.274576,0.882722,0.260482
+3,no_inference + dealer trump rule optimal for a non-listener,suited,1,1309030/97527,13.422232,0.474576,0.677823,0.465112
+3,no_inference + dealer trump rule optimal for a non-listener,suited,2,1750720/97527,17.951131,0.271186,0.862787,0.279533
+3,no_inference + dealer trump rule optimal for a non-listener,suited,3,1798360/97527,18.439612,0.271186,0.880197,0.255355
+3,no_inference + dealer trump rule optimal for a non-listener,jester,1,1798690/97527,18.442995,0.949153,0.723779,0.672993
+3,no_inference + dealer trump rule optimal for a non-listener,jester,2,29160/1711,17.042665,0.067797,0.879992,0.180791
+3,no_inference + dealer trump rule optimal for a non-listener,jester,3,580060/32509,17.843059,0.067797,0.907800,0.146216
+3,no_inference + dealer trump rule optimal for a non-listener,wizard,1,1311635/97527,13.448942,0.163355,0.740087,0.345822
+3,no_inference + dealer trump rule optimal for a non-listener,wizard,2,1688915/97527,17.317410,0.163355,0.869621,0.212782
+3,no_inference + dealer trump rule optimal for a non-listener,wizard,3,2048090/97527,21.000236,0.525424,0.890461,0.441396
+3,"dealer always names own suit, Bayesian bids",ALL,1,4127099/292581,14.105834,0.485467,0.696607,0.459448
+3,"dealer always names own suit, Bayesian bids",ALL,2,5315521/292581,18.167690,0.233058,0.876599,0.264288
+3,"dealer always names own suit, Bayesian bids",ALL,3,5664632/292581,19.360902,0.252983,0.906133,0.276264
+3,"dealer always names own suit, Bayesian bids",suited,1,1309030/97527,13.422232,0.474576,0.677823,0.465112
+3,"dealer always names own suit, Bayesian bids",suited,2,587070/32509,18.058691,0.247516,0.869241,0.279533
+3,"dealer always names own suit, Bayesian bids",suited,3,1859270/97527,19.064157,0.231946,0.903647,0.255355
+3,"dealer always names own suit, Bayesian bids",jester,1,1798690/97527,18.442995,0.949153,0.723779,0.672993
+3,"dealer always names own suit, Bayesian bids",jester,2,595120/32509,18.306315,0.113384,0.909584,0.180791
+3,"dealer always names own suit, Bayesian bids",jester,3,585380/32509,18.006706,0.066074,0.912722,0.146216
+3,"dealer always names own suit, Bayesian bids",wizard,1,1819415/97527,18.655501,0.163355,0.913639,0.172270
+3,"dealer always names own suit, Bayesian bids",wizard,2,1896515/97527,19.446051,0.164770,0.939263,0.149600
+3,"dealer always names own suit, Bayesian bids",wizard,3,2396510/97527,24.572785,0.713372,0.931865,0.678130
+3,"dealer always names own suit, prior-threshold bids",ALL,1,4127099/292581,14.105834,0.485467,0.696607,0.459448
+3,"dealer always names own suit, prior-threshold bids",ALL,2,584339/32509,17.974684,0.250438,0.868602,0.264288
+3,"dealer always names own suit, prior-threshold bids",ALL,3,5397478/292581,18.447808,0.301695,0.873086,0.276264
+3,"dealer always names own suit, prior-threshold bids",suited,1,1309030/97527,13.422232,0.474576,0.677823,0.465112
+3,"dealer always names own suit, prior-threshold bids",suited,2,1750720/97527,17.951131,0.271186,0.862787,0.279533
+3,"dealer always names own suit, prior-threshold bids",suited,3,1798360/97527,18.439612,0.271186,0.880197,0.255355
+3,"dealer always names own suit, prior-threshold bids",jester,1,1798690/97527,18.442995,0.949153,0.723779,0.672993
+3,"dealer always names own suit, prior-threshold bids",jester,2,29160/1711,17.042665,0.067797,0.879992,0.180791
+3,"dealer always names own suit, prior-threshold bids",jester,3,580060/32509,17.843059,0.067797,0.907800,0.146216
+3,"dealer always names own suit, prior-threshold bids",wizard,1,1819415/97527,18.655501,0.163355,0.913639,0.172270
+3,"dealer always names own suit, prior-threshold bids",wizard,2,1873775/97527,19.212885,0.163355,0.932803,0.149600
+3,"dealer always names own suit, prior-threshold bids",wizard,3,31670/1653,19.159105,0.932203,0.745927,0.678130
+3,"non-listener trump rule, Bayesian bids",ALL,1,4025543/292581,13.758730,0.485467,0.685037,0.471018
+3,"non-listener trump rule, Bayesian bids",ALL,2,5280541/292581,18.048134,0.236955,0.872024,0.268500
+3,"non-listener trump rule, Bayesian bids",ALL,3,1871264/97527,19.187138,0.235611,0.905905,0.260482
+3,"non-listener trump rule, Bayesian bids",suited,1,1309030/97527,13.422232,0.474576,0.677823,0.465112
+3,"non-listener trump rule, Bayesian bids",suited,2,587070/32509,18.058691,0.247516,0.869241,0.279533
+3,"non-listener trump rule, Bayesian bids",suited,3,1859270/97527,19.064157,0.231946,0.903647,0.255355
+3,"non-listener trump rule, Bayesian bids",jester,1,1798690/97527,18.442995,0.949153,0.723779,0.672993
+3,"non-listener trump rule, Bayesian bids",jester,2,595120/32509,18.306315,0.113384,0.909584,0.180791
+3,"non-listener trump rule, Bayesian bids",jester,3,585380/32509,18.006706,0.066074,0.912722,0.146216
+3,"non-listener trump rule, Bayesian bids",wizard,1,1311635/97527,13.448942,0.163355,0.740087,0.345822
+3,"non-listener trump rule, Bayesian bids",wizard,2,1721615/97527,17.652701,0.223236,0.870646,0.212782
+3,"non-listener trump rule, Bayesian bids",wizard,3,2142310/97527,21.966327,0.452787,0.928440,0.441396
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,1,4127099/292581,14.105834,0.485467,0.696607,0.459448
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,2,5315521/292581,18.167690,0.233058,0.876599,0.264288
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,3,24982/10089,2.476162,0.538830,0.382877,0.276264
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,1,1309030/97527,13.422232,0.474576,0.677823,0.465112
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,2,587070/32509,18.058691,0.247516,0.869241,0.279533
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,3,334040/97527,3.425103,0.526546,0.414731,0.255355
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,1,1798690/97527,18.442995,0.949153,0.723779,0.672993
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,2,595120/32509,18.306315,0.113384,0.909584,0.180791
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,3,-223400/97527,-2.290648,0.933957,0.208814,0.146216
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,1,1819415/97527,18.655501,0.163355,0.913639,0.172270
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,2,1896515/97527,19.446051,0.164770,0.939263,0.149600
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,3,-496730/97527,-5.093256,0.303393,0.142832,0.678130
+4,equilibrium,ALL,1,10149584/682689,14.867068,0.284395,0.762727,0.349926
+4,equilibrium,ALL,2,151570483/8192268,18.501651,0.216490,0.894791,0.220306
+4,equilibrium,ALL,3,314527697/16384536,19.196619,0.193727,0.920210,0.204124
+4,equilibrium,ALL,4,107453617/5461512,19.674701,0.205882,0.929059,0.225643
+4,equilibrium,suited,1,3332900/227563,14.646054,0.254237,0.761345,0.345557
+4,equilibrium,suited,2,16869705/910252,18.533005,0.234074,0.891750,0.230279
+4,equilibrium,suited,3,35058195/1820504,19.257412,0.207942,0.918467,0.214270
+4,equilibrium,suited,4,35534665/1820504,19.519136,0.189901,0.929147,0.209894
+4,equilibrium,jester,1,3363065/227563,14.778611,0.813559,0.652991,0.571229
+4,equilibrium,jester,2,3994825/227563,17.554809,0.067797,0.897064,0.163719
+4,equilibrium,jester,3,4162880/227563,18.293308,0.064290,0.922808,0.134714
+4,equilibrium,jester,4,4163885/227563,18.297724,0.060906,0.924043,0.130338
+4,equilibrium,wizard,1,4057155/227563,17.828711,0.147282,0.890434,0.185422
+4,equilibrium,wizard,2,12999005/682689,19.040888,0.136593,0.932048,0.147248
+4,equilibrium,wizard,3,1883210/97527,19.309627,0.138362,0.940276,0.141631
+4,equilibrium,wizard,4,5250795/227563,23.074028,0.558603,0.932929,0.525699
+4,"no_inference (prior thresholds, equilibrium trump rule)",ALL,1,10149584/682689,14.867068,0.284395,0.762727,0.349926
+4,"no_inference (prior thresholds, equilibrium trump rule)",ALL,2,4074470/227563,17.904800,0.234678,0.875139,0.220306
+4,"no_inference (prior thresholds, equilibrium trump rule)",ALL,3,61076/3363,18.161166,0.234678,0.884776,0.204124
+4,"no_inference (prior thresholds, equilibrium trump rule)",ALL,4,1750687/97527,17.950793,0.277966,0.869507,0.225643
+4,"no_inference (prior thresholds, equilibrium trump rule)",suited,1,3332900/227563,14.646054,0.254237,0.761345,0.345557
+4,"no_inference (prior thresholds, equilibrium trump rule)",suited,2,4064030/227563,17.858923,0.254237,0.869610,0.230279
+4,"no_inference (prior thresholds, equilibrium trump rule)",suited,3,4119420/227563,18.102328,0.254237,0.878851,0.214270
+4,"no_inference (prior thresholds, equilibrium trump rule)",suited,4,4097325/227563,18.005234,0.254237,0.876702,0.209894
+4,"no_inference (prior thresholds, equilibrium trump rule)",jester,1,3363065/227563,14.778611,0.813559,0.652991,0.571229
+4,"no_inference (prior thresholds, equilibrium trump rule)",jester,2,3994825/227563,17.554809,0.067797,0.897064,0.163719
+4,"no_inference (prior thresholds, equilibrium trump rule)",jester,3,4138940/227563,18.188106,0.067797,0.919301,0.134714
+4,"no_inference (prior thresholds, equilibrium trump rule)",jester,4,4116845/227563,18.091012,0.067797,0.917153,0.130338
+4,"no_inference (prior thresholds, equilibrium trump rule)",wizard,1,4057155/227563,17.828711,0.147282,0.890434,0.185422
+4,"no_inference (prior thresholds, equilibrium trump rule)",wizard,2,4289835/227563,18.851197,0.147282,0.925101,0.147248
+4,"no_inference (prior thresholds, equilibrium trump rule)",wizard,3,4300740/227563,18.899118,0.147282,0.927273,0.141631
+4,"no_inference (prior thresholds, equilibrium trump rule)",wizard,4,3891975/227563,17.102846,0.796610,0.728323,0.525699
+4,no_inference + dealer trump rule optimal for a non-listener,ALL,1,29924417/2048067,14.611054,0.287999,0.753607,0.358959
+4,no_inference + dealer trump rule optimal for a non-listener,ALL,2,36448106/2048067,17.796345,0.238282,0.870938,0.224421
+4,no_inference + dealer trump rule optimal for a non-listener,ALL,3,89608/4959,18.069772,0.238282,0.881143,0.207670
+4,no_inference + dealer trump rule optimal for a non-listener,ALL,4,590122/32509,18.152573,0.246328,0.882177,0.208950
+4,no_inference + dealer trump rule optimal for a non-listener,suited,1,3332900/227563,14.646054,0.254237,0.761345,0.345557
+4,no_inference + dealer trump rule optimal for a non-listener,suited,2,4064030/227563,17.858923,0.254237,0.869610,0.230279
+4,no_inference + dealer trump rule optimal for a non-listener,suited,3,4119420/227563,18.102328,0.254237,0.878851,0.214270
+4,no_inference + dealer trump rule optimal for a non-listener,suited,4,4097325/227563,18.005234,0.254237,0.876702,0.209894
+4,no_inference + dealer trump rule optimal for a non-listener,jester,1,3363065/227563,14.778611,0.813559,0.652991,0.571229
+4,no_inference + dealer trump rule optimal for a non-listener,jester,2,3994825/227563,17.554809,0.067797,0.897064,0.163719
+4,no_inference + dealer trump rule optimal for a non-listener,jester,3,4138940/227563,18.188106,0.067797,0.919301,0.134714
+4,no_inference + dealer trump rule optimal for a non-listener,jester,4,4116845/227563,18.091012,0.067797,0.917153,0.130338
+4,no_inference + dealer trump rule optimal for a non-listener,wizard,1,9549790/682689,13.988493,0.201344,0.753634,0.320918
+4,no_inference + dealer trump rule optimal for a non-listener,wizard,2,11758885/682689,17.224366,0.201344,0.862081,0.208964
+4,no_inference + dealer trump rule optimal for a non-listener,wizard,3,11966320/682689,17.528216,0.201344,0.872783,0.194816
+4,no_inference + dealer trump rule optimal for a non-listener,wizard,4,4580740/227563,20.129547,0.322034,0.918368,0.275302
+4,"dealer always names own suit, Bayesian bids",ALL,1,3399306/227563,14.937868,0.284395,0.765087,0.347566
+4,"dealer always names own suit, Bayesian bids",ALL,2,151760647/8192268,18.524864,0.216490,0.895564,0.219533
+4,"dealer always names own suit, Bayesian bids",ALL,3,314816921/16384536,19.214271,0.193727,0.920799,0.203536
+4,"dealer always names own suit, Bayesian bids",ALL,4,107410217/5461512,19.666755,0.211169,0.927545,0.229366
+4,"dealer always names own suit, Bayesian bids",suited,1,3332900/227563,14.646054,0.254237,0.761345,0.345557
+4,"dealer always names own suit, Bayesian bids",suited,2,16869705/910252,18.533005,0.234074,0.891750,0.230279
+4,"dealer always names own suit, Bayesian bids",suited,3,35058195/1820504,19.257412,0.207942,0.918467,0.214270
+4,"dealer always names own suit, Bayesian bids",suited,4,35534665/1820504,19.519136,0.189901,0.929147,0.209894
+4,"dealer always names own suit, Bayesian bids",jester,1,3363065/227563,14.778611,0.813559,0.652991,0.571229
+4,"dealer always names own suit, Bayesian bids",jester,2,3994825/227563,17.554809,0.067797,0.897064,0.163719
+4,"dealer always names own suit, Bayesian bids",jester,3,4162880/227563,18.293308,0.064290,0.922808,0.134714
+4,"dealer always names own suit, Bayesian bids",jester,4,4163885/227563,18.297724,0.060906,0.924043,0.130338
+4,"dealer always names own suit, Bayesian bids",wizard,1,4298825/227563,18.890703,0.147282,0.925834,0.150022
+4,"dealer always names own suit, Bayesian bids",wizard,2,13236710/682689,19.389078,0.136593,0.943654,0.135642
+4,"dealer always names own suit, Bayesian bids",wizard,3,13363235/682689,19.574411,0.138362,0.949102,0.132805
+4,"dealer always names own suit, Bayesian bids",wizard,4,274930/11977,22.954830,0.637913,0.910217,0.581531
+4,"dealer always names own suit, prior-threshold bids",ALL,1,3399306/227563,14.937868,0.284395,0.765087,0.347566
+4,"dealer always names own suit, prior-threshold bids",ALL,2,12239257/682689,17.928013,0.234678,0.875913,0.219533
+4,"dealer always names own suit, prior-threshold bids",ALL,3,12410479/682689,18.178818,0.234678,0.885364,0.203536
+4,"dealer always names own suit, prior-threshold bids",ALL,4,12178717/682689,17.839334,0.282486,0.865145,0.229366
+4,"dealer always names own suit, prior-threshold bids",suited,1,3332900/227563,14.646054,0.254237,0.761345,0.345557
+4,"dealer always names own suit, prior-threshold bids",suited,2,4064030/227563,17.858923,0.254237,0.869610,0.230279
+4,"dealer always names own suit, prior-threshold bids",suited,3,4119420/227563,18.102328,0.254237,0.878851,0.214270
+4,"dealer always names own suit, prior-threshold bids",suited,4,4097325/227563,18.005234,0.254237,0.876702,0.209894
+4,"dealer always names own suit, prior-threshold bids",jester,1,3363065/227563,14.778611,0.813559,0.652991,0.571229
+4,"dealer always names own suit, prior-threshold bids",jester,2,3994825/227563,17.554809,0.067797,0.897064,0.163719
+4,"dealer always names own suit, prior-threshold bids",jester,3,4138940/227563,18.188106,0.067797,0.919301,0.134714
+4,"dealer always names own suit, prior-threshold bids",jester,4,4116845/227563,18.091012,0.067797,0.917153,0.130338
+4,"dealer always names own suit, prior-threshold bids",wizard,1,4298825/227563,18.890703,0.147282,0.925834,0.150022
+4,"dealer always names own suit, prior-threshold bids",wizard,2,4369070/227563,19.199387,0.147282,0.936708,0.135642
+4,"dealer always names own suit, prior-threshold bids",wizard,3,4360995/227563,19.163902,0.147282,0.936099,0.132805
+4,"dealer always names own suit, prior-threshold bids",wizard,4,501645/32509,15.430958,0.864407,0.662893,0.581531
+4,"non-listener trump rule, Bayesian bids",ALL,1,29924417/2048067,14.611054,0.287999,0.753607,0.358959
+4,"non-listener trump rule, Bayesian bids",ALL,2,150931033/8192268,18.423596,0.222982,0.891045,0.224421
+4,"non-listener trump rule, Bayesian bids",ALL,3,313913623/16384536,19.159140,0.198052,0.918015,0.207670
+4,"non-listener trump rule, Bayesian bids",ALL,4,5414713/277704,19.498146,0.189170,0.928787,0.208950
+4,"non-listener trump rule, Bayesian bids",suited,1,3332900/227563,14.646054,0.254237,0.761345,0.345557
+4,"non-listener trump rule, Bayesian bids",suited,2,16869705/910252,18.533005,0.234074,0.891750,0.230279
+4,"non-listener trump rule, Bayesian bids",suited,3,35058195/1820504,19.257412,0.207942,0.918467,0.214270
+4,"non-listener trump rule, Bayesian bids",suited,4,35534665/1820504,19.519136,0.189901,0.929147,0.209894
+4,"non-listener trump rule, Bayesian bids",jester,1,3363065/227563,14.778611,0.813559,0.652991,0.571229
+4,"non-listener trump rule, Bayesian bids",jester,2,3994825/227563,17.554809,0.067797,0.897064,0.163719
+4,"non-listener trump rule, Bayesian bids",jester,3,4162880/227563,18.293308,0.064290,0.922808,0.134714
+4,"non-listener trump rule, Bayesian bids",jester,4,4163885/227563,18.297724,0.060906,0.924043,0.130338
+4,"non-listener trump rule, Bayesian bids",wizard,1,9549790/682689,13.988493,0.201344,0.753634,0.320918
+4,"non-listener trump rule, Bayesian bids",wizard,2,24399385/1365378,17.870059,0.233981,0.875867,0.208964
+4,"non-listener trump rule, Bayesian bids",wizard,3,51194695/2730756,18.747444,0.203245,0.907347,0.194816
+4,"non-listener trump rule, Bayesian bids",wizard,4,13944395/682689,20.425692,0.307927,0.928844,0.275302
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,1,10149584/682689,14.867068,0.284395,0.762727,0.349926
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,2,151570483/8192268,18.501651,0.216490,0.894791,0.220306
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,3,314527697/16384536,19.196619,0.193727,0.920210,0.204124
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,4,31866305/16384536,1.944901,0.532269,0.375867,0.225643
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,1,3332900/227563,14.646054,0.254237,0.761345,0.345557
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,2,16869705/910252,18.533005,0.234074,0.891750,0.230279
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,3,35058195/1820504,19.257412,0.207942,0.918467,0.214270
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,4,4335075/1820504,2.381250,0.529277,0.391011,0.209894
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,1,3363065/227563,14.778611,0.813559,0.652991,0.571229
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,2,3994825/227563,17.554809,0.067797,0.897064,0.163719
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,3,4162880/227563,18.293308,0.064290,0.922808,0.134714
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,4,569360/682689,0.833996,0.731551,0.329273,0.130338
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,1,4057155/227563,17.828711,0.147282,0.890434,0.185422
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,2,12999005/682689,19.040888,0.136593,0.932048,0.147248
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,3,1883210/97527,19.309627,0.138362,0.940276,0.141631
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,4,-595470/227563,-2.616726,0.371881,0.225582,0.525699
+5,equilibrium,ALL,1,602962232/37547895,16.058483,0.206487,0.818642,0.274717
+5,equilibrium,ALL,2,92451837/5006386,18.466782,0.194863,0.901568,0.187514
+5,equilibrium,ALL,3,954412663/50063860,19.063905,0.190232,0.920939,0.175977
+5,equilibrium,ALL,4,17440141057/901149480,19.353217,0.172997,0.932212,0.172161
+5,equilibrium,ALL,5,845605889/42911880,19.705636,0.182476,0.938431,0.189631
+5,equilibrium,suited,1,40287152/2503193,16.094305,0.186441,0.823689,0.266600
+5,equilibrium,suited,2,92427943/5006386,18.462009,0.210111,0.898270,0.194402
+5,equilibrium,suited,3,191126587/10012772,19.088279,0.204656,0.918522,0.183348
+5,equilibrium,suited,4,1166231599/60076632,19.412400,0.184950,0.931159,0.179417
+5,equilibrium,suited,5,1178104549/60076632,19.610030,0.170570,0.939315,0.176232
+5,equilibrium,jester,1,34045940/2503193,13.601005,0.542373,0.670010,0.487755
+5,equilibrium,jester,2,45025481/2503193,17.987219,0.067797,0.911477,0.149306
+5,equilibrium,jester,3,46534903/2503193,18.590218,0.064290,0.932705,0.124817
+5,equilibrium,jester,4,4230068/227563,18.588558,0.060906,0.933737,0.120643
+5,equilibrium,jester,5,46462474/2503193,18.561283,0.057643,0.933876,0.117479
+5,equilibrium,wizard,1,45183316/2503193,18.050273,0.131210,0.901663,0.167201
+5,equilibrium,wizard,2,6797381/357599,19.008389,0.123704,0.934541,0.136184
+5,equilibrium,wizard,3,96226373/5006386,19.220726,0.128666,0.940597,0.131303
+5,equilibrium,wizard,4,193732053/10012772,19.348493,0.129695,0.944380,0.129346
+5,equilibrium,wizard,5,1634563/73986,22.092869,0.462081,0.931504,0.435966
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,1,602962232/37547895,16.058483,0.206487,0.818642,0.274717
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,2,123356251/6826890,18.069172,0.174849,0.893067,0.187514
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,3,41385039/2275630,18.186190,0.174849,0.898059,0.175977
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,4,271540315/15019158,18.079596,0.174849,0.895558,0.172161
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,5,121247921/6826890,17.760345,0.205650,0.879541,0.189631
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,1,40287152/2503193,16.094305,0.186441,0.823689,0.266600
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,2,90189007/5006386,18.014793,0.186441,0.888874,0.194402
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,3,90663311/5006386,18.109533,0.186441,0.893160,0.183348
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,4,90110297/5006386,17.999071,0.186441,0.890565,0.179417
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,5,89486741/5006386,17.874519,0.186441,0.887462,0.176232
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,1,34045940/2503193,13.601005,0.542373,0.670010,0.487755
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,2,45025481/2503193,17.987219,0.067797,0.911477,0.149306
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,3,46271563/2503193,18.485016,0.067797,0.929198,0.124817
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,4,4183028/227563,18.381846,0.067797,0.926847,0.120643
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,5,45700009/2503193,18.256686,0.067797,0.923723,0.117479
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,1,45183316/2503193,18.050273,0.131210,0.901663,0.167201
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,2,6743622/357599,18.858056,0.131210,0.929174,0.136184
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,3,47270059/2503193,18.883905,0.131210,0.930610,0.131303
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,4,6731507/357599,18.824177,0.131210,0.929183,0.129346
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,5,194580/12331,15.779742,0.593220,0.732395,0.435966
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,1,595963343/37547895,15.872084,0.210169,0.811766,0.281883
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,2,122761853/6826890,17.982105,0.178531,0.889503,0.191369
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,3,1360020293/75095790,18.110473,0.178531,0.894873,0.179453
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,4,1352091709/75095790,18.004894,0.178531,0.892406,0.175603
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,5,123093161/6826890,18.030635,0.178531,0.893701,0.171692
+5,no_inference + dealer trump rule optimal for a non-listener,suited,1,40287152/2503193,16.094305,0.186441,0.823689,0.266600
+5,no_inference + dealer trump rule optimal for a non-listener,suited,2,90189007/5006386,18.014793,0.186441,0.888874,0.194402
+5,no_inference + dealer trump rule optimal for a non-listener,suited,3,90663311/5006386,18.109533,0.186441,0.893160,0.183348
+5,no_inference + dealer trump rule optimal for a non-listener,suited,4,90110297/5006386,17.999071,0.186441,0.890565,0.179417
+5,no_inference + dealer trump rule optimal for a non-listener,suited,5,89486741/5006386,17.874519,0.186441,0.887462,0.176232
+5,no_inference + dealer trump rule optimal for a non-listener,jester,1,34045940/2503193,13.601005,0.542373,0.670010,0.487755
+5,no_inference + dealer trump rule optimal for a non-listener,jester,2,45025481/2503193,17.987219,0.067797,0.911477,0.149306
+5,no_inference + dealer trump rule optimal for a non-listener,jester,3,46271563/2503193,18.485016,0.067797,0.929198,0.124817
+5,no_inference + dealer trump rule optimal for a non-listener,jester,4,4183028/227563,18.381846,0.067797,0.926847,0.120643
+5,no_inference + dealer trump rule optimal for a non-listener,jester,5,45700009/2503193,18.256686,0.067797,0.923723,0.117479
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,1,38184427/2503193,15.254288,0.186441,0.798533,0.274686
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,2,6276595/357599,17.552049,0.186441,0.875709,0.194003
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,3,44427062/2503193,17.748157,0.186441,0.882821,0.183447
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,4,44315616/2503193,17.703635,0.186441,0.881900,0.180983
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,5,49648560/2503193,19.834092,0.186441,0.944785,0.166881
+5,"dealer always names own suit, Bayesian bids",ALL,1,605489432/37547895,16.125789,0.206487,0.820885,0.272474
+5,"dealer always names own suit, Bayesian bids",ALL,2,18033619/975270,18.490899,0.194863,0.902372,0.186710
+5,"dealer always names own suit, Bayesian bids",ALL,3,2866112237/150191580,19.083042,0.190232,0.921577,0.175339
+5,"dealer always names own suit, Bayesian bids",ALL,4,2493854599/128735640,19.371905,0.172997,0.932835,0.171538
+5,"dealer always names own suit, Bayesian bids",ALL,5,537224549/27307560,19.673107,0.189397,0.935898,0.193939
+5,"dealer always names own suit, Bayesian bids",suited,1,40287152/2503193,16.094305,0.186441,0.823689,0.266600
+5,"dealer always names own suit, Bayesian bids",suited,2,92427943/5006386,18.462009,0.210111,0.898270,0.194402
+5,"dealer always names own suit, Bayesian bids",suited,3,191126587/10012772,19.088279,0.204656,0.918522,0.183348
+5,"dealer always names own suit, Bayesian bids",suited,4,1166231599/60076632,19.412400,0.184950,0.931159,0.179417
+5,"dealer always names own suit, Bayesian bids",suited,5,1178104549/60076632,19.610030,0.170570,0.939315,0.176232
+5,"dealer always names own suit, Bayesian bids",jester,1,34045940/2503193,13.601005,0.542373,0.670010,0.487755
+5,"dealer always names own suit, Bayesian bids",jester,2,45025481/2503193,17.987219,0.067797,0.911477,0.149306
+5,"dealer always names own suit, Bayesian bids",jester,3,46534903/2503193,18.590218,0.064290,0.932705,0.124817
+5,"dealer always names own suit, Bayesian bids",jester,4,4230068/227563,18.588558,0.060906,0.933737,0.120643
+5,"dealer always names own suit, Bayesian bids",jester,5,46462474/2503193,18.561283,0.057643,0.933876,0.117479
+5,"dealer always names own suit, Bayesian bids",wizard,1,6815788/357599,19.059863,0.131210,0.935316,0.133548
+5,"dealer always names own suit, Bayesian bids",wizard,2,2551959/131747,19.370149,0.123704,0.946600,0.124125
+5,"dealer always names own suit, Bayesian bids",wizard,3,97663497/5006386,19.507784,0.128666,0.950165,0.121734
+5,"dealer always names own suit, Bayesian bids",wizard,4,28076987/1430396,19.628821,0.129695,0.953724,0.120002
+5,"dealer always names own suit, Bayesian bids",wizard,5,324487901/15019158,21.604933,0.565905,0.893499,0.500590
+5,"dealer always names own suit, prior-threshold bids",ALL,1,605489432/37547895,16.125789,0.206487,0.820885,0.272474
+5,"dealer always names own suit, prior-threshold bids",ALL,2,194104267/10727970,18.093290,0.174849,0.893871,0.186710
+5,"dealer always names own suit, prior-threshold bids",ALL,3,1367143411/75095790,18.205327,0.174849,0.898697,0.175339
+5,"dealer always names own suit, prior-threshold bids",ALL,4,453035001/25031930,18.098285,0.174849,0.896181,0.171538
+5,"dealer always names own suit, prior-threshold bids",ALL,5,15218633/863170,17.631096,0.205650,0.875233,0.193939
+5,"dealer always names own suit, prior-threshold bids",suited,1,40287152/2503193,16.094305,0.186441,0.823689,0.266600
+5,"dealer always names own suit, prior-threshold bids",suited,2,90189007/5006386,18.014793,0.186441,0.888874,0.194402
+5,"dealer always names own suit, prior-threshold bids",suited,3,90663311/5006386,18.109533,0.186441,0.893160,0.183348
+5,"dealer always names own suit, prior-threshold bids",suited,4,90110297/5006386,17.999071,0.186441,0.890565,0.179417
+5,"dealer always names own suit, prior-threshold bids",suited,5,89486741/5006386,17.874519,0.186441,0.887462,0.176232
+5,"dealer always names own suit, prior-threshold bids",jester,1,34045940/2503193,13.601005,0.542373,0.670010,0.487755
+5,"dealer always names own suit, prior-threshold bids",jester,2,45025481/2503193,17.987219,0.067797,0.911477,0.149306
+5,"dealer always names own suit, prior-threshold bids",jester,3,46271563/2503193,18.485016,0.067797,0.929198,0.124817
+5,"dealer always names own suit, prior-threshold bids",jester,4,4183028/227563,18.381846,0.067797,0.926847,0.120643
+5,"dealer always names own suit, prior-threshold bids",jester,5,45700009/2503193,18.256686,0.067797,0.923723,0.117479
+5,"dealer always names own suit, prior-threshold bids",wizard,1,6815788/357599,19.059863,0.131210,0.935316,0.133548
+5,"dealer always names own suit, prior-threshold bids",wizard,2,48110908/2503193,19.219816,0.131210,0.941233,0.124125
+5,"dealer always names own suit, prior-threshold bids",wizard,3,47988621/2503193,19.170963,0.131210,0.940178,0.121734
+5,"dealer always names own suit, prior-threshold bids",wizard,4,47822263/2503193,19.104505,0.131210,0.938527,0.120002
+5,"dealer always names own suit, prior-threshold bids",wizard,5,4949530/357599,13.841006,0.593220,0.667770,0.500590
+5,"non-listener trump rule, Bayesian bids",ALL,1,595963343/37547895,15.872084,0.210169,0.811766,0.281883
+5,"non-listener trump rule, Bayesian bids",ALL,2,460670031/25031930,18.403297,0.200652,0.898377,0.191369
+5,"non-listener trump rule, Bayesian bids",ALL,3,5719318349/300383160,19.040077,0.195317,0.919035,0.179453
+5,"non-listener trump rule, Bayesian bids",ALL,4,3486680765/180229896,19.345740,0.176563,0.930997,0.175603
+5,"non-listener trump rule, Bayesian bids",ALL,5,17632660729/901149480,19.566854,0.163324,0.939765,0.171692
+5,"non-listener trump rule, Bayesian bids",suited,1,40287152/2503193,16.094305,0.186441,0.823689,0.266600
+5,"non-listener trump rule, Bayesian bids",suited,2,92427943/5006386,18.462009,0.210111,0.898270,0.194402
+5,"non-listener trump rule, Bayesian bids",suited,3,191126587/10012772,19.088279,0.204656,0.918522,0.183348
+5,"non-listener trump rule, Bayesian bids",suited,4,1166231599/60076632,19.412400,0.184950,0.931159,0.179417
+5,"non-listener trump rule, Bayesian bids",suited,5,1178104549/60076632,19.610030,0.170570,0.939315,0.176232
+5,"non-listener trump rule, Bayesian bids",jester,1,34045940/2503193,13.601005,0.542373,0.670010,0.487755
+5,"non-listener trump rule, Bayesian bids",jester,2,45025481/2503193,17.987219,0.067797,0.911477,0.149306
+5,"non-listener trump rule, Bayesian bids",jester,3,46534903/2503193,18.590218,0.064290,0.932705,0.124817
+5,"non-listener trump rule, Bayesian bids",jester,4,4230068/227563,18.588558,0.060906,0.933737,0.120643
+5,"non-listener trump rule, Bayesian bids",jester,5,46462474/2503193,18.561283,0.057643,0.933876,0.117479
+5,"non-listener trump rule, Bayesian bids",wizard,1,38184427/2503193,15.254288,0.186441,0.798533,0.274686
+5,"non-listener trump rule, Bayesian bids",wizard,2,6456848/357599,18.056113,0.210542,0.886668,0.194003
+5,"non-listener trump rule, Bayesian bids",wizard,3,377747863/20025544,18.863301,0.204938,0.912039,0.183447
+5,"non-listener trump rule, Bayesian bids",wizard,4,192609181/10012772,19.236349,0.183186,0.926157,0.180983
+5,"non-listener trump rule, Bayesian bids",wizard,5,50091759/2503193,20.011145,0.174809,0.951506,0.166881
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,1,602962232/37547895,16.058483,0.206487,0.818642,0.274717
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,2,92451837/5006386,18.466782,0.194863,0.901568,0.187514
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,3,954412663/50063860,19.063905,0.190232,0.920939,0.175977
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,4,17440141057/901149480,19.353217,0.172997,0.932212,0.172161
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,5,790477607/450574740,1.754376,0.562362,0.371269,0.189631
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,1,40287152/2503193,16.094305,0.186441,0.823689,0.266600
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,2,92427943/5006386,18.462009,0.210111,0.898270,0.194402
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,3,191126587/10012772,19.088279,0.204656,0.918522,0.183348
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,4,1166231599/60076632,19.412400,0.184950,0.931159,0.179417
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,5,55402877/30038316,1.844407,0.575346,0.373900,0.176232
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,1,34045940/2503193,13.601005,0.542373,0.670010,0.487755
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,2,45025481/2503193,17.987219,0.067797,0.911477,0.149306
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,3,46534903/2503193,18.590218,0.064290,0.932705,0.124817
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,4,4230068/227563,18.588558,0.060906,0.933737,0.120643
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,5,9516583/2503193,3.801778,0.528895,0.444855,0.117479
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,1,45183316/2503193,18.050273,0.131210,0.901663,0.167201
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,2,6797381/357599,19.008389,0.123704,0.934541,0.136184
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,3,96226373/5006386,19.220726,0.128666,0.940597,0.131303
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,4,193732053/10012772,19.348493,0.129695,0.944380,0.129346
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,5,-7326465/5006386,-1.463424,0.427029,0.263474,0.435966
+6,equilibrium,ALL,1,6890473043/405517266,16.991812,0.166998,0.858339,0.222993
+6,equilibrium,ALL,2,6280990642/337931055,18.586604,0.159604,0.913537,0.162958
+6,equilibrium,ALL,3,17059352377/901149480,18.930658,0.165384,0.923775,0.154323
+6,equilibrium,ALL,4,25922283229/1351724220,19.177198,0.164526,0.931451,0.150754
+6,equilibrium,ALL,5,15750727127/811034532,19.420538,0.157500,0.939846,0.147686
+6,equilibrium,ALL,6,43604510303/2211912360,19.713489,0.161227,0.945741,0.161286
+6,equilibrium,suited,1,85884345/5006386,17.154959,0.152542,0.866415,0.213541
+6,equilibrium,suited,2,2001698/107793,18.569833,0.169492,0.910954,0.167800
+6,equilibrium,suited,3,2557162967/135172422,18.917786,0.176966,0.920977,0.159754
+6,equilibrium,suited,4,5189289619/270344844,19.195075,0.175929,0.929571,0.156090
+6,equilibrium,suited,5,877301239/45057474,19.470715,0.167925,0.939042,0.152922
+6,equilibrium,suited,6,4554120941/231724152,19.653199,0.151980,0.946967,0.149893
+6,equilibrium,jester,1,101648840/7509579,13.535891,0.406780,0.697327,0.419109
+6,equilibrium,jester,2,413472226/22528737,18.353103,0.067797,0.923673,0.137110
+6,equilibrium,jester,3,849154067/45057474,18.846020,0.064290,0.941232,0.116291
+6,equilibrium,jester,4,848858225/45057474,18.839454,0.060906,0.942101,0.112280
+6,equilibrium,jester,5,847624223/45057474,18.812067,0.057643,0.942236,0.109119
+6,equilibrium,jester,6,846417413/45057474,18.785283,0.054499,0.942352,0.106091
+6,equilibrium,wizard,1,1238640500/67586211,18.326823,0.115137,0.914354,0.149746
+6,equilibrium,wizard,2,428904950/22528737,19.038127,0.122874,0.936984,0.125866
+6,equilibrium,wizard,3,1481692615/77241384,19.182626,0.115903,0.942696,0.121753
+6,equilibrium,wizard,4,2606467645/135172422,19.282540,0.119912,0.945248,0.119861
+6,equilibrium,wizard,5,476217605/24576804,19.376710,0.121838,0.947902,0.118188
+6,equilibrium,wizard,6,2482398631/115862076,21.425463,0.388163,0.933192,0.364586
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,1,6890473043/405517266,16.991812,0.166998,0.858339,0.222993
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,2,37163762269/2027586330,18.329065,0.144399,0.908351,0.162958
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,3,18612244367/1013793165,18.359015,0.144399,0.910440,0.154323
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,4,18496679963/1013793165,18.245023,0.144399,0.907693,0.150754
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,5,18373877234/1013793165,18.123891,0.144399,0.904670,0.147686
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,6,6011527103/337931055,17.789212,0.167232,0.889904,0.161286
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,1,85884345/5006386,17.154959,0.152542,0.866415,0.213541
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,2,91525351/5006386,18.281721,0.152542,0.905143,0.167800
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,3,274643923/15019158,18.286240,0.152542,0.906422,0.159754
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,4,90954851/5006386,18.167766,0.152542,0.903560,0.156090
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,5,270986449/15019158,18.042719,0.152542,0.900440,0.152922
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,6,89722609/5006386,17.921632,0.152542,0.897413,0.149893
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,1,101648840/7509579,13.535891,0.406780,0.697327,0.419109
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,2,413472226/22528737,18.353103,0.067797,0.923673,0.137110
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,3,844413947/45057474,18.740819,0.067797,0.937725,0.116291
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,4,839544305/45057474,18.632742,0.067797,0.935210,0.112280
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,5,833899853/45057474,18.507470,0.067797,0.932083,0.109119
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,6,828442973/45057474,18.386361,0.067797,0.929055,0.106091
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,1,1238640500/67586211,18.326823,0.115137,0.914354,0.149746
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,2,116251396/6144201,18.920507,0.115137,0.934728,0.125866
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,3,116268541/6144201,18.923297,0.115137,0.935396,0.121753
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,4,1274787155/67586211,18.861646,0.115137,0.933904,0.119861
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,5,1270320188/67586211,18.795553,0.115137,0.932255,0.118188
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,6,348532990/22528737,15.470596,0.457627,0.753130,0.364586
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,1,11397261031/675862110,16.863293,0.170680,0.853406,0.228134
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,2,1763018371/96551730,18.259832,0.148081,0.905395,0.166124
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,3,18548847848/1013793165,18.296481,0.148081,0.907707,0.157265
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,4,2633411828/144827595,18.183081,0.148081,0.904980,0.153676
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,5,18311116883/1013793165,18.061985,0.148081,0.901958,0.150607
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,6,2036089259/112643685,18.075485,0.144633,0.903753,0.144194
+6,no_inference + dealer trump rule optimal for a non-listener,suited,1,85884345/5006386,17.154959,0.152542,0.866415,0.213541
+6,no_inference + dealer trump rule optimal for a non-listener,suited,2,91525351/5006386,18.281721,0.152542,0.905143,0.167800
+6,no_inference + dealer trump rule optimal for a non-listener,suited,3,274643923/15019158,18.286240,0.152542,0.906422,0.159754
+6,no_inference + dealer trump rule optimal for a non-listener,suited,4,90954851/5006386,18.167766,0.152542,0.903560,0.156090
+6,no_inference + dealer trump rule optimal for a non-listener,suited,5,270986449/15019158,18.042719,0.152542,0.900440,0.152922
+6,no_inference + dealer trump rule optimal for a non-listener,suited,6,89722609/5006386,17.921632,0.152542,0.897413,0.149893
+6,no_inference + dealer trump rule optimal for a non-listener,jester,1,101648840/7509579,13.535891,0.406780,0.697327,0.419109
+6,no_inference + dealer trump rule optimal for a non-listener,jester,2,413472226/22528737,18.353103,0.067797,0.923673,0.137110
+6,no_inference + dealer trump rule optimal for a non-listener,jester,3,844413947/45057474,18.740819,0.067797,0.937725,0.116291
+6,no_inference + dealer trump rule optimal for a non-listener,jester,4,839544305/45057474,18.632742,0.067797,0.935210,0.112280
+6,no_inference + dealer trump rule optimal for a non-listener,jester,5,833899853/45057474,18.507470,0.067797,0.932083,0.109119
+6,no_inference + dealer trump rule optimal for a non-listener,jester,6,828442973/45057474,18.386361,0.067797,0.929055,0.106091
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,1,19444727/1185723,16.399047,0.170368,0.840368,0.226868
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,2,1262881/70623,17.882007,0.170368,0.890384,0.173345
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,3,1215557432/67586211,17.985287,0.170368,0.894401,0.165883
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,4,110180908/6144201,17.932504,0.170368,0.893205,0.163695
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,5,109778167/6144201,17.866956,0.170368,0.891574,0.162004
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,6,2130496/107793,19.764697,0.118644,0.960870,0.108205
+6,"dealer always names own suit, Bayesian bids",ALL,1,34569308743/2027586330,17.049488,0.166998,0.860261,0.221070
+6,"dealer always names own suit, Bayesian bids",ALL,2,6288677243/337931055,18.609350,0.159604,0.914295,0.162200
+6,"dealer always names own suit, Bayesian bids",ALL,3,51228798419/2703448440,18.949427,0.165384,0.924401,0.153698
+6,"dealer always names own suit, Bayesian bids",ALL,4,8649058699/450574740,19.195614,0.164526,0.932065,0.150140
+6,"dealer always names own suit, Bayesian bids",ALL,5,78828225631/4055172660,19.438932,0.157500,0.940459,0.147073
+6,"dealer always names own suit, Bayesian bids",ALL,6,478274506981/24331035960,19.656973,0.169259,0.942331,0.165819
+6,"dealer always names own suit, Bayesian bids",suited,1,85884345/5006386,17.154959,0.152542,0.866415,0.213541
+6,"dealer always names own suit, Bayesian bids",suited,2,2001698/107793,18.569833,0.169492,0.910954,0.167800
+6,"dealer always names own suit, Bayesian bids",suited,3,2557162967/135172422,18.917786,0.176966,0.920977,0.159754
+6,"dealer always names own suit, Bayesian bids",suited,4,5189289619/270344844,19.195075,0.175929,0.929571,0.156090
+6,"dealer always names own suit, Bayesian bids",suited,5,877301239/45057474,19.470715,0.167925,0.939042,0.152922
+6,"dealer always names own suit, Bayesian bids",suited,6,4554120941/231724152,19.653199,0.151980,0.946967,0.149893
+6,"dealer always names own suit, Bayesian bids",jester,1,101648840/7509579,13.535891,0.406780,0.697327,0.419109
+6,"dealer always names own suit, Bayesian bids",jester,2,413472226/22528737,18.353103,0.067797,0.923673,0.137110
+6,"dealer always names own suit, Bayesian bids",jester,3,849154067/45057474,18.846020,0.064290,0.941232,0.116291
+6,"dealer always names own suit, Bayesian bids",jester,4,848858225/45057474,18.839454,0.060906,0.942101,0.112280
+6,"dealer always names own suit, Bayesian bids",jester,5,847624223/45057474,18.812067,0.057643,0.942236,0.109119
+6,"dealer always names own suit, Bayesian bids",jester,6,846417413/45057474,18.785283,0.054499,0.942352,0.106091
+6,"dealer always names own suit, Bayesian bids",wizard,1,185301752/9655173,19.191966,0.115137,0.943193,0.120908
+6,"dealer always names own suit, Bayesian bids",wizard,2,13230047/682689,19.379318,0.122874,0.948357,0.114493
+6,"dealer always names own suit, Bayesian bids",wizard,3,10524072169/540689688,19.464163,0.115903,0.952080,0.112369
+6,"dealer always names own suit, Bayesian bids",wizard,4,2643806947/135172422,19.558775,0.119912,0.954456,0.110653
+6,"dealer always names own suit, Bayesian bids",wizard,5,5312983651/270344844,19.652617,0.121838,0.957099,0.108991
+6,"dealer always names own suit, Bayesian bids",wizard,6,16689237241/811034532,20.577715,0.508650,0.882044,0.432586
+6,"dealer always names own suit, prior-threshold bids",ALL,1,34569308743/2027586330,17.049488,0.166998,0.860261,0.221070
+6,"dealer always names own suit, prior-threshold bids",ALL,2,256619875/13983354,18.351811,0.144399,0.909109,0.162200
+6,"dealer always names own suit, prior-threshold bids",ALL,3,3726254470/202758633,18.377785,0.144399,0.911066,0.153698
+6,"dealer always names own suit, prior-threshold bids",ALL,4,18515349614/1013793165,18.263439,0.144399,0.908307,0.150140
+6,"dealer always names own suit, prior-threshold bids",ALL,5,1672047703/92163015,18.142285,0.144399,0.905284,0.147073
+6,"dealer always names own suit, prior-threshold bids",ALL,6,852224029/48275865,17.653211,0.167232,0.885370,0.165819
+6,"dealer always names own suit, prior-threshold bids",suited,1,85884345/5006386,17.154959,0.152542,0.866415,0.213541
+6,"dealer always names own suit, prior-threshold bids",suited,2,91525351/5006386,18.281721,0.152542,0.905143,0.167800
+6,"dealer always names own suit, prior-threshold bids",suited,3,274643923/15019158,18.286240,0.152542,0.906422,0.159754
+6,"dealer always names own suit, prior-threshold bids",suited,4,90954851/5006386,18.167766,0.152542,0.903560,0.156090
+6,"dealer always names own suit, prior-threshold bids",suited,5,270986449/15019158,18.042719,0.152542,0.900440,0.152922
+6,"dealer always names own suit, prior-threshold bids",suited,6,89722609/5006386,17.921632,0.152542,0.897413,0.149893
+6,"dealer always names own suit, prior-threshold bids",jester,1,101648840/7509579,13.535891,0.406780,0.697327,0.419109
+6,"dealer always names own suit, prior-threshold bids",jester,2,413472226/22528737,18.353103,0.067797,0.923673,0.137110
+6,"dealer always names own suit, prior-threshold bids",jester,3,844413947/45057474,18.740819,0.067797,0.937725,0.116291
+6,"dealer always names own suit, prior-threshold bids",jester,4,839544305/45057474,18.632742,0.067797,0.935210,0.112280
+6,"dealer always names own suit, prior-threshold bids",jester,5,833899853/45057474,18.507470,0.067797,0.932083,0.109119
+6,"dealer always names own suit, prior-threshold bids",jester,6,828442973/45057474,18.386361,0.067797,0.929055,0.106091
+6,"dealer always names own suit, prior-threshold bids",wizard,1,185301752/9655173,19.191966,0.115137,0.943193,0.120908
+6,"dealer always names own suit, prior-threshold bids",wizard,2,1301825159/67586211,19.261698,0.115137,0.946101,0.114493
+6,"dealer always names own suit, prior-threshold bids",wizard,3,1297981934/67586211,19.204834,0.115137,0.944780,0.112369
+6,"dealer always names own suit, prior-threshold bids",wizard,4,68076674/3557169,19.137880,0.115137,0.943112,0.110653
+6,"dealer always names own suit, prior-threshold bids",wizard,5,184138241/9655173,19.071460,0.115137,0.941452,0.108991
+6,"dealer always names own suit, prior-threshold bids",wizard,6,14408290/1072797,13.430584,0.457627,0.685129,0.432586
+6,"non-listener trump rule, Bayesian bids",ALL,1,11397261031/675862110,16.863293,0.170680,0.853406,0.228134
+6,"non-listener trump rule, Bayesian bids",ALL,2,894663101/48275865,18.532306,0.163596,0.910963,0.166124
+6,"non-listener trump rule, Bayesian bids",ALL,3,57489606359/3041379495,18.902477,0.169999,0.921890,0.157265
+6,"non-listener trump rule, Bayesian bids",ALL,4,19436076827/1013793165,19.171639,0.168808,0.930263,0.153676
+6,"non-listener trump rule, Bayesian bids",ALL,5,857884459/44157960,19.427629,0.160419,0.939214,0.150607
+6,"non-listener trump rule, Bayesian bids",ALL,6,477143209721/24331035960,19.610477,0.142686,0.947888,0.144194
+6,"non-listener trump rule, Bayesian bids",suited,1,85884345/5006386,17.154959,0.152542,0.866415,0.213541
+6,"non-listener trump rule, Bayesian bids",suited,2,2001698/107793,18.569833,0.169492,0.910954,0.167800
+6,"non-listener trump rule, Bayesian bids",suited,3,2557162967/135172422,18.917786,0.176966,0.920977,0.159754
+6,"non-listener trump rule, Bayesian bids",suited,4,5189289619/270344844,19.195075,0.175929,0.929571,0.156090
+6,"non-listener trump rule, Bayesian bids",suited,5,877301239/45057474,19.470715,0.167925,0.939042,0.152922
+6,"non-listener trump rule, Bayesian bids",suited,6,4554120941/231724152,19.653199,0.151980,0.946967,0.149893
+6,"non-listener trump rule, Bayesian bids",jester,1,101648840/7509579,13.535891,0.406780,0.697327,0.419109
+6,"non-listener trump rule, Bayesian bids",jester,2,413472226/22528737,18.353103,0.067797,0.923673,0.137110
+6,"non-listener trump rule, Bayesian bids",jester,3,849154067/45057474,18.846020,0.064290,0.941232,0.116291
+6,"non-listener trump rule, Bayesian bids",jester,4,848858225/45057474,18.839454,0.060906,0.942101,0.112280
+6,"non-listener trump rule, Bayesian bids",jester,5,847624223/45057474,18.812067,0.057643,0.942236,0.109119
+6,"non-listener trump rule, Bayesian bids",jester,6,846417413/45057474,18.785283,0.054499,0.942352,0.106091
+6,"non-listener trump rule, Bayesian bids",wizard,1,19444727/1185723,16.399047,0.170368,0.840368,0.226868
+6,"non-listener trump rule, Bayesian bids",wizard,2,45617335/2503193,18.223659,0.182755,0.898376,0.173345
+6,"non-listener trump rule, Bayesian bids",wizard,3,543390743/28965519,18.759917,0.185140,0.914423,0.165883
+6,"non-listener trump rule, Bayesian bids",wizard,4,471853901/24576804,19.199156,0.184149,0.927427,0.163695
+6,"non-listener trump rule, Bayesian bids",wizard,5,31602885029/1622069064,19.483070,0.165614,0.938428,0.162004
+6,"non-listener trump rule, Bayesian bids",wizard,6,5374529537/270344844,19.880274,0.110053,0.965399,0.108205
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,1,6890473043/405517266,16.991812,0.166998,0.858339,0.222993
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,2,6280990642/337931055,18.586604,0.159604,0.913537,0.162958
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,3,17059352377/901149480,18.930658,0.165384,0.923775,0.154323
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,4,25922283229/1351724220,19.177198,0.164526,0.931451,0.150754
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,5,15750727127/811034532,19.420538,0.157500,0.939846,0.147686
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,6,3672015173/2211912360,1.660109,0.579212,0.370218,0.161286
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,1,85884345/5006386,17.154959,0.152542,0.866415,0.213541
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,2,2001698/107793,18.569833,0.169492,0.910954,0.167800
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,3,2557162967/135172422,18.917786,0.176966,0.920977,0.159754
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,4,5189289619/270344844,19.195075,0.175929,0.929571,0.156090
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,5,877301239/45057474,19.470715,0.167925,0.939042,0.152922
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,6,2570348245/1622069064,1.584611,0.596506,0.367218,0.149893
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,1,101648840/7509579,13.535891,0.406780,0.697327,0.419109
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,2,413472226/22528737,18.353103,0.067797,0.923673,0.137110
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,3,849154067/45057474,18.846020,0.064290,0.941232,0.116291
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,4,848858225/45057474,18.839454,0.060906,0.942101,0.112280
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,5,847624223/45057474,18.812067,0.057643,0.942236,0.109119
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,6,24747607/5006386,4.943208,0.458211,0.489191,0.106091
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,1,1238640500/67586211,18.326823,0.115137,0.914354,0.149746
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,2,428904950/22528737,19.038127,0.122874,0.936984,0.125866
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,3,1481692615/77241384,19.182626,0.115903,0.942696,0.121753
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,4,2606467645/135172422,19.282540,0.119912,0.945248,0.119861
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,5,476217605/24576804,19.376710,0.121838,0.947902,0.118188
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,6,-57810275/90114948,-0.641517,0.475393,0.290245,0.364586

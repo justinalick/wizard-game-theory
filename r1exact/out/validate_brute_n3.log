@@ -1,0 +1,6 @@
+n=3: 72 real configurations, 29736 (seat,history,card) table entries and 12744 prior entries: ALL EQUAL
+   policy eq: seat EVs, P(bid 1), P(hit), P(win), bid-sum distribution, P(all hit), full joint (history, winner): ALL EQUAL
+      seat EV: ['14.105834', '18.167690', '19.360902']
+   policy ni: seat EVs, P(bid 1), P(hit), P(win), bid-sum distribution, P(all hit), full joint (history, winner): ALL EQUAL
+      seat EV: ['14.105834', '17.974684', '18.447808']
+   dealer's trump rule is a strict best reply for every rank, checked on the brute-force tables of 16 Wizard configuration(s): True; smallest |V_own - V_other| = 1.9147 points

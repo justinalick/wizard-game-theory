@@ -1,0 +1,39 @@
+== convention A: indifferent dealer randomizes evenly
+   seat values given a Wizard turn-up: 18.656 / 19.446 / 24.573   all make bid: 0.8266
+   trump named = suit 0: seat 1 bids 1 with trump rank >= 8; side suits from {1: None, 2: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 1: seat 1 bids 1 with trump rank >= 8; side suits from {0: None, 2: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 2: seat 1 bids 1 with trump rank >= 8; side suits from {0: None, 1: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 3: seat 1 bids 1 with trump rank >= 8; side suits from {0: None, 1: None, 2: None}; Wizard bids 1; Jester bids 0
+   dealer trump rule is a best response: YES  (largest profitable deviation 0.00000 points; 0 card-suit pairs)
+   dealer holding a Wizard, value by named suit: ['27.3019', '27.3019', '27.3019', '27.3019']
+   dealer holding a Jester, value by named suit: ['20.0000', '20.0000', '20.0000', '20.0000']
+== convention B0: Jester-holding dealer always names suit 0, Wizard-holding dealer randomizes evenly (not an equilibrium)
+   seat values given a Wizard turn-up: 18.686 / 19.490 / 24.547   all make bid: 0.8332
+   trump named = suit 0: seat 1 bids 1 with trump rank >= 7; side suits from {1: None, 2: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 1: seat 1 bids 1 with trump rank >= 9; side suits from {0: None, 2: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 2: seat 1 bids 1 with trump rank >= 9; side suits from {0: None, 1: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 3: seat 1 bids 1 with trump rank >= 9; side suits from {0: None, 1: None, 2: None}; Wizard bids 1; Jester bids 0
+   dealer trump rule is a best response: NO  (largest profitable deviation 0.05445 points; 3 card-suit pairs)
+   examples: [(('W', 0, 0), 0, 0.0544464609800363), (('W', 1, 0), 0, 0.0544464609800363), (('W', 2, 0), 0, 0.0544464609800363)]
+   dealer holding a Wizard, value by named suit: ['27.2958', '27.3503', '27.3503', '27.3503']
+   dealer holding a Jester, value by named suit: ['20.0000', '20.0000', '20.0000', '20.0000']
+== convention B: Jester-holding dealer always names suit 0, Wizard-holding dealer randomizes among suits 1 to 3
+   seat values given a Wizard turn-up: 18.699 / 19.500 / 24.548   all make bid: 0.8340
+   trump named = suit 0: seat 1 bids 1 with trump rank >= 7; side suits from {1: None, 2: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 1: seat 1 bids 1 with trump rank >= 9; side suits from {0: None, 2: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 2: seat 1 bids 1 with trump rank >= 9; side suits from {0: None, 1: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 3: seat 1 bids 1 with trump rank >= 9; side suits from {0: None, 1: None, 2: None}; Wizard bids 1; Jester bids 0
+   dealer trump rule is a best response: YES  (largest profitable deviation 0.00000 points; 0 card-suit pairs)
+   dealer holding a Wizard, value by named suit: ['27.2958', '27.3503', '27.3503', '27.3503']
+   dealer holding a Jester, value by named suit: ['20.0000', '20.0000', '20.0000', '20.0000']
+== convention C: Jester-holding dealer names suit 0 or 1 at random, Wizard-holding dealer names suit 2 or 3 at random
+   seat values given a Wizard turn-up: 18.685 / 19.484 / 24.568   all make bid: 0.8331
+   trump named = suit 0: seat 1 bids 1 with trump rank >= 8; side suits from {1: None, 2: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 1: seat 1 bids 1 with trump rank >= 8; side suits from {0: None, 2: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 2: seat 1 bids 1 with trump rank >= 9; side suits from {0: None, 1: None, 3: None}; Wizard bids 1; Jester bids 0
+   trump named = suit 3: seat 1 bids 1 with trump rank >= 9; side suits from {0: None, 1: None, 2: None}; Wizard bids 1; Jester bids 0
+   dealer trump rule is a best response: YES  (largest profitable deviation 0.00000 points; 0 card-suit pairs)
+   dealer holding a Wizard, value by named suit: ['27.3019', '27.3019', '27.3503', '27.3503']
+   dealer holding a Jester, value by named suit: ['20.0000', '20.0000', '20.0000', '20.0000']
+difference B - A given a Wizard turn-up: +0.0434 / +0.0543 / -0.0246
+unconditional difference (a Wizard is turned up in 4 of 60 deals): +0.00289 / +0.00362 / -0.00164

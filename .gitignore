@@ -1,0 +1,34 @@
+# compiled programs
+full/wizsim
+full/wizsim_hookdemo
+match/wizsim_match
+shared/test_engine
+theory/r1_pbe_check
+theory/r1_prior_exact
+r1exact/libwizcount.so
+r1exact/brute
+r1exact/mc
+small/bin/
+*.o
+*.so
+
+# large regenerated outputs
+small/runs/
+small/val/
+match/h1_rounds.csv
+match/h1_games.csv
+match/ALL_s*_rounds.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# LaTeX by-products of paper/pdf/build.sh
+paper/pdf/build/*.aux
+paper/pdf/build/*.log
+paper/pdf/build/*.out
+paper/pdf/build/*.toc
+paper/pdf/build/*.png
+paper/pdf/build/wizard.pdf
+
+.DS_Store

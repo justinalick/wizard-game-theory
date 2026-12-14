@@ -1,0 +1,5 @@
+even (A)           seat values 18.655501, 19.446051, 24.572785 | seat-1 thresholds by suit: from the 8 up / from the 8 up / from the 8 up / from the 8 up | suit choices in the dealer's support that are not optimal: 0 []
+301/300/300/299    seat values 18.655501, 19.446051, 24.572785 | seat-1 thresholds by suit: from the 8 up / from the 8 up / from the 8 up / from the 8 up | suit choices in the dealer's support that are not optimal: 0 []
+310/300/300/290    seat values 18.655744, 19.450338, 24.569965 | seat-1 thresholds by suit: from the 8 up / from the 8 up / from the 8 up / from the 9 up | suit choices in the dealer's support that are not optimal: 9 [(52, 0, 
+330/300/300/270    seat values 18.656308, 19.450939, 24.569965 | seat-1 thresholds by suit: from the 8 up / from the 8 up / from the 8 up / from the 9 up | suit choices in the dealer's support that are not optimal: 9 [(52, 0, 
+identical seat values to A for 301/300/300/299: True

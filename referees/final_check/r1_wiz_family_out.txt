@@ -1,0 +1,40 @@
+== Jester 4/3/3/2 twelfths, Wizard even
+   seat values, Wizard turned up: 18.6583, 19.4530, 24.5700
+   suit 0 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 1 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 2 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 3 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   dealer holding a Wizard, value by named suit: 27.3019, 27.3019, 27.3019, 27.3503
+   suit choices in the dealer's support that are not optimal: 9 [(52, 0, 0.04839685420447671), (52, 1, 0.04839685420447671), (52, 2, 0.04839685420447671), (53, 0, 0.04839685420447671), (53, 1, 0.04839685420447671)]
+== Jester 6/2/2/2 twelfths, Wizard even
+   seat values, Wizard turned up: 18.6638, 19.4670, 24.5643
+   suit 0 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 1 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 2 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 3 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   dealer holding a Wizard, value by named suit: 27.3019, 27.3503, 27.3503, 27.3503
+   suit choices in the dealer's support that are not optimal: 3 [(52, 0, 0.04839685420447671), (53, 0, 0.04839685420447671), (54, 0, 0.04839685420447671)]
+== Jester 9/1/1/1 twelfths, Wizard even
+   seat values, Wizard turned up: 18.6723, 19.4766, 24.5488
+   suit 0 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 1 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 2 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 3 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   dealer holding a Wizard, value by named suit: 27.3019, 27.3503, 27.3503, 27.3503
+   suit choices in the dealer's support that are not optimal: 3 [(52, 0, 0.04839685420447671), (53, 0, 0.04839685420447671), (54, 0, 0.04839685420447671)]
+== Jester 6/6/0/0 twelfths, Wizard even
+   seat values, Wizard turned up: 18.6723, 19.4721, 24.5671
+   suit 0 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 1 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 2 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 3 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   dealer holding a Wizard, value by named suit: 27.3019, 27.3019, 27.3503, 27.3503
+   suit choices in the dealer's support that are not optimal: 6 [(52, 0, 0.04839685420447671), (52, 1, 0.04839685420447671), (53, 0, 0.04839685420447671), (53, 1, 0.04839685420447671), (54, 0, 0.04839685420447671)]
+== Jester 6/6/0/0 twelfths, Wizard on suits 2-3
+   seat values, Wizard turned up: 18.6855, 19.4838, 24.5684
+   suit 0 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 1 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 2 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 3 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   dealer holding a Wizard, value by named suit: 27.3019, 27.3019, 27.3503, 27.3503
+   suit choices in the dealer's support that are not optimal: 0 []

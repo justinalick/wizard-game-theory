@@ -1,0 +1,22 @@
+n=3
+  seat 1: Wiz 1.0000 Jes 0.0019 | trumpK 0.8368 trump2 0.5081 | offA 0.4897 offQ 0.4393 | ntA 0.8687 nt2 0.5323
+  seat 2: Wiz 0.9492 Jes 0.0000 | trumpK 0.8371 trump2 0.5087 | offA 0.1857 offQ 0.1539 | ntA 0.2454 nt2 0.0378
+  seat 3: Wiz 0.8998 Jes 0.0000 | trumpK 0.8432 trump2 0.5452 | offA 0.1653 offQ 0.1345 | ntA 0.2029 nt2 0.0022
+n=4
+  seat 1: Wiz 1.0000 Jes 0.0000 | trumpK 0.7618 trump2 0.3715 | offA 0.3499 offQ 0.2993 | ntA 0.7980 nt2 0.3753
+  seat 2: Wiz 0.9483 Jes 0.0000 | trumpK 0.7625 trump2 0.3714 | offA 0.1307 offQ 0.1047 | ntA 0.2232 nt2 0.0283
+  seat 3: Wiz 0.8999 Jes 0.0000 | trumpK 0.7634 trump2 0.3766 | offA 0.1111 offQ 0.0833 | ntA 0.1850 nt2 0.0013
+  seat 4: Wiz 0.8533 Jes 0.0000 | trumpK 0.7712 trump2 0.3986 | offA 0.1189 offQ 0.0898 | ntA 0.1903 nt2 0.0001
+n=5
+  seat 1: Wiz 1.0000 Jes 0.0000 | trumpK 0.6942 trump2 0.2717 | offA 0.2457 offQ 0.2021 | ntA 0.7454 nt2 0.2635
+  seat 2: Wiz 0.9500 Jes 0.0000 | trumpK 0.6948 trump2 0.2681 | offA 0.0944 offQ 0.0707 | ntA 0.2064 nt2 0.0166
+  seat 3: Wiz 0.8996 Jes 0.0000 | trumpK 0.6932 trump2 0.2734 | offA 0.0774 offQ 0.0562 | ntA 0.1812 nt2 0.0009
+  seat 4: Wiz 0.8517 Jes 0.0000 | trumpK 0.6916 trump2 0.2715 | offA 0.0759 offQ 0.0555 | ntA 0.1848 nt2 0.0001
+  seat 5: Wiz 0.8073 Jes 0.0000 | trumpK 0.7020 trump2 0.2889 | offA 0.0838 offQ 0.0588 | ntA 0.1775 nt2 0.0000
+n=6
+  seat 1: Wiz 1.0000 Jes 0.0000 | trumpK 0.6300 trump2 0.1942 | offA 0.1726 offQ 0.1341 | ntA 0.6972 nt2 0.1912
+  seat 2: Wiz 0.9503 Jes 0.0000 | trumpK 0.6332 trump2 0.1958 | offA 0.0663 offQ 0.0480 | ntA 0.1983 nt2 0.0134
+  seat 3: Wiz 0.8996 Jes 0.0000 | trumpK 0.6371 trump2 0.1958 | offA 0.0569 offQ 0.0366 | ntA 0.1676 nt2 0.0004
+  seat 4: Wiz 0.8524 Jes 0.0000 | trumpK 0.6295 trump2 0.1971 | offA 0.0550 offQ 0.0385 | ntA 0.1557 nt2 0.0000
+  seat 5: Wiz 0.8075 Jes 0.0000 | trumpK 0.6312 trump2 0.1980 | offA 0.0549 offQ 0.0370 | ntA 0.1601 nt2 0.0000
+  seat 6: Wiz 0.7599 Jes 0.0000 | trumpK 0.6492 trump2 0.2107 | offA 0.0598 offQ 0.0401 | ntA 0.1601 nt2 0.0000

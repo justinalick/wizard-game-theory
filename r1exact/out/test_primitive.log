@@ -1,0 +1,2 @@
+primitive OK on 525 random instances (n = 2, 3, 4; random sets, trumps, weights)
+primitive OK on n = 5, 6 small-set instances; instances with a non-zero win count: 63

@@ -1,0 +1,5 @@
+contrast,deals,points_per_round,ci95
+"H1 in a seat minus MCI:10 in the same seat (three MCI:10 opponents, same deals)",800,-0.94,0.607
+each MCI:10 opponent when one MCI:10 is replaced by H1,800,0.947,0.373
+share of games won by the single H1 (chance 0.25),800,0.2112,0.0276
+H1 minus the mean of its three MCI:10 opponents (same table),800,-1.29,0.534

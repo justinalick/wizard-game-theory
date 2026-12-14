@@ -1,0 +1,15 @@
+all four bid for the win in round 15: games=3000
+   round 15: mean bid sum - 15 = +1.386 +- 0.078; under/even/over = 0.179/0.207/0.615
+   round 15: hit rate 0.513 +- 0.009; mean score 21.36 +- 0.67; mean bid 4.096
+   leader before round 15 wins: 0.785 +- 0.015; final score mean 318.2
+      lead (0,30]: leader wins 0.591 (n=829)
+      lead (30,80]: leader wins 0.780 (n=1092)
+      lead (80,inf]: leader wins 0.967 (n=918)
+all four maximize expected score: games=3000
+   round 15: mean bid sum - 15 = -0.002 +- 0.024; under/even/over = 0.214/0.575/0.211
+   round 15: hit rate 0.601 +- 0.009; mean score 29.14 +- 0.67; mean bid 3.750
+   leader before round 15 wins: 0.807 +- 0.014; final score mean 326.0
+      lead (0,30]: leader wins 0.635 (n=829)
+      lead (30,80]: leader wins 0.778 (n=1092)
+      lead (80,inf]: leader wins 0.996 (n=918)
+   paired difference (win-seeking minus expected-score) in P(leader wins): -0.0216 +- 0.0175

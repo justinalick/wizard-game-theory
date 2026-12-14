@@ -1,0 +1,9 @@
+# calibration n=3 iters=3 rounds/handsize=10000 (x up to 6 for small hands, x3 in the last iteration) seed=2027
+iter,rounds,mean_score_per_round,hit_rate,mean_bidsum_minus_r,mean_abs_table_change,omega_need_mid,omega_need_last,omega_noneed_mid,omega_noneed_last,cpu_s
+1,280000,24.770,0.5654,0.108,0.01381,0.626,0.578,0.228,0.133,4.1
+2,280000,24.658,0.5660,0.087,0.01565,0.617,0.569,0.243,0.139,4.0
+3,840000,24.223,0.5620,0.068,0.01399,0.627,0.576,0.273,0.163,12.1
+
+real	0m26.691s
+user	0m20.091s
+sys	0m0.004s

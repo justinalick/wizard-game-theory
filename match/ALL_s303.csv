@@ -1,0 +1,17 @@
+tag,n,deals,tables_per_deal,rounds_per_game,variant,player,metric,value,ci95
+ALL_s303,4,1500,2,15,0,HOOK,points_per_round,21.239667,0.165607
+ALL_s303,4,1500,2,15,0,HOOK,points_per_game,318.595000,2.484103
+ALL_s303,4,1500,2,15,0,HOOK,hit_rate,0.663200,0.002852
+ALL_s303,4,1500,2,15,0,HOOK,win_share_per_player,0.250000,0.000000
+ALL_s303,4,1500,2,15,0,HOOK,mean_bid,2.007844,0.003444
+ALL_s303,4,1500,2,15,0,HOOK,mean_tricks,2.000000,0.000000
+ALL_s303,4,1500,2,15,0,HOOK,seats,4.000000,0.000000
+ALL_s303,4,1500,2,15,0,HOOK,ppr_minus_baseline,-0.530444,0.080780
+ALL_s303,4,1500,2,15,0,HOOK,hit_minus_baseline,-0.006044,0.001060
+ALL_s303,4,1500,2,15,0,baseline,points_per_round,21.770111,0.166234
+ALL_s303,4,1500,2,15,0,baseline,hit_rate,0.669244,0.002879
+ALL_s303,4,1500,2,15,0,run,cpu_seconds,200.020569,0.000000
+ALL_s303,4,1500,2,15,0,run,mc_worlds,1200000.000000,0.000000
+ALL_s303,4,1500,2,15,0,run,mc_worlds_with_void_info,0.000000,0.000000
+ALL_s303,4,1500,2,15,0,run,mc_rejection_failed,0.000000,0.000000
+ALL_s303,4,1500,2,15,0,run,mc_voids_ignored,0.000000,0.000000

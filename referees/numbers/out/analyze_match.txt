@@ -1,0 +1,34 @@
+L1: games=20000
+   win share, match-aware bidder: 0.2747 +- 0.0061   | heuristic in the same seat on the same deals: 0.2462 +- 0.0059
+   paired difference in win share: +0.0285 +- 0.0044
+   final score: 321.7 vs 325.8; paired difference -4.13 +- 0.50 points per game
+   decisions logged: 20000; bid differs from the expected-score bid in 0.445; up 0.289, down 0.156
+   model win probability: expected-score bid 0.2502, chosen bid 0.2859 (gain +0.0358); model round score 27.75 -> 25.21
+   by score gap to the best opponent before the round (own - best other):
+     gap (-inf,-150]: share 0.294 | deviates 0.001 (up 0.001, down 0.000) mean shift +0.00 | model P(win) 0.000 -> 0.000 | model score change -0.01
+     gap (-150,-90]: share 0.188 | deviates 0.488 (up 0.488, down 0.000) mean shift +1.34 | model P(win) 0.004 -> 0.033 | model score change -9.98
+     gap (-90,-50]: share 0.135 | deviates 0.823 (up 0.689, down 0.133) mean shift +1.14 | model P(win) 0.118 -> 0.180 | model score change -4.74
+     gap (-50,-20]: share 0.094 | deviates 0.845 (up 0.470, down 0.375) mean shift +0.29 | model P(win) 0.240 -> 0.331 | model score change -1.50
+     gap (-20,0]: share 0.058 | deviates 0.775 (up 0.511, down 0.264) mean shift +0.36 | model P(win) 0.412 -> 0.494 | model score change +0.34
+     gap (0,20]: share 0.051 | deviates 0.660 (up 0.292, down 0.368) mean shift -0.09 | model P(win) 0.601 -> 0.657 | model score change +0.52
+     gap (20,50]: share 0.061 | deviates 0.730 (up 0.127, down 0.603) mean shift -0.66 | model P(win) 0.712 -> 0.774 | model score change +0.62
+     gap (50,90]: share 0.056 | deviates 0.642 (up 0.127, down 0.516) mean shift -0.60 | model P(win) 0.882 -> 0.917 | model score change +0.52
+     gap (90,150]: share 0.044 | deviates 0.088 (up 0.011, down 0.077) mean shift -0.11 | model P(win) 0.998 -> 0.999 | model score change +0.00
+     gap (150,inf]: share 0.020 | deviates 0.000 (up 0.000, down 0.000) mean shift +0.00 | model P(win) 1.000 -> 1.000 | model score change +0.00
+L3: games=8000
+   win share, match-aware bidder: 0.2813 +- 0.0097   | heuristic in the same seat on the same deals: 0.2445 +- 0.0093
+   paired difference in win share: +0.0368 +- 0.0088
+   final score: 318.0 vs 324.9; paired difference -6.81 +- 1.30 points per game
+   decisions logged: 24000; bid differs from the expected-score bid in 0.437; up 0.329, down 0.109
+   model win probability: expected-score bid 0.2581, chosen bid 0.2768 (gain +0.0187); model round score 29.06 -> 28.33
+   by score gap to the best opponent before the round (own - best other):
+     gap (-inf,-150]: share 0.277 | deviates 0.097 (up 0.097, down 0.000) mean shift +0.20 | model P(win) 0.003 -> 0.004 | model score change -0.56
+     gap (-150,-90]: share 0.190 | deviates 0.569 (up 0.550, down 0.019) mean shift +1.06 | model P(win) 0.038 -> 0.055 | model score change -4.19
+     gap (-90,-50]: share 0.138 | deviates 0.686 (up 0.596, down 0.090) mean shift +0.82 | model P(win) 0.149 -> 0.179 | model score change -1.05
+     gap (-50,-20]: share 0.100 | deviates 0.647 (up 0.455, down 0.193) mean shift +0.40 | model P(win) 0.277 -> 0.316 | model score change +0.52
+     gap (-20,0]: share 0.060 | deviates 0.595 (up 0.422, down 0.172) mean shift +0.32 | model P(win) 0.412 -> 0.448 | model score change +0.98
+     gap (0,20]: share 0.053 | deviates 0.541 (up 0.315, down 0.226) mean shift +0.11 | model P(win) 0.541 -> 0.572 | model score change +1.47
+     gap (20,50]: share 0.066 | deviates 0.542 (up 0.213, down 0.329) mean shift -0.16 | model P(win) 0.670 -> 0.700 | model score change +1.23
+     gap (50,90]: share 0.061 | deviates 0.519 (up 0.177, down 0.343) mean shift -0.26 | model P(win) 0.820 -> 0.839 | model score change +1.04
+     gap (90,150]: share 0.041 | deviates 0.273 (up 0.080, down 0.193) mean shift -0.14 | model P(win) 0.946 -> 0.950 | model score change +0.68
+     gap (150,inf]: share 0.016 | deviates 0.056 (up 0.013, down 0.043) mean shift -0.04 | model P(win) 0.994 -> 0.994 | model score change +0.21

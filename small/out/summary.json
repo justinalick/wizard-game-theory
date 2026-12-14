@@ -1,0 +1,5811 @@
+{
+ "units": "points per round; NashConv = sum over seats of (exact best-response value - own value)",
+ "instances": {
+  "w11r2": {
+   "sizes": {
+    "deals": 207900,
+    "terminal_histories": 40619880,
+    "terminal_histories_canonical_roots": 21179880,
+    "infosets_canonical": {
+     "name": [
+      0,
+      0,
+      45
+     ],
+     "bid": [
+      315,
+      945,
+      2835
+     ],
+     "play": [
+      8505,
+      68040,
+      476280
+     ]
+    },
+    "infosets_full_game": {
+     "name": [
+      0,
+      0,
+      45
+     ],
+     "bid": [
+      585,
+      1755,
+      5265
+     ],
+     "play": [
+      15795,
+      126360,
+      884520
+     ]
+    },
+    "infosets_canonical_total": 556965,
+    "infosets_full_game_total": 1034325,
+    "play_infosets_with_two_legal_cards_canonical": [
+     8505,
+     50544,
+     339228
+    ]
+   },
+   "cfr_profile": {
+    "nashconv": 0.00037127,
+    "value": [
+     18.19759138,
+     20.57318557,
+     23.74799179
+    ],
+    "br_value": [
+     18.19775249,
+     20.57333004,
+     23.74805749
+    ],
+    "br_gain": [
+     0.0001611,
+     0.00014446,
+     6.57e-05
+    ],
+    "br_gain_bidonly": [
+     6.34e-05,
+     0.00012396,
+     4.776e-05
+    ],
+    "br_gain_playonly": [
+     9.787e-05,
+     2.098e-05,
+     1.8e-05
+    ]
+   },
+   "trajectory": [
+    {
+     "iter": 1,
+     "cpu_sec": 0.37,
+     "nashconv_avg": 2.980063,
+     "nashconv_current": 2.980063
+    },
+    {
+     "iter": 100,
+     "cpu_sec": 7.42,
+     "nashconv_avg": 0.00455,
+     "nashconv_current": 0.004466
+    },
+    {
+     "iter": 200,
+     "cpu_sec": 14.7,
+     "nashconv_avg": 0.001889,
+     "nashconv_current": 0.003275
+    },
+    {
+     "iter": 300,
+     "cpu_sec": 21.48,
+     "nashconv_avg": 0.000994,
+     "nashconv_current": 0.003359
+    },
+    {
+     "iter": 400,
+     "cpu_sec": 29.24,
+     "nashconv_avg": 0.000937,
+     "nashconv_current": 0.001863
+    },
+    {
+     "iter": 500,
+     "cpu_sec": 37.15,
+     "nashconv_avg": 0.000788,
+     "nashconv_current": 0.000956
+    },
+    {
+     "iter": 600,
+     "cpu_sec": 44.47,
+     "nashconv_avg": 0.00066,
+     "nashconv_current": 0.002653
+    },
+    {
+     "iter": 700,
+     "cpu_sec": 52.12,
+     "nashconv_avg": 0.000693,
+     "nashconv_current": 0.002122
+    },
+    {
+     "iter": 800,
+     "cpu_sec": 59.87,
+     "nashconv_avg": 0.000708,
+     "nashconv_current": 0.002671
+    },
+    {
+     "iter": 900,
+     "cpu_sec": 67.83,
+     "nashconv_avg": 0.000582,
+     "nashconv_current": 0.001239
+    },
+    {
+     "iter": 1000,
+     "cpu_sec": 74.29,
+     "nashconv_avg": 0.000515,
+     "nashconv_current": 0.002003
+    },
+    {
+     "iter": 1100,
+     "cpu_sec": 81.78,
+     "nashconv_avg": 0.000485,
+     "nashconv_current": 0.000935
+    },
+    {
+     "iter": 1200,
+     "cpu_sec": 89.03,
+     "nashconv_avg": 0.000459,
+     "nashconv_current": 0.001204
+    },
+    {
+     "iter": 1300,
+     "cpu_sec": 95.79,
+     "nashconv_avg": 0.000422,
+     "nashconv_current": 0.000849
+    },
+    {
+     "iter": 1400,
+     "cpu_sec": 102.16,
+     "nashconv_avg": 0.000399,
+     "nashconv_current": 0.000819
+    },
+    {
+     "iter": 1500,
+     "cpu_sec": 108.74,
+     "nashconv_avg": 0.000371,
+     "nashconv_current": 0.002606
+    }
+   ],
+   "stats": {
+    "ev": [
+     18.197591,
+     20.573186,
+     23.747992
+    ],
+    "bid_dist": [
+     [
+      0.340746,
+      0.493217,
+      0.166036
+     ],
+     [
+      0.464872,
+      0.439388,
+      0.095741
+     ],
+     [
+      0.466846,
+      0.419123,
+      0.114031
+     ]
+    ],
+    "mean_bid": [
+     0.82529,
+     0.630869,
+     0.647186
+    ],
+    "sum_bids_dist": [
+     0.007664,
+     0.110074,
+     0.668627,
+     0.198523,
+     0.015112,
+     0.0,
+     0.0
+    ],
+    "underbid": 0.117738,
+    "evenbid": 0.668627,
+    "overbid": 0.213635,
+    "all_hit": 0.609363,
+    "hit": [
+     0.754548,
+     0.854102,
+     0.929426
+    ],
+    "nhit_dist": [
+     0.001687,
+     0.067913,
+     0.321037,
+     0.609363
+    ],
+    "tricks_dist": [
+     [
+      0.414271,
+      0.424755,
+      0.160974
+     ],
+     [
+      0.491452,
+      0.406973,
+      0.101575
+     ],
+     [
+      0.47459,
+      0.407645,
+      0.117765
+     ]
+    ],
+    "bid_tricks": [
+     [
+      [
+       0.298668,
+       0.036949,
+       0.005129
+      ],
+      [
+       0.10781,
+       0.342721,
+       0.042686
+      ],
+      [
+       0.007792,
+       0.045086,
+       0.113158
+      ]
+     ],
+     [
+      [
+       0.427174,
+       0.03459,
+       0.003107
+      ],
+      [
+       0.061645,
+       0.353101,
+       0.024641
+      ],
+      [
+       0.002633,
+       0.019281,
+       0.073826
+      ]
+     ],
+     [
+      [
+       0.445286,
+       0.020353,
+       0.001207
+      ],
+      [
+       0.02807,
+       0.379317,
+       0.011736
+      ],
+      [
+       0.001234,
+       0.007975,
+       0.104823
+      ]
+     ]
+    ],
+    "by_upcard": [
+     {
+      "u": 0,
+      "prob": 0.272727,
+      "ev": [
+       18.455512,
+       20.941632,
+       23.62873
+      ]
+     },
+     {
+      "u": 1,
+      "prob": 0.272727,
+      "ev": [
+       18.455512,
+       20.941632,
+       23.62873
+      ]
+     },
+     {
+      "u": 2,
+      "prob": 0.272727,
+      "ev": [
+       18.455512,
+       20.941632,
+       23.62873
+      ]
+     },
+     {
+      "u": 9,
+      "prob": 0.090909,
+      "ev": [
+       17.266645,
+       18.638343,
+       27.96901
+      ]
+     },
+     {
+      "u": 10,
+      "prob": 0.090909,
+      "ev": [
+       16.807254,
+       19.192006,
+       20.600332
+      ]
+     }
+    ]
+   },
+   "inference": {
+    "rows": [
+     {
+      "seat": 0,
+      "value": 18.197591,
+      "br": 18.197752,
+      "br_multipass": 18.197752,
+      "br_ignore_bids_all": 17.96106,
+      "br_ignore_bids_when_bidding": 18.197752,
+      "br_ignore_bids_when_playing": 17.96106
+     },
+     {
+      "seat": 1,
+      "value": 20.573186,
+      "br": 20.57333,
+      "br_multipass": 20.57333,
+      "br_ignore_bids_all": 18.826942,
+      "br_ignore_bids_when_bidding": 19.472757,
+      "br_ignore_bids_when_playing": 19.98511
+     },
+     {
+      "seat": 2,
+      "value": 23.747992,
+      "br": 23.748057,
+      "br_multipass": 23.748057,
+      "br_ignore_bids_all": 20.037878,
+      "br_ignore_bids_when_bidding": 20.745325,
+      "br_ignore_bids_when_playing": 23.281291
+     }
+    ]
+   },
+   "baselines": {
+    "random": {
+     "exploitability": {
+      "nashconv": 54.20102213,
+      "value": [
+       0.46041366,
+       0.07635883,
+       -0.02140452
+      ],
+      "br_value": [
+       16.36551227,
+       18.26826599,
+       20.08261183
+      ],
+      "br_gain": [
+       15.90509861,
+       18.19190717,
+       20.10401635
+      ],
+      "br_gain_bidonly": [
+       13.54063252,
+       15.46872294,
+       16.51819384
+      ],
+      "br_gain_playonly": [
+       1.76531987,
+       2.33295655,
+       2.96103896
+      ]
+     },
+     "crossplay_with_cfr_profile": {
+      "allA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "allB": [
+       0.460414,
+       0.076359,
+       -0.021405
+      ],
+      "oneB_amongA": [
+       {
+        "seat": 0,
+        "values": [
+         1.227541,
+         15.858108,
+         16.961851
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         16.390439,
+         0.48363,
+         16.82227
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         16.723349,
+         19.24211,
+         -0.018956
+        ]
+       }
+      ],
+      "oneA_amongB": [
+       {
+        "seat": 0,
+        "values": [
+         15.812675,
+         0.067321,
+         -0.096087
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         0.844822,
+         15.212914,
+         -0.016761
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         0.664199,
+         0.227209,
+         13.636787
+        ]
+       }
+      ]
+     },
+     "agreement_with_cfr_profile": {
+      "rows": [
+       {
+        "seat": 0,
+        "level": 1,
+        "agreement": 0.333333,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.333333,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "agreement": 0.5,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.5,
+        "weight_relevant_onpath": 0.886179
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "agreement": 0.333333,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.333333,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "agreement": 0.5,
+        "weight": 0.785112,
+        "agreement_relevant_onpath": 0.5,
+        "weight_relevant_onpath": 0.529694
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "agreement": 0.333333,
+        "weight": 0.090909,
+        "agreement_relevant_onpath": 0.333333,
+        "weight_relevant_onpath": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "agreement": 0.333333,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.333333,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "agreement": 0.5,
+        "weight": 0.742723,
+        "agreement_relevant_onpath": 0.5,
+        "weight_relevant_onpath": 0.36624
+       }
+      ]
+     }
+    },
+    "myopic": {
+     "exploitability": {
+      "nashconv": 18.65898268,
+      "value": [
+       11.05894661,
+       14.40580808,
+       15.70068543
+      ],
+      "br_value": [
+       17.4017316,
+       19.31576479,
+       23.10692641
+      ],
+      "br_gain": [
+       6.34278499,
+       4.90995671,
+       7.40624098
+      ],
+      "br_gain_bidonly": [
+       2.11060606,
+       3.24134199,
+       6.3952381
+      ],
+      "br_gain_playonly": [
+       5.25252525,
+       3.2030303,
+       3.54585137
+      ]
+     },
+     "crossplay_with_cfr_profile": {
+      "allA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "allB": [
+       11.058947,
+       14.405808,
+       15.700685
+      ],
+      "oneB_amongA": [
+       {
+        "seat": 0,
+        "values": [
+         13.61419,
+         19.155534,
+         21.793582
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         16.071368,
+         16.14781,
+         22.562615
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         15.981263,
+         18.889086,
+         16.663994
+        ]
+       }
+      ],
+      "oneA_amongB": [
+       {
+        "seat": 0,
+        "values": [
+         14.238124,
+         15.506038,
+         16.749111
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         11.938784,
+         17.326715,
+         15.964735
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         12.769488,
+         15.383596,
+         20.607576
+        ]
+       }
+      ]
+     },
+     "agreement_with_cfr_profile": {
+      "rows": [
+       {
+        "seat": 0,
+        "level": 1,
+        "agreement": 0.743781,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.743781,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "agreement": 0.548371,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.566316,
+        "weight_relevant_onpath": 0.886179
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "agreement": 0.808819,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.808819,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "agreement": 0.622802,
+        "weight": 0.785112,
+        "agreement_relevant_onpath": 0.663011,
+        "weight_relevant_onpath": 0.529694
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "agreement": 0.761433,
+        "weight": 0.090909,
+        "agreement_relevant_onpath": 0.761433,
+        "weight_relevant_onpath": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "agreement": 0.793405,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.793405,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "agreement": 0.572587,
+        "weight": 0.742723,
+        "agreement_relevant_onpath": 0.647283,
+        "weight_relevant_onpath": 0.36624
+       }
+      ]
+     }
+    },
+    "pimc": {
+     "exploitability": {
+      "nashconv": 5.35021645,
+      "value": [
+       16.43160173,
+       18.051443,
+       20.40436508
+      ],
+      "br_value": [
+       17.16493506,
+       19.5530303,
+       23.51966089
+      ],
+      "br_gain": [
+       0.73333333,
+       1.5015873,
+       3.11529582
+      ],
+      "br_gain_bidonly": [
+       0.37835498,
+       0.8976912,
+       2.90465368
+      ],
+      "br_gain_playonly": [
+       0.36002886,
+       0.64733045,
+       0.63232323
+      ]
+     },
+     "crossplay_with_cfr_profile": {
+      "allA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "allB": [
+       16.431602,
+       18.051443,
+       20.404365
+      ],
+      "oneB_amongA": [
+       {
+        "seat": 0,
+        "values": [
+         16.904547,
+         20.218946,
+         23.321083
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         17.197237,
+         18.65248,
+         22.989449
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         16.915204,
+         19.488241,
+         20.270188
+        ]
+       }
+      ],
+      "oneA_amongB": [
+       {
+        "seat": 0,
+        "values": [
+         16.145307,
+         17.833668,
+         19.965953
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         16.450404,
+         19.035658,
+         20.543783
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         16.828789,
+         18.85322,
+         22.766393
+        ]
+       }
+      ]
+     },
+     "agreement_with_cfr_profile": {
+      "rows": [
+       {
+        "seat": 0,
+        "level": 1,
+        "agreement": 0.779992,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.779992,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "agreement": 0.799142,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.821796,
+        "weight_relevant_onpath": 0.886179
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "agreement": 0.881664,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.881664,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "agreement": 0.735602,
+        "weight": 0.785112,
+        "agreement_relevant_onpath": 0.826824,
+        "weight_relevant_onpath": 0.529694
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "agreement": 0.88595,
+        "weight": 0.090909,
+        "agreement_relevant_onpath": 0.88595,
+        "weight_relevant_onpath": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "agreement": 0.826392,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.826392,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "agreement": 0.705594,
+        "weight": 0.742723,
+        "agreement_relevant_onpath": 0.902897,
+        "weight_relevant_onpath": 0.36624
+       }
+      ]
+     }
+    },
+    "pimcb": {
+     "exploitability": {
+      "nashconv": 1.38961039,
+      "value": [
+       16.89184704,
+       19.81616162,
+       23.59325397
+      ],
+      "br_value": [
+       17.56976912,
+       20.33520924,
+       23.78589466
+      ],
+      "br_gain": [
+       0.67792208,
+       0.51904762,
+       0.19264069
+      ],
+      "br_gain_bidonly": [
+       0.41818182,
+       0.3547619,
+       0.08344156
+      ],
+      "br_gain_playonly": [
+       0.14011544,
+       0.18250361,
+       0.10270563
+      ]
+     },
+     "crossplay_with_cfr_profile": {
+      "allA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "allB": [
+       16.891847,
+       19.816162,
+       23.593254
+      ],
+      "oneB_amongA": [
+       {
+        "seat": 0,
+        "values": [
+         16.777064,
+         19.99087,
+         23.083249
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         17.422782,
+         19.3463,
+         23.381649
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         17.775387,
+         20.383743,
+         22.771818
+        ]
+       }
+      ],
+      "oneA_amongB": [
+       {
+        "seat": 0,
+        "values": [
+         16.888217,
+         19.16725,
+         22.792132
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         16.969812,
+         19.854716,
+         23.358952
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         16.642829,
+         19.816084,
+         22.891047
+        ]
+       }
+      ]
+     },
+     "agreement_with_cfr_profile": {
+      "rows": [
+       {
+        "seat": 0,
+        "level": 1,
+        "agreement": 0.779992,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.779992,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "agreement": 0.724679,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.753488,
+        "weight_relevant_onpath": 0.886179
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "agreement": 0.900834,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.900834,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "agreement": 0.675516,
+        "weight": 0.785112,
+        "agreement_relevant_onpath": 0.768638,
+        "weight_relevant_onpath": 0.529694
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "agreement": 0.88595,
+        "weight": 0.090909,
+        "agreement_relevant_onpath": 0.88595,
+        "weight_relevant_onpath": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "agreement": 0.952419,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.952419,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "agreement": 0.667896,
+        "weight": 0.742723,
+        "agreement_relevant_onpath": 0.835657,
+        "weight_relevant_onpath": 0.36624
+       }
+      ]
+     }
+    }
+   },
+   "multiplicity": {
+    "profiles": {
+     "lcfr_uniform_1500": {
+      "nashconv": 0.00037127,
+      "value": [
+       18.19759138,
+       20.57318557,
+       23.74799179
+      ],
+      "br_value": [
+       18.19775249,
+       20.57333004,
+       23.74805749
+      ],
+      "br_gain": [
+       0.0001611,
+       0.00014446,
+       6.57e-05
+      ]
+     },
+     "lcfr_seed1": {
+      "nashconv": 0.00505363,
+      "value": [
+       18.13480174,
+       20.6787263,
+       23.85784263
+      ],
+      "br_value": [
+       18.13590889,
+       20.67957363,
+       23.86094178
+      ],
+      "br_gain": [
+       0.00110715,
+       0.00084733,
+       0.00309915
+      ]
+     },
+     "lcfr_seed2": {
+      "nashconv": 0.00587412,
+      "value": [
+       18.02883889,
+       20.6116171,
+       23.75547312
+      ],
+      "br_value": [
+       18.03241398,
+       20.61274293,
+       23.75664633
+      ],
+      "br_gain": [
+       0.00357509,
+       0.00112582,
+       0.0011732
+      ]
+     },
+     "lcfr_seed3": {
+      "nashconv": 0.0039767,
+      "value": [
+       18.06742078,
+       20.60617882,
+       23.81890631
+      ],
+      "br_value": [
+       18.06903231,
+       20.60658689,
+       23.8208634
+      ],
+      "br_gain": [
+       0.00161153,
+       0.00040807,
+       0.00195709
+      ]
+     },
+     "lcfr_seed4": {
+      "nashconv": 0.00889302,
+      "value": [
+       18.09808508,
+       20.61669425,
+       23.83837934
+      ],
+      "br_value": [
+       18.10195191,
+       20.61821669,
+       23.84188309
+      ],
+      "br_gain": [
+       0.00386683,
+       0.00152244,
+       0.00350375
+      ]
+     },
+     "lcfr_seed5_order210": {
+      "nashconv": 0.00499224,
+      "value": [
+       18.08981635,
+       20.48585327,
+       23.82397935
+      ],
+      "br_value": [
+       18.09251612,
+       20.48699288,
+       23.8251322
+      ],
+      "br_gain": [
+       0.00269977,
+       0.00113961,
+       0.00115286
+      ]
+     },
+     "dcfr_uniform": {
+      "nashconv": 0.00127966,
+      "value": [
+       18.28651913,
+       20.69952498,
+       23.78897593
+      ],
+      "br_value": [
+       18.28695878,
+       20.69975608,
+       23.78958484
+      ],
+      "br_gain": [
+       0.00043966,
+       0.0002311,
+       0.0006089
+      ]
+     },
+     "cfrplus_uniform": {
+      "nashconv": 0.00393375,
+      "value": [
+       18.26422642,
+       20.67794602,
+       23.74943512
+      ],
+      "br_value": [
+       18.26607135,
+       20.67863921,
+       23.75083075
+      ],
+      "br_gain": [
+       0.00184493,
+       0.00069319,
+       0.00139562
+      ]
+     }
+    },
+    "distances": {
+     "lcfr_uniform_1500|lcfr_seed1": {
+      "evA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "evB": [
+       18.134802,
+       20.678726,
+       23.857843
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.106713,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.352067,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.314061,
+        "weight": 0.885048
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.036176,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.312222,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.16861,
+        "weight": 0.67094
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.722886,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.036842,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.27497,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.103557,
+        "weight": 0.372533
+       }
+      ],
+      "l1_all": 0.194504,
+      "l1_bidding": 0.07941,
+      "l1_play": 0.313086,
+      "l1_play_relevant_onpath": 0.222795,
+      "l1_play_other": 0.475599
+     },
+     "lcfr_uniform_1500|lcfr_seed2": {
+      "evA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "evB": [
+       18.028839,
+       20.611617,
+       23.755473
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.073506,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.357984,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.327433,
+        "weight": 0.88498
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.031056,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.314823,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.17567,
+        "weight": 0.670662
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.545102,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.03112,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.274262,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.103472,
+        "weight": 0.372354
+       }
+      ],
+      "l1_all": 0.185901,
+      "l1_bidding": 0.05993,
+      "l1_play": 0.315689,
+      "l1_play_relevant_onpath": 0.231388,
+      "l1_play_other": 0.467305
+     },
+     "lcfr_uniform_1500|lcfr_seed3": {
+      "evA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "evB": [
+       18.067421,
+       20.606179,
+       23.818906
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.104149,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.368987,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.325973,
+        "weight": 0.88498
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.036552,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.312579,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.185401,
+        "weight": 0.670318
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.654866,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.031341,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.270933,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.105418,
+        "weight": 0.371563
+       }
+      ],
+      "l1_all": 0.1944,
+      "l1_bidding": 0.074922,
+      "l1_play": 0.3175,
+      "l1_play_relevant_onpath": 0.23454,
+      "l1_play_other": 0.466457
+     },
+     "lcfr_uniform_1500|lcfr_seed4": {
+      "evA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "evB": [
+       18.098085,
+       20.616694,
+       23.838379
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.109303,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.29107,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.243127,
+        "weight": 0.884939
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.033013,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.31956,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.171865,
+        "weight": 0.67041
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.533315,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.027452,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.267249,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.095452,
+        "weight": 0.372441
+       }
+      ],
+      "l1_all": 0.179962,
+      "l1_bidding": 0.070611,
+      "l1_play": 0.292626,
+      "l1_play_relevant_onpath": 0.189815,
+      "l1_play_other": 0.477477
+     },
+     "lcfr_uniform_1500|lcfr_seed5_order210": {
+      "evA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "evB": [
+       18.089816,
+       20.485853,
+       23.823979
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.058205,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.367704,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.317621,
+        "weight": 0.886228
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.033488,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.318849,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.17133,
+        "weight": 0.673452
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.533313,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.03375,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.267724,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.082862,
+        "weight": 0.375202
+       }
+      ],
+      "l1_all": 0.185227,
+      "l1_bidding": 0.05627,
+      "l1_play": 0.318093,
+      "l1_play_relevant_onpath": 0.22118,
+      "l1_play_other": 0.494143
+     },
+     "lcfr_uniform_1500|dcfr_uniform": {
+      "evA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "evB": [
+       18.286519,
+       20.699525,
+       23.788976
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.062538,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.176364,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.129318,
+        "weight": 0.887792
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.039359,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.191801,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.073932,
+        "weight": 0.675708
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.656398,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.020794,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.151276,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.022396,
+        "weight": 0.370375
+       }
+      ],
+      "l1_all": 0.115222,
+      "l1_bidding": 0.059,
+      "l1_play": 0.173147,
+      "l1_play_relevant_onpath": 0.089488,
+      "l1_play_other": 0.324899
+     },
+     "lcfr_uniform_1500|cfrplus_uniform": {
+      "evA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "evB": [
+       18.264226,
+       20.677946,
+       23.749435
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.055465,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.13824,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.126975,
+        "weight": 0.887698
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.039247,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.182394,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.074499,
+        "weight": 0.673173
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.647879,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.024443,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.176992,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.024608,
+        "weight": 0.371162
+       }
+      ],
+      "l1_all": 0.110932,
+      "l1_bidding": 0.057605,
+      "l1_play": 0.165875,
+      "l1_play_relevant_onpath": 0.089025,
+      "l1_play_other": 0.304903
+     },
+     "lcfr_seed1|lcfr_seed2": {
+      "evA": [
+       18.134802,
+       20.678726,
+       23.857843
+      ],
+      "evB": [
+       18.028839,
+       20.611617,
+       23.755473
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.084151,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.326369,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.282137,
+        "weight": 0.864376
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.025092,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.272418,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.159695,
+        "weight": 0.585817
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.4,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.023993,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.235418,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.058592,
+        "weight": 0.324986
+       }
+      ],
+      "l1_all": 0.164804,
+      "l1_bidding": 0.054871,
+      "l1_play": 0.278068,
+      "l1_play_relevant_onpath": 0.200806,
+      "l1_play_other": 0.390048
+     },
+     "lcfr_seed1|lcfr_seed3": {
+      "evA": [
+       18.134802,
+       20.678726,
+       23.857843
+      ],
+      "evB": [
+       18.067421,
+       20.606179,
+       23.818906
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.125397,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.300947,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.244879,
+        "weight": 0.864597
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.020189,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.265441,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.152449,
+        "weight": 0.582369
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.488889,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.019531,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.235184,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.060284,
+        "weight": 0.323742
+       }
+      ],
+      "l1_all": 0.166007,
+      "l1_bidding": 0.067799,
+      "l1_play": 0.267191,
+      "l1_play_relevant_onpath": 0.18073,
+      "l1_play_other": 0.391732
+     },
+     "lcfr_seed1|lcfr_seed4": {
+      "evA": [
+       18.134802,
+       20.678726,
+       23.857843
+      ],
+      "evB": [
+       18.098085,
+       20.616694,
+       23.838379
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.088811,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.309983,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.275528,
+        "weight": 0.8645
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.027566,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.275113,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.161012,
+        "weight": 0.583573
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.844444,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.023565,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.228905,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.055398,
+        "weight": 0.323844
+       }
+      ],
+      "l1_all": 0.169221,
+      "l1_bidding": 0.070112,
+      "l1_play": 0.271334,
+      "l1_play_relevant_onpath": 0.197581,
+      "l1_play_other": 0.377747
+     },
+     "lcfr_seed1|lcfr_seed5_order210": {
+      "evA": [
+       18.134802,
+       20.678726,
+       23.857843
+      ],
+      "evB": [
+       18.089816,
+       20.485853,
+       23.823979
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.11244,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.356578,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.285246,
+        "weight": 0.865291
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.039296,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.267706,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.157214,
+        "weight": 0.585649
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.844444,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.02375,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.234995,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.058764,
+        "weight": 0.327523
+       }
+      ],
+      "l1_all": 0.18249,
+      "l1_bidding": 0.081612,
+      "l1_play": 0.286426,
+      "l1_play_relevant_onpath": 0.201376,
+      "l1_play_other": 0.410253
+     },
+     "lcfr_seed1|dcfr_uniform": {
+      "evA": [
+       18.134802,
+       20.678726,
+       23.857843
+      ],
+      "evB": [
+       18.286519,
+       20.699525,
+       23.788976
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.125927,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.335995,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.287182,
+        "weight": 0.865093
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.050669,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.293066,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.13931,
+        "weight": 0.585997
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.377591,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.020891,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.286698,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.061586,
+        "weight": 0.32329
+       }
+      ],
+      "l1_all": 0.188407,
+      "l1_bidding": 0.074999,
+      "l1_play": 0.305253,
+      "l1_play_relevant_onpath": 0.197243,
+      "l1_play_other": 0.461622
+     },
+     "lcfr_seed1|cfrplus_uniform": {
+      "evA": [
+       18.134802,
+       20.678726,
+       23.857843
+      ],
+      "evB": [
+       18.264226,
+       20.677946,
+       23.749435
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.083862,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.312446,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.262291,
+        "weight": 0.864767
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.044389,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.294263,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.141917,
+        "weight": 0.586418
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.46991,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.022409,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.277133,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.054568,
+        "weight": 0.325353
+       }
+      ],
+      "l1_all": 0.176857,
+      "l1_bidding": 0.062564,
+      "l1_play": 0.294614,
+      "l1_play_relevant_onpath": 0.184515,
+      "l1_play_other": 0.454485
+     },
+     "lcfr_seed2|lcfr_seed3": {
+      "evA": [
+       18.028839,
+       20.611617,
+       23.755473
+      ],
+      "evB": [
+       18.067421,
+       20.606179,
+       23.818906
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.113987,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.342638,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.303541,
+        "weight": 0.864419
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.029103,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.282618,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.180544,
+        "weight": 0.584056
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.711111,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.016487,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.237025,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.064663,
+        "weight": 0.324048
+       }
+      ],
+      "l1_all": 0.178381,
+      "l1_bidding": 0.072543,
+      "l1_play": 0.287427,
+      "l1_play_relevant_onpath": 0.219342,
+      "l1_play_other": 0.385745
+     },
+     "lcfr_seed2|lcfr_seed4": {
+      "evA": [
+       18.028839,
+       20.611617,
+       23.755473
+      ],
+      "evB": [
+       18.098085,
+       20.616694,
+       23.838379
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.092344,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.353634,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.307705,
+        "weight": 0.864312
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.032021,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.26849,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.15457,
+        "weight": 0.583376
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.8,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.018171,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.233752,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.047604,
+        "weight": 0.322928
+       }
+      ],
+      "l1_all": 0.175859,
+      "l1_bidding": 0.069644,
+      "l1_play": 0.285292,
+      "l1_play_relevant_onpath": 0.209813,
+      "l1_play_other": 0.394
+     },
+     "lcfr_seed2|lcfr_seed5_order210": {
+      "evA": [
+       18.028839,
+       20.611617,
+       23.755473
+      ],
+      "evB": [
+       18.089816,
+       20.485853,
+       23.823979
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.100929,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.403938,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.35668,
+        "weight": 0.864719
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.03734,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.274649,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.167729,
+        "weight": 0.586258
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.8,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.017394,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.23259,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.053438,
+        "weight": 0.326741
+       }
+      ],
+      "l1_all": 0.187093,
+      "l1_bidding": 0.073891,
+      "l1_play": 0.303726,
+      "l1_play_relevant_onpath": 0.238632,
+      "l1_play_other": 0.398399
+     },
+     "lcfr_seed2|dcfr_uniform": {
+      "evA": [
+       18.028839,
+       20.611617,
+       23.755473
+      ],
+      "evB": [
+       18.286519,
+       20.699525,
+       23.788976
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.094033,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.334037,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.279999,
+        "weight": 0.86464
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.053418,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.307422,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.156611,
+        "weight": 0.587769
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.408047,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.021225,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.292889,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.070938,
+        "weight": 0.32364
+       }
+      ],
+      "l1_all": 0.187184,
+      "l1_bidding": 0.066573,
+      "l1_play": 0.311449,
+      "l1_play_relevant_onpath": 0.201069,
+      "l1_play_other": 0.471621
+     },
+     "lcfr_seed2|cfrplus_uniform": {
+      "evA": [
+       18.028839,
+       20.611617,
+       23.755473
+      ],
+      "evB": [
+       18.264226,
+       20.677946,
+       23.749435
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.099081,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.335294,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.289387,
+        "weight": 0.864678
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.050674,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.303011,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.154257,
+        "weight": 0.589126
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.692133,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.023463,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.283939,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.064883,
+        "weight": 0.326383
+       }
+      ],
+      "l1_all": 0.190182,
+      "l1_bidding": 0.076398,
+      "l1_play": 0.307415,
+      "l1_play_relevant_onpath": 0.203507,
+      "l1_play_other": 0.459058
+     },
+     "lcfr_seed3|lcfr_seed4": {
+      "evA": [
+       18.067421,
+       20.606179,
+       23.818906
+      ],
+      "evB": [
+       18.098085,
+       20.616694,
+       23.838379
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.116299,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.313395,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.282162,
+        "weight": 0.864586
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.027266,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.266037,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.153625,
+        "weight": 0.58119
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.577778,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.007028,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.234303,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.049123,
+        "weight": 0.321986
+       }
+      ],
+      "l1_all": 0.166946,
+      "l1_bidding": 0.065715,
+      "l1_play": 0.271245,
+      "l1_play_relevant_onpath": 0.197456,
+      "l1_play_other": 0.377102
+     },
+     "lcfr_seed3|lcfr_seed5_order210": {
+      "evA": [
+       18.067421,
+       20.606179,
+       23.818906
+      ],
+      "evB": [
+       18.089816,
+       20.485853,
+       23.823979
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.105562,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.355671,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.325629,
+        "weight": 0.865029
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.028203,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.267958,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.150955,
+        "weight": 0.583516
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.577778,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.01045,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.229835,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.054116,
+        "weight": 0.324911
+       }
+      ],
+      "l1_all": 0.172422,
+      "l1_bidding": 0.063651,
+      "l1_play": 0.284488,
+      "l1_play_relevant_onpath": 0.218413,
+      "l1_play_other": 0.380025
+     },
+     "lcfr_seed3|dcfr_uniform": {
+      "evA": [
+       18.067421,
+       20.606179,
+       23.818906
+      ],
+      "evB": [
+       18.286519,
+       20.699525,
+       23.788976
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.116235,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.368471,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.311355,
+        "weight": 0.865148
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.049287,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.300006,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.161348,
+        "weight": 0.585906
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.644631,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.01871,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.284924,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.06687,
+        "weight": 0.3226
+       }
+      ],
+      "l1_all": 0.196397,
+      "l1_bidding": 0.078565,
+      "l1_play": 0.3178,
+      "l1_play_relevant_onpath": 0.217334,
+      "l1_play_other": 0.463104
+     },
+     "lcfr_seed3|cfrplus_uniform": {
+      "evA": [
+       18.067421,
+       20.606179,
+       23.818906
+      ],
+      "evB": [
+       18.264226,
+       20.677946,
+       23.749435
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.123944,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.356205,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.296657,
+        "weight": 0.864752
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.042425,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.299074,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.156468,
+        "weight": 0.586249
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.136391,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.017567,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.277747,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.064872,
+        "weight": 0.325642
+       }
+      ],
+      "l1_all": 0.185418,
+      "l1_bidding": 0.06352,
+      "l1_play": 0.311009,
+      "l1_play_relevant_onpath": 0.207914,
+      "l1_play_other": 0.46073
+     },
+     "lcfr_seed4|lcfr_seed5_order210": {
+      "evA": [
+       18.098085,
+       20.616694,
+       23.838379
+      ],
+      "evB": [
+       18.089816,
+       20.485853,
+       23.823979
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.08888,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.321691,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.267019,
+        "weight": 0.865192
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.021296,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.2595,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.14587,
+        "weight": 0.583502
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.266667,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.008684,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.228808,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.039883,
+        "weight": 0.323933
+       }
+      ],
+      "l1_all": 0.15648,
+      "l1_bidding": 0.046298,
+      "l1_play": 0.27,
+      "l1_play_relevant_onpath": 0.185633,
+      "l1_play_other": 0.391847
+     },
+     "lcfr_seed4|dcfr_uniform": {
+      "evA": [
+       18.098085,
+       20.616694,
+       23.838379
+      ],
+      "evB": [
+       18.286519,
+       20.699525,
+       23.788976
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.153887,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.299899,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.255649,
+        "weight": 0.86507
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.061234,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.303847,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.152629,
+        "weight": 0.585333
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.822409,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.021586,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.285474,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.067063,
+        "weight": 0.322371
+       }
+      ],
+      "l1_all": 0.197128,
+      "l1_bidding": 0.10077,
+      "l1_play": 0.296407,
+      "l1_play_relevant_onpath": 0.187341,
+      "l1_play_other": 0.453957
+     },
+     "lcfr_seed4|cfrplus_uniform": {
+      "evA": [
+       18.098085,
+       20.616694,
+       23.838379
+      ],
+      "evB": [
+       18.264226,
+       20.677946,
+       23.749435
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.094849,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.296369,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.24209,
+        "weight": 0.864912
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.052195,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.298116,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.15388,
+        "weight": 0.586615
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.63733,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.020948,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.277442,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.055758,
+        "weight": 0.325101
+       }
+      ],
+      "l1_all": 0.180245,
+      "l1_bidding": 0.073095,
+      "l1_play": 0.290642,
+      "l1_play_relevant_onpath": 0.178868,
+      "l1_play_other": 0.452965
+     },
+     "lcfr_seed5_order210|dcfr_uniform": {
+      "evA": [
+       18.089816,
+       20.485853,
+       23.823979
+      ],
+      "evB": [
+       18.286519,
+       20.699525,
+       23.788976
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.100943,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.368596,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.322939,
+        "weight": 0.865544
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.057676,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.301355,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.143094,
+        "weight": 0.587038
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.644631,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.021775,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.283071,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.055732,
+        "weight": 0.324182
+       }
+      ],
+      "l1_all": 0.195705,
+      "l1_bidding": 0.077323,
+      "l1_play": 0.317674,
+      "l1_play_relevant_onpath": 0.214765,
+      "l1_play_other": 0.46715
+     },
+     "lcfr_seed5_order210|cfrplus_uniform": {
+      "evA": [
+       18.089816,
+       20.485853,
+       23.823979
+      ],
+      "evB": [
+       18.264226,
+       20.677946,
+       23.749435
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.071367,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.343935,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.277559,
+        "weight": 0.8657
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.054506,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.300051,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.141473,
+        "weight": 0.58864
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.635394,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.022804,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.274191,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.051477,
+        "weight": 0.327123
+       }
+      ],
+      "l1_all": 0.184639,
+      "l1_bidding": 0.06679,
+      "l1_play": 0.306059,
+      "l1_play_relevant_onpath": 0.191078,
+      "l1_play_other": 0.474159
+     },
+     "dcfr_uniform|cfrplus_uniform": {
+      "evA": [
+       18.286519,
+       20.699525,
+       23.788976
+      ],
+      "evB": [
+       18.264226,
+       20.677946,
+       23.749435
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.096055,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.173771,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.125443,
+        "weight": 0.865364
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.017542,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.182373,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.064911,
+        "weight": 0.585511
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.639641,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.006319,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.177962,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.016723,
+        "weight": 0.31855
+       }
+      ],
+      "l1_all": 0.116924,
+      "l1_bidding": 0.057609,
+      "l1_play": 0.178035,
+      "l1_play_relevant_onpath": 0.08584,
+      "l1_play_other": 0.310602
+     }
+    }
+   },
+   "kingmaker_tiebreak_experiment": {
+    "profiles": {
+     "uniform_ties": {
+      "nashconv": 0.00037127,
+      "value": [
+       18.19759138,
+       20.57318557,
+       23.74799179
+      ],
+      "br_value": [
+       18.19775249,
+       20.57333004,
+       23.74805749
+      ],
+      "br_gain": [
+       0.0001611,
+       0.00014446,
+       6.57e-05
+      ]
+     },
+     "weaker_card_first": {
+      "nashconv": 0.00144416,
+      "value": [
+       18.15970185,
+       20.68653708,
+       23.78424213
+      ],
+      "br_value": [
+       18.16045991,
+       20.68690521,
+       23.78456011
+      ],
+      "br_gain": [
+       0.00075805,
+       0.00036813,
+       0.00031798
+      ]
+     },
+     "stronger_card_first": {
+      "nashconv": 0.00027305,
+      "value": [
+       18.0955711,
+       20.59950917,
+       23.86794294
+      ],
+      "br_value": [
+       18.09559338,
+       20.59953393,
+       23.86816896
+      ],
+      "br_gain": [
+       2.228e-05,
+       2.475e-05,
+       0.00022602
+      ]
+     }
+    },
+    "distances": {
+     "uniform_ties|weaker_card_first": {
+      "evA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "evB": [
+       18.159702,
+       20.686537,
+       23.784242
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.020273,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.25737,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.220321,
+        "weight": 0.886326
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.029097,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.255987,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.09509,
+        "weight": 0.67195
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.577658,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.020238,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.305914,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.057215,
+        "weight": 0.362817
+       }
+      ],
+      "l1_all": 0.154557,
+      "l1_bidding": 0.03951,
+      "l1_play": 0.273091,
+      "l1_play_relevant_onpath": 0.145714,
+      "l1_play_other": 0.499896
+     },
+     "uniform_ties|stronger_card_first": {
+      "evA": [
+       18.197591,
+       20.573186,
+       23.747992
+      ],
+      "evB": [
+       18.095571,
+       20.599509,
+       23.867943
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.089138,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.28874,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.220145,
+        "weight": 0.891348
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.026883,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.283268,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.129267,
+        "weight": 0.684488
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.310996,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.038834,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.308798,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.06813,
+        "weight": 0.379089
+       }
+      ],
+      "l1_all": 0.174676,
+      "l1_bidding": 0.059247,
+      "l1_play": 0.293602,
+      "l1_play_relevant_onpath": 0.158848,
+      "l1_play_other": 0.545674
+     },
+     "weaker_card_first|stronger_card_first": {
+      "evA": [
+       18.159702,
+       20.686537,
+       23.784242
+      ],
+      "evB": [
+       18.095571,
+       20.599509,
+       23.867943
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.094944,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.340278,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.222292,
+        "weight": 0.891495
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.035483,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.405278,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.144729,
+        "weight": 0.67519
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.400014,
+        "weight": 0.090909
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.044551,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.54697,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.092039,
+        "weight": 0.370707
+       }
+      ],
+      "l1_all": 0.246904,
+      "l1_bidding": 0.068376,
+      "l1_play": 0.430842,
+      "l1_play_relevant_onpath": 0.170338,
+      "l1_play_other": 0.905804
+     }
+    }
+   }
+  },
+  "w16r2": {
+   "sizes": {
+    "deals": 7207200,
+    "terminal_histories": 1585915200,
+    "terminal_histories_canonical_roots": 630452160,
+    "infosets_canonical": {
+     "name": [
+      0,
+      0,
+      92
+     ],
+     "bid": [
+      688,
+      2064,
+      6192
+     ],
+     "play": [
+      18576,
+      218592,
+      2383128
+     ]
+    },
+    "infosets_full_game": {
+     "name": [
+      0,
+      0,
+      92
+     ],
+     "bid": [
+      1328,
+      3984,
+      11952
+     ],
+     "play": [
+      35856,
+      414288,
+      4436856
+     ]
+    },
+    "infosets_canonical_total": 2629332,
+    "infosets_full_game_total": 4904356,
+    "play_infosets_with_two_legal_cards_canonical": [
+     18252,
+     160164,
+     1707696
+    ]
+   },
+   "cfr_profile": {
+    "nashconv": 0.0004847,
+    "value": [
+     17.20632375,
+     19.97356292,
+     23.38952882
+    ],
+    "br_value": [
+     17.20649317,
+     19.97383043,
+     23.38957659
+    ],
+    "br_gain": [
+     0.00016942,
+     0.00026751,
+     4.777e-05
+    ],
+    "br_gain_bidonly": [
+     3.2e-06,
+     1.296e-05,
+     6.78e-06
+    ],
+    "br_gain_playonly": [
+     0.00016635,
+     0.00025483,
+     4.11e-05
+    ]
+   },
+   "trajectory": [
+    {
+     "iter": 1,
+     "cpu_sec": 2.25,
+     "nashconv_avg": 2.893952,
+     "nashconv_current": 2.893952
+    },
+    {
+     "iter": 50,
+     "cpu_sec": 19.61,
+     "nashconv_avg": 0.014405,
+     "nashconv_current": 0.009248
+    },
+    {
+     "iter": 100,
+     "cpu_sec": 36.42,
+     "nashconv_avg": 0.009423,
+     "nashconv_current": 0.003891
+    },
+    {
+     "iter": 150,
+     "cpu_sec": 52.01,
+     "nashconv_avg": 0.006768,
+     "nashconv_current": 0.002421
+    },
+    {
+     "iter": 200,
+     "cpu_sec": 66.92,
+     "nashconv_avg": 0.005149,
+     "nashconv_current": 0.003493
+    },
+    {
+     "iter": 250,
+     "cpu_sec": 82.37,
+     "nashconv_avg": 0.004026,
+     "nashconv_current": 0.002565
+    },
+    {
+     "iter": 300,
+     "cpu_sec": 97.69,
+     "nashconv_avg": 0.003265,
+     "nashconv_current": 0.001156
+    },
+    {
+     "iter": 350,
+     "cpu_sec": 113.34,
+     "nashconv_avg": 0.002831,
+     "nashconv_current": 0.000869
+    },
+    {
+     "iter": 400,
+     "cpu_sec": 129.45,
+     "nashconv_avg": 0.002454,
+     "nashconv_current": 0.000918
+    },
+    {
+     "iter": 450,
+     "cpu_sec": 146.23,
+     "nashconv_avg": 0.002113,
+     "nashconv_current": 0.000515
+    },
+    {
+     "iter": 500,
+     "cpu_sec": 161.75,
+     "nashconv_avg": 0.00183,
+     "nashconv_current": 0.000772
+    },
+    {
+     "iter": 550,
+     "cpu_sec": 180.14,
+     "nashconv_avg": 0.001588,
+     "nashconv_current": 0.001505
+    },
+    {
+     "iter": 600,
+     "cpu_sec": 195.75,
+     "nashconv_avg": 0.001405,
+     "nashconv_current": 0.000514
+    },
+    {
+     "iter": 650,
+     "cpu_sec": 213.77,
+     "nashconv_avg": 0.001234,
+     "nashconv_current": 0.000654
+    },
+    {
+     "iter": 700,
+     "cpu_sec": 230.32,
+     "nashconv_avg": 0.001097,
+     "nashconv_current": 0.000568
+    },
+    {
+     "iter": 750,
+     "cpu_sec": 246.03,
+     "nashconv_avg": 0.000982,
+     "nashconv_current": 0.000546
+    },
+    {
+     "iter": 800,
+     "cpu_sec": 260.96,
+     "nashconv_avg": 0.000886,
+     "nashconv_current": 0.000446
+    },
+    {
+     "iter": 850,
+     "cpu_sec": 277.19,
+     "nashconv_avg": 0.000803,
+     "nashconv_current": 0.000396
+    },
+    {
+     "iter": 900,
+     "cpu_sec": 293.26,
+     "nashconv_avg": 0.000731,
+     "nashconv_current": 0.000456
+    },
+    {
+     "iter": 950,
+     "cpu_sec": 308.73,
+     "nashconv_avg": 0.000668,
+     "nashconv_current": 0.000494
+    },
+    {
+     "iter": 1000,
+     "cpu_sec": 324.43,
+     "nashconv_avg": 0.000605,
+     "nashconv_current": 0.001059
+    },
+    {
+     "iter": 1050,
+     "cpu_sec": 339.88,
+     "nashconv_avg": 0.00057,
+     "nashconv_current": 0.001096
+    },
+    {
+     "iter": 1100,
+     "cpu_sec": 353.85,
+     "nashconv_avg": 0.000556,
+     "nashconv_current": 0.00083
+    },
+    {
+     "iter": 1150,
+     "cpu_sec": 368.43,
+     "nashconv_avg": 0.000531,
+     "nashconv_current": 0.000931
+    },
+    {
+     "iter": 1200,
+     "cpu_sec": 384.01,
+     "nashconv_avg": 0.000511,
+     "nashconv_current": 0.001041
+    },
+    {
+     "iter": 1250,
+     "cpu_sec": 398.46,
+     "nashconv_avg": 0.000495,
+     "nashconv_current": 0.000832
+    },
+    {
+     "iter": 1283,
+     "cpu_sec": 409.28,
+     "nashconv_avg": 0.000485,
+     "nashconv_current": 0.000799
+    }
+   ],
+   "stats": {
+    "ev": [
+     17.206324,
+     19.973563,
+     23.389529
+    ],
+    "bid_dist": [
+     [
+      0.417307,
+      0.483456,
+      0.099237
+     ],
+     [
+      0.453918,
+      0.451483,
+      0.094599
+     ],
+     [
+      0.429695,
+      0.451188,
+      0.119117
+     ]
+    ],
+    "mean_bid": [
+     0.681931,
+     0.640681,
+     0.689423
+    ],
+    "sum_bids_dist": [
+     0.015491,
+     0.143861,
+     0.658486,
+     0.177448,
+     0.004713,
+     1e-06,
+     0.0
+    ],
+    "underbid": 0.159352,
+    "evenbid": 0.658486,
+    "overbid": 0.182162,
+    "all_hit": 0.589451,
+    "hit": [
+     0.754173,
+     0.838179,
+     0.911793
+    ],
+    "nhit_dist": [
+     0.003559,
+     0.078189,
+     0.328801,
+     0.589451
+    ],
+    "tricks_dist": [
+     [
+      0.429187,
+      0.437024,
+      0.133789
+     ],
+     [
+      0.477848,
+      0.425913,
+      0.096238
+     ],
+     [
+      0.444535,
+      0.433922,
+      0.121543
+     ]
+    ],
+    "bid_tricks": [
+     [
+      [
+       0.346306,
+       0.059618,
+       0.011383
+      ],
+      [
+       0.080734,
+       0.344092,
+       0.058631
+      ],
+      [
+       0.002147,
+       0.033314,
+       0.063776
+      ]
+     ],
+     [
+      [
+       0.412071,
+       0.037067,
+       0.00478
+      ],
+      [
+       0.062818,
+       0.361657,
+       0.027008
+      ],
+      [
+       0.002959,
+       0.027189,
+       0.064451
+      ]
+     ],
+     [
+      [
+       0.4079,
+       0.020153,
+       0.001642
+      ],
+      [
+       0.034437,
+       0.400372,
+       0.016379
+      ],
+      [
+       0.002198,
+       0.013398,
+       0.103521
+      ]
+     ]
+    ],
+    "by_upcard": [
+     {
+      "u": 0,
+      "prob": 0.1875,
+      "ev": [
+       17.262835,
+       20.311824,
+       23.206357
+      ]
+     },
+     {
+      "u": 1,
+      "prob": 0.1875,
+      "ev": [
+       17.262835,
+       20.311824,
+       23.206357
+      ]
+     },
+     {
+      "u": 2,
+      "prob": 0.1875,
+      "ev": [
+       17.262835,
+       20.311824,
+       23.206357
+      ]
+     },
+     {
+      "u": 3,
+      "prob": 0.1875,
+      "ev": [
+       17.262835,
+       20.311824,
+       23.206357
+      ]
+     },
+     {
+      "u": 12,
+      "prob": 0.125,
+      "ev": [
+       18.308157,
+       19.783001,
+       28.291294
+      ]
+     },
+     {
+      "u": 14,
+      "prob": 0.125,
+      "ev": [
+       15.76542,
+       18.13456,
+       19.586795
+      ]
+     }
+    ]
+   },
+   "inference": {
+    "rows": [
+     {
+      "seat": 0,
+      "value": 17.206324,
+      "br": 17.206493,
+      "br_multipass": 17.206493,
+      "br_ignore_bids_all": 17.001052,
+      "br_ignore_bids_when_bidding": 17.206493,
+      "br_ignore_bids_when_playing": 17.001052
+     },
+     {
+      "seat": 1,
+      "value": 19.973563,
+      "br": 19.97383,
+      "br_multipass": 19.97383,
+      "br_ignore_bids_all": 18.33763,
+      "br_ignore_bids_when_bidding": 18.856317,
+      "br_ignore_bids_when_playing": 19.476043
+     },
+     {
+      "seat": 2,
+      "value": 23.389529,
+      "br": 23.389577,
+      "br_multipass": 23.389577,
+      "br_ignore_bids_all": 19.357502,
+      "br_ignore_bids_when_bidding": 19.871636,
+      "br_ignore_bids_when_playing": 22.971134
+     }
+    ]
+   },
+   "baselines": {
+    "random": {
+     "exploitability": {
+      "nashconv": 51.73143523,
+      "value": [
+       0.47540238,
+       0.10703741,
+       -0.05772006
+      ],
+      "br_value": [
+       15.39058025,
+       17.59748446,
+       19.26809024
+      ],
+      "br_gain": [
+       14.91517788,
+       17.49044705,
+       19.3258103
+      ],
+      "br_gain_bidonly": [
+       12.90543068,
+       14.60272922,
+       15.51990787
+      ],
+      "br_gain_playonly": [
+       1.53058423,
+       2.50302938,
+       3.25107855
+      ]
+     },
+     "crossplay_with_cfr_profile": {
+      "allA": [
+       17.206324,
+       19.973563,
+       23.389529
+      ],
+      "allB": [
+       0.475402,
+       0.107037,
+       -0.05772
+      ],
+      "oneB_amongA": [
+       {
+        "seat": 0,
+        "values": [
+         0.96182,
+         14.780368,
+         16.002816
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         15.260328,
+         0.511948,
+         15.557809
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         15.6963,
+         18.626004,
+         -0.016971
+        ]
+       }
+      ],
+      "oneA_amongB": [
+       {
+        "seat": 0,
+        "values": [
+         14.784221,
+         0.10204,
+         -0.122279
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         0.729689,
+         13.959863,
+         -0.019
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         0.499624,
+         0.235082,
+         12.205193
+        ]
+       }
+      ]
+     },
+     "agreement_with_cfr_profile": {
+      "rows": [
+       {
+        "seat": 0,
+        "level": 1,
+        "agreement": 0.333333,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.333333,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "agreement": 0.5,
+        "weight": 0.983333,
+        "agreement_relevant_onpath": 0.5,
+        "weight_relevant_onpath": 0.933767
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "agreement": 0.333333,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.333333,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "agreement": 0.5,
+        "weight": 0.836879,
+        "agreement_relevant_onpath": 0.5,
+        "weight_relevant_onpath": 0.68658
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "agreement": 0.333333,
+        "weight": 0.125,
+        "agreement_relevant_onpath": 0.333333,
+        "weight_relevant_onpath": 0.125
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "agreement": 0.333333,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.333333,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "agreement": 0.5,
+        "weight": 0.811566,
+        "agreement_relevant_onpath": 0.5,
+        "weight_relevant_onpath": 0.498135
+       }
+      ]
+     }
+    },
+    "myopic": {
+     "exploitability": {
+      "nashconv": 15.7586594,
+      "value": [
+       11.589942,
+       14.22374292,
+       15.86026057
+      ],
+      "br_value": [
+       16.39712371,
+       18.57319347,
+       22.46228771
+      ],
+      "br_gain": [
+       4.80718171,
+       4.34945055,
+       6.60202714
+      ],
+      "br_gain_bidonly": [
+       1.63925935,
+       1.98258686,
+       5.0293623
+      ],
+      "br_gain_playonly": [
+       3.6763764,
+       2.6665848,
+       2.78604729
+      ]
+     },
+     "crossplay_with_cfr_profile": {
+      "allA": [
+       17.206324,
+       19.973563,
+       23.389529
+      ],
+      "allB": [
+       11.589942,
+       14.223743,
+       15.860261
+      ],
+      "oneB_amongA": [
+       {
+        "seat": 0,
+        "values": [
+         13.506774,
+         18.656793,
+         21.643369
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         16.195343,
+         16.0928,
+         22.490925
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         15.699433,
+         18.107241,
+         17.005453
+        ]
+       }
+      ],
+      "oneA_amongB": [
+       {
+        "seat": 0,
+        "values": [
+         14.821458,
+         15.090395,
+         16.975727
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         12.200852,
+         16.864339,
+         16.097395
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         12.877606,
+         15.277551,
+         20.700677
+        ]
+       }
+      ]
+     },
+     "agreement_with_cfr_profile": {
+      "rows": [
+       {
+        "seat": 0,
+        "level": 1,
+        "agreement": 0.912498,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.912498,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "agreement": 0.619592,
+        "weight": 0.983333,
+        "agreement_relevant_onpath": 0.63046,
+        "weight_relevant_onpath": 0.933767
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "agreement": 0.825535,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.825535,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "agreement": 0.662533,
+        "weight": 0.836879,
+        "agreement_relevant_onpath": 0.6811,
+        "weight_relevant_onpath": 0.68658
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "agreement": 0.452381,
+        "weight": 0.125,
+        "agreement_relevant_onpath": 0.452381,
+        "weight_relevant_onpath": 0.125
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "agreement": 0.767305,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.767305,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "agreement": 0.684579,
+        "weight": 0.811566,
+        "agreement_relevant_onpath": 0.795168,
+        "weight_relevant_onpath": 0.498135
+       }
+      ]
+     }
+    },
+    "pimc": {
+     "exploitability": {
+      "nashconv": 7.27275502,
+      "value": [
+       15.26709471,
+       17.33461538,
+       19.18562479
+      ],
+      "br_value": [
+       16.81497738,
+       19.09575147,
+       23.14936106
+      ],
+      "br_gain": [
+       1.54788267,
+       1.76113609,
+       3.96373626
+      ],
+      "br_gain_bidonly": [
+       0.79397408,
+       1.16331308,
+       3.32884615
+      ],
+      "br_gain_playonly": [
+       0.73899434,
+       0.58483738,
+       0.98170996
+      ]
+     },
+     "crossplay_with_cfr_profile": {
+      "allA": [
+       17.206324,
+       19.973563,
+       23.389529
+      ],
+      "allB": [
+       15.267095,
+       17.334615,
+       19.185625
+      ],
+      "oneB_amongA": [
+       {
+        "seat": 0,
+        "values": [
+         16.453499,
+         19.803649,
+         23.096133
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         16.895399,
+         18.090143,
+         22.947021
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         16.568988,
+         18.891234,
+         19.446472
+        ]
+       }
+      ],
+      "oneA_amongB": [
+       {
+        "seat": 0,
+        "values": [
+         16.247969,
+         17.337828,
+         19.297322
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         15.691012,
+         18.77781,
+         19.329466
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         16.052114,
+         18.085885,
+         22.573732
+        ]
+       }
+      ]
+     },
+     "agreement_with_cfr_profile": {
+      "rows": [
+       {
+        "seat": 0,
+        "level": 1,
+        "agreement": 0.878434,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.878434,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "agreement": 0.835376,
+        "weight": 0.983333,
+        "agreement_relevant_onpath": 0.84437,
+        "weight_relevant_onpath": 0.933767
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "agreement": 0.855779,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.855779,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "agreement": 0.777121,
+        "weight": 0.836879,
+        "agreement_relevant_onpath": 0.821972,
+        "weight_relevant_onpath": 0.68658
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "agreement": 0.780952,
+        "weight": 0.125,
+        "agreement_relevant_onpath": 0.780952,
+        "weight_relevant_onpath": 0.125
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "agreement": 0.809751,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.809751,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "agreement": 0.744537,
+        "weight": 0.811566,
+        "agreement_relevant_onpath": 0.895436,
+        "weight_relevant_onpath": 0.498135
+       }
+      ]
+     }
+    },
+    "pimcb": {
+     "exploitability": {
+      "nashconv": 2.49815809,
+      "value": [
+       16.18247378,
+       19.08015942,
+       22.49339202
+      ],
+      "br_value": [
+       17.53254038,
+       19.78665917,
+       22.93498377
+      ],
+      "br_gain": [
+       1.3500666,
+       0.70649975,
+       0.44159174
+      ],
+      "br_gain_bidonly": [
+       0.817162,
+       0.39504176,
+       0.20787338
+      ],
+      "br_gain_playonly": [
+       0.35173993,
+       0.33827908,
+       0.23807443
+      ]
+     },
+     "crossplay_with_cfr_profile": {
+      "allA": [
+       17.206324,
+       19.973563,
+       23.389529
+      ],
+      "allB": [
+       16.182474,
+       19.080159,
+       22.493392
+      ],
+      "oneB_amongA": [
+       {
+        "seat": 0,
+        "values": [
+         16.347212,
+         19.66372,
+         22.885845
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         16.958402,
+         19.119462,
+         22.97637
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         17.235268,
+         19.754168,
+         22.602555
+        ]
+       }
+      ],
+      "oneA_amongB": [
+       {
+        "seat": 0,
+        "values": [
+         16.992609,
+         18.967251,
+         22.613857
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         16.43965,
+         19.480444,
+         22.486843
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         16.050538,
+         19.214053,
+         22.424916
+        ]
+       }
+      ]
+     },
+     "agreement_with_cfr_profile": {
+      "rows": [
+       {
+        "seat": 0,
+        "level": 1,
+        "agreement": 0.878434,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.878434,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "agreement": 0.774655,
+        "weight": 0.983333,
+        "agreement_relevant_onpath": 0.789058,
+        "weight_relevant_onpath": 0.933767
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "agreement": 0.920879,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.920879,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "agreement": 0.708408,
+        "weight": 0.836879,
+        "agreement_relevant_onpath": 0.749729,
+        "weight_relevant_onpath": 0.68658
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "agreement": 0.780952,
+        "weight": 0.125,
+        "agreement_relevant_onpath": 0.780952,
+        "weight_relevant_onpath": 0.125
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "agreement": 0.95531,
+        "weight": 1.0,
+        "agreement_relevant_onpath": 0.95531,
+        "weight_relevant_onpath": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "agreement": 0.708992,
+        "weight": 0.811566,
+        "agreement_relevant_onpath": 0.838108,
+        "weight_relevant_onpath": 0.498135
+       }
+      ]
+     }
+    }
+   },
+   "multiplicity": {
+    "profiles": {
+     "lcfr_uniform_1283": {
+      "nashconv": 0.0004847,
+      "value": [
+       17.20632375,
+       19.97356292,
+       23.38952882
+      ],
+      "br_value": [
+       17.20649317,
+       19.97383043,
+       23.38957659
+      ],
+      "br_gain": [
+       0.00016942,
+       0.00026751,
+       4.777e-05
+      ]
+     },
+     "lcfr_seed1": {
+      "nashconv": 0.00101884,
+      "value": [
+       17.01827569,
+       19.91128016,
+       23.33511366
+      ],
+      "br_value": [
+       17.01885334,
+       19.91159745,
+       23.33523756
+      ],
+      "br_gain": [
+       0.00057765,
+       0.00031729,
+       0.00012389
+      ]
+     },
+     "lcfr_seed2": {
+      "nashconv": 0.00267449,
+      "value": [
+       16.97701123,
+       19.87954139,
+       23.3349794
+      ],
+      "br_value": [
+       16.97828617,
+       19.88018615,
+       23.33573419
+      ],
+      "br_gain": [
+       0.00127495,
+       0.00064475,
+       0.00075479
+      ]
+     },
+     "dcfr_uniform": {
+      "nashconv": 0.00066198,
+      "value": [
+       17.19869057,
+       19.93671774,
+       23.38487167
+      ],
+      "br_value": [
+       17.19894058,
+       19.93707376,
+       23.38492761
+      ],
+      "br_gain": [
+       0.00025001,
+       0.00035602,
+       5.595e-05
+      ]
+     }
+    },
+    "distances": {
+     "lcfr_uniform_1283|lcfr_seed1": {
+      "evA": [
+       17.206324,
+       19.973563,
+       23.389529
+      ],
+      "evB": [
+       17.018276,
+       19.91128,
+       23.335114
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.013985,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.255014,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.223817,
+        "weight": 0.933728
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.013525,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.259258,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.176421,
+        "weight": 0.807338
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.171448,
+        "weight": 0.125
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.007205,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.243332,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.0564,
+        "weight": 0.499208
+       }
+      ],
+      "l1_all": 0.132857,
+      "l1_bidding": 0.017966,
+      "l1_play": 0.252535,
+      "l1_play_relevant_onpath": 0.169431,
+      "l1_play_other": 0.497591
+     },
+     "lcfr_uniform_1283|lcfr_seed2": {
+      "evA": [
+       17.206324,
+       19.973563,
+       23.389529
+      ],
+      "evB": [
+       16.977011,
+       19.879541,
+       23.334979
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.027703,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.275218,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.249228,
+        "weight": 0.933994
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.021625,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.259521,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.175766,
+        "weight": 0.809239
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.285694,
+        "weight": 0.125
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.009003,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.249812,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.064406,
+        "weight": 0.500391
+       }
+      ],
+      "l1_all": 0.143444,
+      "l1_bidding": 0.030094,
+      "l1_play": 0.261517,
+      "l1_play_relevant_onpath": 0.181511,
+      "l1_play_other": 0.498837
+     },
+     "lcfr_uniform_1283|dcfr_uniform": {
+      "evA": [
+       17.206324,
+       19.973563,
+       23.389529
+      ],
+      "evB": [
+       17.198691,
+       19.936718,
+       23.384872
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.007551,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.124015,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.096733,
+        "weight": 0.933655
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.007152,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.144815,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.072889,
+        "weight": 0.809027
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.057164,
+        "weight": 0.125
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.00316,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.118343,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.006767,
+        "weight": 0.498046
+       }
+      ],
+      "l1_all": 0.067295,
+      "l1_bidding": 0.008003,
+      "l1_play": 0.129058,
+      "l1_play_relevant_onpath": 0.068127,
+      "l1_play_other": 0.308874
+     },
+     "lcfr_seed1|lcfr_seed2": {
+      "evA": [
+       17.018276,
+       19.91128,
+       23.335114
+      ],
+      "evB": [
+       16.977011,
+       19.879541,
+       23.334979
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.021393,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.279709,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.249547,
+        "weight": 0.895225
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.027772,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.226791,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.159582,
+        "weight": 0.695826
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.190476,
+        "weight": 0.125
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.009708,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.192988,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.052627,
+        "weight": 0.418601
+       }
+      ],
+      "l1_all": 0.127701,
+      "l1_bidding": 0.026458,
+      "l1_play": 0.233162,
+      "l1_play_relevant_onpath": 0.17738,
+      "l1_play_other": 0.346358
+     },
+     "lcfr_seed1|dcfr_uniform": {
+      "evA": [
+       17.018276,
+       19.91128,
+       23.335114
+      ],
+      "evB": [
+       17.198691,
+       19.936718,
+       23.384872
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.019951,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.240062,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.20927,
+        "weight": 0.894976
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.013769,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.244721,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.152729,
+        "weight": 0.698065
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.190476,
+        "weight": 0.125
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.009035,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.247976,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.038853,
+        "weight": 0.416453
+       }
+      ],
+      "l1_all": 0.130502,
+      "l1_bidding": 0.0213,
+      "l1_play": 0.244253,
+      "l1_play_relevant_onpath": 0.154311,
+      "l1_play_other": 0.426723
+     },
+     "lcfr_seed2|dcfr_uniform": {
+      "evA": [
+       16.977011,
+       19.879541,
+       23.334979
+      ],
+      "evB": [
+       17.198691,
+       19.936718,
+       23.384872
+      ],
+      "l1": [
+       {
+        "seat": 0,
+        "level": 1,
+        "l1": 0.033853,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 2,
+        "l1": 0.25979,
+        "weight": 1.0
+       },
+       {
+        "seat": 0,
+        "level": 3,
+        "l1": 0.232754,
+        "weight": 0.895163
+       },
+       {
+        "seat": 1,
+        "level": 1,
+        "l1": 0.026958,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 2,
+        "l1": 0.247314,
+        "weight": 1.0
+       },
+       {
+        "seat": 1,
+        "level": 3,
+        "l1": 0.156671,
+        "weight": 0.699499
+       },
+       {
+        "seat": 2,
+        "level": 0,
+        "l1": 0.304762,
+        "weight": 0.125
+       },
+       {
+        "seat": 2,
+        "level": 1,
+        "l1": 0.010086,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 2,
+        "l1": 0.255843,
+        "weight": 1.0
+       },
+       {
+        "seat": 2,
+        "level": 3,
+        "l1": 0.04212,
+        "weight": 0.41873
+       }
+      ],
+      "l1_all": 0.142358,
+      "l1_bidding": 0.034878,
+      "l1_play": 0.254316,
+      "l1_play_relevant_onpath": 0.166674,
+      "l1_play_other": 0.433167
+     }
+    }
+   },
+   "independent_validation": {
+    "deals": 7207200,
+    "infosets_in_file": 2629332,
+    "value": [
+     17.20632375,
+     19.97356292,
+     23.38952882
+    ],
+    "br_value": [
+     17.20649317,
+     19.97383043,
+     23.38957659
+    ],
+    "nashconv": 0.0004847,
+    "cpu_sec": 111.9
+   }
+  },
+  "w20r2": {
+   "sizes": {
+    "deals": 0,
+    "terminal_histories": 0,
+    "terminal_histories_canonical_roots": 0,
+    "infosets_canonical": {
+     "name": [
+      0,
+      0,
+      154
+     ],
+     "bid": [
+      1322,
+      3966,
+      11898
+     ],
+     "play": [
+      35694,
+      562302,
+      8352072
+     ]
+    },
+    "infosets_full_game": {
+     "name": [
+      0,
+      0,
+      154
+     ],
+     "bid": [
+      2978,
+      8934,
+      26802
+     ],
+     "play": [
+      80406,
+      1243998,
+      18151128
+     ]
+    },
+    "infosets_canonical_total": 8967408,
+    "infosets_full_game_total": 19514400,
+    "play_infosets_with_two_legal_cards_canonical": [
+     35343,
+     428247,
+     6260976
+    ]
+   },
+   "cfr_profile": {
+    "nashconv": 0.00587566,
+    "value": [
+     15.82938018,
+     19.41642029,
+     22.16030537
+    ],
+    "br_value": [
+     15.83149433,
+     19.41877181,
+     22.16171536
+    ],
+    "br_gain": [
+     0.00211415,
+     0.00235152,
+     0.00140999
+    ],
+    "br_gain_bidonly": [
+     0.00120082,
+     0.00040115,
+     0.00079455
+    ],
+    "br_gain_playonly": [
+     0.00093355,
+     0.00197143,
+     0.0006287
+    ]
+   },
+   "trajectory": [
+    {
+     "iter": 1,
+     "cpu_sec": 4.75,
+     "nashconv_avg": 3.096445,
+     "nashconv_current": -1.0
+    },
+    {
+     "iter": 40,
+     "cpu_sec": 44.09,
+     "nashconv_avg": 0.019243,
+     "nashconv_current": -1.0
+    },
+    {
+     "iter": 80,
+     "cpu_sec": 78.98,
+     "nashconv_avg": 0.008146,
+     "nashconv_current": -1.0
+    },
+    {
+     "iter": 120,
+     "cpu_sec": 113.15,
+     "nashconv_avg": 0.006117,
+     "nashconv_current": -1.0
+    },
+    {
+     "iter": 142,
+     "cpu_sec": 132.14,
+     "nashconv_avg": 0.005876,
+     "nashconv_current": -1.0
+    }
+   ],
+   "stats": null,
+   "inference": null,
+   "baselines": {
+    "random": {
+     "exploitability": {
+      "nashconv": 49.25628184,
+      "value": [
+       0.61079223,
+       -0.13115086,
+       -0.33809961
+      ],
+      "br_value": [
+       13.87543041,
+       16.89927617,
+       18.62311702
+      ],
+      "br_gain": [
+       13.26463817,
+       17.03042703,
+       18.96121663
+      ]
+     },
+     "crossplay_with_cfr_profile": null,
+     "agreement_with_cfr_profile": null
+    },
+    "myopic": {
+     "exploitability": {
+      "nashconv": 17.22597486,
+      "value": [
+       10.06908693,
+       13.13092638,
+       14.31649467
+      ],
+      "br_value": [
+       15.07401142,
+       18.05025513,
+       21.61821629
+      ],
+      "br_gain": [
+       5.00492448,
+       4.91932875,
+       7.30172162
+      ]
+     },
+     "crossplay_with_cfr_profile": null,
+     "agreement_with_cfr_profile": null
+    },
+    "pimc": {
+     "exploitability": {
+      "nashconv": 7.57348068,
+      "value": [
+       12.72230822,
+       16.2930058,
+       18.40565753
+      ],
+      "br_value": [
+       14.91864752,
+       18.13462619,
+       21.94117852
+      ],
+      "br_gain": [
+       2.1963393,
+       1.84162039,
+       3.53552099
+      ],
+      "br_gain_bidonly": [
+       1.38128327,
+       0.98551075,
+       2.45533441
+      ],
+      "br_gain_playonly": [
+       0.81292856,
+       0.98197086,
+       1.47701935
+      ]
+     },
+     "crossplay_with_cfr_profile": {
+      "allA": [
+       15.82938,
+       19.41642,
+       22.160305
+      ],
+      "allB": [
+       12.722308,
+       16.293006,
+       18.405658
+      ],
+      "oneB_amongA": [
+       {
+        "seat": 0,
+        "values": [
+         14.44162,
+         18.569708,
+         21.679752
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         15.104921,
+         17.569752,
+         21.599336
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         15.037213,
+         18.184549,
+         18.699764
+        ]
+       }
+      ],
+      "oneA_amongB": [
+       {
+        "seat": 0,
+        "values": [
+         14.222452,
+         16.707897,
+         18.388559
+        ]
+       },
+       {
+        "seat": 1,
+        "values": [
+         13.347137,
+         17.498625,
+         18.706158
+        ]
+       },
+       {
+        "seat": 2,
+        "values": [
+         13.694792,
+         17.009037,
+         21.13021
+        ]
+       }
+      ]
+     },
+     "agreement_with_cfr_profile": null
+    }
+   },
+   "multiplicity": null
+  },
+  "w11r1": {
+   "sizes": {
+    "deals": 7920,
+    "terminal_histories": 74880,
+    "terminal_histories_canonical_roots": 40320,
+    "infosets_canonical": {
+     "name": [
+      0,
+      0,
+      10
+     ],
+     "bid": [
+      70,
+      140,
+      280
+     ],
+     "play": [
+      0,
+      0,
+      0
+     ]
+    },
+    "infosets_full_game": {
+     "name": [
+      0,
+      0,
+      10
+     ],
+     "bid": [
+      130,
+      260,
+      520
+     ],
+     "play": [
+      0,
+      0,
+      0
+     ]
+    },
+    "infosets_canonical_total": 500,
+    "infosets_full_game_total": 920
+   },
+   "analytic_check": {
+    "A_suited_and_jester_upcards": {
+     "checked": 278,
+     "mismatch": 0,
+     "ties": 0,
+     "unreached": 2,
+     "max_dev_from_pure": 0.0,
+     "mismatches": []
+    },
+    "B_wizard_upcard": {
+     "checked": 132,
+     "mismatch": 0,
+     "ties": 0,
+     "unreached": 78,
+     "max_dev_from_pure": 0.0,
+     "mismatches": []
+    },
+    "C_naming_fixed_points": null
+   },
+   "trajectory": [
+    {
+     "iter": 1,
+     "cpu_sec": 0.0,
+     "nashconv_avg": 0.309343,
+     "nashconv_current": 0.309343
+    },
+    {
+     "iter": 250,
+     "cpu_sec": 0.01,
+     "nashconv_avg": 2.3e-05,
+     "nashconv_current": 0.0
+    }
+   ]
+  },
+  "w16r1": {
+   "sizes": {
+    "deals": 43680,
+    "terminal_histories": 436800,
+    "terminal_histories_canonical_roots": 174720,
+    "infosets_canonical": {
+     "name": [
+      0,
+      0,
+      14
+     ],
+     "bid": [
+      108,
+      216,
+      432
+     ],
+     "play": [
+      0,
+      0,
+      0
+     ]
+    },
+    "infosets_full_game": {
+     "name": [
+      0,
+      0,
+      14
+     ],
+     "bid": [
+      212,
+      424,
+      848
+     ],
+     "play": [
+      0,
+      0,
+      0
+     ]
+    },
+    "infosets_canonical_total": 770,
+    "infosets_full_game_total": 1498
+   },
+   "analytic_check": {
+    "A_suited_and_jester_upcards": {
+     "checked": 462,
+     "mismatch": 0,
+     "ties": 0,
+     "unreached": 0,
+     "max_dev_from_pure": 0.0,
+     "mismatches": []
+    },
+    "B_wizard_upcard": {
+     "checked": 195,
+     "mismatch": 0,
+     "ties": 0,
+     "unreached": 99,
+     "max_dev_from_pure": 0.0,
+     "mismatches": []
+    },
+    "C_naming_fixed_points": null
+   },
+   "trajectory": [
+    {
+     "iter": 1,
+     "cpu_sec": 0.0,
+     "nashconv_avg": 0.32326,
+     "nashconv_current": 0.32326
+    },
+    {
+     "iter": 250,
+     "cpu_sec": 0.01,
+     "nashconv_avg": 4.8e-05,
+     "nashconv_current": 0.0
+    }
+   ]
+  }
+ },
+ "sanity_two_player_zero_sum": {
+  "w11r1": [
+   {
+    "iter": 1,
+    "cpu_sec": 0.0,
+    "nashconv_avg": 2.459596,
+    "nashconv_current": 2.459596
+   },
+   {
+    "iter": 250,
+    "cpu_sec": 0.0,
+    "nashconv_avg": 0.00036,
+    "nashconv_current": 0.016209
+   },
+   {
+    "iter": 500,
+    "cpu_sec": 0.01,
+    "nashconv_avg": 0.000161,
+    "nashconv_current": 0.018446
+   },
+   {
+    "iter": 750,
+    "cpu_sec": 0.01,
+    "nashconv_avg": 0.000122,
+    "nashconv_current": 0.020854
+   },
+   {
+    "iter": 1000,
+    "cpu_sec": 0.01,
+    "nashconv_avg": 7.8e-05,
+    "nashconv_current": 0.038789
+   },
+   {
+    "iter": 1250,
+    "cpu_sec": 0.01,
+    "nashconv_avg": 9.2e-05,
+    "nashconv_current": 0.01815
+   },
+   {
+    "iter": 1500,
+    "cpu_sec": 0.02,
+    "nashconv_avg": 6.2e-05,
+    "nashconv_current": 0.026261
+   },
+   {
+    "iter": 1750,
+    "cpu_sec": 0.02,
+    "nashconv_avg": 5.2e-05,
+    "nashconv_current": 0.021083
+   },
+   {
+    "iter": 2000,
+    "cpu_sec": 0.02,
+    "nashconv_avg": 3.1e-05,
+    "nashconv_current": 0.009861
+   }
+  ],
+  "w11r2": [
+   {
+    "iter": 1,
+    "cpu_sec": 0.01,
+    "nashconv_avg": 5.690451,
+    "nashconv_current": 5.690451
+   },
+   {
+    "iter": 250,
+    "cpu_sec": 0.53,
+    "nashconv_avg": 0.002488,
+    "nashconv_current": 0.032433
+   },
+   {
+    "iter": 500,
+    "cpu_sec": 1.04,
+    "nashconv_avg": 0.000738,
+    "nashconv_current": 0.021936
+   },
+   {
+    "iter": 750,
+    "cpu_sec": 1.64,
+    "nashconv_avg": 0.000397,
+    "nashconv_current": 0.019204
+   },
+   {
+    "iter": 1000,
+    "cpu_sec": 2.18,
+    "nashconv_avg": 0.000237,
+    "nashconv_current": 0.021495
+   },
+   {
+    "iter": 1250,
+    "cpu_sec": 2.72,
+    "nashconv_avg": 0.000162,
+    "nashconv_current": 0.019141
+   },
+   {
+    "iter": 1500,
+    "cpu_sec": 3.25,
+    "nashconv_avg": 0.000126,
+    "nashconv_current": 0.01978
+   },
+   {
+    "iter": 1750,
+    "cpu_sec": 3.86,
+    "nashconv_avg": 9.4e-05,
+    "nashconv_current": 0.022005
+   },
+   {
+    "iter": 2000,
+    "cpu_sec": 4.4,
+    "nashconv_avg": 8e-05,
+    "nashconv_current": 0.021549
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+comparison,deals,points_per_round,ci95
+human rule minus H1 bid,20000,-0.108,0.061
+MC bid (MCIbid:40) minus H1 bid,2000,0.122,0.272
+H0 bid minus H1 bid,20000,-5.446,0.105
+"human rule minus MC bid (paired, same deals)",2000,-0.2,0.276

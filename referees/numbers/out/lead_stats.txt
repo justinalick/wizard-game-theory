@@ -1,0 +1,36 @@
+r, mean, sd of round score:
+1:17.8/11.6 2:15.8/15.3 3:15.9/17.5 4:16.5/19.3 5:17.4/20.9 6:18.6/22.4 7:19.9/23.9 8:21.1/25.5 9:21.8/27.0 10:23.3/28.4 11:24.8/29.8 12:26.2/31.3 13:28.0/32.6 14:30.3/33.7 15:29.3/36.5
+final mean 326.8 sd 100.4
+
+after round t: P(sole leader exists), P(leader wins), mean lead over 2nd, P(win) by lead bucket
+t= 3 sole=0.774 P(leader wins)=0.345 meanlead= 19.8 (0,10]:0.33/0.35 (10,30]:0.35/0.33 (30,50]:0.39/0.08 (50,80]:0.45/0.01 (80,..]:n/a (120,..]:n/a (200,..]:n/a
+t= 5 sole=0.866 P(leader wins)=0.407 meanlead= 29.6 (0,10]:0.35/0.24 (10,30]:0.39/0.35 (30,50]:0.45/0.18 (50,80]:0.50/0.09 (80,120]:0.65/0.01 (120,..]:n/a (200,..]:n/a
+t= 8 sole=0.911 P(leader wins)=0.500 meanlead= 44.4 (0,10]:0.39/0.16 (10,30]:0.43/0.28 (30,50]:0.49/0.20 (50,80]:0.59/0.17 (80,120]:0.71/0.09 (120,200]:0.80/0.02 (200,..]:n/a
+t=10 sole=0.926 P(leader wins)=0.577 meanlead= 53.9 (0,10]:0.43/0.14 (10,30]:0.48/0.24 (30,50]:0.53/0.19 (50,80]:0.63/0.19 (80,120]:0.76/0.12 (120,200]:0.88/0.06 (200,..]:n/a
+t=11 sole=0.932 P(leader wins)=0.619 meanlead= 58.8 (0,10]:0.43/0.13 (10,30]:0.50/0.22 (30,50]:0.59/0.17 (50,80]:0.67/0.19 (80,120]:0.78/0.14 (120,200]:0.92/0.08 (200,inf]:1.00/0.01
+t=12 sole=0.940 P(leader wins)=0.663 meanlead= 63.0 (0,10]:0.46/0.12 (10,30]:0.52/0.21 (30,50]:0.61/0.17 (50,80]:0.71/0.19 (80,120]:0.84/0.15 (120,200]:0.94/0.10 (200,inf]:1.00/0.01
+t=13 sole=0.943 P(leader wins)=0.726 meanlead= 67.7 (0,10]:0.48/0.11 (10,30]:0.57/0.20 (30,50]:0.66/0.17 (50,80]:0.77/0.19 (80,120]:0.90/0.15 (120,200]:0.98/0.11 (200,inf]:1.00/0.02
+t=14 sole=0.948 P(leader wins)=0.809 meanlead= 71.5 (0,10]:0.56/0.10 (10,30]:0.66/0.19 (30,50]:0.73/0.16 (50,80]:0.86/0.19 (80,120]:0.99/0.16 (120,200]:1.00/0.12 (200,inf]:1.00/0.03
+
+after round 12: P(win) by deficit to the leader (all non-leaders):
+   deficit (0,20]: P(win)=0.335  share of player-games=0.070
+   deficit (20,40]: P(win)=0.259  share of player-games=0.074
+   deficit (40,60]: P(win)=0.191  share of player-games=0.078
+   deficit (60,90]: P(win)=0.119  share of player-games=0.114
+   deficit (90,130]: P(win)=0.056  share of player-games=0.137
+   deficit (130,200]: P(win)=0.015  share of player-games=0.168
+   deficit (200,inf]: P(win)=0.001  share of player-games=0.093
+
+after round 14: P(win) by deficit to the leader (all non-leaders):
+   deficit (0,20]: P(win)=0.297  share of player-games=0.059
+   deficit (20,40]: P(win)=0.203  share of player-games=0.064
+   deficit (40,60]: P(win)=0.155  share of player-games=0.066
+   deficit (60,90]: P(win)=0.053  share of player-games=0.104
+   deficit (90,130]: P(win)=0.001  share of player-games=0.127
+   deficit (130,200]: P(win)=0.000  share of player-games=0.173
+   deficit (200,inf]: P(win)=0.000  share of player-games=0.143
+after round 10: P(win) by rank 1..4: 0.563 0.258 0.129 0.051
+after round 12: P(win) by rank 1..4: 0.650 0.237 0.090 0.024
+after round 14: P(win) by rank 1..4: 0.790 0.166 0.039 0.005
+
+round 15 score: mean 29.3 sd 36.5; share negative 0.397

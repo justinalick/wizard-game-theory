@@ -1,0 +1,39 @@
+== selfplay_MCI10_n4: n=4 deals=800 tables/deal=1 rounds/game=15 (r=1..15) variant=0 players=MCI:10 cpu=176.8s
+  MCI:10                 points_per_round              21.4973 +- 0.2453
+  MCI:10                 points_per_game              322.4594 +- 3.6795
+  MCI:10                 hit_rate                       0.6690 +- 0.0042
+  MCI:10                 win_share_per_player           0.2500 +- 0.0000
+  MCI:10                 mean_bid                       2.0337 +- 0.0055
+  MCI:10                 mean_tricks                    2.0000 +- 0.0000
+  MCI:10                 seats                          4.0000 +- 0.0000
+  run                    cpu_seconds                  176.8492 +- 0.0000
+  run                    mc_worlds                  35115760.0000 +- 0.0000
+  run                    mc_worlds_with_void_info   13019600.0000 +- 0.0000
+  run                    mc_rejection_failed        1830067.0000 +- 0.0000
+  run                    mc_voids_ignored            2649.0000 +- 0.0000
+== E2_H1_vs_3MCI10: n=4 deals=800 tables/deal=1 rounds/game=15 (r=1..15) variant=0 players=H1,MCI:10,MCI:10,MCI:10 cpu=130.8s
+  H1                     points_per_round              21.0050 +- 0.4576
+  H1                     points_per_game              315.0750 +- 6.8633
+  H1                     hit_rate                       0.6615 +- 0.0082
+  H1                     win_share_per_player           0.2112 +- 0.0276
+  H1                     mean_bid                       1.9672 +- 0.0184
+  H1                     mean_tricks                    2.0162 +- 0.0224
+  H1                     seats                          1.0000 +- 0.0000
+  MCI:10                 points_per_round              22.2947 +- 0.2915
+  MCI:10                 points_per_game              334.4208 +- 4.3723
+  MCI:10                 hit_rate                       0.6827 +- 0.0049
+  MCI:10                 win_share_per_player           0.2629 +- 0.0092
+  MCI:10                 mean_bid                       2.0344 +- 0.0086
+  MCI:10                 mean_tricks                    1.9946 +- 0.0075
+  MCI:10                 seats                          3.0000 +- 0.0000
+  first_minus_second     points_per_round              -1.2897 +- 0.5345
+  first_minus_second     hit_rate                      -0.0212 +- 0.0096
+  run                    cpu_seconds                  130.8332 +- 0.0000
+  run                    mc_worlds                  26444080.0000 +- 0.0000
+  run                    mc_worlds_with_void_info   9877600.0000 +- 0.0000
+  run                    mc_rejection_failed        1338543.0000 +- 0.0000
+  run                    mc_voids_ignored            2502.0000 +- 0.0000
+
+real	5m21.648s
+user	5m7.566s
+sys	0m0.134s

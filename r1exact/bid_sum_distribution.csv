@@ -1,0 +1,729 @@
+n,policy,turnups,sum_of_bids,prob_exact,prob
+3,equilibrium,ALL,0,5956/24795,0.240210
+3,equilibrium,ALL,1,325579/585162,0.556391
+3,equilibrium,ALL,2,63419/325090,0.195081
+3,equilibrium,ALL,3,1352/162545,0.008318
+3,equilibrium,ALL,all_players_hit,85143/162545,0.523812
+3,equilibrium,suited,0,8897/32509,0.273678
+3,equilibrium,suited,1,99127/195054,0.508203
+3,equilibrium,suited,2,40673/195054,0.208522
+3,equilibrium,suited,3,312/32509,0.009597
+3,equilibrium,suited,all_players_hit,15809/32509,0.486296
+3,equilibrium,jester,0,1/32509,0.000031
+3,equilibrium,jester,1,28326/32509,0.871328
+3,equilibrium,jester,2,4182/32509,0.128641
+3,equilibrium,jester,3,0,0.000000
+3,equilibrium,jester,all_players_hit,69118/97527,0.708706
+3,equilibrium,wizard,0,4418/97527,0.045300
+3,equilibrium,wizard,1,84644/97527,0.867903
+3,equilibrium,wizard,2,8465/97527,0.086796
+3,equilibrium,wizard,3,0,0.000000
+3,equilibrium,wizard,all_players_hit,80618/97527,0.826622
+3,"no_inference (prior thresholds, equilibrium trump rule)",ALL,0,39532/162545,0.243206
+3,"no_inference (prior thresholds, equilibrium trump rule)",ALL,1,4324/8555,0.505435
+3,"no_inference (prior thresholds, equilibrium trump rule)",ALL,2,108211/487635,0.221910
+3,"no_inference (prior thresholds, equilibrium trump rule)",ALL,3,2872/97527,0.029448
+3,"no_inference (prior thresholds, equilibrium trump rule)",ALL,all_players_hit,8182/16815,0.486589
+3,"no_inference (prior thresholds, equilibrium trump rule)",suited,0,8897/32509,0.273678
+3,"no_inference (prior thresholds, equilibrium trump rule)",suited,1,15204/32509,0.467686
+3,"no_inference (prior thresholds, equilibrium trump rule)",suited,2,7368/32509,0.226645
+3,"no_inference (prior thresholds, equilibrium trump rule)",suited,3,1040/32509,0.031991
+3,"no_inference (prior thresholds, equilibrium trump rule)",suited,all_players_hit,14962/32509,0.460242
+3,"no_inference (prior thresholds, equilibrium trump rule)",jester,0,1431/32509,0.044019
+3,"no_inference (prior thresholds, equilibrium trump rule)",jester,1,27000/32509,0.830539
+3,"no_inference (prior thresholds, equilibrium trump rule)",jester,2,3970/32509,0.122120
+3,"no_inference (prior thresholds, equilibrium trump rule)",jester,3,108/32509,0.003322
+3,"no_inference (prior thresholds, equilibrium trump rule)",jester,all_players_hit,1112/1653,0.672716
+3,"no_inference (prior thresholds, equilibrium trump rule)",wizard,0,1504/32509,0.046264
+3,"no_inference (prior thresholds, equilibrium trump rule)",wizard,1,21816/32509,0.671076
+3,"no_inference (prior thresholds, equilibrium trump rule)",wizard,2,8457/32509,0.260143
+3,"no_inference (prior thresholds, equilibrium trump rule)",wizard,3,732/32509,0.022517
+3,"no_inference (prior thresholds, equilibrium trump rule)",wizard,all_players_hit,62708/97527,0.642981
+3,no_inference + dealer trump rule optimal for a non-listener,ALL,0,8508/32509,0.261712
+3,no_inference + dealer trump rule optimal for a non-listener,ALL,1,80428/162545,0.494805
+3,no_inference + dealer trump rule optimal for a non-listener,ALL,2,104731/487635,0.214773
+3,no_inference + dealer trump rule optimal for a non-listener,ALL,3,2800/97527,0.028710
+3,no_inference + dealer trump rule optimal for a non-listener,ALL,all_players_hit,699022/1462905,0.477831
+3,no_inference + dealer trump rule optimal for a non-listener,suited,0,8897/32509,0.273678
+3,no_inference + dealer trump rule optimal for a non-listener,suited,1,15204/32509,0.467686
+3,no_inference + dealer trump rule optimal for a non-listener,suited,2,7368/32509,0.226645
+3,no_inference + dealer trump rule optimal for a non-listener,suited,3,1040/32509,0.031991
+3,no_inference + dealer trump rule optimal for a non-listener,suited,all_players_hit,14962/32509,0.460242
+3,no_inference + dealer trump rule optimal for a non-listener,jester,0,1431/32509,0.044019
+3,no_inference + dealer trump rule optimal for a non-listener,jester,1,27000/32509,0.830539
+3,no_inference + dealer trump rule optimal for a non-listener,jester,2,3970/32509,0.122120
+3,no_inference + dealer trump rule optimal for a non-listener,jester,3,108/32509,0.003322
+3,no_inference + dealer trump rule optimal for a non-listener,jester,all_players_hit,1112/1653,0.672716
+3,no_inference + dealer trump rule optimal for a non-listener,wizard,0,10528/32509,0.323849
+3,no_inference + dealer trump rule optimal for a non-listener,wizard,1,16632/32509,0.511612
+3,no_inference + dealer trump rule optimal for a non-listener,wizard,2,4977/32509,0.153096
+3,no_inference + dealer trump rule optimal for a non-listener,wizard,3,372/32509,0.011443
+3,no_inference + dealer trump rule optimal for a non-listener,wizard,all_players_hit,16632/32509,0.511612
+3,"dealer always names own suit, Bayesian bids",ALL,0,5956/24795,0.240210
+3,"dealer always names own suit, Bayesian bids",ALL,1,325579/585162,0.556391
+3,"dealer always names own suit, Bayesian bids",ALL,2,63419/325090,0.195081
+3,"dealer always names own suit, Bayesian bids",ALL,3,1352/162545,0.008318
+3,"dealer always names own suit, Bayesian bids",ALL,all_players_hit,85143/162545,0.523812
+3,"dealer always names own suit, Bayesian bids",suited,0,8897/32509,0.273678
+3,"dealer always names own suit, Bayesian bids",suited,1,99127/195054,0.508203
+3,"dealer always names own suit, Bayesian bids",suited,2,40673/195054,0.208522
+3,"dealer always names own suit, Bayesian bids",suited,3,312/32509,0.009597
+3,"dealer always names own suit, Bayesian bids",suited,all_players_hit,15809/32509,0.486296
+3,"dealer always names own suit, Bayesian bids",jester,0,1/32509,0.000031
+3,"dealer always names own suit, Bayesian bids",jester,1,28326/32509,0.871328
+3,"dealer always names own suit, Bayesian bids",jester,2,4182/32509,0.128641
+3,"dealer always names own suit, Bayesian bids",jester,3,0,0.000000
+3,"dealer always names own suit, Bayesian bids",jester,all_players_hit,69118/97527,0.708706
+3,"dealer always names own suit, Bayesian bids",wizard,0,4418/97527,0.045300
+3,"dealer always names own suit, Bayesian bids",wizard,1,84644/97527,0.867903
+3,"dealer always names own suit, Bayesian bids",wizard,2,8465/97527,0.086796
+3,"dealer always names own suit, Bayesian bids",wizard,3,0,0.000000
+3,"dealer always names own suit, Bayesian bids",wizard,all_players_hit,80618/97527,0.826622
+3,"dealer always names own suit, prior-threshold bids",ALL,0,39532/162545,0.243206
+3,"dealer always names own suit, prior-threshold bids",ALL,1,4324/8555,0.505435
+3,"dealer always names own suit, prior-threshold bids",ALL,2,108211/487635,0.221910
+3,"dealer always names own suit, prior-threshold bids",ALL,3,2872/97527,0.029448
+3,"dealer always names own suit, prior-threshold bids",ALL,all_players_hit,8182/16815,0.486589
+3,"dealer always names own suit, prior-threshold bids",suited,0,8897/32509,0.273678
+3,"dealer always names own suit, prior-threshold bids",suited,1,15204/32509,0.467686
+3,"dealer always names own suit, prior-threshold bids",suited,2,7368/32509,0.226645
+3,"dealer always names own suit, prior-threshold bids",suited,3,1040/32509,0.031991
+3,"dealer always names own suit, prior-threshold bids",suited,all_players_hit,14962/32509,0.460242
+3,"dealer always names own suit, prior-threshold bids",jester,0,1431/32509,0.044019
+3,"dealer always names own suit, prior-threshold bids",jester,1,27000/32509,0.830539
+3,"dealer always names own suit, prior-threshold bids",jester,2,3970/32509,0.122120
+3,"dealer always names own suit, prior-threshold bids",jester,3,108/32509,0.003322
+3,"dealer always names own suit, prior-threshold bids",jester,all_players_hit,1112/1653,0.672716
+3,"dealer always names own suit, prior-threshold bids",wizard,0,1504/32509,0.046264
+3,"dealer always names own suit, prior-threshold bids",wizard,1,21816/32509,0.671076
+3,"dealer always names own suit, prior-threshold bids",wizard,2,8457/32509,0.260143
+3,"dealer always names own suit, prior-threshold bids",wizard,3,732/32509,0.022517
+3,"dealer always names own suit, prior-threshold bids",wizard,all_players_hit,62708/97527,0.642981
+3,"non-listener trump rule, Bayesian bids",ALL,0,75056/292581,0.256531
+3,"non-listener trump rule, Bayesian bids",ALL,1,314363/585162,0.537224
+3,"non-listener trump rule, Bayesian bids",ALL,2,193033/975270,0.197928
+3,"non-listener trump rule, Bayesian bids",ALL,3,1352/162545,0.008318
+3,"non-listener trump rule, Bayesian bids",ALL,all_players_hit,740291/1462905,0.506042
+3,"non-listener trump rule, Bayesian bids",suited,0,8897/32509,0.273678
+3,"non-listener trump rule, Bayesian bids",suited,1,99127/195054,0.508203
+3,"non-listener trump rule, Bayesian bids",suited,2,40673/195054,0.208522
+3,"non-listener trump rule, Bayesian bids",suited,3,312/32509,0.009597
+3,"non-listener trump rule, Bayesian bids",suited,all_players_hit,15809/32509,0.486296
+3,"non-listener trump rule, Bayesian bids",jester,0,1/32509,0.000031
+3,"non-listener trump rule, Bayesian bids",jester,1,28326/32509,0.871328
+3,"non-listener trump rule, Bayesian bids",jester,2,4182/32509,0.128641
+3,"non-listener trump rule, Bayesian bids",jester,3,0,0.000000
+3,"non-listener trump rule, Bayesian bids",jester,all_players_hit,69118/97527,0.708706
+3,"non-listener trump rule, Bayesian bids",wizard,0,28294/97527,0.290115
+3,"non-listener trump rule, Bayesian bids",wizard,1,18868/32509,0.580393
+3,"non-listener trump rule, Bayesian bids",wizard,2,12629/97527,0.129492
+3,"non-listener trump rule, Bayesian bids",wizard,3,0,0.000000
+3,"non-listener trump rule, Bayesian bids",wizard,all_players_hit,54622/97527,0.560071
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,0,183098/487635,0.375482
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,1,0,0.000000
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,2,300481/487635,0.616201
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,3,1352/162545,0.008318
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,all_players_hit,0,0.000000
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,0,651/1711,0.380479
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,1,0,0.000000
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,2,19828/32509,0.609923
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,3,312/32509,0.009597
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,all_players_hit,0,0.000000
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,0,3/1711,0.001753
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,1,0,0.000000
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,2,1708/1711,0.998247
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,3,0,0.000000
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,all_players_hit,0,0.000000
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,0,22244/32509,0.684241
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,1,0,0.000000
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,2,10265/32509,0.315759
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,3,0,0.000000
+3,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,all_players_hit,0,0.000000
+4,equilibrium,ALL,0,7067173/27307560,0.258799
+4,equilibrium,ALL,1,15968221/27307560,0.584755
+4,equilibrium,ALL,2,1572913/10240335,0.153600
+4,equilibrium,ALL,3,116597/40961340,0.002847
+4,equilibrium,ALL,4,0,0.000000
+4,equilibrium,ALL,all_players_hit,89928229/163845360,0.548860
+4,equilibrium,suited,0,72283/260072,0.277935
+4,equilibrium,suited,1,1021777/1820504,0.561261
+4,equilibrium,suited,2,30725/195054,0.157520
+4,equilibrium,suited,3,8969/2730756,0.003284
+4,equilibrium,suited,4,0,0.000000
+4,equilibrium,suited,all_players_hit,67111/125552,0.534528
+4,equilibrium,jester,0,68211/455126,0.149873
+4,equilibrium,jester,1,157861/227563,0.693702
+4,equilibrium,jester,2,3747/23954,0.156425
+4,equilibrium,jester,3,0,0.000000
+4,equilibrium,jester,4,0,0.000000
+4,equilibrium,jester,all_players_hit,4279/7847,0.545304
+4,equilibrium,wizard,0,27072/227563,0.118965
+4,equilibrium,wizard,1,25397/32509,0.781230
+4,equilibrium,wizard,2,22712/227563,0.099805
+4,equilibrium,wizard,3,0,0.000000
+4,equilibrium,wizard,4,0,0.000000
+4,equilibrium,wizard,all_players_hit,144095/195054,0.738744
+4,"no_inference (prior thresholds, equilibrium trump rule)",ALL,0,944123/3413445,0.276589
+4,"no_inference (prior thresholds, equilibrium trump rule)",ALL,1,1576786/3413445,0.461934
+4,"no_inference (prior thresholds, equilibrium trump rule)",ALL,2,247327/1137815,0.217370
+4,"no_inference (prior thresholds, equilibrium trump rule)",ALL,3,47087/1137815,0.041384
+4,"no_inference (prior thresholds, equilibrium trump rule)",ALL,4,3098/1137815,0.002723
+4,"no_inference (prior thresholds, equilibrium trump rule)",ALL,all_players_hit,3075217/6826890,0.450457
+4,"no_inference (prior thresholds, equilibrium trump rule)",suited,0,19393/65018,0.298271
+4,"no_inference (prior thresholds, equilibrium trump rule)",suited,1,14190/32509,0.436495
+4,"no_inference (prior thresholds, equilibrium trump rule)",suited,2,7095/32509,0.218247
+4,"no_inference (prior thresholds, equilibrium trump rule)",suited,3,1430/32509,0.043988
+4,"no_inference (prior thresholds, equilibrium trump rule)",suited,4,195/65018,0.002999
+4,"no_inference (prior thresholds, equilibrium trump rule)",suited,all_players_hit,14190/32509,0.436495
+4,"no_inference (prior thresholds, equilibrium trump rule)",jester,0,68211/455126,0.149873
+4,"no_inference (prior thresholds, equilibrium trump rule)",jester,1,157410/227563,0.691721
+4,"no_inference (prior thresholds, equilibrium trump rule)",jester,2,34155/227563,0.150090
+4,"no_inference (prior thresholds, equilibrium trump rule)",jester,3,1870/227563,0.008218
+4,"no_inference (prior thresholds, equilibrium trump rule)",jester,4,45/455126,0.000099
+4,"no_inference (prior thresholds, equilibrium trump rule)",jester,all_players_hit,123640/227563,0.543322
+4,"no_inference (prior thresholds, equilibrium trump rule)",wizard,0,3948/32509,0.121443
+4,"no_inference (prior thresholds, equilibrium trump rule)",wizard,1,18298/32509,0.562860
+4,"no_inference (prior thresholds, equilibrium trump rule)",wizard,2,8883/32509,0.273247
+4,"no_inference (prior thresholds, equilibrium trump rule)",wizard,3,1323/32509,0.040696
+4,"no_inference (prior thresholds, equilibrium trump rule)",wizard,4,3/1711,0.001753
+4,"no_inference (prior thresholds, equilibrium trump rule)",wizard,all_players_hit,35051/65018,0.539097
+4,no_inference + dealer trump rule optimal for a non-listener,ALL,0,992387/3413445,0.290729
+4,no_inference + dealer trump rule optimal for a non-listener,ALL,1,826299/1820504,0.453885
+4,no_inference + dealer trump rule optimal for a non-listener,ALL,2,5785769/27307560,0.211874
+4,no_inference + dealer trump rule optimal for a non-listener,ALL,3,74261/1820504,0.040791
+4,no_inference + dealer trump rule optimal for a non-listener,ALL,4,4953/1820504,0.002721
+4,no_inference + dealer trump rule optimal for a non-listener,ALL,all_players_hit,2424865/5461512,0.443992
+4,no_inference + dealer trump rule optimal for a non-listener,suited,0,19393/65018,0.298271
+4,no_inference + dealer trump rule optimal for a non-listener,suited,1,14190/32509,0.436495
+4,no_inference + dealer trump rule optimal for a non-listener,suited,2,7095/32509,0.218247
+4,no_inference + dealer trump rule optimal for a non-listener,suited,3,1430/32509,0.043988
+4,no_inference + dealer trump rule optimal for a non-listener,suited,4,195/65018,0.002999
+4,no_inference + dealer trump rule optimal for a non-listener,suited,all_players_hit,14190/32509,0.436495
+4,no_inference + dealer trump rule optimal for a non-listener,jester,0,68211/455126,0.149873
+4,no_inference + dealer trump rule optimal for a non-listener,jester,1,157410/227563,0.691721
+4,no_inference + dealer trump rule optimal for a non-listener,jester,2,34155/227563,0.150090
+4,no_inference + dealer trump rule optimal for a non-listener,jester,3,1870/227563,0.008218
+4,no_inference + dealer trump rule optimal for a non-listener,jester,4,45/455126,0.000099
+4,no_inference + dealer trump rule optimal for a non-listener,jester,all_players_hit,123640/227563,0.543322
+4,no_inference + dealer trump rule optimal for a non-listener,wizard,0,75900/227563,0.333534
+4,no_inference + dealer trump rule optimal for a non-listener,wizard,1,804885/1820504,0.442122
+4,no_inference + dealer trump rule optimal for a non-listener,wizard,2,347369/1820504,0.190809
+4,no_inference + dealer trump rule optimal for a non-listener,wizard,3,57915/1820504,0.031813
+4,no_inference + dealer trump rule optimal for a non-listener,wizard,4,165/95816,0.001722
+4,no_inference + dealer trump rule optimal for a non-listener,wizard,all_players_hit,804885/1820504,0.442122
+4,"dealer always names own suit, Bayesian bids",ALL,0,6922789/27307560,0.253512
+4,"dealer always names own suit, Bayesian bids",ALL,1,54619/92568,0.590042
+4,"dealer always names own suit, Bayesian bids",ALL,2,1572913/10240335,0.153600
+4,"dealer always names own suit, Bayesian bids",ALL,3,116597/40961340,0.002847
+4,"dealer always names own suit, Bayesian bids",ALL,4,0,0.000000
+4,"dealer always names own suit, Bayesian bids",ALL,all_players_hit,90542269/163845360,0.552608
+4,"dealer always names own suit, Bayesian bids",suited,0,72283/260072,0.277935
+4,"dealer always names own suit, Bayesian bids",suited,1,1021777/1820504,0.561261
+4,"dealer always names own suit, Bayesian bids",suited,2,30725/195054,0.157520
+4,"dealer always names own suit, Bayesian bids",suited,3,8969/2730756,0.003284
+4,"dealer always names own suit, Bayesian bids",suited,4,0,0.000000
+4,"dealer always names own suit, Bayesian bids",suited,all_players_hit,67111/125552,0.534528
+4,"dealer always names own suit, Bayesian bids",jester,0,68211/455126,0.149873
+4,"dealer always names own suit, Bayesian bids",jester,1,157861/227563,0.693702
+4,"dealer always names own suit, Bayesian bids",jester,2,3747/23954,0.156425
+4,"dealer always names own suit, Bayesian bids",jester,3,0,0.000000
+4,"dealer always names own suit, Bayesian bids",jester,4,0,0.000000
+4,"dealer always names own suit, Bayesian bids",jester,all_players_hit,4279/7847,0.545304
+4,"dealer always names own suit, Bayesian bids",wizard,0,9024/227563,0.039655
+4,"dealer always names own suit, Bayesian bids",wizard,1,195827/227563,0.860540
+4,"dealer always names own suit, Bayesian bids",wizard,2,22712/227563,0.099805
+4,"dealer always names own suit, Bayesian bids",wizard,3,0,0.000000
+4,"dealer always names own suit, Bayesian bids",wizard,4,0,0.000000
+4,"dealer always names own suit, Bayesian bids",wizard,all_players_hit,77530/97527,0.794959
+4,"dealer always names own suit, prior-threshold bids",ALL,0,311637/1137815,0.273891
+4,"dealer always names own suit, prior-threshold bids",ALL,1,526902/1137815,0.463082
+4,"dealer always names own suit, prior-threshold bids",ALL,2,248797/1137815,0.218662
+4,"dealer always names own suit, prior-threshold bids",ALL,3,2493/59885,0.041630
+4,"dealer always names own suit, prior-threshold bids",ALL,4,3112/1137815,0.002735
+4,"dealer always names own suit, prior-threshold bids",ALL,all_players_hit,1025959/2275630,0.450846
+4,"dealer always names own suit, prior-threshold bids",suited,0,19393/65018,0.298271
+4,"dealer always names own suit, prior-threshold bids",suited,1,14190/32509,0.436495
+4,"dealer always names own suit, prior-threshold bids",suited,2,7095/32509,0.218247
+4,"dealer always names own suit, prior-threshold bids",suited,3,1430/32509,0.043988
+4,"dealer always names own suit, prior-threshold bids",suited,4,195/65018,0.002999
+4,"dealer always names own suit, prior-threshold bids",suited,all_players_hit,14190/32509,0.436495
+4,"dealer always names own suit, prior-threshold bids",jester,0,68211/455126,0.149873
+4,"dealer always names own suit, prior-threshold bids",jester,1,157410/227563,0.691721
+4,"dealer always names own suit, prior-threshold bids",jester,2,34155/227563,0.150090
+4,"dealer always names own suit, prior-threshold bids",jester,3,1870/227563,0.008218
+4,"dealer always names own suit, prior-threshold bids",jester,4,45/455126,0.000099
+4,"dealer always names own suit, prior-threshold bids",jester,all_players_hit,123640/227563,0.543322
+4,"dealer always names own suit, prior-threshold bids",wizard,0,2632/32509,0.080962
+4,"dealer always names own suit, prior-threshold bids",wizard,1,18858/32509,0.580086
+4,"dealer always names own suit, prior-threshold bids",wizard,2,9513/32509,0.292627
+4,"dealer always names own suit, prior-threshold bids",wizard,3,1443/32509,0.044388
+4,"dealer always names own suit, prior-threshold bids",wizard,4,63/32509,0.001938
+4,"dealer always names own suit, prior-threshold bids",wizard,all_players_hit,35431/65018,0.544941
+4,"non-listener trump rule, Bayesian bids",ALL,0,387143/1437240,0.269366
+4,"non-listener trump rule, Bayesian bids",ALL,1,1932118/3413445,0.566032
+4,"non-listener trump rule, Bayesian bids",ALL,2,13241633/81922680,0.161636
+4,"non-listener trump rule, Bayesian bids",ALL,3,30383/10240335,0.002967
+4,"non-listener trump rule, Bayesian bids",ALL,4,0,0.000000
+4,"non-listener trump rule, Bayesian bids",ALL,all_players_hit,87168719/163845360,0.532018
+4,"non-listener trump rule, Bayesian bids",suited,0,72283/260072,0.277935
+4,"non-listener trump rule, Bayesian bids",suited,1,1021777/1820504,0.561261
+4,"non-listener trump rule, Bayesian bids",suited,2,30725/195054,0.157520
+4,"non-listener trump rule, Bayesian bids",suited,3,8969/2730756,0.003284
+4,"non-listener trump rule, Bayesian bids",suited,4,0,0.000000
+4,"non-listener trump rule, Bayesian bids",suited,all_players_hit,67111/125552,0.534528
+4,"non-listener trump rule, Bayesian bids",jester,0,68211/455126,0.149873
+4,"non-listener trump rule, Bayesian bids",jester,1,157861/227563,0.693702
+4,"non-listener trump rule, Bayesian bids",jester,2,3747/23954,0.156425
+4,"non-listener trump rule, Bayesian bids",jester,3,0,0.000000
+4,"non-listener trump rule, Bayesian bids",jester,4,0,0.000000
+4,"non-listener trump rule, Bayesian bids",jester,all_players_hit,4279/7847,0.545304
+4,"non-listener trump rule, Bayesian bids",wizard,0,9020/32509,0.277462
+4,"non-listener trump rule, Bayesian bids",wizard,1,47945/95816,0.500386
+4,"non-listener trump rule, Bayesian bids",wizard,2,401139/1820504,0.220345
+4,"non-listener trump rule, Bayesian bids",wizard,3,235/130036,0.001807
+4,"non-listener trump rule, Bayesian bids",wizard,4,0,0.000000
+4,"non-listener trump rule, Bayesian bids",wizard,all_players_hit,2654905/5461512,0.486112
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,0,189194/487635,0.387983
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,1,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,2,24952447/40961340,0.609171
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,3,116597/40961340,0.002847
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,4,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,all_players_hit,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,0,12642/32509,0.388877
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,1,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,2,87361/143724,0.607839
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,3,8969/2730756,0.003284
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,4,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,all_players_hit,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,0,5247/32509,0.161401
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,1,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,2,27262/32509,0.838599
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,3,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,4,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,all_players_hit,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,0,19601/32509,0.602941
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,1,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,2,12908/32509,0.397059
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,3,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,4,0,0.000000
+4,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,all_players_hit,0,0.000000
+5,equilibrium,ALL,0,28708013/125159650,0.229371
+5,equilibrium,ALL,1,153294761/257471280,0.595386
+5,equilibrium,ALL,2,1568538577/9011494800,0.174060
+5,equilibrium,ALL,3,34619/29258100,0.001183
+5,equilibrium,ALL,4,0,0.000000
+5,equilibrium,ALL,5,0,0.000000
+5,equilibrium,ALL,all_players_hit,357984983/643678200,0.556155
+5,equilibrium,suited,0,37023/162545,0.227771
+5,equilibrium,suited,1,32173549/54615120,0.589096
+5,equilibrium,suited,2,3309093/18205040,0.181768
+5,equilibrium,suited,3,2663/1950540,0.001365
+5,equilibrium,suited,4,0,0.000000
+5,equilibrium,suited,5,0,0.000000
+5,equilibrium,suited,all_players_hit,55364919/100127720,0.552943
+5,equilibrium,jester,0,8538777/25031930,0.341115
+5,equilibrium,jester,1,13135761/25031930,0.524760
+5,equilibrium,jester,2,1678696/12515965,0.134124
+5,equilibrium,jester,3,0,0.000000
+5,equilibrium,jester,4,0,0.000000
+5,equilibrium,jester,5,0,0.000000
+5,equilibrium,jester,all_players_hit,11346561/25031930,0.453284
+5,equilibrium,wizard,0,1732608/12515965,0.138432
+5,equilibrium,wizard,1,1477766/1976205,0.747780
+5,equilibrium,wizard,2,4272517/37547895,0.113788
+5,equilibrium,wizard,3,0,0.000000
+5,equilibrium,wizard,4,0,0.000000
+5,equilibrium,wizard,5,0,0.000000
+5,equilibrium,wizard,all_players_hit,7518011/10727970,0.700786
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,0,101183/303050,0.333882
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,1,782368/1787995,0.437567
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,2,35697/188210,0.189666
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,3,128157/3575990,0.035838
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,4,15889/5363985,0.002962
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,5,4529/53639850,0.000084
+5,"no_inference (prior thresholds, equilibrium trump rule)",ALL,all_players_hit,27048584/62579825,0.432225
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,0,77832/227563,0.342024
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,1,97290/227563,0.427530
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,2,43240/227563,0.190013
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,3,8460/227563,0.037177
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,4,720/227563,0.003164
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,5,3/32509,0.000092
+5,"no_inference (prior thresholds, equilibrium trump rule)",suited,all_players_hit,97290/227563,0.427530
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,0,8538777/25031930,0.341115
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,1,1289808/2503193,0.515265
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,2,332469/2503193,0.132818
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,3,26406/2503193,0.010549
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,4,1259/5006386,0.000251
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,5,2/1787995,0.000001
+5,"no_inference (prior thresholds, equilibrium trump rule)",jester,all_players_hit,1110888/2503193,0.443788
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,0,78960/357599,0.220806
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,1,175350/357599,0.490354
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,2,173075/715198,0.241996
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,3,31275/715198,0.043729
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,4,2181/715198,0.003050
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,5,47/715198,0.000066
+5,"no_inference (prior thresholds, equilibrium trump rule)",wizard,all_players_hit,6028962/12515965,0.481702
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,0,42800019/125159650,0.341963
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,1,5424156/12515965,0.433379
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,2,6991429/37547895,0.186200
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,3,443082/12515965,0.035401
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,4,223019/75095790,0.002970
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,5,2312/26819925,0.000086
+5,no_inference + dealer trump rule optimal for a non-listener,ALL,all_players_hit,90924/212135,0.428614
+5,no_inference + dealer trump rule optimal for a non-listener,suited,0,77832/227563,0.342024
+5,no_inference + dealer trump rule optimal for a non-listener,suited,1,97290/227563,0.427530
+5,no_inference + dealer trump rule optimal for a non-listener,suited,2,43240/227563,0.190013
+5,no_inference + dealer trump rule optimal for a non-listener,suited,3,8460/227563,0.037177
+5,no_inference + dealer trump rule optimal for a non-listener,suited,4,720/227563,0.003164
+5,no_inference + dealer trump rule optimal for a non-listener,suited,5,3/32509,0.000092
+5,no_inference + dealer trump rule optimal for a non-listener,suited,all_players_hit,97290/227563,0.427530
+5,no_inference + dealer trump rule optimal for a non-listener,jester,0,8538777/25031930,0.341115
+5,no_inference + dealer trump rule optimal for a non-listener,jester,1,1289808/2503193,0.515265
+5,no_inference + dealer trump rule optimal for a non-listener,jester,2,332469/2503193,0.132818
+5,no_inference + dealer trump rule optimal for a non-listener,jester,3,26406/2503193,0.010549
+5,no_inference + dealer trump rule optimal for a non-listener,jester,4,1259/5006386,0.000251
+5,no_inference + dealer trump rule optimal for a non-listener,jester,5,2/1787995,0.000001
+5,no_inference + dealer trump rule optimal for a non-listener,jester,all_players_hit,1110888/2503193,0.443788
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,0,77832/227563,0.342024
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,1,97290/227563,0.427530
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,2,43240/227563,0.190013
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,3,8460/227563,0.037177
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,4,720/227563,0.003164
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,5,3/32509,0.000092
+5,no_inference + dealer trump rule optimal for a non-listener,wizard,all_players_hit,97290/227563,0.427530
+5,"dealer always names own suit, Bayesian bids",ALL,0,3977387/17879950,0.222450
+5,"dealer always names own suit, Bayesian bids",ALL,1,5427690523/9011494800,0.602307
+5,"dealer always names own suit, Bayesian bids",ALL,2,1568538577/9011494800,0.174060
+5,"dealer always names own suit, Bayesian bids",ALL,3,34619/29258100,0.001183
+5,"dealer always names own suit, Bayesian bids",ALL,4,0,0.000000
+5,"dealer always names own suit, Bayesian bids",ALL,5,0,0.000000
+5,"dealer always names own suit, Bayesian bids",ALL,all_players_hit,360783767/643678200,0.560503
+5,"dealer always names own suit, Bayesian bids",suited,0,37023/162545,0.227771
+5,"dealer always names own suit, Bayesian bids",suited,1,32173549/54615120,0.589096
+5,"dealer always names own suit, Bayesian bids",suited,2,3309093/18205040,0.181768
+5,"dealer always names own suit, Bayesian bids",suited,3,2663/1950540,0.001365
+5,"dealer always names own suit, Bayesian bids",suited,4,0,0.000000
+5,"dealer always names own suit, Bayesian bids",suited,5,0,0.000000
+5,"dealer always names own suit, Bayesian bids",suited,all_players_hit,55364919/100127720,0.552943
+5,"dealer always names own suit, Bayesian bids",jester,0,8538777/25031930,0.341115
+5,"dealer always names own suit, Bayesian bids",jester,1,13135761/25031930,0.524760
+5,"dealer always names own suit, Bayesian bids",jester,2,1678696/12515965,0.134124
+5,"dealer always names own suit, Bayesian bids",jester,3,0,0.000000
+5,"dealer always names own suit, Bayesian bids",jester,4,0,0.000000
+5,"dealer always names own suit, Bayesian bids",jester,5,0,0.000000
+5,"dealer always names own suit, Bayesian bids",jester,all_players_hit,11346561/25031930,0.453284
+5,"dealer always names own suit, Bayesian bids",wizard,0,433152/12515965,0.034608
+5,"dealer always names own suit, Bayesian bids",wizard,1,100238/117705,0.851604
+5,"dealer always names own suit, Bayesian bids",wizard,2,4272517/37547895,0.113788
+5,"dealer always names own suit, Bayesian bids",wizard,3,0,0.000000
+5,"dealer always names own suit, Bayesian bids",wizard,4,0,0.000000
+5,"dealer always names own suit, Bayesian bids",wizard,5,0,0.000000
+5,"dealer always names own suit, Bayesian bids",wizard,all_players_hit,8217707/10727970,0.766008
+5,"dealer always names own suit, prior-threshold bids",ALL,0,101183/303050,0.333882
+5,"dealer always names own suit, prior-threshold bids",ALL,1,782368/1787995,0.437567
+5,"dealer always names own suit, prior-threshold bids",ALL,2,35697/188210,0.189666
+5,"dealer always names own suit, prior-threshold bids",ALL,3,128157/3575990,0.035838
+5,"dealer always names own suit, prior-threshold bids",ALL,4,15889/5363985,0.002962
+5,"dealer always names own suit, prior-threshold bids",ALL,5,4529/53639850,0.000084
+5,"dealer always names own suit, prior-threshold bids",ALL,all_players_hit,27048584/62579825,0.432225
+5,"dealer always names own suit, prior-threshold bids",suited,0,77832/227563,0.342024
+5,"dealer always names own suit, prior-threshold bids",suited,1,97290/227563,0.427530
+5,"dealer always names own suit, prior-threshold bids",suited,2,43240/227563,0.190013
+5,"dealer always names own suit, prior-threshold bids",suited,3,8460/227563,0.037177
+5,"dealer always names own suit, prior-threshold bids",suited,4,720/227563,0.003164
+5,"dealer always names own suit, prior-threshold bids",suited,5,3/32509,0.000092
+5,"dealer always names own suit, prior-threshold bids",suited,all_players_hit,97290/227563,0.427530
+5,"dealer always names own suit, prior-threshold bids",jester,0,8538777/25031930,0.341115
+5,"dealer always names own suit, prior-threshold bids",jester,1,1289808/2503193,0.515265
+5,"dealer always names own suit, prior-threshold bids",jester,2,332469/2503193,0.132818
+5,"dealer always names own suit, prior-threshold bids",jester,3,26406/2503193,0.010549
+5,"dealer always names own suit, prior-threshold bids",jester,4,1259/5006386,0.000251
+5,"dealer always names own suit, prior-threshold bids",jester,5,2/1787995,0.000001
+5,"dealer always names own suit, prior-threshold bids",jester,all_players_hit,1110888/2503193,0.443788
+5,"dealer always names own suit, prior-threshold bids",wizard,0,78960/357599,0.220806
+5,"dealer always names own suit, prior-threshold bids",wizard,1,175350/357599,0.490354
+5,"dealer always names own suit, prior-threshold bids",wizard,2,173075/715198,0.241996
+5,"dealer always names own suit, prior-threshold bids",wizard,3,31275/715198,0.043729
+5,"dealer always names own suit, prior-threshold bids",wizard,4,2181/715198,0.003050
+5,"dealer always names own suit, prior-threshold bids",wizard,5,47/715198,0.000066
+5,"dealer always names own suit, prior-threshold bids",wizard,all_players_hit,6028962/12515965,0.481702
+5,"non-listener trump rule, Bayesian bids",ALL,0,5934889/25031930,0.237093
+5,"non-listener trump rule, Bayesian bids",ALL,1,748331063/1287356400,0.581293
+5,"non-listener trump rule, Bayesian bids",ALL,2,162306437/901149480,0.180110
+5,"non-listener trump rule, Bayesian bids",ALL,3,229711/152737200,0.001504
+5,"non-listener trump rule, Bayesian bids",ALL,4,0,0.000000
+5,"non-listener trump rule, Bayesian bids",ALL,5,0,0.000000
+5,"non-listener trump rule, Bayesian bids",ALL,all_players_hit,6802694/12515965,0.543521
+5,"non-listener trump rule, Bayesian bids",suited,0,37023/162545,0.227771
+5,"non-listener trump rule, Bayesian bids",suited,1,32173549/54615120,0.589096
+5,"non-listener trump rule, Bayesian bids",suited,2,3309093/18205040,0.181768
+5,"non-listener trump rule, Bayesian bids",suited,3,2663/1950540,0.001365
+5,"non-listener trump rule, Bayesian bids",suited,4,0,0.000000
+5,"non-listener trump rule, Bayesian bids",suited,5,0,0.000000
+5,"non-listener trump rule, Bayesian bids",suited,all_players_hit,55364919/100127720,0.552943
+5,"non-listener trump rule, Bayesian bids",jester,0,8538777/25031930,0.341115
+5,"non-listener trump rule, Bayesian bids",jester,1,13135761/25031930,0.524760
+5,"non-listener trump rule, Bayesian bids",jester,2,1678696/12515965,0.134124
+5,"non-listener trump rule, Bayesian bids",jester,3,0,0.000000
+5,"non-listener trump rule, Bayesian bids",jester,4,0,0.000000
+5,"non-listener trump rule, Bayesian bids",jester,5,0,0.000000
+5,"non-listener trump rule, Bayesian bids",jester,all_players_hit,11346561/25031930,0.453284
+5,"non-listener trump rule, Bayesian bids",wizard,0,41328/162545,0.254256
+5,"non-listener trump rule, Bayesian bids",wizard,1,10741389/20025544,0.536384
+5,"non-listener trump rule, Bayesian bids",wizard,2,24577213/120153264,0.204549
+5,"non-listener trump rule, Bayesian bids",wizard,3,2890297/600766320,0.004811
+5,"non-listener trump rule, Bayesian bids",wizard,4,0,0.000000
+5,"non-listener trump rule, Bayesian bids",wizard,5,0,0.000000
+5,"non-listener trump rule, Bayesian bids",wizard,all_players_hit,51193089/100127720,0.511278
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,0,101265481/300383160,0.337121
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,1,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,2,2981433859/4505747400,0.661696
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,3,34619/29258100,0.001183
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,4,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,5,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,all_players_hit,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,0,83205/260072,0.319931
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,1,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,2,2647679/3901080,0.678704
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,3,2663/1950540,0.001365
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,4,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,5,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,all_players_hit,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,0,167427/455126,0.367870
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,1,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,2,287699/455126,0.632130
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,3,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,4,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,5,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,all_players_hit,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,0,189473/357599,0.529848
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,1,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,2,168126/357599,0.470152
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,3,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,4,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,5,0,0.000000
+5,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,all_players_hit,0,0.000000
+6,equilibrium,ALL,0,4727917/22528737,0.209862
+6,equilibrium,ALL,1,317267408/524375775,0.605038
+6,equilibrium,ALL,2,4337132/23431275,0.185100
+6,equilibrium,ALL,3,0,0.000000
+6,equilibrium,ALL,4,0,0.000000
+6,equilibrium,ALL,5,0,0.000000
+6,equilibrium,ALL,6,0,0.000000
+6,equilibrium,ALL,all_players_hit,27289502311/48662071920,0.560796
+6,equilibrium,suited,0,12943/65018,0.199068
+6,equilibrium,suited,1,58609853/96551730,0.607031
+6,equilibrium,suited,2,9360761/48275865,0.193901
+6,equilibrium,suited,3,0,0.000000
+6,equilibrium,suited,4,0,0.000000
+6,equilibrium,suited,5,0,0.000000
+6,equilibrium,suited,6,0,0.000000
+6,equilibrium,suited,all_players_hit,1303832093/2317241520,0.562666
+6,equilibrium,jester,0,292825/715198,0.409432
+6,equilibrium,jester,1,2349101/5006386,0.469221
+6,equilibrium,jester,2,303755/2503193,0.121347
+6,equilibrium,jester,3,0,0.000000
+6,equilibrium,jester,4,0,0.000000
+6,equilibrium,jester,5,0,0.000000
+6,equilibrium,jester,6,0,0.000000
+6,equilibrium,jester,all_players_hit,2761837/6436782,0.429071
+6,equilibrium,wizard,0,1131008/7509579,0.150609
+6,equilibrium,wizard,1,144963389/202758633,0.714955
+6,equilibrium,wizard,2,134276/998811,0.134436
+6,equilibrium,wizard,3,0,0.000000
+6,equilibrium,wizard,4,0,0.000000
+6,equilibrium,wizard,5,0,0.000000
+6,equilibrium,wizard,6,0,0.000000
+6,equilibrium,wizard,all_players_hit,903246821/1351724220,0.668218
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,0,617027/1755486,0.351485
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,1,16045928/37547895,0.427346
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,2,8223727/45057474,0.182516
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,3,2385599/67586211,0.035297
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,4,48443/15019158,0.003225
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,5,14507/112643685,0.000129
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,6,1139/675862110,0.000002
+6,"no_inference (prior thresholds, equilibrium trump rule)",ALL,all_players_hit,61470883/144827595,0.424442
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,0,378350/1072797,0.352676
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,1,151340/357599,0.423211
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,2,65800/357599,0.184005
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,3,39200/1072797,0.036540
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,4,1225/357599,0.003426
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,5,50/357599,0.000140
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,6,2/1072797,0.000002
+6,"no_inference (prior thresholds, equilibrium trump rule)",suited,all_players_hit,151340/357599,0.423211
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,0,292825/715198,0.409432
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,1,1124448/2503193,0.449205
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,2,320385/2503193,0.127991
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,3,32330/2503193,0.012916
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,4,2265/5006386,0.000452
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,5,10/2503193,0.000004
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,6,0,0.000000
+6,"no_inference (prior thresholds, equilibrium trump rule)",jester,all_players_hit,1316501/3218391,0.409056
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,0,894880/3218391,0.278052
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,1,164220/357599,0.459229
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,2,467075/2145594,0.217690
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,3,935425/22528737,0.041521
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,4,8500/2503193,0.003396
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,5,827/7509579,0.000110
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,6,47/45057474,0.000001
+6,"no_inference (prior thresholds, equilibrium trump rule)",wizard,all_players_hit,151760/332937,0.455822
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,0,79955681/225287370,0.354905
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,1,15956849/37547895,0.424973
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,2,2268842/12515965,0.181276
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,3,3988678/112643685,0.035410
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,4,247727/75095790,0.003299
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,5,10163/75095790,0.000135
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,6,1/545490,0.000002
+6,no_inference + dealer trump rule optimal for a non-listener,ALL,all_players_hit,142707116/337931055,0.422297
+6,no_inference + dealer trump rule optimal for a non-listener,suited,0,378350/1072797,0.352676
+6,no_inference + dealer trump rule optimal for a non-listener,suited,1,151340/357599,0.423211
+6,no_inference + dealer trump rule optimal for a non-listener,suited,2,65800/357599,0.184005
+6,no_inference + dealer trump rule optimal for a non-listener,suited,3,39200/1072797,0.036540
+6,no_inference + dealer trump rule optimal for a non-listener,suited,4,1225/357599,0.003426
+6,no_inference + dealer trump rule optimal for a non-listener,suited,5,50/357599,0.000140
+6,no_inference + dealer trump rule optimal for a non-listener,suited,6,2/1072797,0.000002
+6,no_inference + dealer trump rule optimal for a non-listener,suited,all_players_hit,151340/357599,0.423211
+6,no_inference + dealer trump rule optimal for a non-listener,jester,0,292825/715198,0.409432
+6,no_inference + dealer trump rule optimal for a non-listener,jester,1,1124448/2503193,0.449205
+6,no_inference + dealer trump rule optimal for a non-listener,jester,2,320385/2503193,0.127991
+6,no_inference + dealer trump rule optimal for a non-listener,jester,3,32330/2503193,0.012916
+6,no_inference + dealer trump rule optimal for a non-listener,jester,4,2265/5006386,0.000452
+6,no_inference + dealer trump rule optimal for a non-listener,jester,5,10/2503193,0.000004
+6,no_inference + dealer trump rule optimal for a non-listener,jester,6,0,0.000000
+6,no_inference + dealer trump rule optimal for a non-listener,jester,all_players_hit,1316501/3218391,0.409056
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,0,224848/682689,0.329356
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,1,1060461/2503193,0.423643
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,2,498341/2503193,0.199082
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,3,324488/7509579,0.043210
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,4,1608/357599,0.004497
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,5,149/715198,0.000208
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,6,7/2145594,0.000003
+6,no_inference + dealer trump rule optimal for a non-listener,wizard,all_players_hit,1060461/2503193,0.423643
+6,"dealer always names own suit, Bayesian bids",ALL,0,113673893/563218425,0.201829
+6,"dealer always names own suit, Bayesian bids",ALL,1,9322903696/15206897475,0.613071
+6,"dealer always names own suit, Bayesian bids",ALL,2,4337132/23431275,0.185100
+6,"dealer always names own suit, Bayesian bids",ALL,3,0,0.000000
+6,"dealer always names own suit, Bayesian bids",ALL,4,0,0.000000
+6,"dealer always names own suit, Bayesian bids",ALL,5,0,0.000000
+6,"dealer always names own suit, Bayesian bids",ALL,6,0,0.000000
+6,"dealer always names own suit, Bayesian bids",ALL,all_players_hit,27512276023/48662071920,0.565374
+6,"dealer always names own suit, Bayesian bids",suited,0,12943/65018,0.199068
+6,"dealer always names own suit, Bayesian bids",suited,1,58609853/96551730,0.607031
+6,"dealer always names own suit, Bayesian bids",suited,2,9360761/48275865,0.193901
+6,"dealer always names own suit, Bayesian bids",suited,3,0,0.000000
+6,"dealer always names own suit, Bayesian bids",suited,4,0,0.000000
+6,"dealer always names own suit, Bayesian bids",suited,5,0,0.000000
+6,"dealer always names own suit, Bayesian bids",suited,6,0,0.000000
+6,"dealer always names own suit, Bayesian bids",suited,all_players_hit,1303832093/2317241520,0.562666
+6,"dealer always names own suit, Bayesian bids",jester,0,292825/715198,0.409432
+6,"dealer always names own suit, Bayesian bids",jester,1,2349101/5006386,0.469221
+6,"dealer always names own suit, Bayesian bids",jester,2,303755/2503193,0.121347
+6,"dealer always names own suit, Bayesian bids",jester,3,0,0.000000
+6,"dealer always names own suit, Bayesian bids",jester,4,0,0.000000
+6,"dealer always names own suit, Bayesian bids",jester,5,0,0.000000
+6,"dealer always names own suit, Bayesian bids",jester,6,0,0.000000
+6,"dealer always names own suit, Bayesian bids",jester,all_players_hit,2761837/6436782,0.429071
+6,"dealer always names own suit, Bayesian bids",wizard,0,1131008/37547895,0.030122
+6,"dealer always names own suit, Bayesian bids",wizard,1,846965809/1013793165,0.835442
+6,"dealer always names own suit, Bayesian bids",wizard,2,134276/998811,0.134436
+6,"dealer always names own suit, Bayesian bids",wizard,3,0,0.000000
+6,"dealer always names own suit, Bayesian bids",wizard,4,0,0.000000
+6,"dealer always names own suit, Bayesian bids",wizard,5,0,0.000000
+6,"dealer always names own suit, Bayesian bids",wizard,6,0,0.000000
+6,"dealer always names own suit, Bayesian bids",wizard,all_players_hit,332023067/450574740,0.736888
+6,"dealer always names own suit, prior-threshold bids",ALL,0,617027/1755486,0.351485
+6,"dealer always names own suit, prior-threshold bids",ALL,1,16045928/37547895,0.427346
+6,"dealer always names own suit, prior-threshold bids",ALL,2,8223727/45057474,0.182516
+6,"dealer always names own suit, prior-threshold bids",ALL,3,2385599/67586211,0.035297
+6,"dealer always names own suit, prior-threshold bids",ALL,4,48443/15019158,0.003225
+6,"dealer always names own suit, prior-threshold bids",ALL,5,14507/112643685,0.000129
+6,"dealer always names own suit, prior-threshold bids",ALL,6,1139/675862110,0.000002
+6,"dealer always names own suit, prior-threshold bids",ALL,all_players_hit,61470883/144827595,0.424442
+6,"dealer always names own suit, prior-threshold bids",suited,0,378350/1072797,0.352676
+6,"dealer always names own suit, prior-threshold bids",suited,1,151340/357599,0.423211
+6,"dealer always names own suit, prior-threshold bids",suited,2,65800/357599,0.184005
+6,"dealer always names own suit, prior-threshold bids",suited,3,39200/1072797,0.036540
+6,"dealer always names own suit, prior-threshold bids",suited,4,1225/357599,0.003426
+6,"dealer always names own suit, prior-threshold bids",suited,5,50/357599,0.000140
+6,"dealer always names own suit, prior-threshold bids",suited,6,2/1072797,0.000002
+6,"dealer always names own suit, prior-threshold bids",suited,all_players_hit,151340/357599,0.423211
+6,"dealer always names own suit, prior-threshold bids",jester,0,292825/715198,0.409432
+6,"dealer always names own suit, prior-threshold bids",jester,1,1124448/2503193,0.449205
+6,"dealer always names own suit, prior-threshold bids",jester,2,320385/2503193,0.127991
+6,"dealer always names own suit, prior-threshold bids",jester,3,32330/2503193,0.012916
+6,"dealer always names own suit, prior-threshold bids",jester,4,2265/5006386,0.000452
+6,"dealer always names own suit, prior-threshold bids",jester,5,10/2503193,0.000004
+6,"dealer always names own suit, prior-threshold bids",jester,6,0,0.000000
+6,"dealer always names own suit, prior-threshold bids",jester,all_players_hit,1316501/3218391,0.409056
+6,"dealer always names own suit, prior-threshold bids",wizard,0,894880/3218391,0.278052
+6,"dealer always names own suit, prior-threshold bids",wizard,1,164220/357599,0.459229
+6,"dealer always names own suit, prior-threshold bids",wizard,2,467075/2145594,0.217690
+6,"dealer always names own suit, prior-threshold bids",wizard,3,935425/22528737,0.041521
+6,"dealer always names own suit, prior-threshold bids",wizard,4,8500/2503193,0.003396
+6,"dealer always names own suit, prior-threshold bids",wizard,5,827/7509579,0.000110
+6,"dealer always names own suit, prior-threshold bids",wizard,6,47/45057474,0.000001
+6,"dealer always names own suit, prior-threshold bids",wizard,all_players_hit,151760/332937,0.455822
+6,"non-listener trump rule, Bayesian bids",ALL,0,51762191/241379325,0.214443
+6,"non-listener trump rule, Bayesian bids",ALL,1,7242382769/12165517980,0.595321
+6,"non-listener trump rule, Bayesian bids",ALL,2,9238021453/48662071920,0.189840
+6,"non-listener trump rule, Bayesian bids",ALL,3,32102809/81103453200,0.000396
+6,"non-listener trump rule, Bayesian bids",ALL,4,0,0.000000
+6,"non-listener trump rule, Bayesian bids",ALL,5,0,0.000000
+6,"non-listener trump rule, Bayesian bids",ALL,6,0,0.000000
+6,"non-listener trump rule, Bayesian bids",ALL,all_players_hit,134255128627/243310359600,0.551786
+6,"non-listener trump rule, Bayesian bids",suited,0,12943/65018,0.199068
+6,"non-listener trump rule, Bayesian bids",suited,1,58609853/96551730,0.607031
+6,"non-listener trump rule, Bayesian bids",suited,2,9360761/48275865,0.193901
+6,"non-listener trump rule, Bayesian bids",suited,3,0,0.000000
+6,"non-listener trump rule, Bayesian bids",suited,4,0,0.000000
+6,"non-listener trump rule, Bayesian bids",suited,5,0,0.000000
+6,"non-listener trump rule, Bayesian bids",suited,6,0,0.000000
+6,"non-listener trump rule, Bayesian bids",suited,all_players_hit,1303832093/2317241520,0.562666
+6,"non-listener trump rule, Bayesian bids",jester,0,292825/715198,0.409432
+6,"non-listener trump rule, Bayesian bids",jester,1,2349101/5006386,0.469221
+6,"non-listener trump rule, Bayesian bids",jester,2,303755/2503193,0.121347
+6,"non-listener trump rule, Bayesian bids",jester,3,0,0.000000
+6,"non-listener trump rule, Bayesian bids",jester,4,0,0.000000
+6,"non-listener trump rule, Bayesian bids",jester,5,0,0.000000
+6,"non-listener trump rule, Bayesian bids",jester,6,0,0.000000
+6,"non-listener trump rule, Bayesian bids",jester,all_players_hit,2761837/6436782,0.429071
+6,"non-listener trump rule, Bayesian bids",wizard,0,320866/1462905,0.219335
+6,"non-listener trump rule, Bayesian bids",wizard,1,329737471/579310380,0.569190
+6,"non-listener trump rule, Bayesian bids",wizard,2,3333970817/16220690640,0.205538
+6,"non-listener trump rule, Bayesian bids",wizard,3,32102809/5406896880,0.005937
+6,"non-listener trump rule, Bayesian bids",wizard,4,0,0.000000
+6,"non-listener trump rule, Bayesian bids",wizard,5,0,0.000000
+6,"non-listener trump rule, Bayesian bids",wizard,6,0,0.000000
+6,"non-listener trump rule, Bayesian bids",wizard,all_players_hit,2161644731/4055172660,0.533059
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,0,18985968/62579825,0.303388
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,1,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,2,43593857/62579825,0.696612
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,3,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,4,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,5,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,6,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",ALL,all_players_hit,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,0,127581/455126,0.280320
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,1,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,2,327545/455126,0.719680
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,3,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,4,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,5,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,6,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",suited,all_players_hit,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,0,316251/715198,0.442187
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,1,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,2,398947/715198,0.557813
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,3,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,4,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,5,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,6,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",jester,all_players_hit,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,0,830472/1787995,0.464471
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,1,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,2,957523/1787995,0.535529
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,3,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,4,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,5,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,6,0,0.000000
+6,"plus/minus-one variant: equilibrium strategies, dealer bid forced",wizard,all_players_hit,0,0.000000

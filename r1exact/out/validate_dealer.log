@@ -1,0 +1,11 @@
+n=3: 26 non-degenerate dealer values (13 ranks x own/other suit), 2000000 deals each: max |z| = 2.21; sign of V_own - V_other reproduced for 13/13 ranks, weakest at 212.8 standard errors
+      rank  2: own suit MC 21.817 (exact 21.806)   another suit MC 19.890 (exact 19.891)
+n=4: 26 non-degenerate dealer values (13 ranks x own/other suit), 2000000 deals each: max |z| = 2.86; sign of V_own - V_other reproduced for 13/13 ranks, weakest at 20.6 standard errors
+      rank  4: own suit MC 20.853 (exact 20.848)   another suit MC 19.645 (exact 19.652)
+      rank  3: own suit MC 19.635 (exact 19.621)   another suit MC 19.835 (exact 19.834)
+n=5: 26 non-degenerate dealer values (13 ranks x own/other suit), 2000000 deals each: max |z| = 1.76; sign of V_own - V_other reproduced for 13/13 ranks, weakest at 41.4 standard errors
+      rank  5: own suit MC 20.073 (exact 20.071)   another suit MC 19.702 (exact 19.701)
+      rank  4: own suit MC 18.739 (exact 18.733)   another suit MC 19.820 (exact 19.818)
+n=6: 25 non-degenerate dealer values (13 ranks x own/other suit), 2000000 deals each: max |z| = 1.64; sign of V_own - V_other reproduced for 13/13 ranks, weakest at 36.5 standard errors
+      rank  6: own suit MC 20.062 (exact 20.062)   another suit MC 19.757 (exact 19.757)
+      rank  5: own suit MC 18.628 (exact 18.637)   another suit MC 19.838 (exact 19.839)

@@ -1,0 +1,41 @@
+n,scenario,turnups,dealer_ev,dealer_loss_vs_base,dealer_ev_exact
+3,base game equilibrium,ALL,19.3609,,
+3,"variant, equilibrium strategies with dealer bid forced",ALL,2.4762,16.8847,24982/10089
+3,"variant, equilibrium strategies with dealer bid forced",suited,3.4251,15.6391,334040/97527
+3,"variant, equilibrium strategies with dealer bid forced",jester,-2.2906,20.2974,-223400/97527
+3,"variant, equilibrium strategies with dealer bid forced",wizard,-5.0933,29.6660,-496730/97527
+3,"variant, dealer names own suit iff rank in {} [rule on best-reply cycle; max regret 16.6969, mean 12.4577]",ALL,2.9301,16.4308,95254/32509
+3,"variant, dealer names own suit iff rank in {} [rule on best-reply cycle; max regret 16.6969, mean 12.4577]",wizard,1.7155,22.8573,55770/32509
+3,"variant, dealer names own suit iff rank in {2,3,4,5,6,7,8,9,10,J,Q,K,A} [rule on best-reply cycle; max regret 18.2123, mean 12.9068]",ALL,2.4762,16.8847,24982/10089
+3,"variant, dealer names own suit iff rank in {2,3,4,5,6,7,8,9,10,J,Q,K,A} [rule on best-reply cycle; max regret 18.2123, mean 12.9068]",wizard,-5.0933,29.6660,-496730/97527
+3,"variant, dealer names own suit iff rank in {10,J,Q,K,A} [closest pure rule (min dealer regret); max regret 0.9619, mean 0.0652]",ALL,3.1044,16.2566,302758/97527
+3,"variant, dealer names own suit iff rank in {10,J,Q,K,A} [closest pure rule (min dealer regret); max regret 0.9619, mean 0.0652]",wizard,4.3296,20.2432,140750/32509
+4,base game equilibrium,ALL,19.6747,,
+4,"variant, equilibrium strategies with dealer bid forced",ALL,1.9449,17.7298,31866305/16384536
+4,"variant, equilibrium strategies with dealer bid forced",suited,2.3812,17.1379,4335075/1820504
+4,"variant, equilibrium strategies with dealer bid forced",jester,0.8340,17.4637,569360/682689
+4,"variant, equilibrium strategies with dealer bid forced",wizard,-2.6167,25.6908,-595470/227563
+4,"variant, dealer names own suit iff rank in {J,Q,K,A} [pure variant equilibrium; max regret 0.0000, mean 0.0000]",ALL,2.3860,17.2887,39094273/16384536
+4,"variant, dealer names own suit iff rank in {J,Q,K,A} [pure variant equilibrium; max regret 0.0000, mean 0.0000]",wizard,4.0005,19.0736,2731070/682689
+5,base game equilibrium,ALL,19.7056,,
+5,"variant, equilibrium strategies with dealer bid forced",ALL,1.7544,17.9513,790477607/450574740
+5,"variant, equilibrium strategies with dealer bid forced",suited,1.8444,17.7656,55402877/30038316
+5,"variant, equilibrium strategies with dealer bid forced",jester,3.8018,14.7595,9516583/2503193
+5,"variant, equilibrium strategies with dealer bid forced",wizard,-1.4634,23.5563,-7326465/5006386
+5,"variant, dealer names own suit iff rank in {K,A} [rule on best-reply cycle; max regret 5.4578, mean 0.6956]",ALL,2.0706,17.6350,26655847/12873564
+5,"variant, dealer names own suit iff rank in {K,A} [rule on best-reply cycle; max regret 5.4578, mean 0.6956]",wizard,3.2798,18.8131,8209854/2503193
+5,"variant, dealer names own suit iff rank in {10,J,Q,K,A} [rule on best-reply cycle; max regret 6.3061, mean 0.8235]",ALL,2.0510,17.6546,924141739/450574740
+5,"variant, dealer names own suit iff rank in {10,J,Q,K,A} [rule on best-reply cycle; max regret 6.3061, mean 0.8235]",wizard,2.9864,19.1065,44852671/15019158
+5,"variant, dealer names own suit iff rank in {J,Q,K,A} [closest pure rule (min dealer regret); max regret 0.8324, mean 0.0564]",ALL,2.0785,17.6271,936513371/450574740
+5,"variant, dealer names own suit iff rank in {J,Q,K,A} [closest pure rule (min dealer regret); max regret 0.8324, mean 0.0564]",wizard,3.3982,18.6946,17012829/5006386
+6,base game equilibrium,ALL,19.7135,,
+6,"variant, equilibrium strategies with dealer bid forced",ALL,1.6601,18.0534,3672015173/2211912360
+6,"variant, equilibrium strategies with dealer bid forced",suited,1.5846,18.0686,2570348245/1622069064
+6,"variant, equilibrium strategies with dealer bid forced",jester,4.9432,13.8421,24747607/5006386
+6,"variant, equilibrium strategies with dealer bid forced",wizard,-0.6415,22.0670,-57810275/90114948
+6,"variant, dealer names own suit iff rank in {9,10,J,Q,K,A} [rule on best-reply cycle; max regret 11.4411, mean 2.8460]",ALL,1.8086,17.9049,44005840231/24331035960
+6,"variant, dealer names own suit iff rank in {9,10,J,Q,K,A} [rule on best-reply cycle; max regret 11.4411, mean 2.8460]",wizard,1.5863,19.8392,61264009/38620692
+6,"variant, dealer names own suit iff rank in {} [rule on best-reply cycle; max regret 10.9744, mean 2.6128]",ALL,1.8460,17.8675,44913965911/24331035960
+6,"variant, dealer names own suit iff rank in {} [rule on best-reply cycle; max regret 10.9744, mean 2.6128]",wizard,2.1462,19.2793,9209561/4291188
+6,"variant, dealer names own suit iff rank in {Q,K,A} [closest pure rule (min dealer regret); max regret 0.0246, mean 0.0017]",ALL,1.9076,17.8059,348983377/182940120
+6,"variant, dealer names own suit iff rank in {Q,K,A} [closest pure rule (min dealer regret); max regret 0.0246, mean 0.0017]",wizard,3.0714,18.3541,207584887/67586211

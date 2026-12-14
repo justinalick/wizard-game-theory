@@ -1,0 +1,15 @@
+Output of check_series_ci.py and check_series_ci2.py as run by referee 3 (not re-run to save time)
+check_series_ci.py (60 outer bootstrap replicates of the 6,000 games):
+m= 10 bootstrap mean 59.57%  95% half-width 2.70 pp
+m= 20 bootstrap mean 73.11%  95% half-width 3.39 pp
+m= 50 bootstrap mean 90.32%  95% half-width 2.93 pp
+m=100 bootstrap mean 98.35%  95% half-width 0.78 pp
+check_series_ci2.py:
+m= 50 outer bootstrap (240 reps): half-width 2.64 pp noise-corrected (raw 2.65); percentile interval 88.2% to 93.2%
+m= 20 outer bootstrap (200 reps): half-width 3.47 pp noise-corrected (raw 3.48); percentile interval 69.5% to 76.4%
+m= 50 jackknife 20 blocks: half-width 2.33 pp (raw 2.41)
+m= 50 jackknife 40 blocks: half-width 3.09 pp (raw 3.28)
+m= 10 P(top) at margin -3 / 0 / +3 points per game: 56.5% / 59.5% / 62.4%  -> half-width 2.9 pp
+m= 20 P(top) at margin -3 / 0 / +3 points per game: 69.3% / 72.8% / 76.2%  -> half-width 3.4 pp
+m= 50 P(top) at margin -3 / 0 / +3 points per game: 88.1% / 91.1% / 93.2%  -> half-width 2.6 pp
+m=100 P(top) at margin -3 / 0 / +3 points per game: 97.2% / 98.4% / 99.1%  -> half-width 0.9 pp

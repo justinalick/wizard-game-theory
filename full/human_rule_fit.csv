@@ -1,0 +1,5 @@
+band,hands,rmse_tricks_human_rule,rmse_tricks_unrounded_regression,rmse_tricks_H1_table,sd_tricks,agree_with_H1_bid,within_one_of_H1_bid,mean_human_bid,mean_H1_bid
+1-3,60000,0.472,0.471,0.459,0.685,0.9118,1.0,0.48,0.464
+4-7,80000,0.687,0.686,0.669,1.103,0.8277,1.0,1.348,1.332
+8-11,80000,0.782,0.78,0.755,1.37,0.7932,0.9998,2.354,2.361
+12-15,80000,0.873,0.872,0.83,1.558,0.7349,0.9972,3.374,3.4

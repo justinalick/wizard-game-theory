@@ -1,0 +1,4 @@
+deck A (4 suits x ranks 2,5,9,Q,A; 2 Wizards; 2 Jesters), n=5: 30 real configurations, 17906 (seat,history,card) entries, 3450 prior entries: ALL EQUAL  (19s)
+deck A (4 suits x ranks 2,5,9,Q,A; 2 Wizards; 2 Jesters), n=6: 9 real configurations, 8315 (seat,history,card) entries, 1242 prior entries: ALL EQUAL  (131s)
+deck B (4 suits x ranks 2,6,10,A; 4 Wizards; 4 Jesters), n=5: 36 real configurations, 12788 (seat,history,card) entries, 4140 prior entries: ALL EQUAL  (24s)
+deck B (4 suits x ranks 2,6,10,A; 4 Wizards; 4 Jesters), n=6: 8 real configurations, 3910 (seat,history,card) entries, 1104 prior entries: ALL EQUAL  (110s)

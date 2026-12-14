@@ -1,0 +1,50 @@
+baseline in the focal chair is identical across files of the same seed: OK
+
+player      seed    games     diff   ci95    win%     ci  base ppr
+MC:10       1001     1500   +0.155  0.435   29.09   2.26    22.328
+MC:10       7101     1500   +0.533  0.426   28.74   2.25    21.848
+MC:10       7103     3000   +0.717  0.311   28.25   1.59    21.649
+MC:10       POOLED   6000   +0.531  0.218   28.58   1.13   (stratified ci 0.218)
+            seed 1001 minus other seeds: -0.50, z = -1.95
+MCI:5       1001     1500   +0.182  0.433   29.38   2.27    22.328
+MCI:5       7102     1500   +0.692  0.432   29.71   2.28    22.059
+MCI:5       7103     3000   +0.996  0.311   29.01   1.60    21.649
+MCI:5       POOLED   6000   +0.716  0.218   29.27   1.13   (stratified ci 0.218)
+            seed 1001 minus other seeds: -0.71, z = -2.79
+MCI:10      1001     3000   +2.092  0.305   35.37   1.69    22.140
+MCI:10      7103     3000   +2.659  0.305   35.01   1.69    21.649
+MCI:10      POOLED   6000   +2.376  0.216   35.19   1.19   (stratified ci 0.216)
+            seed 1001 minus other seeds: -0.57, z = -2.57
+MCI:20      1001     1000   +3.593  0.504   43.03   3.01    22.394
+MCI:20      7104     2000   +4.240  0.356   43.47   2.14    21.593
+MCI:20      POOLED   3000   +4.024  0.291   43.33   1.74   (stratified ci 0.291)
+            seed 1001 minus other seeds: -0.65, z = -2.05
+MCI:40      1001      300   +4.698  0.939   49.83   5.56    22.738
+MCI:40      7105     1000   +5.520  0.494   50.17   3.05    21.659
+MCI:40      POOLED   1300   +5.330  0.437   50.09   2.68   (stratified ci 0.437)
+            seed 1001 minus other seeds: -0.82, z = -1.52
+MCIplay:10  1001     2000   +1.932  0.352   34.97   2.06    22.225
+MCIplay:10  7106     2000   +2.577  0.342   32.92   2.03    21.786
+MCIplay:10  POOLED   4000   +2.254  0.246   33.94   1.44   (stratified ci 0.245)
+            seed 1001 minus other seeds: -0.64, z = -2.57
+MCIbid:40   1001     2000   +0.122  0.272   28.62   1.95    22.225
+MCIbid:40   7107     2000   +0.168  0.275   26.53   1.90    21.761
+MCIbid:40   POOLED   4000   +0.145  0.193   27.58   1.36   (stratified ci 0.193)
+            seed 1001 minus other seeds: -0.05, z = -0.23
+
+  MCI:10      minus MC:10       seed 1001 games  1500 diff +1.816 +- 0.428
+  MCI:10      minus MC:10       seed 7103 games  3000 diff +1.941 +- 0.308
+  MCI:10      minus MC:10       POOLED    games  4500 diff +1.900 +- 0.250
+  MCI:10      minus MCI:5       seed 1001 games  1500 diff +1.789 +- 0.431
+  MCI:10      minus MCI:5       seed 7103 games  3000 diff +1.663 +- 0.307
+  MCI:10      minus MCI:5       POOLED    games  4500 diff +1.705 +- 0.250
+  MCI:20      minus MCI:10      seed 1001 games  1000 diff +1.576 +- 0.490
+  MCI:20      minus MCI:10      POOLED    games  1000 diff +1.576 +- 0.490
+  MCI:40      minus MCI:20      seed 1001 games   300 diff +1.113 +- 0.909
+  MCI:40      minus MCI:20      POOLED    games   300 diff +1.113 +- 0.909
+  MCIplay:10  minus MCIbid:40   seed 1001 games  2000 diff +1.810 +- 0.371
+  MCIplay:10  minus MCIbid:40   POOLED    games  2000 diff +1.810 +- 0.371
+
+  pooled MCI:10 minus pooled MCI:5: +1.66 (independent-sets bound +- 0.31)
+  pooled MCI:20 minus pooled MCI:10: +1.65 (independent-sets bound +- 0.36)
+  pooled MCI:40 minus pooled MCI:20: +1.31 (independent-sets bound +- 0.53)

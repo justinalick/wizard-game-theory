@@ -1,0 +1,1 @@
+round-1 win probabilities, wizsim vs shared/test_engine (2,000,000 deals each, independent RNGs): 144 cells, max abs difference 0.0154, max |z| = 2.64 at ((6, 2), 'ntA', 0.1829, 0.1983)

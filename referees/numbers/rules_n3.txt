@@ -1,0 +1,2 @@
+FIXED POINT n=3: mask=0x1fff (min gap 1.9147)
+n=3: 1 fixed point(s) among 8192 pure rules

@@ -1,0 +1,1 @@
+shared test_engine (20000000 deals per n) vs exact priors under its own dealer rule: 121 printed probabilities, max |z| = 2.63, share |z|<2 = 0.967, max abs diff = 0.00225

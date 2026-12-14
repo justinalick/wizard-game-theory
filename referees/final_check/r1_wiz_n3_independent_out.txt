@@ -1,0 +1,42 @@
+== Convention A: Jester and Wizard holders randomize evenly
+   seat values, Wizard turned up: 18.6555, 19.4461, 24.5728   exact: 1819415/97527, 1896515/97527, 2396510/97527
+   all three make their bid: 0.8266
+   suit 0 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 1 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 2 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 3 named: seat 1 bids 1 on trump from the 8 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   dealer holding a Wizard, value by named suit: 27.3019, 27.3019, 27.3019, 27.3019
+   dealer holding a Jester, value by named suit: 20.0000, 20.0000, 20.0000, 20.0000
+   seat-2 information sets never reached: 0 of 472
+   dealer bid sets (card, suit, b1, b2) never reached given the others' rules: 0 of 944
+   suit choices in the dealer's support that are not optimal: 0 []
+   smallest margin of the dealer's rule over a suit outside its support: 1.9147 points (card 0, S rank 2)
+== B0 (for contrast): Jester holder names suit 0, Wizard holder randomizes evenly
+   seat values, Wizard turned up: 18.6857, 19.4897, 24.5475   exact: 61775/3306, 262175/13452, 4788085/195054
+   all three make their bid: 0.8332
+   suit 0 named: seat 1 bids 1 on trump from the 7 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 1 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 2 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 3 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   dealer holding a Wizard, value by named suit: 27.2958, 27.3503, 27.3503, 27.3503
+   dealer holding a Jester, value by named suit: 20.0000, 20.0000, 20.0000, 20.0000
+   seat-2 information sets never reached: 0 of 472
+   dealer bid sets (card, suit, b1, b2) never reached given the others' rules: 0 of 944
+   suit choices in the dealer's support that are not optimal: 3 [(52, 0, 0.0544464609800363), (53, 0, 0.0544464609800363), (54, 0, 0.0544464609800363)]
+   smallest margin of the dealer's rule over a suit outside its support: 0.0000 points (card 55, J rank 0)
+== Convention B: Jester holder names suit 0, Wizard holder names suits 1-3 at random
+   seat values, Wizard turned up: 18.6989, 19.5004, 24.5482   exact: 1823645/97527, 1901815/97527, 2394110/97527
+   all three make their bid: 0.8340
+   suit 0 named: seat 1 bids 1 on trump from the 7 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 1 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 2 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   suit 3 named: seat 1 bids 1 on trump from the 9 up; side-suit cards that bid 1: 0; Wizard bids 1; Jester bids 0
+   dealer holding a Wizard, value by named suit: 27.2958, 27.3503, 27.3503, 27.3503
+   dealer holding a Jester, value by named suit: 20.0000, 20.0000, 20.0000, 20.0000
+   seat-2 information sets never reached: 0 of 472
+   dealer bid sets (card, suit, b1, b2) never reached given the others' rules: 0 of 944
+   suit choices in the dealer's support that are not optimal: 0 []
+   smallest margin of the dealer's rule over a suit outside its support: 0.0000 points (card 55, J rank 0)
+
+B minus A, Wizard turned up: +0.04337, +0.05434, -0.02461
+B minus A over all deals (x 4/60): +0.00289, +0.00362, -0.00164

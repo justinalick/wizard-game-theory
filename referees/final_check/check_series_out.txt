@@ -1,0 +1,9 @@
+games 3000 3000 6000
+single-game win share 0.3519 +- 0.0119
+focal total 364.050, mean opponent 327.579, focal minus mean opponent 36.471 +- 3.003
+per seed: 35.501, 37.440
+focal totals agree with 15 x ppr in the per-game files: True True
+m= 10  P(top) = 59.446%  (Monte Carlo se 0.020 pp, R=6000000)  [2s]
+m= 20  P(top) = 72.909%  (Monte Carlo se 0.026 pp, R=3000000)  [4s]
+m= 50  P(top) = 90.942%  (Monte Carlo se 0.026 pp, R=1200000)  [6s]
+m=100  P(top) = 98.417%  (Monte Carlo se 0.016 pp, R=600000)  [9s]

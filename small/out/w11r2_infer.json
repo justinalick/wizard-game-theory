@@ -1,0 +1,3 @@
+{"rows":[{"seat":0,"value":18.197591,"br":18.197752,"br_multipass":18.197752,"br_ignore_bids_all":17.961060,"br_ignore_bids_when_bidding":18.197752,"br_ignore_bids_when_playing":17.961060},
+ {"seat":1,"value":20.573186,"br":20.573330,"br_multipass":20.573330,"br_ignore_bids_all":18.826942,"br_ignore_bids_when_bidding":19.472757,"br_ignore_bids_when_playing":19.985110},
+ {"seat":2,"value":23.747992,"br":23.748057,"br_multipass":23.748057,"br_ignore_bids_all":20.037878,"br_ignore_bids_when_bidding":20.745325,"br_ignore_bids_when_playing":23.281291}]}
