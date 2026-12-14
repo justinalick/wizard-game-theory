@@ -1,5 +1,7 @@
 > Written by the literature agent of the second pass on December 14, 2026 and handed back as text; the coordinator saved it here unchanged apart from this note. Its search logs are `search_log.tsv` and `api_queries.tsv`.
 
+> Note added after an audit on December 14, 2026: this pass missed Taylor (2021), an analysis of one-card Oh Hell for three to seven players, and it summarizes Snelleman (2020) as reporting results against non-human players only, although that thesis also reports matches against human players. See the third pass at the end of `lit/REPORT.md`.
+
 # Second literature review for "The game theory of Wizard"
 
 Written by a literature agent on December 14, 2026 (UTC), between 03:29 and about 04:15. Scope: tasks A to E of the coordinator's brief (prior computations, bots, claims of "solved", prior art for the paper's own results, expert strategy). Nothing outside `ext/lit2/` was changed.

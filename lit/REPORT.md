@@ -439,3 +439,30 @@ A wider search by a second literature agent is in `ext/lit2/REPORT.md`, with its
 - [PANES2026] is no longer unverified: it has a Zenodo record with five authors (Lalwani et al., doi:10.5281/zenodo.23610371) and is cited in the paper.
 - Two more theses were found and cited: Snelleman (2020) and Arnaus Comellas (2023).
 
+
+## Third pass, 14 December 2026: Taylor (2021), and Snelleman (2020) restated
+
+An audit of the public repository found prior work that both earlier passes missed, and a misdescription. This note
+supersedes Section 4 and the two notes above where they differ.
+
+- **[Taylor2021]** Taylor, P. (2021). Analysis of one-card Oh Hell! Notes and Python code (`one_card_analysis.py`),
+  GitHub repository pjt33/oh_hell_analysis, commits of February 24 and 25, 2021.
+  https://github.com/pjt33/oh_hell_analysis. VERIFIED (repository and commit history read on December 14, 2026).
+  Rules of the Board Game Arena implementation, a 52-card deck, three to seven players and "positive" scoring, under
+  which a bid of one pays when the trick is more than half likely. For every sequence of earlier bids it tabulates the
+  lowest trump on which each seat should bid one, conditioning on what the earlier bids reveal; the dealer is bound by
+  the rule that the bids may not sum to the number of tricks. It assumes that players do not bluff, which costs
+  nothing in a one-card round, where no bid changes another player's score. It is therefore an equilibrium of the
+  one-card round of Oh Hell with hidden hands and three or more players, computed by the same seat-by-seat recursion
+  as the paper's Section 5.
+- Consequences. The statements above that nobody has published "an exploitability or best-response measurement for a
+  Wizard or Oh Hell strategy", and that none of the items found "treats hidden hands with three or more players", are
+  wrong for Oh Hell. The first-bidder thresholds on Wikipedia (2012) are also a best response for the first seat of
+  Wizard's round 1. The claim that survives is narrower: no earlier equilibrium computation for Wizard was found.
+  The paper's Section 3 now says only that, credits Taylor (2021), and names what Section 5 adds: Wizards and Jesters
+  and the dealer's trump choice after a Wizard turn-up.
+- **[Snelleman2020]** was summarized, here and in the paper, as reporting results against rule-based and random
+  players only. The thesis also reports four matches of its Monte Carlo player against three human players (its
+  Section 5.7). That player samples the unseen cards and plays the deals out, which makes it a precursor of the paper's
+  search players of Section 7; its Monte Carlo bidding engine bids the rounded average trick count over sampled deals.
+  The paper now says so.
