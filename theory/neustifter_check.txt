@@ -1,0 +1,32 @@
+Side-suit card, three players, suited turn-up. Percent chance of winning the trick.
+card   seat   thesis    exact   solver
+   2   1      26.32    26.32    26.32
+   2   2       3.51     3.51     3.51
+   2   3       0.36     0.36     0.36
+   8   1      38.11    38.11    38.11
+   8   2      10.59    10.59    10.59
+   8   3       2.72     7.44     7.44   <-- differs
+   A   1      52.09    52.09    52.09
+   A   2      19.84    19.84    19.84
+   A   3       7.26    16.70    16.70   <-- differs
+
+Trump card, the 5 of trumps turned up (the same in every seat).
+card   thesis    exact
+   2    54.63    54.63
+   8    68.24    68.24
+   A    86.57    86.57
+
+Largest difference, suited cards in seats 1 and 2 and trump cards: 0.004 percentage points.
+
+Third seat, side-suit card: the thesis's values are the exact count without the deals in which the
+second player holds a plain card of a third suit (neither trump nor the holder's suit).
+card   thesis    exact   exact without those deals
+   2     0.36     0.36     0.36   (12 and 12 of 3306 deals)
+   8     2.72     7.44     2.72   (246 and 90 of 3306 deals)
+   A     7.26    16.70     7.26   (552 and 240 of 3306 deals)
+
+Special cards (not part of the claim in the paper).
+Jester on lead:      thesis   0.18   exact   0.18
+Wizard in seat 1:    thesis 100.00   exact 100.00
+Wizard in seat 2:    thesis  94.93   exact  94.83   <-- differs by 0.10, unexplained (misprint or misreading)
+Wizard in seat 3:    thesis  89.83   exact  89.84

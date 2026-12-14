@@ -6,6 +6,7 @@ Rules used everywhere: `shared/RULES.md`; reference engine `shared/wizard.h`.
 | Paper section | Source of the numbers | Notes |
 |---|---|---|
 | 2 (deal counts) | `theory/theory_checks.py` (part 5) | 60!/((r!)^n (60-nr-1)!) while a card is turned up; 60!/(r!)^n in the last round |
+| 3 (comparison with Neustifter, 2016) | `theory/neustifter_check.py`, output `theory/neustifter_check.txt` | exact enumeration against the thesis's printed values and against `r1exact/chart_all_n.csv`; the thesis was read through a web-fetch rendering of its PDF |
 | 3, 11 (related work, references) | `lit/REPORT.md` | sections 1 (rules), 2 (prior work), 4 (novelty), 5 (reference list with VERIFIED tags) |
 | 4.1 (optimal bid, thresholds, exchange rates, counterexamples) | `theory/theory_checks.py`, `theory/pb_rules.py` | derived by the coordinator |
 | 4.5 (kingmaker position) | `theory/theory_checks.py` (part 4) | exhaustive search of the position |

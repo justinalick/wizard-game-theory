@@ -134,11 +134,11 @@ Round 1 has no play decisions and can be solved exactly. From round 2 on, the tr
 \hypertarget{related-work}{%
 \section{Related work}\label{related-work}}
 
-We found no earlier work that computes an equilibrium, a best response or an exploitability number for Wizard or for its ancestor Oh Hell. The search covered the academic indexes, theses, code repositories and player forums; it could not query DBLP or Google Scholar, so the claim is ``none found'', not ``none exists''.
+We found no earlier work that computes an equilibrium, a best response or an exploitability number for Wizard, or for any exact-bid game with hidden hands and three or more players. Two earlier computations treat two-player relatives of its ancestor Oh Hell. Littman et al.~(2006) compute subgame-perfect equilibria of an open-handed two-player Oh Hell with four and five cards a hand, and report more than one equilibrium in 30\% and 52\% of random deals. Waitman (2025) computes optimal strategies for a two-player zero-sum variant of Contract Whist, the British name of Oh Hell, by linear programming; we read its abstract only. The search covered the academic indexes, theses, code repositories and player forums; it could not query DBLP or Google Scholar, and its first pass missed both of those, so the claim is ``none found'', not ``none exists''.
 
 \textbf{Wizard and its relatives.} Ken Fisher of Toronto devised Wizard in the mid-1980s by adding eight cards to Oh Hell, and first published it in 1986 (\href{https://www.usgamesinc.com/The-Development-of-Wizard-Card-Game.html}{publisher history}). The academic treatments are learning papers. Backhus et al.~(2013, 2014) trained a reinforcement learner and report 25.7\% and then 26.7\% of games won at a table of four, which is chance level; in the 2014 report the opponents are three copies of a rule-based player. Schumacher and Pleines (2022) trained deep Q-networks in self-play. They report that bid and result agree in 66\% to 87\% of rounds depending on the round, and that one trained agent wins 80\% of games against three rule-based agents. Their environment treats a turned-up Wizard or Jester as no trump, so the dealer's choice studied in Section 5 does not arise. They also observe that the points objective is not strictly competitive. An unpublished course project (Waters et al., 2019) chooses the bid that maximizes expected score under a predicted trick distribution, and Cohensius et al.~(2020) do the same for Spades. Proposition 1 writes that rule out as a marginal condition; the idea is theirs. Solinas et al.~(2023) use Oh Hell as a test bed for sampling histories, not as a game to solve.
 
-\textbf{Informal analysis of the first deal.} The 3/7 break-even and card thresholds for the first bidder appear in a 2023 reply on the publisher's \href{https://www.wizardcards.com/viewthread.php?tid=3880}{community forum}, reproduced on \href{https://en.wikipedia.org/wiki/Wizard_(card_game)}{Wikipedia}. That analysis covers seat 1 only, ignores what bids reveal and the dealer's trump choice, and its five-player threshold does not follow from its own formula. Section 5 gives an equilibrium in full: every seat, every bid history that can occur, the trump choice, in exact arithmetic.
+\textbf{Earlier analysis of the first deal.} Neustifter (2016), in a diploma thesis, tabulates the chance that selected cards win the first trick, by seat, for three players and a fixed trump suit, and gives no bidding rule. Her values for suited cards in the first two seats equal ours to the printed digit. Her third-seat values for a side-suit card are lower than ours, by exactly the deals in which the second player holds a plain card of another suit. The 3/7 break-even and card thresholds for the first bidder appear in a 2023 reply on the publisher's \href{https://www.wizardcards.com/viewthread.php?tid=3880}{community forum}, reproduced on \href{https://en.wikipedia.org/wiki/Wizard_(card_game)}{Wikipedia}. That analysis covers seat 1 only, ignores what bids reveal and the dealer's trump choice, and its five-player threshold does not follow from its own formula. Section 5 gives an equilibrium in full: every seat, every bid history that can occur, the trump choice, in exact arithmetic.
 
 \textbf{Search under hidden information.} Strong programs for Bridge and Skat sample deals consistent with what is known and solve each as an open-hand game (Ginsberg, 2001; Buro et al., 2009). Frank and Basin (1998) showed why that is not optimal in principle, and Long et al.~(2010) why it works in practice. Information-set tree search (Cowling et al., 2012) and max\(^n\) (Luckhardt and Irani, 1986; Sturtevant and Korf, 2000) extend search to hidden information and to several self-interested players. Section 6 measures how exploitable sampled open-hand search is in a Wizard small enough to check.
 
@@ -1037,7 +1037,7 @@ Match-level bidding & 60 cards, 4 players & simulation of one deviating player, 
 \hypertarget{references}{%
 \section{References}\label{references}}
 
-Bibliographic details were checked against publisher, arXiv or Crossref records on December 13, 2026. Two page ranges (Zinkevich et al.; Lanctot et al.) come from an index only.
+Bibliographic details were checked against publisher, arXiv or Crossref records on December 13, 2026. Two page ranges (Zinkevich et al.; Lanctot et al.) come from an index only. The entries for Littman et al., Neustifter and Waitman were added on December 14, 2026 from DBLP, arXiv and the two university repositories.
 
 \textbf{Rules and history}
 
@@ -1068,9 +1068,15 @@ Bibliographic details were checked against publisher, arXiv or Crossref records 
 \item
   Ginsberg, M. L. (2001). GIB: imperfect information in a computationally challenging game. Journal of Artificial Intelligence Research 14, 303--358. \href{https://doi.org/10.1613/jair.820}{doi:10.1613/jair.820}
 \item
+  Littman, M. L., Ravi, N., Talwar, A., Zinkevich, M. (2006). An efficient optimal-equilibrium algorithm for two-player game trees. UAI 2006. \href{https://arxiv.org/abs/1206.6855}{arXiv:1206.6855}
+\item
+  Neustifter, R. (2016). Wie man bei Wizard und anderen Kartenspielen gewinnen kann. Diploma thesis, University of Vienna. \href{https://utheses-gateway.univie.ac.at/api/document/get/file/38201}{PDF}
+\item
   Schumacher, J., Pleines, M. (2022). Improving bidding and playing strategies in the trick-taking game Wizard using deep Q-networks. IEEE Conference on Games, 307--314. \href{https://arxiv.org/abs/2205.13834}{arXiv:2205.13834}
 \item
   Solinas, C., Rebstock, D., Sturtevant, N. R., Buro, M. (2023). History filtering in imperfect information games: algorithms and complexity. NeurIPS 36. \href{https://arxiv.org/abs/2311.14651}{arXiv:2311.14651}
+\item
+  Waitman, K. (2025). Whist Whiz: computing optimal strategy gameplay for Contract Whist variants. Senior thesis, Princeton University. \href{https://theses-dissertations.princeton.edu/handle/88435/dsp01n296x259m}{Record}
 \item
   Waters, C., Dippel, J., Jeggle, K., Ullrich, T. J. (2019). Applying reinforcement learning to the game of Wizard. Unpublished course-project manuscript, TU Berlin. \href{https://github.com/tabularaza27/wizard}{Repository}
 \end{itemize}
