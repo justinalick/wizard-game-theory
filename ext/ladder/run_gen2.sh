@@ -9,6 +9,7 @@ cpu(){ lab=$1; shift; python3 ../bin/cpu.py "$lab" -- sh -c "$*"; sleep 3; }
 
 pop(){   # calibration sample: MCI:10 self-play (rollouts and opponent model H1), 2000 rounds per hand size
          # (x6, x3, x2 for hand sizes 1, 2, 3 as in `calib`), seed 51001, four chunks of 500.
+  [ -s $G/pop_MCI10.bin ] && { echo "skip pop (gen2/pop_MCI10.bin exists; it is the four chunks joined)"; return; }
   for c in 0 1 2 3; do
     [ -s $G/pop_MCI10_c$c.bin ] || cpu pop_MCI10_c$c "$X poplog --n 4 --players MCI:10 --rounds 500 --i0 $((c*500)) --seed 51001 --out $G/tmp_c$c.bin > $G/pop_MCI10_c$c.log 2>&1 && mv $G/tmp_c$c.bin $G/pop_MCI10_c$c.bin"
   done
@@ -28,10 +29,12 @@ fit(){   # tables from the logs (seconds).  h2: MCI:10 sample, cells shrunk towa
 heur(){  # heuristic against heuristic, 10,000 games per seed, seeds 9201 and 9202 (fresh)
   cmd=""
   for v in h2 h2e c ce; do for s in 9201 9202; do
+    [ -s $T/g_${v}_vs_3H1_s$s.csv.gz ] && [ -s $T/g_H1_vs_3${v}_s$s.csv.gz ] && { echo "skip ${v} s$s (exists)"; continue; }
     cmd="$cmd $X play --n 4 --games 10000 --seed $s --players H1@2,H1,H1,H1 --baseline H1 --t2 $G/${v}_n4.tbl --tag ${v}_vs_3H1_s$s --out $T/summary_heur.csv --gcsv $T/g_${v}_vs_3H1_s$s.csv > $T/${v}_vs_3H1_s$s.log 2>&1;"
     cmd="$cmd $X play --n 4 --games 10000 --seed $s --players H1,H1@2,H1@2,H1@2 --baseline H1@2 --t2 $G/${v}_n4.tbl --tag H1_vs_3${v}_s$s --out $T/summary_heur.csv --gcsv $T/g_H1_vs_3${v}_s$s.csv > $T/H1_vs_3${v}_s$s.log 2>&1;"
   done; done
-  cpu heur "$cmd"
+  [ -n "$cmd" ] && cpu heur "$cmd"
+  true
 }
 # one chunk of a search tournament:  tag focal field tables seed chunk
 chunk(){

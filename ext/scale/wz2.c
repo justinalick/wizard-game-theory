@@ -35,7 +35,10 @@
 #include <math.h>
 #include <stdint.h>
 #include <time.h>
+#include <errno.h>
 #include <sys/resource.h>
+#include <sys/stat.h>
+#include <unistd.h>
 #include "wizard.h"
 typedef uint64_t cmask;
 #define MB1 ((cmask)1)
@@ -475,9 +478,36 @@ static void random_table(double *S){ FORIS { double s=0;
 static void uniform_table(double *S){ FORIS { int nl=__builtin_popcount(I->legal);
         for(int a=0;a<I->nact;a++) S[I->off+a]=((I->legal>>a)&1)?1.0/nl:0; } }
 
-static void save_table(const char *fn,const double *S){ FILE *f=fopen(fn,"wb"); if(!f){ perror(fn); exit(1); }
-    int hdr[8]={0x57495A32,WIZ_NS,WIZ_NR,WIZ_NW,WIZ_NJ,NP,R,ROOT}; fwrite(hdr,sizeof hdr,1,f); fwrite(&STOT,sizeof STOT,1,f);
-    fwrite(S,sizeof(double),STOT,f); fclose(f); }
+static void save_table(const char *fn,const double *S){
+    struct stat st;
+    if(lstat(fn,&st)==0){
+        if(!S_ISREG(st.st_mode)){ fprintf(stderr,"%s: strategy destination must be a regular file\n",fn); exit(1); }
+    } else if(errno!=ENOENT){ perror(fn); exit(1); }
+
+    const char *slash=strrchr(fn,'/');
+    size_t dirlen=slash?(size_t)(slash-fn+1):0;
+    char tmp[dirlen+sizeof ".wz2-strategy.XXXXXX"];
+    memcpy(tmp,fn,dirlen);
+    strcpy(tmp+dirlen,".wz2-strategy.XXXXXX");
+    int fd=mkstemp(tmp);
+    if(fd<0){ perror(tmp); exit(1); }
+    mode_t um=umask(0); umask(um);              /* mkstemp creates mode 0600; give the file the mode fopen gave it */
+    if(fchmod(fd,0666&~um)!=0){ perror(tmp); close(fd); unlink(tmp); exit(1); }
+    FILE *f=fdopen(fd,"wb");
+    if(!f){ perror(tmp); close(fd); unlink(tmp); exit(1); }
+
+    int hdr[8]={0x57495A32,WIZ_NS,WIZ_NR,WIZ_NW,WIZ_NJ,NP,R,ROOT};
+    int ok=fwrite(hdr,sizeof hdr,1,f)==1 && fwrite(&STOT,sizeof STOT,1,f)==1
+        && fwrite(S,sizeof(double),STOT,f)==(size_t)STOT;
+    if(!ok) perror(tmp);
+    if(fclose(f)!=0){ if(ok) perror(tmp); ok=0; }
+    if(ok){
+        if(rename(tmp,fn)==0) return;
+        perror(fn);
+    }
+    unlink(tmp);
+    exit(1);
+}
 static double *load_table(const char *fn){ FILE *f=fopen(fn,"rb"); if(!f){ perror(fn); exit(1); }
     int hdr[8]; long st; if(fread(hdr,sizeof hdr,1,f)!=1||fread(&st,sizeof st,1,f)!=1){ fprintf(stderr,"bad file %s\n",fn); exit(1); }
     if(hdr[0]!=0x57495A32||hdr[1]!=WIZ_NS||hdr[2]!=WIZ_NR||hdr[3]!=WIZ_NW||hdr[4]!=WIZ_NJ||hdr[5]!=NP||hdr[6]!=R||hdr[7]!=ROOT||st!=STOT){ fprintf(stderr,"table %s is for another game\n",fn); exit(1); }

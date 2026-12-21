@@ -1,0 +1,87 @@
+== Full games: MCI:10 (published sampler) and MCIC:10 (sampler conditioned on the named trump, exact void deal)
+   four players, one search seat among three H1, all-H1 baseline table on the same deals; seed 7103, the deals of
+   full/search_pooled/fresh/g_MCI10.csv; the published arm reproduces that file (see REPORT.md)
+   MCI:10   points per round minus the all-H1 baseline in the same chair: +2.659 +- 0.305  (3000 games)
+   MCIC:10  points per round minus the all-H1 baseline in the same chair: +2.668 +- 0.301  (3000 games)
+   paired difference MCIC:10 - MCI:10, all rounds:  +0.009 +- 0.284 points per round  (3000 games)
+   rounds with a Wizard turned up                2860 rounds: MCIC - MCI +1.210 +- 1.132; margin over H1: MCI +0.524 +- 1.218, MCIC +1.734 +- 1.154
+     of which the search seat is not the dealer  2188 rounds: MCIC - MCI +1.485 +- 1.212; margin over H1: MCI +0.023 +- 1.287, MCIC +1.508 +- 1.235
+   other rounds                                 42140 rounds: MCIC - MCI -0.072 +- 0.292; margin over H1: MCI +2.804 +- 0.314, MCIC +2.731 +- 0.313
+
+== Single rounds after a Wizard turn-up (wtu_rounds.c): every round dealt with a Wizard turned up, hand sizes 1-14
+   equally often, the search seat in each of the four positions equally often; same deal and random streams in
+   every arm; baseline = the all-H1 table on the same deal
+   42000 rounds; arms MCI:10, MCIT:10, MCIC:10
+   all (42000 rounds)
+      over H1 in the same seat: MCI:10 +1.197 +- 0.310; MCIT:10 +2.797 +- 0.299; MCIC:10 +2.430 +- 0.301
+      paired: MCIT:10 - MCI:10 +1.600 +- 0.245; MCIC:10 - MCI:10 +1.233 +- 0.272; MCIC:10 - MCIT:10 -0.367 +- 0.186
+   search seat not the dealer (31500 rounds)
+      over H1 in the same seat: MCI:10 +0.529 +- 0.336; MCIT:10 +2.663 +- 0.319; MCIC:10 +2.339 +- 0.321
+      paired: MCIT:10 - MCI:10 +2.134 +- 0.327; MCIC:10 - MCI:10 +1.810 +- 0.328; MCIC:10 - MCIT:10 -0.324 +- 0.195
+   search seat is the dealer (10500 rounds)
+      over H1 in the same seat: MCI:10 +3.200 +- 0.716; MCIT:10 +3.200 +- 0.716; MCIC:10 +2.702 +- 0.723
+      paired: MCIT:10 - MCI:10 +0.000 +- 0.000; MCIC:10 - MCI:10 -0.498 +- 0.459; MCIC:10 - MCIT:10 -0.498 +- 0.459
+   search seat bids 1st (10500 rounds)
+      over H1 in the same seat: MCI:10 +0.650 +- 0.592; MCIT:10 +2.661 +- 0.563; MCIC:10 +2.173 +- 0.573
+      paired: MCIT:10 - MCI:10 +2.010 +- 0.570; MCIC:10 - MCI:10 +1.523 +- 0.573; MCIC:10 - MCIT:10 -0.488 +- 0.350
+   search seat bids 2nd (10500 rounds)
+      over H1 in the same seat: MCI:10 +0.868 +- 0.580; MCIT:10 +2.961 +- 0.549; MCIC:10 +2.754 +- 0.552
+      paired: MCIT:10 - MCI:10 +2.093 +- 0.569; MCIC:10 - MCI:10 +1.887 +- 0.570; MCIC:10 - MCIT:10 -0.207 +- 0.329
+   search seat bids 3rd (10500 rounds)
+      over H1 in the same seat: MCI:10 +0.069 +- 0.576; MCIT:10 +2.367 +- 0.544; MCIC:10 +2.090 +- 0.545
+      paired: MCIT:10 - MCI:10 +2.298 +- 0.557; MCIC:10 - MCI:10 +2.021 +- 0.563; MCIC:10 - MCIT:10 -0.277 +- 0.332
+   hand size 1, not the dealer (2250 rounds)
+      over H1 in the same seat: MCI:10 -0.338 +- 0.201; MCIT:10 +0.973 +- 0.379; MCIC:10 +0.973 +- 0.379
+      paired: MCIT:10 - MCI:10 +1.311 +- 0.397; MCIC:10 - MCI:10 +1.311 +- 0.397; MCIC:10 - MCIT:10 +0.000 +- 0.000
+   hand size 2-3, not the dealer (4500 rounds)
+      over H1 in the same seat: MCI:10 +0.127 +- 0.419; MCIT:10 +1.718 +- 0.406; MCIC:10 +1.716 +- 0.406
+      paired: MCIT:10 - MCI:10 +1.591 +- 0.425; MCIC:10 - MCI:10 +1.589 +- 0.426; MCIC:10 - MCIT:10 -0.002 +- 0.022
+   hand size 4-7, not the dealer (9000 rounds)
+      over H1 in the same seat: MCI:10 -0.257 +- 0.507; MCIT:10 +2.124 +- 0.481; MCIC:10 +2.048 +- 0.478
+      paired: MCIT:10 - MCI:10 +2.381 +- 0.498; MCIC:10 - MCI:10 +2.304 +- 0.497; MCIC:10 - MCIT:10 -0.077 +- 0.199
+   hand size 8-14, not the dealer (15750 rounds)
+      over H1 in the same seat: MCI:10 +1.217 +- 0.595; MCIT:10 +3.482 +- 0.561; MCIC:10 +2.879 +- 0.568
+      paired: MCIT:10 - MCI:10 +2.265 +- 0.572; MCIC:10 - MCI:10 +1.662 +- 0.577; MCIC:10 - MCIT:10 -0.603 +- 0.372
+   dealer holds no suited card (named suit drawn at random), not the dealer (291 rounds)
+      over H1 in the same seat: MCI:10 +0.412 +- 0.919; MCIT:10 -0.309 +- 1.245; MCIC:10 -0.309 +- 1.245
+      paired: MCIT:10 - MCI:10 -0.722 +- 1.276; MCIC:10 - MCI:10 -0.722 +- 1.276; MCIC:10 - MCIT:10 +0.000 +- 0.000
+
+== A second set of single rounds after a Wizard turn-up (seed 8201): MCIV:10 (exact constrained deal for known voids,
+   no conditioning on the named trump) against MCI:10
+   24000 rounds; arms MCI:10, MCIV:10
+   all (24000 rounds)
+      over H1 in the same seat: MCI:10 +1.280 +- 0.411; MCIV:10 +1.210 +- 0.411
+      paired: MCIV:10 - MCI:10 -0.069 +- 0.258
+   search seat not the dealer (18008 rounds)
+      over H1 in the same seat: MCI:10 +0.948 +- 0.444; MCIV:10 +0.833 +- 0.443
+      paired: MCIV:10 - MCI:10 -0.115 +- 0.273
+   search seat is the dealer (5992 rounds)
+      over H1 in the same seat: MCI:10 +2.276 +- 0.964; MCIV:10 +2.345 +- 0.969
+      paired: MCIV:10 - MCI:10 +0.068 +- 0.629
+   hand size 8-14 (11998 rounds)
+      over H1 in the same seat: MCI:10 +1.682 +- 0.723; MCIV:10 +1.641 +- 0.723
+      paired: MCIV:10 - MCI:10 -0.041 +- 0.494
+
+== Ordinary single rounds (wtu_rounds.c --uniform 1): no Wizard forced, hand sizes 1-15 equally often, the search
+   seat in each position equally often.  MCIV:10 has the exact constrained deal for known voids and nothing else
+   24000 rounds; arms MCI:10, MCIV:10
+   all (24000 rounds)
+      over H1 in the same seat: MCI:10 +2.334 +- 0.414; MCIV:10 +2.285 +- 0.414
+      paired: MCIV:10 - MCI:10 -0.048 +- 0.256
+   hand size 1-3 (4800 rounds)
+      over H1 in the same seat: MCI:10 +0.881 +- 0.368; MCIV:10 +0.881 +- 0.368
+      paired: MCIV:10 - MCI:10 +0.000 +- 0.000
+   hand size 4-7 (6400 rounds)
+      over H1 in the same seat: MCI:10 +1.386 +- 0.623; MCIV:10 +1.356 +- 0.624
+      paired: MCIV:10 - MCI:10 -0.030 +- 0.262
+   hand size 8-11 (6400 rounds)
+      over H1 in the same seat: MCI:10 +2.456 +- 0.874; MCIV:10 +2.470 +- 0.871
+      paired: MCIV:10 - MCI:10 +0.014 +- 0.571
+   hand size 12-15 (6400 rounds)
+      over H1 in the same seat: MCI:10 +4.248 +- 1.087; MCIV:10 +4.083 +- 1.085
+      paired: MCIV:10 - MCI:10 -0.166 +- 0.725
+
+== Implied effect on the full-game margin: rounds with a turned-up card are 14 of the 15 rounds of a four-player game,
+   and a Wizard is turned up in 4 of 60 of them, so these rounds are 14/15 * 4/60 = 6.2% of all rounds
+   MCIT:10 - MCI:10: +0.100 +- 0.015 points per round of a whole game
+   MCIC:10 - MCI:10: +0.077 +- 0.017 points per round of a whole game

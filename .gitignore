@@ -69,3 +69,7 @@ ext/ladder/.cpu.lock
 # scratch files written by ext/referee2/r1/step2_sample.py
 ext/referee2/r1/tab/sample.tmp
 ext/referee2/r1/tab/sample.tmp.err
+
+# fourth round (December 21, 2026): compiled programs
+ext/sampler/test_sampler
+ext/sampler/wtu_rounds

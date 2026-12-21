@@ -1,0 +1,68 @@
+X1, family F, three players. Grid for candidate rules: 1/96
+grid points: 9409, with a tie: 4, distinct rules at tie-free points: 10
+smallest constant part of an information set's deal count (weight-1 dealer cards): 80 (> 0: every set has positive probability everywhere in F)
+  rule 7|6/K   area 1875/24016 = 0.078073, 3 vertices: (0, 407/632)  (25/57, 1)  (0, 1)
+  rule 8|6/K   area 60885901/938929536 = 0.064846, 4 vertices: (0, 425/724)  (299/432, 1)  (25/57, 1)  (0, 407/632)
+  rule 8|7/K   area 4213847299/10275367104 = 0.410092, 7 vertices: (0, 17/188)  (371/2097, 179/932)  (629/648, 233/288)  (1, 7/8)  (1, 1)  (299/432, 1)  (0, 425/724)
+  rule 8|8/K   area 137641/43365960 = 0.003174, 3 vertices: (0, 3/55)  (371/2097, 179/932)  (0, 17/188)
+  rule 9|8/K   area 17131/1223640 = 0.014000, 4 vertices: (0, 0)  (1/9, 0)  (433/2781, 217/1236)  (0, 3/55)
+  rule T|9/A   area 1681/44118 = 0.038102, 3 vertices: (349/513, 0)  (1, 0)  (1, 41/172)
+  rule 9|9/A   area 2927521/505957536 = 0.005786, 3 vertices: (30/49, 0)  (349/513, 0)  (1714/1887, 1711/10064)
+  rule 9|7/A   area 654481/24029280 = 0.027237, 3 vertices: (667/1476, 1331/3280)  (1, 271/370)  (1, 183/220)
+  rule 9|8/A   area 1082135382569/3022247467260 = 0.358057, 7 vertices: (1/9, 0)  (30/49, 0)  (1714/1887, 1711/10064)  (1, 41/172)  (1, 271/370)  (667/1476, 1331/3280)  (433/2781, 217/1236)
+  rule 8|7/A   area 361/570240 = 0.000633, 3 vertices: (629/648, 233/288)  (1, 183/220)  (1, 7/8)
+sum of the 10 polygon areas: 1 -> they tile the unit square; no other rule occurs in F off the tie lines
+every tie-free grid point lies in the closed polygon of its rule: True
+cross-check with ../cells_24.txt (referee's fam.c, plain enumeration): 624 tie-free cells, 0 disagree (masks, G0, G1, dealer values and masks)
+dealer: Jester holder scores exactly 20 under every rule; Wizards alike; the three other suits alike: True
+dealer exact ties (dealer's own bid, any card), per rule: 7|6/K 0, 8|6/K 0, 8|7/K 0, 8|8/K 0, 9|8/K 0, T|9/A 0, 9|9/A 0, 9|7/A 0, 9|8/A 0, 8|7/A 0
+condition (S): suited dealer, own suit minus any other suit, smallest over all ordered pairs of rules and ranks: 5/29 = 0.172414 points (> 0: (S) holds strictly everywhere in F)
+Wizard-holder value per rule (points): 7|6/K 15040/551, 8|6/K 45130/1653, 8|7/K 45130/1653, 8|8/K 45130/1653, 9|8/K 45140/1653, T|9/A 45200/1653, 9|9/A 15070/551, 9|7/A 15070/551, 9|8/A 15070/551, 8|7/A 2380/87
+
+multisets of four rules: 715
+feasible under (W) with closed polygons: 86
+of these, containing a tie-free profile (eps-LP > 0): 86
+
+seat1_min: 1819415/97527 = 18.655501  [attained by a tie-free profile]
+   closed polygons (ties allowed, tied bid resolved as the rule says): 1819415/97527 = 18.655501
+   paper/grid figure 18.656; grid rational 1819415/97527 = 18.655501 -> SAME
+   optimal multisets of rules (tie-free): 8|7/K + 8|7/K + 8|7/K + 8|7/K; 8|7/K + 8|7/K + 8|7/K + 8|8/K; 8|7/K + 8|7/K + 8|8/K + 8|8/K; 8|7/K + 8|8/K + 8|8/K + 8|8/K; 8|8/K + 8|8/K + 8|8/K + 9|7/A; 8|8/K + 8|8/K + 8|8/K + 8|7/A; 8|8/K + 8|8/K + 9|8/K + 9|7/A; 8|8/K + 8|8/K + 9|8/K + 8|7/A; 8|8/K + 8|8/K + 9|7/A + 9|7/A; 8|8/K + 8|8/K + 9|7/A + 9|8/A; 8|8/K + 9|8/K + 9|8/K + 9|7/A; 8|8/K + 9|8/K + 9|8/K + 8|7/A; 8|8/K + 9|8/K + 9|7/A + 9|7/A; 8|8/K + 9|8/K + 9|7/A + 9|8/A; 8|8/K + 9|7/A + 9|8/A + 9|8/A; 8|8/K + 9|8/A + 9|8/A + 9|8/A; 9|8/K + 9|8/K + 9|8/K + 8|7/A
+   witness rules by suit: 8|7/K | 8|7/K | 8|7/K | 8|7/K
+   witness w = (1757/3728, 657/3728, 657/3728, 657/3728), j = (6293/14912, 2873/14912, 2873/14912, 2873/14912); smallest slack of a touching test 3/4
+
+seat1_max: 608155/32509 = 18.707281  [attained by a tie-free profile]
+   closed polygons (ties allowed, tied bid resolved as the rule says): 608155/32509 = 18.707281
+   paper/grid figure 18.707; grid rational 608155/32509 = 18.707281 -> SAME
+   optimal multisets of rules (tie-free): 7|6/K + 9|8/K + 9|8/K + T|9/A
+   witness rules by suit: 7|6/K | 9|8/K | 9|8/K | T|9/A
+   witness w = (0, 0, 0, 1), j = (1, 0, 0, 0); smallest slack of a touching test 1
+
+seat2_min: 1896515/97527 = 19.446051  [attained by a tie-free profile]
+   closed polygons (ties allowed, tied bid resolved as the rule says): 1896515/97527 = 19.446051
+   paper/grid figure 19.446; grid rational 1896515/97527 = 19.446051 -> SAME
+   optimal multisets of rules (tie-free): 8|7/K + 8|7/K + 8|7/K + 8|7/K; 8|7/K + 8|7/K + 8|7/K + 8|8/K; 8|7/K + 8|7/K + 8|8/K + 8|8/K; 8|7/K + 8|8/K + 8|8/K + 8|8/K
+   witness rules by suit: 8|7/K | 8|7/K | 8|7/K | 8|7/K
+   witness w = (1757/3728, 657/3728, 657/3728, 657/3728), j = (6293/14912, 2873/14912, 2873/14912, 2873/14912); smallest slack of a touching test 3/4
+
+seat2_max: 1903090/97527 = 19.513468  [attained by a tie-free profile]
+   closed polygons (ties allowed, tied bid resolved as the rule says): 1903090/97527 = 19.513468
+   paper/grid figure 19.513; grid rational 1903090/97527 = 19.513468 -> SAME
+   optimal multisets of rules (tie-free): 7|6/K + 9|8/K + 9|8/K + T|9/A
+   witness rules by suit: 7|6/K | 9|8/K | 9|8/K | T|9/A
+   witness w = (0, 0, 0, 1), j = (1, 0, 0, 0); smallest slack of a touching test 1
+
+seat3_min: 2391190/97527 = 24.518236  [attained by a tie-free profile]
+   closed polygons (ties allowed, tied bid resolved as the rule says): 2391190/97527 = 24.518236
+   paper/grid figure 24.518; grid rational 2391190/97527 = 24.518236 -> SAME
+   optimal multisets of rules (tie-free): 7|6/K + 9|8/K + 9|8/K + T|9/A
+   witness rules by suit: 7|6/K | 9|8/K | 9|8/K | T|9/A
+   witness w = (0, 0, 0, 1), j = (14917/22704, 7/132, 7/132, 163/688); smallest slack of a touching test 1
+
+seat3_max: 799220/32509 = 24.584577  [attained by a tie-free profile]
+   closed polygons (ties allowed, tied bid resolved as the rule says): 799220/32509 = 24.584577
+   paper/grid figure 24.585; grid rational 799220/32509 = 24.584577 -> SAME
+   optimal multisets of rules (tie-free): 8|8/K + 8|8/K + 8|8/K + 8|7/A
+   witness rules by suit: 8|8/K | 8|8/K | 8|8/K | 8|7/A
+   witness w = (0, 0, 0, 1), j = (49/880, 49/880, 49/880, 733/880); smallest slack of a touching test 3/4
+
+CPU seconds: 32.2

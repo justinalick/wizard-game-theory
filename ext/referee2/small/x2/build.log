@@ -1,0 +1,18 @@
+
+ gcc -O3 -march=native -DWIZ_NS=3 -DWIZ_NR=3 -DWIZ_NW=1 -DWIZ_NJ=1 -DNP=3 -DR=2 /home/jhasole/wizard-game-theory/ext/scale/wz2.c -o w11 -lm
+user_s=13.19 sys_s=0.29 wall_s=13.67 peak_KiB=182524 exit=0
+
+ gcc -O3 -march=native -DRW_NS=3 -DRW_NR=3 -DRW_NW=1 -DRW_NJ=1 -DR=2 /home/jhasole/wizard-game-theory/ext/referee2/small/mini/refeval.c -o ref_w11 -lm
+user_s=3.55 sys_s=0.12 wall_s=3.72 peak_KiB=80928 exit=0
+
+ gcc -O3 -march=native -DWIZ_NS=4 -DWIZ_NR=5 -DWIZ_NW=2 -DWIZ_NJ=2 -DNP=3 -DR=2 /home/jhasole/wizard-game-theory/ext/scale/wz2.c -o w24 -lm
+user_s=12.53 sys_s=0.30 wall_s=12.89 peak_KiB=175600 exit=0
+
+ gcc -O3 -march=native -DRW_NS=4 -DRW_NR=5 -DRW_NW=2 -DRW_NJ=2 -DR=2 /home/jhasole/wizard-game-theory/ext/referee2/small/mini/refeval.c -o ref_w24 -lm
+user_s=5.20 sys_s=0.15 wall_s=5.42 peak_KiB=81300 exit=0
+
+ gcc -O3 -march=native -DWIZ_NS=4 -DWIZ_NR=6 -DWIZ_NW=2 -DWIZ_NJ=2 -DNP=3 -DR=2 /home/jhasole/wizard-game-theory/ext/scale/wz2.c -o w28 -lm
+user_s=14.45 sys_s=0.36 wall_s=15.21 peak_KiB=174004 exit=0
+
+ gcc -O3 -march=native -DRW_NS=4 -DRW_NR=6 -DRW_NW=2 -DRW_NJ=2 -DR=2 /home/jhasole/wizard-game-theory/ext/referee2/small/mini/refeval.c -o ref_w28 -lm
+user_s=4.15 sys_s=0.13 wall_s=4.33 peak_KiB=80984 exit=0

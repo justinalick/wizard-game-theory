@@ -1,0 +1,16 @@
+stage 1 patches applied: 25
+all patches applied: 69
+Generated wz2.c matches the working tree
+root -1 it    40 cpu     3.8s (cfr 2.9 maint 0.7 eval 0.2)  nc 0.008034  conditional 0.008034  nc_cur -1.000000  v=18.1044 20.6176 23.7420 
+final: root -1 iterations 40 NashConv contribution 0.00803393 (conditional 0.00803393) target NOT reached
+W11 all-roots certificate is byte-identical
+/home/jhasole/wizard-scratch/scale/smoke.ntoU6l/full.best.strat: strategy destination must be a regular file
+/dev/full destination: exit 1, device link intact, no result JSON
+/home/jhasole/wizard-scratch/scale/smoke.ntoU6l/.wz2-strategy.9quYWM: File too large
+Short write: exit 1, previous file intact, no temporary file or result JSON
+root 0 it     1 cpu     0.1s (cfr 0.0 maint 0.0 eval 0.0)  nc 0.743567  conditional 2.726411  nc_cur 0.743567  v=17.3232 20.0810 22.8367 
+final: root 0 iterations 1 NashConv contribution 0.74356673 (conditional 2.72641133) target NOT reached
+Snapshot save with a 241-character output basename succeeded
+root 0: rebuilt binary reproduces out/r60_r0_cert_fast.json byte for byte
+Real-deck entry points on W11: scratch path with spaces and pre-existing file preserved
+Reproduce cleanup removes only its private run directory

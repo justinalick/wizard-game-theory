@@ -142,6 +142,12 @@ static int parse_player(const char *spec,PCfg *c){
         if (a[0]>0) c->mc.K=(int)a[0]; c->mc.Kbid=a[1]>0?(int)a[1]:4*c->mc.K; if (a[2]>0) c->mc.z=a[2]; }
     else if (!strcmp(head,"MCIbid")){ c->bidder=BID_MC; c->player=PLAY_H1; c->mc.pool=8; if (a[0]>0) c->mc.Kbid=(int)a[0]; }
     else if (!strcmp(head,"MCIplay")){ c->bidder=BID_H1; c->player=PLAY_MC; c->mc.pool=8; if (a[0]>0) c->mc.K=(int)a[0]; if (a[1]>0) c->mc.z=a[1]; }
+    /* opt-in sampler fixes (see MCParams.cond in mc.h): C = both, T = named trump only, V = exact void deal only */
+    else if (!strcmp(head,"MCC")){ c->bidder=BID_MC; c->player=PLAY_MC; c->mc.cond=MC_COND_TRUMP|MC_COND_EXACT;
+        if (a[0]>0) c->mc.K=(int)a[0]; c->mc.Kbid=a[1]>0?(int)a[1]:4*c->mc.K; if (a[2]>0) c->mc.z=a[2]; }
+    else if (!strcmp(head,"MCIC") || !strcmp(head,"MCIT") || !strcmp(head,"MCIV")){ c->bidder=BID_MC; c->player=PLAY_MC; c->mc.pool=8;
+        c->mc.cond=head[3]=='C'?MC_COND_TRUMP|MC_COND_EXACT:head[3]=='T'?MC_COND_TRUMP:MC_COND_EXACT;
+        if (a[0]>0) c->mc.K=(int)a[0]; c->mc.Kbid=a[1]>0?(int)a[1]:4*c->mc.K; if (a[2]>0) c->mc.z=a[2]; }
     else if (!strcmp(head,"HOOK")){ c->bidder=BID_HOOK; c->player=a[0]>0?PLAY_MC:PLAY_H1; if (a[0]>0) c->mc.K=(int)a[0]; }
     else return -1;
     return 0;

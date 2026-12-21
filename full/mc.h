@@ -5,16 +5,23 @@
 #include "h1.h"
 
 #define MAXKB 4096
-typedef struct { int K, Kbid; double z; int pool; } MCParams;   /* pool>0: bid-informed sampling with pool*K candidate worlds */
+typedef struct { int K, Kbid; double z; int pool; int cond; } MCParams;   /* pool>0: bid-informed sampling with pool*K candidate worlds */
+/* cond (opt-in, 0 = the published sampler, unchanged): bit 1 (MC_COND_TRUMP) conditions sampled worlds on the
+ * trump the dealer named after a Wizard turn-up; bit 2 (MC_COND_EXACT) replaces the approximate fallback deal for
+ * known voids by an exact uniform constrained deal.  Player specs MCC, MCIC (both bits), MCIT, MCIV (one bit each). */
+#define MC_COND_TRUMP 1
+#define MC_COND_EXACT 2
 
 static long g_mc_worlds=0, g_mc_constrained=0, g_mc_rejfail=0, g_mc_ignored=0;
+static long g_mc_exact=0, g_mc_tc_calls=0, g_mc_tc_draws=0, g_mc_tc_fail=0;   /* counters of the opt-in sampler (cond) */
 /* test instrumentation only (set by `wizsim test`): true state, to verify that sampled worlds are
  * statistically independent of the hidden cards. Never read by any decision. */
 static const State *g_leak_true=NULL; static double g_leak_overlap=0, g_leak_expect=0, g_leak_full=0; static long g_leak_n=0;
 
 /* Deal the unseen cards uniformly at random to the other seats (their public hand sizes), respecting
  * known voids.  Exact (rejection sampling) for up to 16 attempts, then a sequential constrained deal mixed by swaps. */
-static void sample_world(const Pub *p,int seat,wiz_set hand,Rng *rng,State *out){
+static int sample_exact(const Pub *p,int seat,const wiz_set *VM,wiz_set U,Rng *rng,State *out);
+static void sample_world_x(const Pub *p,int seat,wiz_set hand,Rng *rng,State *out,int exact){
     const int n=p->n;
     out->p=*p; out->hand[seat]=hand;
     const wiz_set U=ALLMASK & ~(p->gone|hand);
@@ -34,6 +41,11 @@ static void sample_world(const Pub *p,int seat,wiz_set hand,Rng *rng,State *out)
         for (int j=0;j<n;j++){ if (j==seat) continue;
             wiz_set h=0; for (int t=0;t<p->hs[j];t++) h|=BIT(cards[idx++]);
             out->hand[j]=h; if (h&VM[j]) ok=0; }
+    }
+    if (!ok && exact){          /* opt-in: exact uniform deal among the deals consistent with the known voids */
+        g_mc_rejfail++; g_mc_exact++;
+        if (sample_exact(p,seat,VM,U,rng,out)) ok=1;
+        else { g_mc_ignored++; ok=1; }   /* cannot happen when the public information comes from a real deal */
     }
     if (!ok){
         g_mc_rejfail++;
@@ -78,6 +90,109 @@ static void sample_world(const Pub *p,int seat,wiz_set hand,Rng *rng,State *out)
             g_leak_expect+=(double)p->hs[j]*p->hs[j]/N; g_leak_full+=p->hs[j]; g_leak_n++; }
     }
 }
+/* the published sampler */
+static void sample_world(const Pub *p,int seat,wiz_set hand,Rng *rng,State *out){ sample_world_x(p,seat,hand,rng,out,0); }
+
+/* ---------- opt-in exact constrained deal (cond & MC_COND_EXACT) ----------
+ * The unseen cards go to the other seats (public hand sizes) and to the undealt rest of the deck (the "stock",
+ * which takes any card).  Cards whose suit no recipient is barred from are interchangeable, so the cards are
+ * grouped into classes by the set of recipients allowed to hold them (Wizards and Jesters: everybody).  A uniform
+ * consistent deal is then drawn in two steps: the matrix x[k][i] of how many cards of class k recipient i gets,
+ * with probability proportional to the number of deals that have it, prod_k m_k!/prod_i x[k][i]! (summed over the
+ * completions by a memoized count); then the cards of each class are dealt uniformly with those counts.
+ * Returns 0 if no consistent deal exists. */
+#define EX_HBITS 16
+#define EX_MAXR (MAXN+1)
+static uint64_t ex_key[1<<EX_HBITS]; static uint32_t ex_gen[1<<EX_HBITS], ex_g=0; static double ex_val[1<<EX_HBITS];
+static int ex_nr, ex_nc, ex_m[5]; static uint8_t ex_allow[5]; static double ex_fact[NCARD+1];
+static uint64_t ex_pack(int k,const int *rem){ uint64_t x=(uint64_t)k; for (int i=0;i<ex_nr;i++) x=x<<6|(uint64_t)rem[i]; return x; }
+static double ex_count(int k,int *rem);
+/* sum over allocations of class k (recipients i.., `left` cards still to place) of weight * count(k+1, rem - x) */
+static double ex_alloc(int k,int i,int left,int *rem,double w){
+    if (i==ex_nr) return left? 0.0 : w*ex_count(k+1,rem);
+    if (!(ex_allow[k]>>i&1)) return ex_alloc(k,i+1,left,rem,w);
+    double s=0; const int mx=left<rem[i]?left:rem[i];
+    for (int x=0;x<=mx;x++){ rem[i]-=x; s+=ex_alloc(k,i+1,left-x,rem,w/ex_fact[x]); rem[i]+=x; }
+    return s;
+}
+static double ex_count(int k,int *rem){
+    if (k==ex_nc-1){   /* last class: the allocation is forced */
+        double w=ex_fact[ex_m[k]]; int t=0;
+        for (int i=0;i<ex_nr;i++){ if (rem[i] && !(ex_allow[k]>>i&1)) return 0.0; t+=rem[i]; w/=ex_fact[rem[i]]; }
+        return t==ex_m[k]?w:0.0; }
+    const uint64_t key=ex_pack(k,rem); const uint32_t h0=(uint32_t)((key*0x9E3779B97F4A7C15ULL)>>(64-EX_HBITS)), msk=(1u<<EX_HBITS)-1;
+    for (uint32_t h=h0,probe=0;ex_gen[h]==ex_g;h=(h+1)&msk){ if (ex_key[h]==key) return ex_val[h]; CHECK(++probe<msk,"exact sampler: memo table full"); }
+    double v=ex_alloc(k,0,ex_m[k],rem,ex_fact[ex_m[k]]);
+    for (uint32_t h=h0,probe=0;;h=(h+1)&msk){   /* the recursion may have filled slots meanwhile */
+        if (ex_gen[h]!=ex_g){ ex_gen[h]=ex_g; ex_key[h]=key; ex_val[h]=v; break; } CHECK(++probe<msk,"exact sampler: memo table full"); }
+    return v;
+}
+/* draw the allocation of class k with probability weight/total; *target uniform in [0, total).  ex_last keeps the
+ * last allocation of positive weight, used if rounding leaves the target just above the sum. */
+static int ex_last[EX_MAXR];
+static int ex_pick(int k,int i,int left,int *rem,double w,double *target,int *x){
+    if (i==ex_nr){ if (left) return 0; double v=w*ex_count(k+1,rem); if (v>0) memcpy(ex_last,x,sizeof ex_last);
+        if (*target<v) return 1; *target-=v; return 0; }
+    if (!(ex_allow[k]>>i&1)){ x[i]=0; return ex_pick(k,i+1,left,rem,w,target,x); }
+    const int mx=left<rem[i]?left:rem[i];
+    for (int v=0;v<=mx;v++){ x[i]=v; rem[i]-=v; int got=ex_pick(k,i+1,left-v,rem,w/ex_fact[v],target,x); rem[i]+=v; if (got) return 1; }
+    return 0;
+}
+static int sample_exact(const Pub *p,int seat,const wiz_set *VM,wiz_set U,Rng *rng,State *out){
+    if (ex_fact[0]==0){ ex_fact[0]=1; for (int i=1;i<=NCARD;i++) ex_fact[i]=ex_fact[i-1]*i; }
+    int sj[EX_MAXR], rem[EX_MAXR], M=0; ex_nr=0;
+    for (int j=0;j<p->n;j++) if (j!=seat){ sj[ex_nr]=j; rem[ex_nr]=p->hs[j]; M+=p->hs[j]; ex_nr++; }
+    sj[ex_nr]=-1; rem[ex_nr]=popc(U)-M; ex_nr++;          /* the stock */
+    if (rem[ex_nr-1]<0) return 0;
+    /* classes: one per distinct allowed-recipient set; the set allowing everybody last */
+    wiz_set cm[5]; const uint8_t all=(uint8_t)((1u<<ex_nr)-1); ex_nc=0;
+    uint8_t al[5]; wiz_set gm[5];
+    for (int k=0;k<5;k++){ gm[k]= k<4 ? U&SUITMASK(k) : U&(WIZMASK|JESMASK); al[k]=all;
+        if (k<4) for (int i=0;i<ex_nr-1;i++) if (VM[sj[i]]&SUITMASK(k)) al[k]&=(uint8_t)~(1u<<i); }
+    for (int pass=0;pass<2;pass++) for (int k=0;k<5;k++){
+        if (!gm[k] || ((al[k]==all)!=(pass==1))) continue;
+        int c=-1; for (int q=0;q<ex_nc;q++) if (ex_allow[q]==al[k]) c=q;
+        if (c<0){ c=ex_nc++; ex_allow[c]=al[k]; cm[c]=0; }
+        cm[c]|=gm[k]; }
+    if (ex_nc==0) return M==0;
+    for (int c=0;c<ex_nc;c++) ex_m[c]=popc(cm[c]);
+    if (++ex_g==0){ memset(ex_gen,0,sizeof ex_gen); ex_g=1; }
+    if (!(ex_count(0,rem)>0)) return 0;
+    wiz_set hh[EX_MAXR]={0};
+    for (int k=0;k<ex_nc;k++){
+        int x[EX_MAXR]={0};
+        if (k==ex_nc-1) for (int i=0;i<ex_nr;i++) x[i]=rem[i];
+        else {
+            double target=ex_count(k,rem)*((rng_next(rng)>>11)*(1.0/9007199254740992.0));
+            if (!ex_pick(k,0,ex_m[k],rem,ex_fact[ex_m[k]],&target,x)) memcpy(x,ex_last,sizeof ex_last);
+        }
+        int lst[NCARD], m=0; for (wiz_set c=cm[k];c;c&=c-1) lst[m++]=lowbit(c);
+        for (int a=m-1;a>0;a--){ int b=(int)rng_below(rng,(uint32_t)(a+1)); int t=lst[a]; lst[a]=lst[b]; lst[b]=t; }
+        int idx=0; for (int i=0;i<ex_nr;i++){ for (int q=0;q<x[i];q++) hh[i]|=BIT(lst[idx++]); rem[i]-=x[i]; }
+    }
+    for (int i=0;i<ex_nr-1;i++) out->hand[sj[i]]=hh[i];
+    return 1;
+}
+
+/* ---------- opt-in conditioning on the named trump (cond & MC_COND_TRUMP) ----------
+ * After a Wizard turn-up the dealer (seat n-1) named p->trump with choose_trump on his original hand (cards
+ * held now plus cards he has played).  P(named suit t | hand H) is 1 if choose_trump(H) = t, 0 if it is another
+ * suit, and 1/4 if H holds no suited card (random fallback).  Rejection with that acceptance probability draws
+ * from the exact conditional distribution.  After TC_MAXATT draws the last world is kept and counted. */
+#define TC_MAXATT 20000
+static void sample_world_c(const Pub *p,int seat,wiz_set hand,Rng *rng,State *out,int cond){
+    if (!cond){ sample_world(p,seat,hand,rng,out); return; }
+    const int ex=(cond&MC_COND_EXACT)!=0, d=p->n-1;
+    if (!(cond&MC_COND_TRUMP) || p->upcard<0 || !wiz_is_wizard(p->upcard) || seat==d){ sample_world_x(p,seat,hand,rng,out,ex); return; }
+    g_mc_tc_calls++;
+    for (int att=0;att<TC_MAXATT;att++){
+        sample_world_x(p,seat,hand,rng,out,ex); g_mc_tc_draws++;
+        int t=choose_trump(out->hand[d]|p->pl[d],-1);
+        if (t==p->trump) return;
+        if (t<0 && rng_below(rng,4)==0) return;
+    }
+    g_mc_tc_fail++;
+}
 
 /* Bid-informed sampling (player "MCI"): draw pool*K uniform worlds, weight each by how well every other
  * seat's actual bid fits the hand it would have held at the bidding (Gaussian in bid - H1 expected tricks,
@@ -87,10 +202,10 @@ static State g_pool[MAXKB];
 static void sample_worlds(const MCParams *mp,const Tables *T,const Pub *p,int seat,wiz_set hand,Rng *rng,int K,State *out){
     int nb=0; for (int j=0;j<p->n;j++) if (j!=seat && p->bid[j]>=0) nb++;
     int P=mp->pool*K; if (P>MAXKB) P=MAXKB;
-    if (mp->pool<=0 || nb==0 || P<=K){ for (int k=0;k<K;k++) sample_world(p,seat,hand,rng,&out[k]); return; }
+    if (mp->pool<=0 || nb==0 || P<=K){ for (int k=0;k<K;k++) sample_world_c(p,seat,hand,rng,&out[k],mp->cond); return; }
     static double wgt[MAXKB]; double tot=0; const int r=p->r;
     for (int k=0;k<P;k++){
-        sample_world(p,seat,hand,rng,&g_pool[k]);
+        sample_world_c(p,seat,hand,rng,&g_pool[k],mp->cond);
         double lw=0;
         for (int j=0;j<p->n;j++){
             if (j==seat || p->bid[j]<0) continue;

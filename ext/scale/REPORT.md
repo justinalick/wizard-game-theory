@@ -1292,8 +1292,8 @@ self-test, W11, all roots, WZ_FAST=1: SELFTEST OK (0 failures)
 
 All commands run from `ext/scale/`. `rt.py` runs a command under `nice -n 10` and appends its CPU seconds, wall
 seconds and peak memory to `cpu_ledger.csv`. That file is the record of what each step cost here, on two shared cores.
-Strategy files are large and are not kept. Every step that needs one regenerates it under `tmp/` (under `/tmp/wizscale`
-for the real deck).
+Strategy files are large and are not kept. Every step that needs one regenerates it under `tmp/` (for the real deck under
+`$WIZ_TMP`, default `$HOME/wizard-scratch/real60`; before December 21, 2026 it was `/tmp/wizscale`).
 
 ```
 # build (seconds)
@@ -1394,7 +1394,7 @@ bin/r60 leaftest 50000 > out/leaftest_r60.txt
 ./real_cert.sh 14                          # 115 CPU-s
 python3 realdeck.py r60 4 13 4 4           # tables of Section 3.8; 4 s
 sh final_check.sh                          # final source against the original solver on W11; 30 s
-rm -rf /tmp/wizscale                       # the two strategy files, 1.84 GB each
+rm -f "${WIZ_TMP:-$HOME/wizard-scratch/real60}"/r60_r0.* "${WIZ_TMP:-$HOME/wizard-scratch/real60}"/r60_r14.*   # the two strategy files, 1.84 GB each
 ```
 
 CPU of the follow-up, from the part of `cpu_ledger.csv` after its marker line:

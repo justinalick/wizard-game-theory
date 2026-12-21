@@ -1,0 +1,20 @@
++ /usr/bin/time -f 'CPU user=%U sys=%S peak_KiB=%M' nice -n 10 env WZ_ROOT=-1 WZ_FAST=1 WZ_SNAP=1e-9 ./w11 solve --algo lcfr --out profile --save --iters 40 --evalfrom 40 --evalevery 40
+root -1 it    40 cpu     4.4s (cfr 3.4 maint 0.7 eval 0.3)  nc 0.008034  conditional 0.008034  nc_cur -1.000000  v=18.1044 20.6176 23.7420 
+final: root -1 iterations 40 NashConv contribution 0.00803393 (conditional 0.00803393) target NOT reached
+CPU user=4.30 sys=0.15 peak_KiB=73052
++ nice -n 10 env WZ_ROOT=-1 WZ_FAST=0 ./w11 eval profile.avg.strat
++ nice -n 10 env WZ_ROOT=-1 ./w11 dump profile.avg.strat profile.csv
++ /usr/bin/time -f 'CPU user=%U sys=%S peak_KiB=%M' nice -n 10 ./ref_w11 profile.csv --csv --reach reach.txt
+csv profile.csv: 556966 lines, 402417 information sets with a choice, largest |sum of probabilities - 1| = 1.00e-09
+CPU user=13.64 sys=0.36 peak_KiB=150556
++ python3 /home/jhasole/wizard-game-theory/ext/referee2/small/x2/check.py compare /home/jhasole/wizard-game-theory/ext/referee2/small/x2/../scale/out/w11_all_cert.json /home/jhasole/wizard-game-theory/ext/referee2/small/x2/before_negative.solver.json /home/jhasole/wizard-game-theory/ext/referee2/small/x2/before_negative.refeval.json /home/jhasole/wizard-game-theory/ext/referee2/small/x2/../scale/out/w11_all_refeval.json
+weighted max absolute differences {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+conditional max absolute differences including certificate rounding {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+max absolute differences from the saved independent check {"value": 0.0, "br_value": 0.0, "gain": 0.0, "nashconv": 0.0}
++ python3 /home/jhasole/wizard-game-theory/ext/referee2/small/x2/check.py perturb profile.csv reach.txt /home/jhasole/wizard-game-theory/ext/referee2/small/x2/negative.entry.json
+{'line': 47, 'upcard_type': 0, 'hand_types': [1, 2], 'reach': 0.0060606060606061335, 'old_bid_probabilities': [0.0, 0.000490818677, 0.999509181], 'new_bid_probabilities': [1, 0, 0]}
++ /usr/bin/time -f 'CPU user=%U sys=%S peak_KiB=%M' nice -n 10 ./ref_w11 profile.csv --csv
+csv profile.csv: 556966 lines, 402417 information sets with a choice, largest |sum of probabilities - 1| = 1.00e-09
+CPU user=13.79 sys=0.47 peak_KiB=142624
++ python3 /home/jhasole/wizard-game-theory/ext/referee2/small/x2/check.py difference /home/jhasole/wizard-game-theory/ext/referee2/small/x2/before_negative.refeval.json /home/jhasole/wizard-game-theory/ext/referee2/small/x2/negative.refeval.json
+one changed bid row: value deltas [-0.18180330848900184, -0.049816028195998285, -0.09648162207799871], NashConv delta 0.195166102265

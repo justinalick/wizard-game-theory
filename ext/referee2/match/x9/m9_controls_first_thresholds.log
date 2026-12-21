@@ -1,0 +1,26 @@
+== control A: round 1, seat 1 opening bid ==
+   perturbed line: R1 S0,0,0 K1 P0 U1 T0 N0 B Q H0
+      stored : 0=1.1648223645894001e-05 1=0.99998835177635415
+      changed: 0=0.5000116482236459 1=0.49998835177635415
+   round 1 (whole match)
+     seat 1: value 0.373910742 -> 0.372492851 | best-response value 0.374187913 -> 0.374187913 | gain 0.0277 pp -> 0.1695 pp | local gain 0.0002 pp -> 0.1420 pp
+     seat 2: value 0.318522180 -> 0.319505390 | best-response value 0.318761706 -> 0.319747738 | gain 0.0240 pp -> 0.0242 pp | local gain 0.0014 pp -> 0.0014 pp
+     seat 3: value 0.307567077 -> 0.308001759 | best-response value 0.307810466 -> 0.308505669 | gain 0.0243 pp -> 0.0504 pp | local gain 0.0011 pp -> 0.0269 pp
+   detected (seat 1 gain > 10x unperturbed, best-response value unchanged): False
+
+== control B: round 2 state 0,0,10, seat 1 opening bid; propagated to round 1 ==
+   perturbed line: R2 S0,0,1 K1 P0 U6 T0 N1 B Q H0,1
+      stored : 0=1.2406793960372698e-07 1=0.99997381995669932 2=2.605597536104877e-05
+      changed: 0=0.5000001240679396 1=0.4999738199566993 2=2.605597536104877e-05
+   round 2 state 0,0,10
+     seat 1: value 0.236041210 -> 0.235878721 | best-response value 0.236209922 -> 0.236209922 | gain 0.0169 pp -> 0.0331 pp | local gain 0.0008 pp -> 0.0170 pp
+     seat 2: value 0.227398154 -> 0.227445115 | best-response value 0.227592469 -> 0.227654360 | gain 0.0194 pp -> 0.0209 pp | local gain 0.0015 pp -> 0.0029 pp
+     seat 3: value 0.536560636 -> 0.536676164 | best-response value 0.536834827 -> 0.537049518 | gain 0.0274 pp -> 0.0373 pp | local gain 0.0012 pp -> 0.0111 pp
+   round 1 (whole match), with the perturbed state's values in the continuation
+     seat 1: value 0.373910742 -> 0.373938401 | best-response value 0.374187913 -> 0.374239312 | gain 0.0277 pp -> 0.0301 pp | local gain 0.0002 pp -> 0.0002 pp
+     seat 2: value 0.318522180 -> 0.318483278 | best-response value 0.318761706 -> 0.318761706 | gain 0.0240 pp -> 0.0278 pp | local gain 0.0014 pp -> 0.0014 pp
+     seat 3: value 0.307567077 -> 0.307578321 | best-response value 0.307810466 -> 0.307825284 | gain 0.0243 pp -> 0.0247 pp | local gain 0.0011 pp -> 0.0011 pp
+   rise of the whole-match gain by start seat (pp): 0.0024 0.0039 0.0004
+   detected (seat 1 gain at the state > 10x unperturbed; some whole-match gain up by > 0.01 pp): False
+
+ALL CONTROLS DETECTED: False

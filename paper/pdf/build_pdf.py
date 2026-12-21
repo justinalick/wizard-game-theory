@@ -128,7 +128,7 @@ EXACT_BOTH = [
  (r'"Top k" counts your own card: at most k − 1 trumps', r'"Top $k$" counts your own card: at most $k - 1$ trumps'),
 ]
 REGEX = [
- (r"(\d(?:\.\d+)?) × 10\^(\d+)", r"$\1 \\times 10^{\2}$"),
+ (r"(\d(?:\.\d+)?) × 10\^(-?\d+)", r"$\1 \\times 10^{\2}$"),
  (r"\(r = (\d+)\)", r"($r = \1$)"),
  (r"\bK = (\d+)", r"$K = \1$"),
  (r"\bn = (\d)\b", r"$n = \1$"),

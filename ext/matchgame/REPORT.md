@@ -22,8 +22,8 @@ Every number below is in a file in `ext/matchgame/runs/` and is reproduced by a 
 | --- | --- | --- |
 | Win probability, start seat 1 / 2 / 3 | 0.3157 / 0.3069 / 0.3774 | 0.3739 / 0.3185 / 0.3076 |
 | Best-response gain by position (pp) | 0.00001 / 0.00005 / 0.00002 | 0.0277 / 0.0240 / 0.0243 |
-| Total gain (pp), target 0.1 | 0.0001 | 0.0760 |
-| Status | certified; whole match also recomputed by an independent brute force | certified by the solver's exact best response; no brute-force check on M9 itself |
+| Total gain over the three starting positions (pp), target 0.1 | 0.0001 | 0.0760 |
+| Status | certified; whole match also recomputed by an independent brute force | certified by the solver's exact best response; checked over all 315 score states by an independent evaluator in double precision (`ext/referee2/match/x9/`, December 21, 2026) |
 | Full runs | 8 | 1 |
 | Cost of playing R among M players (pp) | 3.5 / 3.2 / 3.0 | 10.7 / 12.3 / 6.4 |
 | M strategy among R players (pp) | +4.6 / -5.2 / +6.6 | +5.0 / +9.9 / -0.5 |
