@@ -73,14 +73,30 @@ sh validate_followup.sh                                       # 15 s   -> out/sa
 sh validate_realdeck_method.sh                                # 40 s   -> out/realdeck_method_check_w20.txt
 for r in 0 5; do cmp out/w20_r${r}_cert.json out/w20v_r${r}_cert.json && echo "W20 root $r: certificate of the rerun (tag w20v) is byte-identical to the first run (out/w20_r${r}_cert.json)"; done > out/determinism_w20.txt
 bin/r60 leaftest 50000 > out/leaftest_r60.txt                 # a few seconds
-./real_time.sh 0 3                                            # 18 s, 3.7 GB   timing run of the suited root
-./real_root.sh 0 0.003 100 10                                 # 202 s, 4.0 GB  suited root, stops at conditional NashConv <= 0.003 (iteration 40)
-./real_cert.sh 0                                              # 115 s, 2.2 GB  out/r60_r0_{cert,cert_fast,hit,bidvalues}.json, out/r60_r0_{bids,bidvalues}.csv.gz
-./real_root.sh 14 0.005 100 10                                # 291 s, 4.0 GB  Jester root, stops at <= 0.005 (iteration 60)
-./real_cert.sh 14                                             # 115 s
+(
+  # Use a private subdirectory of WIZ_TMP (default $HOME/wizard-scratch/real60).
+  W=${WIZ_TMP:-"$HOME/wizard-scratch/real60"}
+  mkdir -p -- "$W"
+  WIZ_TMP=$(mktemp -d -- "$W/reproduce.XXXXXX")
+  export WIZ_TMP
+  cleanup_real() {
+    for root in 0 14; do
+      P=$WIZ_TMP/r60_r$root
+      rm -f -- "$P.best.strat" "$P.log.csv" "$P.result.json"
+    done
+    rm -f -- "$WIZ_TMP/.wz2-strategy."*
+    rmdir -- "$WIZ_TMP"
+  }
+  trap cleanup_real 0
+  trap 'exit 1' HUP INT TERM
+  ./real_time.sh 0 3                                          # 18 s, 3.7 GB   timing run of the suited root
+  ./real_root.sh 0 0.003 100 10                               # 202 s, 4.0 GB  suited root, stops at conditional NashConv <= 0.003 (iteration 40)
+  ./real_cert.sh 0                                            # 115 s, 2.2 GB  out/r60_r0_{cert,cert_fast,hit,bidvalues}.json, out/r60_r0_{bids,bidvalues}.csv.gz
+  ./real_root.sh 14 0.005 100 10                              # 291 s, 4.0 GB  Jester root, stops at <= 0.005 (iteration 60)
+  ./real_cert.sh 14                                           # 115 s
+)
 python3 realdeck.py r60 4 13 4 4 > /dev/null                  # 4 s    -> out/r60_bids.json, out/r60_bids*.md, out/r60_bid_values.md, out/r60_seat1_*.csv
 sh final_check.sh                                             # 30 s   -> out/final_source_check.txt
-rm -rf /tmp/wizscale                                          # the two strategy files, 1.84 GB each
 # ---- tables and report ------------------------------------------------------------------------------------------
 python3 sizes.py; python3 agg.py; python3 rules.py w16x 3 4 2 2 w20 4 4 2 2 w24 4 5 2 2 w28 4 6 2 2 d24 4 4 4 4
 python3 pimc_table.py; python3 scaling.py; python3 ledger_table.py; python3 mkreport.py

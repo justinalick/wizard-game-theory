@@ -1009,7 +1009,7 @@ bin/r60 leaftest 50000 > out/leaftest_r60.txt
 ./real_cert.sh 14                          # 115 CPU-s
 python3 realdeck.py r60 4 13 4 4           # tables of Section 3.8; 4 s
 sh final_check.sh                          # final source against the original solver on W11; 30 s
-rm -rf /tmp/wizscale                       # the two strategy files, 1.84 GB each
+rm -f "${WIZ_TMP:-$HOME/wizard-scratch/real60}"/r60_r0.* "${WIZ_TMP:-$HOME/wizard-scratch/real60}"/r60_r14.*   # the two strategy files, 1.84 GB each
 ```
 
 CPU of the follow-up, from the part of `cpu_ledger.csv` after its marker line:

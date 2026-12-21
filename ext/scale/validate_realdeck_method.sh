@@ -12,6 +12,6 @@ for root in 0 5; do
   WZ_ROOT=$root ./rt.py reach0_w20v_r$root bin/w20 stats tmp/w20v_r$root.avg.strat --csv tmp/w20v_r${root}_reach0.csv --minreach 0 > /dev/null
   WZ_ROOT=$root WZ_FAST=0 ./rt.py bidvalues_w20v_r$root bin/w20 bidvalues tmp/w20v_r$root.avg.strat out/w20v_r${root}_bidvalues.csv --check 40 > out/w20v_r${root}_bidvalues.json; gzip -9 -f out/w20v_r${root}_bidvalues.csv
 done
-./rt.py realdeck_w20v python3 realdeck.py w20v 4 4 2 2 > /tmp/wizscale/realdeck_w20v.txt
+./rt.py realdeck_w20v python3 realdeck.py w20v 4 4 2 2 > /dev/null
 python3 realdeck_check.py > /dev/null; cat out/realdeck_method_check_w20.txt
 rm -f tmp/w20v_r*_reach0.csv

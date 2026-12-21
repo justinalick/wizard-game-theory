@@ -1,0 +1,2 @@
+MCI:10: items=12000 cpu=79.5s mc_worlds=8359520 rejection_failed=376686 voids_ignored=2 exact_void_deals=0 trumpcond_worlds=0 trumpcond_draws=0 trumpcond_gave_up=0
+MCIV:10: items=12000 cpu=86.6s mc_worlds=8356720 rejection_failed=374797 voids_ignored=0 exact_void_deals=374797 trumpcond_worlds=0 trumpcond_draws=0 trumpcond_gave_up=0

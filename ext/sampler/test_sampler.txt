@@ -1,0 +1,15 @@
+== T1 round 1, n=4, Wizard turned, suit 0 named, searcher (index 1) holds the 7 of suit 1
+   cond 0 (published): impossible dealer hands 0.65560 (exact 38/58 = 0.65517, z = 0.90), special-only 0.12051 (uniform 7/58 = 0.12069)
+   cond 1: impossible dealer hands 0 of 1000000; special-only 0.11859 (exact 7/59 = 0.11864, z = -0.17); suit 0 0.88141 (exact 52/59 = 0.88136); gave up 0 ok
+   cond 2 (exact voids only, no trump conditioning): impossible 0.65455, as uniform
+   cond 3: impossible dealer hands 0 of 1000000; special-only 0.11864 (exact 7/59 = 0.11864, z = -0.01); suit 0 0.88136 (exact 52/59 = 0.88136); gave up 0 ok
+== T2 the same table after all bids (0,0,1 by the others), bid-informed pool of 8K worlds, K = 10
+   cond 0: impossible dealer hands 0.43189 of 200000 worlds; special-only 0.16659 (negative control: impossible hands present)
+   cond 3: impossible dealer hands 0.00000 of 200000 worlds; special-only 0.09373 ok
+== T3 conditioned sampler against the reference at random decision points after Wizard turn-ups
+   60 states (n=3..6, 20000 worlds each): max abs deviation of card-in-hand frequencies 0.0147 (noise ~0.012), 0 above 0.03; 1200000 worlds, 0 inconsistent with voids or named trump, gave up 0 ok
+== T4 exact void deal
+   993 states where rejection sampling failed: published fallback ignored voids in 53 of 198600 worlds (negative control); exact deal: 198600 worlds, 0 violations, voids ignored 0 ok
+   exact deal against the reference in 40 of those states (20000 worlds each): max abs deviation 0.0177 (noise ~0.012), 0 above 0.03 ok
+   published sampler in the same 40 states (information only): max abs deviation 0.0167, 0 above 0.03
+all sampler tests passed (0 failures)

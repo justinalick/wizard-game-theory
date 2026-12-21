@@ -1,0 +1,212 @@
+
+ env WZ_ROOT=-1 WZ_FAST=1 WZ_SNAP=1e-9 ./w11 solve --algo lcfr --out profile --save --iters 40 --evalfrom 40 --evalevery 40
+root -1 it    40 cpu     4.0s (cfr 3.1 maint 0.7 eval 0.3)  nc 0.008034  conditional 0.008034  nc_cur -1.000000  v=18.1044 20.6176 23.7420 
+final: root -1 iterations 40 NashConv contribution 0.00803393 (conditional 0.00803393) target NOT reached
+user_s=3.95 sys_s=0.11 wall_s=4.09 peak_KiB=73056 exit=0
+
+ env WZ_ROOT=-1 WZ_FAST=0 ./w11 eval profile.avg.strat
+user_s=0.20 sys_s=0.03 wall_s=0.24 peak_KiB=29596 exit=0
+
+ env WZ_ROOT=-1 ./w11 dump profile.avg.strat profile.csv
+user_s=1.34 sys_s=0.07 wall_s=1.43 peak_KiB=24252 exit=0
+               total        used        free      shared  buff/cache   available
+Mem:              15           7           0           2          10           8
+Swap:              7           3           4
+
+ ./ref_w11 profile.csv --csv --reach reach.txt
+csv profile.csv: 556966 lines, 402417 information sets with a choice, largest |sum of probabilities - 1| = 1.00e-09
+user_s=13.01 sys_s=0.38 wall_s=13.70 peak_KiB=150752 exit=0
+weighted max absolute differences {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+conditional max absolute differences including certificate rounding {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+max absolute differences from the saved independent check {"value": 0.0, "br_value": 0.0, "gain": 0.0, "nashconv": 0.0}
+
+ env WZ_ROOT=6 WZ_FAST=1 WZ_SNAP=1e-9 ./w24 solve --algo lcfr --out profile --save --target 0.001 --iters 400 --evalfrom 20 --evalevery 20
+root 6 it    20 cpu     7.4s (cfr 5.6 maint 0.9 eval 0.8)  nc 0.001861  conditional 0.022336  nc_cur -1.000000  v=15.1130 16.7447 17.8945 
+root 6 it    40 cpu    14.6s (cfr 11.0 maint 1.7 eval 1.8)  nc 0.000545  conditional 0.006542  nc_cur -1.000000  v=15.1219 16.7570 17.8963 
+final: root 6 iterations 40 NashConv contribution 0.00054514 (conditional 0.00654167) target reached
+user_s=14.36 sys_s=0.35 wall_s=14.95 peak_KiB=164508 exit=0
+
+ env WZ_ROOT=6 WZ_FAST=0 ./w24 eval profile.avg.strat
+user_s=1.19 sys_s=0.07 wall_s=1.29 peak_KiB=64836 exit=0
+
+ env WZ_ROOT=6 ./w24 dump profile.avg.strat profile.csv
+user_s=5.72 sys_s=0.29 wall_s=6.27 peak_KiB=52816 exit=0
+               total        used        free      shared  buff/cache   available
+Mem:              15           6           1           2          10           9
+Swap:              7           3           4
+w24 root 6: 2544905 CSV lines, [6469, 93603, 1752498] choice rows by seat, 9085230 deals, estimated upper bound 0.969 GiB for the three main arrays
+               total        used        free      shared  buff/cache   available
+Mem:              15           6           1           2          10           9
+Swap:              7           3           4
+
+ ./ref_w24 profile.csv --csv --upcard 22
+csv profile.csv: 2544905 lines, 1852570 information sets with a choice, largest |sum of probabilities - 1| = 5.70e-10
+user_s=496.38 sys_s=3.27 wall_s=595.40 peak_KiB=808992 exit=0
+weighted max absolute differences {"value": 4.387250118753627e-09, "br_value": 4.942250164674533e-09, "gain": 4.688749999994272e-09, "nashconv": 9.17249999912717e-10}
+conditional max absolute differences including certificate rounding {"value": 5.264700142504353e-08, "br_value": 5.93070019760944e-08, "gain": 5.6264999999931266e-08, "nashconv": 1.1006999998952605e-08}
+
+ env WZ_ROOT=-1 WZ_FAST=1 WZ_SNAP=1e-9 ./w11 solve --algo lcfr --out profile --save --iters 40 --evalfrom 40 --evalevery 40
+root -1 it    40 cpu     4.1s (cfr 3.1 maint 0.7 eval 0.3)  nc 0.008034  conditional 0.008034  nc_cur -1.000000  v=18.1044 20.6176 23.7420 
+final: root -1 iterations 40 NashConv contribution 0.00803393 (conditional 0.00803393) target NOT reached
+user_s=4.00 sys_s=0.13 wall_s=5.31 peak_KiB=73140 exit=0
+
+ env WZ_ROOT=-1 WZ_FAST=0 ./w11 eval profile.avg.strat
+user_s=0.19 sys_s=0.03 wall_s=0.40 peak_KiB=29356 exit=0
+
+ env WZ_ROOT=-1 ./w11 dump profile.avg.strat profile.csv
+user_s=1.31 sys_s=0.10 wall_s=2.16 peak_KiB=24204 exit=0
+               total        used        free      shared  buff/cache   available
+Mem:              15           5           3           1           8          10
+Swap:              7           5           2
+
+ ./ref_w11 profile.csv --csv --reach reach.txt
+csv profile.csv: 556966 lines, 402417 information sets with a choice, largest |sum of probabilities - 1| = 1.00e-09
+user_s=13.18 sys_s=0.38 wall_s=22.55 peak_KiB=150584 exit=0
+weighted max absolute differences {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+conditional max absolute differences including certificate rounding {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+max absolute differences from the saved independent check {"value": 0.0, "br_value": 0.0, "gain": 0.0, "nashconv": 0.0}
+
+ env WZ_ROOT=5 WZ_FAST=1 WZ_SNAP=1e-9 ./w24 solve --algo lcfr --out profile --save --target 0.006 --iters 300 --evalfrom 20 --evalevery 10 --evalcur
+root 5 it    20 cpu    24.7s (cfr 19.4 maint 3.3 eval 2.0)  nc 0.000682  conditional 0.008190  nc_cur 0.000682  v=17.6067 19.5323 28.3106 
+final: root 5 iterations 20 NashConv contribution 0.00068247 (conditional 0.00818960) target reached
+user_s=24.15 sys_s=1.20 wall_s=31.52 peak_KiB=643792 exit=0
+
+ env WZ_ROOT=5 WZ_FAST=0 ./w24 eval profile.avg.strat
+user_s=2.16 sys_s=0.31 wall_s=2.64 peak_KiB=244484 exit=0
+
+ env WZ_ROOT=5 ./w24 dump profile.avg.strat profile.csv
+user_s=22.21 sys_s=1.10 wall_s=29.43 peak_KiB=202224 exit=0
+               total        used        free      shared  buff/cache   available
+Mem:              15           6           1           1           8           8
+Swap:              7           5           2
+w24 root 5: 10179849 CSV lines, [25876, 374412, 7010224] choice rows by seat, 9085230 deals, estimated upper bound 3.547 GiB for the three main arrays
+               total        used        free      shared  buff/cache   available
+Mem:              15           7           1           1           8           8
+Swap:              7           5           2
+
+ ./ref_w24 profile.csv --csv --upcard 20
+csv profile.csv: 10179849 lines, 7410512 information sets with a choice, largest |sum of probabilities - 1| = 1.00e-09
+user_s=518.02 sys_s=6.99 wall_s=894.23 peak_KiB=2603060 exit=0
+weighted max absolute differences {"value": 4.66049998593121e-09, "br_value": 4.7244164136373e-09, "gain": 5.1599166666846386e-09, "nashconv": 3.4724166668139225e-09}
+conditional max absolute differences including certificate rounding {"value": 5.592599983117452e-08, "br_value": 5.66929969636476e-08, "gain": 6.191900000021566e-08, "nashconv": 4.166900000176707e-08}
+
+ env WZ_ROOT=-1 WZ_FAST=1 WZ_SNAP=1e-9 ./w11 solve --algo lcfr --out profile --save --iters 40 --evalfrom 40 --evalevery 40
+root -1 it    40 cpu     3.2s (cfr 2.4 maint 0.6 eval 0.2)  nc 0.008034  conditional 0.008034  nc_cur -1.000000  v=18.1044 20.6176 23.7420 
+final: root -1 iterations 40 NashConv contribution 0.00803393 (conditional 0.00803393) target NOT reached
+user_s=3.12 sys_s=0.12 wall_s=6.26 peak_KiB=72988 exit=0
+
+ env WZ_ROOT=-1 WZ_FAST=0 ./w11 eval profile.avg.strat
+user_s=0.15 sys_s=0.03 wall_s=0.37 peak_KiB=29580 exit=0
+
+ env WZ_ROOT=-1 ./w11 dump profile.avg.strat profile.csv
+user_s=1.01 sys_s=0.08 wall_s=2.77 peak_KiB=24360 exit=0
+               total        used        free      shared  buff/cache   available
+Mem:              15           6           3           0           6           9
+Swap:              7           5           2
+
+ ./ref_w11 profile.csv --csv --reach reach.txt
+csv profile.csv: 556966 lines, 402417 information sets with a choice, largest |sum of probabilities - 1| = 1.00e-09
+user_s=10.17 sys_s=0.28 wall_s=16.44 peak_KiB=150432 exit=0
+weighted max absolute differences {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+conditional max absolute differences including certificate rounding {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+max absolute differences from the saved independent check {"value": 0.0, "br_value": 0.0, "gain": 0.0, "nashconv": 0.0}
+
+ env WZ_ROOT=0 WZ_FAST=1 WZ_SNAP=1e-9 ./w28 solve --algo lcfr --out profile --save --target 0.0005 --iters 600 --evalfrom 150 --evalevery 25
+root 0 it   150 cpu    88.4s (cfr 76.2 maint 10.7 eval 1.5)  nc 0.000231  conditional 0.001618  nc_cur -1.000000  v=15.0075 18.8956 21.0106 
+final: root 0 iterations 150 NashConv contribution 0.00023120 (conditional 0.00161841) target reached
+user_s=87.87 sys_s=0.75 wall_s=115.47 peak_KiB=314816 exit=0
+
+ env WZ_ROOT=0 WZ_FAST=0 ./w28 eval profile.avg.strat
+user_s=2.37 sys_s=0.15 wall_s=2.98 peak_KiB=120712 exit=0
+
+ env WZ_ROOT=0 ./w28 dump profile.avg.strat profile.csv
+user_s=10.40 sys_s=0.61 wall_s=13.56 peak_KiB=100076 exit=0
+               total        used        free      shared  buff/cache   available
+Mem:              15           5           4           0           6           9
+Swap:              7           5           2
+w28 root 0: 4404009 CSV lines, [8402, 137472, 3002202] choice rows by seat, 26640900 deals, estimated upper bound 1.500 GiB for the three main arrays
+               total        used        free      shared  buff/cache   available
+Mem:              15           5           4           0           6           9
+Swap:              7           5           2
+
+ ./ref_w28 profile.csv --csv --upcard 0
+csv profile.csv: 4404009 lines, 3148076 information sets with a choice, largest |sum of probabilities - 1| = 7.00e-10
+user_s=1448.21 sys_s=5.05 wall_s=1742.98 peak_KiB=1150460 exit=0
+weighted max absolute differences {"value": 4.094714345370676e-09, "br_value": 5.108571343725998e-09, "gain": 3.6595714285678075e-09, "nashconv": 1.783714285703928e-09}
+conditional max absolute differences including certificate rounding {"value": 2.866300041759473e-08, "br_value": 3.575999940608199e-08, "gain": 2.5616999999974652e-08, "nashconv": 1.2485999999927496e-08}
+
+ env WZ_ROOT=-1 WZ_FAST=1 WZ_SNAP=1e-9 ./w11 solve --algo lcfr --out profile --save --iters 40 --evalfrom 40 --evalevery 40
+root -1 it    40 cpu     4.2s (cfr 3.1 maint 0.7 eval 0.3)  nc 0.008034  conditional 0.008034  nc_cur -1.000000  v=18.1044 20.6176 23.7420 
+final: root -1 iterations 40 NashConv contribution 0.00803393 (conditional 0.00803393) target NOT reached
+user_s=4.11 sys_s=0.14 wall_s=4.28 peak_KiB=73176 exit=0
+
+ env WZ_ROOT=-1 WZ_FAST=0 ./w11 eval profile.avg.strat
+user_s=0.24 sys_s=0.04 wall_s=0.28 peak_KiB=29512 exit=0
+
+ env WZ_ROOT=-1 ./w11 dump profile.avg.strat profile.csv
+user_s=1.41 sys_s=0.22 wall_s=1.70 peak_KiB=24140 exit=0
+               total        used        free      shared  buff/cache   available
+Mem:              15           4           4           0           7          11
+Swap:              7           6           1
+
+ ./ref_w11 profile.csv --csv --reach reach.txt
+csv profile.csv: 556966 lines, 402417 information sets with a choice, largest |sum of probabilities - 1| = 1.00e-09
+user_s=14.68 sys_s=0.46 wall_s=16.11 peak_KiB=150816 exit=0
+weighted max absolute differences {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+conditional max absolute differences including certificate rounding {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+max absolute differences from the saved independent check {"value": 0.0, "br_value": 0.0, "gain": 0.0, "nashconv": 0.0}
+
+ env WZ_ROOT=7 WZ_FAST=1 WZ_SNAP=1e-9 ./w28 solve --algo lcfr --out profile --save --target 0.001 --iters 400 --evalfrom 40 --evalevery 20 --evalcur
+root 7 it    40 cpu    25.7s (cfr 21.1 maint 3.6 eval 1.0)  nc 0.000417  conditional 0.005836  nc_cur 0.000417  v=15.3448 16.1866 17.2352 
+final: root 7 iterations 40 NashConv contribution 0.00041688 (conditional 0.00583638) target reached
+user_s=25.17 sys_s=0.81 wall_s=32.87 peak_KiB=311892 exit=0
+
+ env WZ_ROOT=7 WZ_FAST=0 ./w28 eval profile.avg.strat
+user_s=1.47 sys_s=0.16 wall_s=1.71 peak_KiB=120300 exit=0
+
+ env WZ_ROOT=7 ./w28 dump profile.avg.strat profile.csv
+user_s=11.26 sys_s=0.77 wall_s=14.35 peak_KiB=99948 exit=0
+               total        used        free      shared  buff/cache   available
+Mem:              15           4           4           0           7          11
+Swap:              7           6           1
+w28 root 7: 5125491 CSV lines, [9101, 153933, 3487554] choice rows by seat, 26640900 deals, estimated upper bound 1.938 GiB for the three main arrays
+               total        used        free      shared  buff/cache   available
+Mem:              15           4           3           0           7          10
+Swap:              7           6           1
+
+ ./ref_w28 profile.csv --csv --upcard 26
+csv profile.csv: 5125491 lines, 3650588 information sets with a choice, largest |sum of probabilities - 1| = 5.00e-10
+user_s=630.19 sys_s=5.02 wall_s=681.13 peak_KiB=1453260 exit=0
+weighted max absolute differences {"value": 2.9118569777608627e-09, "br_value": 4.720142943170913e-09, "gain": 3.4082857142852304e-09, "nashconv": 4.4374285714009545e-09}
+conditional max absolute differences including certificate rounding {"value": 4.076599768865208e-08, "br_value": 6.608200120439278e-08, "gain": 4.7715999999993226e-08, "nashconv": 6.212399999961336e-08}
+
+ env WZ_ROOT=-1 WZ_FAST=1 WZ_SNAP=1e-9 ./w11 solve --algo lcfr --out profile --save --iters 40 --evalfrom 40 --evalevery 40
+root -1 it    40 cpu     3.7s (cfr 2.8 maint 0.7 eval 0.2)  nc 0.008034  conditional 0.008034  nc_cur -1.000000  v=18.1044 20.6176 23.7420 
+final: root -1 iterations 40 NashConv contribution 0.00803393 (conditional 0.00803393) target NOT reached
+user_s=3.59 sys_s=0.14 wall_s=4.54 peak_KiB=73012 exit=0
+
+ env WZ_ROOT=-1 WZ_FAST=0 ./w11 eval profile.avg.strat
+user_s=0.19 sys_s=0.03 wall_s=0.35 peak_KiB=29540 exit=0
+
+ env WZ_ROOT=-1 ./w11 dump profile.avg.strat profile.csv
+user_s=1.24 sys_s=0.09 wall_s=1.91 peak_KiB=24012 exit=0
+               total        used        free      shared  buff/cache   available
+Mem:              15           5           2           0           8          10
+Swap:              7           6           1
+
+ ./ref_w11 profile.csv --csv --reach reach.txt
+csv profile.csv: 556966 lines, 402417 information sets with a choice, largest |sum of probabilities - 1| = 1.00e-09
+user_s=13.60 sys_s=0.42 wall_s=15.78 peak_KiB=150388 exit=0
+weighted max absolute differences {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+conditional max absolute differences including certificate rounding {"value": 1.090000978365424e-09, "br_value": 4.320000357438403e-09, "gain": 4.589999999873862e-09, "nashconv": 6.289999996550444e-10}
+max absolute differences from the saved independent check {"value": 0.0, "br_value": 0.0, "gain": 0.0, "nashconv": 0.0}
+{'line': 47, 'upcard_type': 0, 'hand_types': [1, 2], 'reach': 0.0060606060606061335, 'old_bid_probabilities': [0.0, 0.000490818677, 0.999509181], 'new_bid_probabilities': [1, 0, 0]}
+               total        used        free      shared  buff/cache   available
+Mem:              15           4           2           0           8          10
+Swap:              7           6           1
+
+ ./ref_w11 profile.csv --csv
+csv profile.csv: 556966 lines, 402417 information sets with a choice, largest |sum of probabilities - 1| = 1.00e-09
+user_s=12.93 sys_s=0.35 wall_s=15.44 peak_KiB=142432 exit=0
+one changed bid row: value deltas [-0.18180330848900184, -0.049816028195998285, -0.09648162207799871], NashConv delta 0.195166102265
+ext/referee2/small/x2/run.sh: 87: Syntax error: Unterminated quoted string

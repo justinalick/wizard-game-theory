@@ -1,0 +1,3 @@
+MCI:10: items=21000 cpu=138.2s mc_worlds=14622640 rejection_failed=661671 voids_ignored=0 exact_void_deals=0 trumpcond_worlds=0 trumpcond_draws=0 trumpcond_gave_up=0
+MCIT:10: items=21000 cpu=154.1s mc_worlds=43994400 rejection_failed=1840184 voids_ignored=0 exact_void_deals=0 trumpcond_worlds=10608640 trumpcond_draws=39967520 trumpcond_gave_up=0
+MCIC:10: items=21000 cpu=185.0s mc_worlds=43830473 rejection_failed=1655150 voids_ignored=0 exact_void_deals=1655150 trumpcond_worlds=10608240 trumpcond_draws=39801033 trumpcond_gave_up=0

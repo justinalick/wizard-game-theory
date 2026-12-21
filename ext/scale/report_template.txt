@@ -189,8 +189,8 @@ PIMC weighs all consistent deals equally. PIMC-B weighs them by the PIMC probabi
 
 All commands run from `ext/scale/`. `rt.py` runs a command under `nice -n 10` and appends its CPU seconds, wall
 seconds and peak memory to `cpu_ledger.csv`. That file is the record of what each step cost here, on two shared cores.
-Strategy files are large and are not kept. Every step that needs one regenerates it under `tmp/` (under `/tmp/wizscale`
-for the real deck).
+Strategy files are large and are not kept. Every step that needs one regenerates it under `tmp/` (for the real deck under
+`$WIZ_TMP`, default `$HOME/wizard-scratch/real60`; before December 21, 2026 it was `/tmp/wizscale`).
 
 @@REPRO@@
 

@@ -1,0 +1,44 @@
+seat1_min: extreme 1819415/97527 = 18.655501; witness D = 14912, w = (1757/3728, 657/3728, 657/3728, 657/3728), j = (6293/14912, 2873/14912, 2873/14912, 2873/14912)
+   referee rv build (ties 0) + m1 = m2 = m3 byte-identical: True; judge: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 233/1871975)
+   seat values (judge): 1819415/97527  1896515/97527  2396510/97527 = 18.655501  19.446051  24.572785
+   theory2 r1verify agg  : verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   theory2 r1verify naive: verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   seat 1 value equals the exact extreme: True  -> VERIFIED
+   negative control: bid flipped at (suit 0, seat 1, history 0, card 6): judge rejects; r1verify agg rejects, naive rejects -> OK
+seat1_max: extreme 608155/32509 = 18.707281; witness D = 1, w = (0, 0, 0, 1), j = (1, 0, 0, 0)
+   referee rv build (ties 0) + m1 = m2 = m3 byte-identical: True; judge: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 4/1071)
+   seat values (judge): 608155/32509  1903090/97527  2391190/97527 = 18.707281  19.513468  24.518236
+   theory2 r1verify agg  : verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   theory2 r1verify naive: verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   seat 1 value equals the exact extreme: True  -> VERIFIED
+   negative control: bid flipped at (suit 0, seat 2, history 1, card 10): judge rejects; r1verify agg rejects, naive rejects -> OK
+seat2_min: extreme 1896515/97527 = 19.446051; witness D = 14912, w = (1757/3728, 657/3728, 657/3728, 657/3728), j = (6293/14912, 2873/14912, 2873/14912, 2873/14912)
+   referee rv build (ties 0) + m1 = m2 = m3 byte-identical: True; judge: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 233/1871975)
+   seat values (judge): 1819415/97527  1896515/97527  2396510/97527 = 18.655501  19.446051  24.572785
+   theory2 r1verify agg  : verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   theory2 r1verify naive: verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   seat 2 value equals the exact extreme: True  -> VERIFIED
+   negative control: bid flipped at (suit 0, seat 1, history 0, card 6): judge rejects; r1verify agg rejects, naive rejects -> OK
+seat2_max: extreme 1903090/97527 = 19.513468; witness D = 1, w = (0, 0, 0, 1), j = (1, 0, 0, 0)
+   referee rv build (ties 0) + m1 = m2 = m3 byte-identical: True; judge: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 4/1071)
+   seat values (judge): 608155/32509  1903090/97527  2391190/97527 = 18.707281  19.513468  24.518236
+   theory2 r1verify agg  : verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   theory2 r1verify naive: verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   seat 2 value equals the exact extreme: True  -> VERIFIED
+   negative control: bid flipped at (suit 0, seat 2, history 1, card 10): judge rejects; r1verify agg rejects, naive rejects -> OK
+seat3_min: extreme 2391190/97527 = 24.518236; witness D = 22704, w = (0, 0, 0, 1), j = (14917/22704, 7/132, 7/132, 163/688)
+   referee rv build (ties 0) + m1 = m2 = m3 byte-identical: True; judge: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 172/1094457)
+   seat values (judge): 10338461395/553563252  20899255/1072797  2391190/97527 = 18.676206  19.481090  24.518236
+   theory2 r1verify agg  : verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   theory2 r1verify naive: verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   seat 3 value equals the exact extreme: True  -> VERIFIED
+   negative control: bid flipped at (suit 3, seat 1, history 0, card 46): judge rejects; r1verify agg rejects, naive rejects -> OK
+seat3_max: extreme 799220/32509 = 24.584577; witness D = 880, w = (0, 0, 0, 1), j = (49/880, 49/880, 49/880, 733/880)
+   referee rv build (ties 0) + m1 = m2 = m3 byte-identical: True; judge: equilibrium=True (bids not optimal 0+0, ties 0, dealer's largest gain 0, reachability mismatches 0, min |posterior-3/7| 55/536389)
+   seat values (judge): 1819415/97527  6955350/357599  799220/32509 = 18.655501  19.450138  24.584577
+   theory2 r1verify agg  : verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   theory2 r1verify naive: verdict EQUILIBRIUM, ties 0, values equal to the judge's
+   seat 3 value equals the exact extreme: True  -> VERIFIED
+   negative control: bid flipped at (suit 3, seat 1, history 0, card 45): judge rejects; r1verify agg rejects, naive rejects -> OK
+negative control 2: dealer-maximum profile, bids kept, Wizard holder names suit 0 instead of suit 3: judge rejects (bids not optimal 7+0, dealer's largest gain 30/551); r1verify agg rejects, naive rejects -> OK
+ALL WITNESSES VERIFIED AND ALL CONTROLS REJECTED: True

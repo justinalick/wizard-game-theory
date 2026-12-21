@@ -8,3 +8,10 @@ seat 2  Wizard turned up: [1896515/97527, 1903090/97527] = [19.446051, 19.513468
 seat 3  Wizard turned up: [2391190/97527, 799020/32509] = [24.518236, 24.578424], width 5870/97527 = 0.060188;  convention A: 24.572785
         over all deals:    [1887856/97527, 5664742/292581] = [19.357265, 19.361278], width 1174/292581 = 0.004013;  convention A: 19.360902
         distinct values of this seat on the grid: 42;  equilibria at the minimum: 36, at the maximum: 4
+
+ERRATUM (December 21, 2026). The dealer's maximum above, 799020/32509 = 24.578424, is the maximum on the grids searched.
+The exact maximum over this family is 799220/32509 = 24.584577 (Wizard holder always names clubs; Jester holder names
+clubs with probability 5/6 and each other suit with 1/18), which lies off the grids of twelfths and 24ths. Width of the
+dealer's range: 6470/97527 = 0.066341; all-deal maximum 5664862/292581 = 19.361688. See ext/referee2/r1/REPORT.md
+Section 2.1, and probe_argmax.log and exact_regions.log in ext/referee2/r1/. The numbers above are left as the
+agent produced them.

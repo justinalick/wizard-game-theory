@@ -5,7 +5,7 @@ Changes (the traversal, best-response and baseline logic are untouched):
     The upcard classes are independent subgames (every information set contains the upcard), so tables are per root.
  2. memory: no information-set list (iterator instead), 3 tables in `solve` (regret, current, average; the normalised
     average is written into the current-strategy table for evaluation and the current strategy is then recomputed from
-    the regrets), 1-byte best-response stamps, no checkpoint files.
+    the regrets), 1-byte best-response stamps, no regret checkpoints. Strategy snapshots are written atomically.
  3. LCFR = DCFR(1,1,1) as in the original, with the discount merged into a per-player regret-matching pass over the
     player's own table blocks (same arithmetic, so the same trajectory as the original), cache-friendly average update.
     (--algo lcfr-w: iteration-weighted regret sums, equal in exact arithmetic; rounding at exactly tied decisions makes
@@ -27,7 +27,7 @@ src = src.replace('uint32_t', 'cmask')
 src = src.replace('1u<<', 'MB1<<')
 rep('#define CTZ(x) __builtin_ctz(x)', '#define CTZ(x) __builtin_ctzll(x)')
 rep('#define ALLC ((cmask)((1ull<<NC)-1))', '#define ALLC ((cmask)((1ull<<NC)-1))')
-rep('#include "wizard.h"\n', '#include <sys/resource.h>\n#include "wizard.h"\ntypedef uint64_t cmask;\n#define MB1 ((cmask)1)\n')
+rep('#include "wizard.h"\n', '#include <errno.h>\n#include <sys/resource.h>\n#include <sys/stat.h>\n#include <unistd.h>\n#include "wizard.h"\ntypedef uint64_t cmask;\n#define MB1 ((cmask)1)\n')
 rep('int legal=1;\n        for(int p=0;p<3;p++){ if(!((wiz_legal(HM[h[p]],t.led)>>c[p])&1)){ legal=0; break; } wiz_trick_play(&t,c[p]); if(p==1) *leg1|=1<<(s&3); }',
     'int legal=1;\n        for(int p=0;p<3;p++){ if(!((wiz_legal(HM[h[p]],t.led)>>c[p])&1)){ legal=0; break; } wiz_trick_play(&t,c[p]); if(p==1) *leg1|=1<<(s&3); }')
 
@@ -106,6 +106,38 @@ rep('    if(WIZ_NW>0) for(int th=0;th<NTH;th++) if(consistent(TW,th,NULL,0)){ ni
     '    if(HASW) for(int th=0;th<NTH;th++) if(consistent(TW,th,NULL,0)){ nis[0][NP-1]++; nis_full[0][NP-1]++; }')
 # ---- table files carry the root
 rep('int hdr[8]={0x57495A31,WIZ_NS,WIZ_NR,WIZ_NW,WIZ_NJ,NP,R,ZS};', 'int hdr[8]={0x57495A32,WIZ_NS,WIZ_NR,WIZ_NW,WIZ_NJ,NP,R,ROOT};')
+rep('''static void save_table(const char *fn,const double *S){ FILE *f=fopen(fn,"wb"); if(!f){ perror(fn); exit(1); }
+    int hdr[8]={0x57495A32,WIZ_NS,WIZ_NR,WIZ_NW,WIZ_NJ,NP,R,ROOT}; fwrite(hdr,sizeof hdr,1,f); fwrite(&STOT,sizeof STOT,1,f);
+    fwrite(S,sizeof(double),STOT,f); fclose(f); }''', r'''static void save_table(const char *fn,const double *S){
+    struct stat st;
+    if(lstat(fn,&st)==0){
+        if(!S_ISREG(st.st_mode)){ fprintf(stderr,"%s: strategy destination must be a regular file\n",fn); exit(1); }
+    } else if(errno!=ENOENT){ perror(fn); exit(1); }
+
+    const char *slash=strrchr(fn,'/');
+    size_t dirlen=slash?(size_t)(slash-fn+1):0;
+    char tmp[dirlen+sizeof ".wz2-strategy.XXXXXX"];
+    memcpy(tmp,fn,dirlen);
+    strcpy(tmp+dirlen,".wz2-strategy.XXXXXX");
+    int fd=mkstemp(tmp);
+    if(fd<0){ perror(tmp); exit(1); }
+    mode_t um=umask(0); umask(um);              /* mkstemp creates mode 0600; give the file the mode fopen gave it */
+    if(fchmod(fd,0666&~um)!=0){ perror(tmp); close(fd); unlink(tmp); exit(1); }
+    FILE *f=fdopen(fd,"wb");
+    if(!f){ perror(tmp); close(fd); unlink(tmp); exit(1); }
+
+    int hdr[8]={0x57495A32,WIZ_NS,WIZ_NR,WIZ_NW,WIZ_NJ,NP,R,ROOT};
+    int ok=fwrite(hdr,sizeof hdr,1,f)==1 && fwrite(&STOT,sizeof STOT,1,f)==1
+        && fwrite(S,sizeof(double),STOT,f)==(size_t)STOT;
+    if(!ok) perror(tmp);
+    if(fclose(f)!=0){ if(ok) perror(tmp); ok=0; }
+    if(ok){
+        if(rename(tmp,fn)==0) return;
+        perror(fn);
+    }
+    unlink(tmp);
+    exit(1);
+}''')
 rep('if(hdr[0]!=0x57495A31||hdr[1]!=WIZ_NS||hdr[2]!=WIZ_NR||hdr[3]!=WIZ_NW||hdr[4]!=WIZ_NJ||hdr[5]!=NP||hdr[6]!=R||st!=STOT)',
     'if(hdr[0]!=0x57495A32||hdr[1]!=WIZ_NS||hdr[2]!=WIZ_NR||hdr[3]!=WIZ_NW||hdr[4]!=WIZ_NJ||hdr[5]!=NP||hdr[6]!=R||hdr[7]!=ROOT||st!=STOT)')
 # ---- CFR: weighted regret increments

@@ -129,6 +129,8 @@ A('**MCI:K, bid-informed Monte Carlo** (the strongest player here). Identical to
 A('')
 A('**Hybrids** for decompositions: `H0bid` (H0 bid, H1 play), `H0play` (H1 bid, H0 play), `MCIbid:Kb` (MCI bid, H1 play), `MCIplay:K` (H1 bid, MCI play), `HUM` (human rule of E7 for the bid, H1 play), `HOOK` (section 5).')
 A('')
+A('**Opt-in sampler fixes** (added December 21, 2026; no result in this report uses them). The world sampler of MC and MCI does not condition on the suit the dealer named after a Wizard turn-up, and when its fallback finds no consistent deal it ignores known voids (section 3). `MCIC:K` (both fixes), `MCIT:K` (named trump only), `MCIV:K` (exact constrained deal for known voids only) and `MCC:K` (MC with both fixes) take the arguments of `MCI` and `MC`. The default players are unchanged: their games are byte-identical to the committed files. Tests and a paired ablation are in `ext/sampler/`.')
+A('')
 A('Not implemented: MC+ (exact max^n search of the last tricks), for lack of budget.')
 A('')
 

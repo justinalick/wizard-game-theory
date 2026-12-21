@@ -8,8 +8,12 @@
 # build/, capcheck/ and tmp/ (compiler temporaries).
 R="$(cd "$(dirname "$0")" && pwd)"
 L="$(cd "$R/../../ladder" && pwd)"
-W=$L/src/wizsim            # unmodified engine (stored binary; byte-identical to my rebuild, see stage build)
-X=$L/srcx/wizsimx          # extended engine (same)
+# The engines are the referee's own rebuilds from the stored sources (stage build).  Compiled programs are not
+# tracked, so ext/ladder/src/wizsim and ext/ladder/srcx/wizsimx exist only after `sh ../../ladder/reproduce.sh build`;
+# on December 14 they were byte-identical to these rebuilds (rerun_checks.txt).  Run stage build first.
+W=$R/build/wizsim_ref      # unmodified engine
+X=$R/build/wizsimx_ref     # extended engine
+for b in $W $X; do [ -x $b ] || [ "$1" = build ] || [ "$1" = analyze ] || [ "$1" = compare ] || [ "$1" = capcheck ] || { echo "missing $b: run 'bash run_all.sh build' first" >&2; exit 1; }; done
 TB="--tables $L/src/tables"
 H2T="--t2 $L/gen2/h2_n4.tbl"
 CF="-O3 -march=native -std=gnu11 -Wall -Wextra -Wno-unused-function -Wno-misleading-indentation -Wno-parentheses"

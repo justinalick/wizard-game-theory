@@ -162,6 +162,7 @@ static int mode_play(int argc,char **argv){
     memset(rP,0,sizeof rP); memset(rH,0,sizeof rH); memset(rDel,0,sizeof rDel); memset(rBase,0,sizeof rBase); memset(rD,0,sizeof rD);
     if (fagg){ memset(g_pos,0,sizeof g_pos); memset(g_bs,0,sizeof g_bs); memset(g_joint,0,sizeof g_joint); }
     double t0=cpu_now(); g_mc_worlds=g_mc_constrained=g_mc_rejfail=g_mc_ignored=0;
+    g_mc_exact=g_mc_tc_calls=g_mc_tc_draws=g_mc_tc_fail=0; int anycond=hasbase?basecfg.mc.cond:0; for (int i=0;i<n;i++) anycond|=cfgs[i].mc.cond;
     for (long g=0;g<G;g++){
         double dP[MAXN]={0},dH[MAXN]={0},dW[MAXN]={0},dB[MAXN]={0},dT[MAXN]={0},bP=0,bH=0,bPk[MAXN]={0},bHk[MAXN]={0},bRPk[MAXN][MAXR+1];
         memset(bRPk,0,sizeof bRPk);
@@ -245,6 +246,8 @@ static int mode_play(int argc,char **argv){
     EMIT("run","cpu_seconds",cpu,0);
     if (g_mc_worlds){ EMIT("run","mc_worlds",g_mc_worlds,0); EMIT("run","mc_worlds_with_void_info",g_mc_constrained,0);
         EMIT("run","mc_rejection_failed",g_mc_rejfail,0); EMIT("run","mc_voids_ignored",g_mc_ignored,0); }
+    if (anycond){ EMIT("run","mc_exact_void_deals",g_mc_exact,0); EMIT("run","mc_trumpcond_worlds",g_mc_tc_calls,0);
+        EMIT("run","mc_trumpcond_draws",g_mc_tc_draws,0); EMIT("run","mc_trumpcond_gave_up",g_mc_tc_fail,0); }
     if (FO) fclose(FO);
     if (fbyr){ FILE *f=fopen(fbyr,"a"); if (f){ if (ftell(f)==0) fprintf(f,"tag,n,deals,variant,r,player,ppr,ppr_ci95,hit,hit_ci95,ppr_minus_baseline,pmb_ci95,first_minus_second,fms_ci95\n");
         for (int k=0;k<ngrp;k++) for (int r=rmin;r<=rmax;r++)
@@ -288,7 +291,7 @@ static int mode_bidcmp(int argc,char **argv){
     ensure_tables(n); if (fhum && hum_load(fhum)){ fprintf(stderr,"cannot read %s\n",fhum); return 1; }
     const Tables *T=&TB[n]; FILE *f=fopen(fout,"w"); if (!f) return 1;
     fprintf(f,"hand,r,seat,trump,m0,m1,hum_mean,h1_ev,h1_mean,h1_median,h1_mode,h0,hum,mc,ev_mc_bid,ev_h1_bid,ev_hum_bid,ev_h0_bid\n");
-    MCParams mp={0,K,0,(int)arg_l(argc,argv,"--pool",0)}; Rng rng; rng_seed(&rng,seed^0xC0FFEEULL); double t0=cpu_now();
+    MCParams mp={0,K,0,(int)arg_l(argc,argv,"--pool",0),0}; Rng rng; rng_seed(&rng,seed^0xC0FFEEULL); double t0=cpu_now();
     for (long i=0;i<H;i++){
         int r=rmin+(int)(i%(rmax-rmin+1)), seat=(int)((i/(rmax-rmin+1))%n);
         Rng dg; rng_seed(&dg,mix64(seed,(uint64_t)i)); int deck[NCARD]; shuffle_deck(deck,&dg);
